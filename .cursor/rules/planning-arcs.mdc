@@ -1,0 +1,45 @@
+---
+description: Planning-chat arc shape — flexible prompt count + always issue soak with the track
+alwaysApply: true
+---
+
+# Planning arcs (Chaupaal PLANNING chat)
+
+When locking and issuing BUILD execution prompts for a product deepen arc:
+
+## Flexible track length — complete the job
+
+- Do **not** default to 5 (or any fixed N) prompts — and do **not** artificially truncate an arc to look “short.”
+- Size the track to **finish the agreed outcome**: as many prompts as needed (2 or 10), as few as honesty allows.
+- Prefer separating honesty / core / deepen / dogfood+soak when those conflict; merge only when one prompt can truly complete a slice.
+- When the user asks to “complete X entirely,” expand the track to cover all parked residuals in that scope (don’t leave “document as residual” as the default escape).
+- State the full track table when locks land; adjust if mid-arc scope changes.
+- On “next,” keep issuing the next prompt until the track’s dogfood+soak is done — then MCQs / next arc.
+
+## Soak is part of the arc
+
+- For every main deepen arc, **issue a soak BUILD prompt in the same planning pass** as the closing dogfood prompt (or as the final item in the track table when first publishing the arc).
+- Do **not** wait for the user to ask “soak” / “next after dogfood.”
+- Soak = live/device verify + fix blockers only; no new features; no new `api/*.js`; no empty commit if all pass.
+- Typical close order: `… → dogfood (Bn) → soak` (soak may be issued alongside Bn so the user has both copy-paste prompts).
+
+## Still one prompt at a time when shipping
+
+- Unless the user asks for multiple prompts in one message, continue issuing **one** copy-paste BUILD prompt per “next” — but the **track plan** must already include soak so it is not forgotten.
+- When the user says “next” after dogfood, the next issued prompt is soak if not yet issued; after soak, MCQs / next arc.
+- Exception: if the user explicitly asks for soak + next-arc decision in one message, issue soak and may also publish the next arc’s track + first prompt.
+
+## BUILD AUTONOMY block (required on every BUILD prompt)
+
+Always include a BUILD AUTONOMY section that covers:
+
+- Build may fix gaps, bugs, polish, missing wires, broken copy, registry/how-to mismatches, and any obvious product/UX debt discovered while shipping the scoped work — without asking the user mid-task.
+- Prefer sensible defaults; note decisions in the summary.
+- Do not expand into unrelated games or invent Live/stakes for solo titles unless the prompt says so.
+- Still commit+push when the prompt requires it; still no force-push / --no-verify / git config.
+- **Don't get stuck:** if one item is blocked (missing credentials, unclear edge case, flaky device, third-party limit), park it in the summary with what was tried and what's left, then **continue the rest of the scoped work** to Done When. Never stall the whole prompt waiting on one blocker unless that blocker makes the rest impossible.
+
+## Does not override
+
+- Hobby ≤12 functions, commit+push rules on BUILD prompts.
+- User-directed “skip soak” or “combine soak into dogfood” for a specific arc.

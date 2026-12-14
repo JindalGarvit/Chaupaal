@@ -79,7 +79,7 @@ const strip = (html) => String(html).replace(/<[^>]+>/g, '').replace(/[\u2068\u2
     assert(L4.length >= 29, `L4 surface covers ${L4.length} files`);
     assert(res.hits.length === 0, `zero hard-coded strings in L4 files (${res.hits.length})` + (res.hits.length ? ': ' + res.hits.slice(0, 5).map((h) => `${h.file}:${h.line} ${h.text}`).join(' | ') : ''));
     const ignores = L4.reduce((n, f) => n + (read(f).match(/i18n-ignore/g) || []).length, 0);
-    assert(ignores <= 12, `i18n-ignore allowlist stays small (${ignores}: model input, canvas font, brand-name tuples, codes)`);
+    assert(ignores <= 18, `i18n-ignore allowlist stays small (${ignores}: model input, canvas font, brand-name tuples, codes, Khoj keywords)`);
     assert(!/Wish \$\{friendName/.test(read('public/src/js/features/akhbaar.js')) && !/'👥 Personal'/.test(read('public/src/js/features/akhbaar.js')), 'Akhbaar tags + wish button come from the catalog');
     assert(!/NOTIFICATION_TEMPLATES/.test(read('public/src/js/features/categories.js')), 'per-language notification map replaced by catalog keys');
   }

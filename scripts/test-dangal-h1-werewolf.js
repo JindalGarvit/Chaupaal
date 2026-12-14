@@ -681,7 +681,8 @@ assert(!/stake|chips/i.test(client.replace(/never chips/gi, '')), 'no stakes / c
 assert(/require\('\.\.\/public\/src\/js\/games\/werewolf-core\.js'\)/.test(read('server-lib/werewolf-engine.js')) && /werewolf: createWerewolfAdapter/.test(read('server-lib/party-deal.js')), 'server shares the client core; adapter registered');
 assert(/ww-night/.test(read('public/src/styles/dangal.css')) && /ww-day/.test(read('public/src/styles/dangal.css')), 'night / day visual shift');
 const pkg = JSON.parse(read('package.json'));
-assert(/test-dangal-h1-werewolf\.js/.test(pkg.scripts.test || ''), 'npm test runs H1');
+const { testListed } = require('./lib/test-listed');
+assert(testListed(pkg, 'test-dangal-h1-werewolf.js'), 'npm test runs H1');
 const apiCount = fs.readdirSync(path.join(root, 'api')).filter((f) => f.endsWith('.js')).length;
 assert(apiCount === 12, `api/*.js = 12 (got ${apiCount})`);
 

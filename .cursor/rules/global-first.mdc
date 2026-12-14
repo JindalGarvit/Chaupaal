@@ -1,0 +1,14 @@
+---
+description: Global-first naming and content — Chaupaal is built for a worldwide audience
+alwaysApply: true
+---
+
+# Global-first (Chaupaal)
+
+Chaupaal's goal is to be the best social app in the world, not an India-only app.
+
+- **Default to global.** Names, copy, word packs and prompts start in plain English with globally recognisable content. Other languages come through `i18n` localisation, not hard-coded bilingual labels.
+- **Keep origin names only where the thing is genuinely from that culture** (e.g. Raja Mantri Chor Sipahi, Teen Patti, Carrom, Kabaddi). Globally played games use their global names and rules (Would You Rather, Most Likely To, Charades, Bingo, etc.).
+- **Content packs:** a global core first; regional packs (Bollywood, cricket, K-pop, NFL, etc.) are optional add-ons, selected by locale or by the user — never the default for everyone.
+- **Do not assume Hindi/Indian** naming, examples, currencies, festivals or references unless the user asks or the feature is inherently regional.
+- Product surface names already locked (Chaupaal, Dangal, Baithak, Mehfil, Peepal, Akhbaar, Duniya, Khoj, Vriksha) stay as brand names.

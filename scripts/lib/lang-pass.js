@@ -8,7 +8,6 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { spawnSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..', '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
@@ -68,7 +67,13 @@ async function runLangPass(cfg) {
 
   console.log('\nGlossary');
   {
-    const tokenised = enKeys.filter((k) => /\{\{@\w+\}\}/.test(en[k]) && !(String(en[k]).match(/\{\{@\w+\}\}/g) || []).every((t) => String(pack[k] || '').includes(t)));
+    const tokenised = enKeys.filter((k) => {
+      const toks = String(en[k]).match(/\{\{@\w+\}\}/g) || [];
+      if (!toks.length) return false;
+      const packVal = String(pack[k] || '');
+      // Korean (and similar) may attach josa inside the token: {{@dangal|은/는}}
+      return !toks.every((t) => packVal.includes(t) || packVal.includes(t.slice(0, -2)));
+    });
     assert(tokenised.length === 0, `brand tokens kept untranslated (${tokenised.length})`);
     assert(GLOSSARY[LANG] && Object.keys(GLOSSARY[LANG]).length > 80, `glossary.json has a ${LANG} term list (${Object.keys(GLOSSARY[LANG] || {}).length} terms)`);
     const off = [];
@@ -119,8 +124,9 @@ async function runLangPass(cfg) {
   {
     const L = JSON.parse(read(`store/listings/${LANG}/listing.json`));
     assert(L.translated === true && SCRIPT.test(L.apple.description) && SCRIPT.test(L.google.shortDescription), 'store listing translated');
-    const sv = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'store-validate.js')], { encoding: 'utf8' });
-    assert(sv.status === 0, 'store listing lengths within limits: ' + String(sv.stdout).trim().split('\n').pop());
+    const { validateListing } = require('../store-validate');
+    const listingErrs = validateListing(L, LANG);
+    assert(listingErrs.length === 0, 'store listing lengths within limits' + (listingErrs.length ? ': ' + listingErrs.slice(0, 3).join('; ') : ''));
     const M = JSON.parse(read(`public/manifests/manifest.${LANG}.json`));
     assert(SCRIPT.test(M.description) && M.lang === LANG && (M.dir || 'ltr') === (cfg.dir || 'ltr'), `PWA manifest localised (lang ${LANG}, dir ${cfg.dir || 'ltr'})`);
     const og = require('../../server-lib/og-preview.js');

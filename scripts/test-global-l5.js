@@ -229,10 +229,10 @@ const placeholders = (s) => {
     const idx = read('public/index.html');
     assert(idx.indexOf('dangal/content-locales.js') > 0 && idx.indexOf('dangal/content-locales.js') < idx.indexOf('games/party-kit.js'), 'content-locales.js loads before party-kit.js');
     assert(files.every((f) => idx.indexOf('data-party-lazy src="/src/js/' + f) > 0), 'overlays are lazy tags (bust-assets stamps them)');
-    assert(CL.overlaysFor('imposter', 'hi').length === 1 && CL.overlaysFor('imposter', 'fr').length === 0 && CL.overlaysFor(CL.PARTY_WORD_GAMES, ['hi']).length === 2, 'overlays requested only for languages that have them');
-    assert(CL.available('imposter.packs', 'hi') && !CL.available('imposter.packs', 'fr') && CL.available('imposter.packs', 'en-XA'), 'availability: hi yes, fr no, pseudo-locales read English');
-    const st = CL.status('charades', 'fr');
-    assert(!st.full && st.english.indexOf('charades.packs') >= 0 && CL.status('charades', 'en').full, 'status: French Charades honestly reports English titles');
+    assert(CL.overlaysFor('imposter', 'hi').length === 1 && CL.overlaysFor('imposter', 'fr').length === 1 && CL.overlaysFor('imposter', 'xx').length === 0 && CL.overlaysFor(CL.PARTY_WORD_GAMES, ['hi']).length === 2, 'overlays requested only for languages that have them');
+    assert(CL.available('imposter.packs', 'hi') && CL.available('imposter.packs', 'fr') && !CL.available('imposter.packs', 'xx') && CL.available('imposter.packs', 'en-XA'), 'availability: hi/fr yes, unknown no, pseudo-locales read English');
+    const st = CL.status('charades', 'xx');
+    assert(!st.full && st.english.indexOf('charades.packs') >= 0 && CL.status('charades', 'en').full && CL.status('charades', 'fr').full, 'status: unknown lang honestly reports English titles; fr is full');
     assert(/data-content-note/.test(read('public/src/js/games/party-kit.js')) && exists('dangal.content.in_english') && exists('dangal.content.room_language'), 'lobby shows a small availability note + the room language row');
     assert(/contentLang: uiContentLang\(\)/.test(read('public/src/js/games/party-kit.js')), 'new rooms default the content language to the host UI language');
   }
@@ -253,7 +253,7 @@ const placeholders = (s) => {
     const Bank = require('../server-lib/quiz-bank.js');
     const cats = new Set(core.map((id) => Bank.byId(id).category));
     assert(core.length >= 500 && cats.size >= 12, `Quiz core subset: ${core.length} questions across ${cats.size} categories`);
-    assert(QL.available('en') && !QL.available('fr') && QL.localise(Bank.byId(core[0]), 'fr').lang === 'en', 'Quiz: languages without a pass fall back to English per question');
+    assert(QL.available('en') && QL.available('fr') && !QL.available('xx') && QL.localise(Bank.byId(core[0]), 'xx').lang === 'en', 'Quiz: languages without a pass fall back to English per question');
     QL.REGISTRY.zz = () => ({ v: 1, lang: 'zz', items: Object.fromEntries(core.map((id) => [id, { prompt: 'Q-' + id, options: ['a', 'b', 'c', 'd'] }])) });
     assert(QL.available('zz') && QL.localise(Bank.byId(core[0]), 'zz').prompt === 'Q-' + core[0] && QL.dailyPool(core.map((id) => Bank.byId(id)).concat([{ id: 'x' }])).every((q) => q.id !== 'x'), 'a finished language pass: questions localise and the Daily draws from the translated subset');
     delete QL.REGISTRY.zz;

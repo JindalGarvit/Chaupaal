@@ -31,7 +31,8 @@ const suites = fs
 assert(suites.length >= 30, 'found ' + suites.length + ' Dangal suites');
 // --chain (inside `npm test`): the chain already runs most suites — run only the ones it doesn't list.
 const chain = process.argv.indexOf('--chain') >= 0;
-const listed = (JSON.parse(read('package.json')).scripts.test.match(/test-dangal-[\w-]+\.js/g) || []);
+const { allListedTests } = require('./lib/test-listed');
+const listed = allListedTests(JSON.parse(read('package.json'))).filter((f) => /^test-dangal-[\w-]+\.js$/.test(f));
 const toRun = chain ? suites.filter((f) => listed.indexOf(f) < 0) : suites;
 assert(suites.every((f) => listed.indexOf(f) >= 0 || toRun.indexOf(f) >= 0), 'every Dangal suite runs (' + (chain ? listed.filter((f) => suites.indexOf(f) >= 0).length + ' in the npm chain + ' + toRun.length + ' here' : toRun.length + ' here') + ')');
 {

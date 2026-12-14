@@ -351,8 +351,8 @@ function m0Ref() {
   assert(/\.bd-trail/.test(css) && /\.bd-linecall/.test(css) && /orientation:landscape/.test(css), 'shuttle trail, line call and landscape styles');
   const api = fs.readdirSync(path.join(root, 'api')).filter((f) => f.endsWith('.js'));
   assert(api.length === 12, 'Hobby cap: api/*.js stays at 12 (' + api.length + ')');
-  const pkg = read('package.json');
-  assert(pkg.indexOf('test-dangal-p13-badminton.js') > 0, 'npm test runs the P13 suite');
+  const pkg = JSON.parse(read('package.json'));
+  assert(require('./lib/test-listed').testListed(pkg, 'test-dangal-p13-badminton.js'), 'npm test runs the P13 suite');
 }
 
 if (failed) {

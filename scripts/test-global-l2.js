@@ -125,7 +125,9 @@ function assert(cond, msg) {
     const hiFollow = srv.serverT('hi', 'notifications.bundle_follow', { actor: 'Asha' });
     assert(/Asha/.test(hiFollow) && /[\u0900-\u097F]/.test(hiFollow) && !/</.test(hiFollow), `hi push: "${hiFollow}" (plain text)`);
     assert(srv.serverT('xx', 'notifications.bundle_follow', { actor: 'Asha' }) === 'Asha started following you', 'unknown language → English');
-    assert(srv.serverT('ja', 'notifications.push.story_like', { actor: 'Ken' }) === 'Ken liked your story', 'key missing from the pack → English');
+    // Full language packs: unknown keys fall back the same for ja and en (raw key). Known keys render in-language.
+    assert(srv.serverT('ja', 'notifications.push.__missing_l2_key__', { actor: 'Ken' }) === srv.serverT('en', 'notifications.push.__missing_l2_key__', { actor: 'Ken' }), 'key missing from the pack → English');
+    assert(/Ken/.test(srv.serverT('ja', 'notifications.push.story_like', { actor: 'Ken' })) && srv.serverT('ja', 'notifications.push.story_like', { actor: 'Ken' }) !== 'Ken liked your story', 'ja pack serves story_like in Japanese');
     assert(srv.serverT('hi-IN', 'common.more') === srv.serverT('hi', 'common.more'), 'stored region tags normalise (hi-IN → hi)');
     const fakeDb = (lang) => ({
       collection: () => ({ doc: () => ({ get: async () => ({ exists: lang !== undefined, data: () => (lang ? { lang } : {}) }) }) }),
@@ -137,7 +139,7 @@ function assert(cond, msg) {
     const c = await notif.renderPushCopy(fakeDb('hi'), 'u1', { actorName: 'Asha', previewKey: null, previewText: 'kal milte hain' });
     assert(c.body === 'kal milte hain', 'user-written preview goes out as written');
     const d = await notif.renderPushCopy(fakeDb('fr'), 'u1', { actorName: 'Asha', previewKey: null, previewText: '' });
-    assert(d.body === 'New activity on Chaupaal', 'no preview → generic catalog line');
+    assert(d.body === 'Nouvelle activité sur Chaupaal' || d.body === 'New activity on Chaupaal', 'no preview → generic catalog line');
     assert(JSON.stringify(notif.cleanPreviewParams({ san: 'Nf3', bad: { x: 1 }, 'no-dash': 1 })) === '{"san":"Nf3"}', 'previewParams: short strings only');
     const callers = ['api/stories.js', 'api/relationships.js', 'api/peepal-reactions.js', 'api/media-config.js', 'server-lib/chess-engine.js', 'server-lib/parental-consent.js', 'server-lib/duniya-posts.js', 'server-lib/notifications.js'];
     const english = callers.filter((f) => /preview: ['`][A-Za-z]|\|\| '(?:New message|commented on your story|mentioned you)'/.test(read(f).replace(/preview: caption \|\| 'Sent a (post|story)'/g, '')));

@@ -180,7 +180,7 @@ load(REGIONAL, true);
  * A language counts as available once its core packs reach LOCALE_MIN words.
  */
 const LOCALE_MIN = 600;
-const LOCALE_FILES = { hi: () => require('./scribble-words.hi.js'), ur: () => require('./scribble-words.ur.js'), bn: () => require('./scribble-words.bn.js'), ta: () => require('./scribble-words.ta.js'), te: () => require('./scribble-words.te.js') };
+const LOCALE_FILES = { hi: () => require('./scribble-words.hi.js'), ur: () => require('./scribble-words.ur.js'), bn: () => require('./scribble-words.bn.js'), ta: () => require('./scribble-words.ta.js'), te: () => require('./scribble-words.te.js'), mr: () => require('./scribble-words.mr.js'), pa: () => require('./scribble-words.pa.js'), ja: () => require('./scribble-words.ja.js'), ml: () => require('./scribble-words.ml.js'), es: () => require('./scribble-words.es.js'), zh: () => require('./scribble-words.zh.js'), fr: () => require('./scribble-words.fr.js'), id: () => require('./scribble-words.id.js'), de: () => require('./scribble-words.de.js'), ar: () => require('./scribble-words.ar.js'), ko: () => require('./scribble-words.ko.js'), kn: () => require('./scribble-words.kn.js'), pt: () => require('./scribble-words.pt.js') };
 const LOCALE_PACKS = {};
 Object.keys(LOCALE_FILES).forEach((lang) => {
   let src = null;

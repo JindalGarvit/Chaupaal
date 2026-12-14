@@ -441,7 +441,7 @@ async function aiChecks() {
   const engines = read('public/src/js/games/engines.js');
   assert(/ChessUI\.open/.test(engines), 'openChessGame delegates to ChessUI');
   const pkg = JSON.parse(read('package.json'));
-  assert(/test-dangal-p2-chess\.js/.test(pkg.scripts.test), 'npm test runs the P2 chess suite');
+  assert(require('./lib/test-listed').testListed(pkg, 'test-dangal-p2-chess.js'), 'npm test runs the P2 chess suite');
   assert(/Dangal P2/.test(read('CONVENTIONS.md')), 'CONVENTIONS documents P2');
 }
 

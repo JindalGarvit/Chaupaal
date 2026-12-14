@@ -1,7 +1,7 @@
 {
   "name": "Chaupaal",
   "short_name": "Chaupaal",
-  "description": "Gather under the same light — news, discussions, games and friends.",
+  "description": "같은 불빛 아래 모아요 — 뉴스, 토론, 게임, 친구.",
   "start_url": "/?lang=ko",
   "display": "standalone",
   "background_color": "#F5F5F5",
@@ -50,7 +50,7 @@
     {
       "name": "Akhbaar",
       "short_name": "Akhbaar",
-      "description": "Today’s news quiz",
+      "description": "오늘의 뉴스 퀴즈",
       "url": "/?section=akhbaar",
       "icons": [
         {
@@ -62,7 +62,7 @@
     {
       "name": "Peepal",
       "short_name": "Peepal",
-      "description": "Community questions",
+      "description": "커뮤니티 질문",
       "url": "/?section=peepal",
       "icons": [
         {
@@ -74,7 +74,7 @@
     {
       "name": "Dangal",
       "short_name": "Dangal",
-      "description": "Games",
+      "description": "게임",
       "url": "/?section=dangal",
       "icons": [
         {

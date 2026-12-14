@@ -222,7 +222,8 @@ function classify(src, isCopy) {
         }
         const k = p.key && (p.key.name || p.key.value);
         if (LABEL_KEYS.has(k)) return { role: 'label', concat, html };
-        if (/^(id|key|type|kind|mode|icon|emoji|class|className|cls|tab|section|surface|action|event|route|path|url|href|src|value|code|field|name|slug|tag|variant|accent|color|status|state|role|feature|source|transform|easing|fill|transition|animation|keywords|synonyms|aliases|phrases|terms|tags|stopwords|prompt|system)$/i.test(k)) return { role: 'skip' };
+        // Per-language Khoj/intent keyword lists (hi:/kn:/… arrays) are search indexes, not UI copy.
+        if (/^(id|key|type|kind|mode|icon|emoji|class|className|cls|tab|section|surface|action|event|route|path|url|href|src|value|code|field|name|slug|tag|variant|accent|color|status|state|role|feature|source|transform|easing|fill|transition|animation|keywords|synonyms|aliases|phrases|terms|tags|stopwords|prompt|system|en|hi|ur|bn|ta|te|mr|pa|kn|ml|es|fr|de|ar|zh|ko|id|pt|ja)$/i.test(k)) return { role: 'skip' };
         if (/[a-z](Sec|Section|Tab|Id|Key|Code|Type|Kind|Mode|Status|Visibility|Route|Path|Url)$/.test(k)) return { role: 'skip' };
         return { role: 'prose', concat, html };
       }
@@ -239,7 +240,7 @@ function classify(src, isCopy) {
         if (marked(ancestors, valueMarks)) return { role: 'skip' };
         const gp = grand;
         // Match terms / codes stay codes even inside an i18n-copy block (sample users' interests).
-        if (gp && gp.type === 'Property' && /^(keywords|synonyms|aliases|terms|tags|stopwords|interests|reasons_codes|keys)$/i.test(String(gp.key.name || gp.key.value))) return { role: 'skip' };
+        if (gp && gp.type === 'Property' && /^(keywords|synonyms|aliases|terms|tags|stopwords|interests|reasons_codes|keys|en|hi|ur|bn|ta|te|mr|pa|kn|ml|es|fr|de|ar|zh|ko|id|pt|ja)$/i.test(String(gp.key.name || gp.key.value))) return { role: 'skip' };
         if (marked(ancestors, copyMarks)) return { role: 'copy', concat, html };
         // Option lists: { key, options: [...] } and profileField(label, key, type, ph, [...])
         if (gp && gp.type === 'Property' && (gp.key.name || gp.key.value) === 'options') return { role: 'skip' };

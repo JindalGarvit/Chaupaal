@@ -168,7 +168,8 @@ async function run() {
     const warned = [];
     const rt = loadI18n({ console: { log() {}, error() {}, warn: (...a) => warned.push(a.join(' ')) } });
     await rt.setAppLanguage('fr');
-    assert(rt.t('settings.app_language') === 'App language', 'key missing in fr → English');
+    // fr is a full language pack now — missing-key fallback is covered by nope.* below.
+    assert(rt.t('settings.app_language') !== 'settings.app_language' && rt.t('settings.app_language') !== 'App language', 'fr pack serves settings.app_language (not English fallback)');
     assert(rt.t('settings.title') !== 'settings.title' && rt.t('settings_title') === rt.t('settings.title'), 'legacy flat key resolves to the namespaced key');
     assert(rt.t('nope.missing', 'Fallback copy') === 'Fallback copy', 'caller fallback beats the raw key');
     rt.location.hostname = 'localhost';
@@ -192,7 +193,10 @@ async function run() {
       Object.entries(pack).forEach(([k, v]) => {
         (String(en[k]).match(/\{\{@[a-z0-9]+\}\}/g) || []).forEach((tok) => {
           checked++;
-          if (!String(v).includes(tok)) ok = false;
+          const id = tok.slice(3, -2); // @brand
+          // KO-JOSA (and similar) may attach particles: {{@brand|이/가}}
+          const re = new RegExp('\\{\\{@' + id + '(?:\\|[^}]+)?\\}\\}');
+          if (!re.test(String(v))) ok = false;
         });
       })
     );

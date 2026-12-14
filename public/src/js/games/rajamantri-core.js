@@ -275,6 +275,14 @@ function gtx(key, en, params) {
       ['bn', () => require('../data/locales/bn/rajamantri.bn.js')],
       ['ta', () => require('../data/locales/ta/rajamantri.ta.js')],
       ['te', () => require('../data/locales/te/rajamantri.te.js')],
+      ['mr', () => require('../data/locales/mr/rajamantri.mr.js')],
+      ['pa', () => require('../data/locales/pa/rajamantri.pa.js')],
+      ['ja', () => require('../data/locales/ja/rajamantri.ja.js')],
+      ['ml', () => require('../data/locales/ml/rajamantri.ml.js')],
+      ['es', () => require('../data/locales/es/rajamantri.es.js')],
+      ['zh', () => require('../data/locales/zh/rajamantri.zh.js')],
+      ['fr', () => require('../data/locales/fr/rajamantri.fr.js')],
+      ['ko', () => require('../data/locales/ko/rajamantri.ko.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

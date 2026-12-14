@@ -6,7 +6,13 @@
 'use strict';
 
 // Slash / parenthesis / @ / x endings, plus the common neo-pronoun "e" forms (explicit list — "jogadores" is a normal plural).
-const GENDER = /\b\p{L}+[oa]\/[ao]s?\b|\b\p{L}+\([ao]\)s?\b|\b\p{L}{2,}@s?\b|\b\p{L}{2,}xs?\b(?<!\b(?:sex|tex|fax|box|lux|max|fix|mix|pix|relax|tórax|xerox|duplex|index)s?\b)|\b(?:todes|amigues|bem-vinde|bem-vindes|convidades|usuáries|elus|delus)\b/iu;
+// Use Unicode letter edges — JS \b is ASCII-only, so "conexão" falsely matched as "conex" + boundary before ã.
+const WB = '(?<![\\p{L}\\p{N}_])';
+const WE = '(?![\\p{L}\\p{N}_])';
+const GENDER = new RegExp(
+  `${WB}\\p{L}+[oa]/[ao]s?${WE}|${WB}\\p{L}+\\([ao]\\)s?${WE}|${WB}\\p{L}{2,}@s?${WE}|${WB}\\p{L}{2,}xs?${WE}(?<!${WB}(?:sex|tex|fax|box|lux|max|fix|mix|pix|relax|tórax|xerox|duplex|index)s?${WE})|${WB}(?:todes|amigues|bem-vinde|bem-vindes|convidades|usuáries|elus|delus)${WE}`,
+  'iu'
+);
 const PT_ONLY = /\b(ecrã|ecrãs|telemóvel|telemóveis|ficheiro|ficheiros|utilizador|utilizadores|equipa|equipas|registo|registos|partilhar|partilha|contacto|contactos|guardar|autocarro)\b/iu;
 
 function ptStyleProblems(str) {

@@ -890,6 +890,14 @@
       ['bn', () => require('./locales/bn/mostlikely-packs.bn.js')],
       ['ta', () => require('./locales/ta/mostlikely-packs.ta.js')],
       ['te', () => require('./locales/te/mostlikely-packs.te.js')],
+      ['mr', () => require('./locales/mr/mostlikely-packs.mr.js')],
+      ['pa', () => require('./locales/pa/mostlikely-packs.pa.js')],
+      ['ja', () => require('./locales/ja/mostlikely-packs.ja.js')],
+      ['ml', () => require('./locales/ml/mostlikely-packs.ml.js')],
+      ['es', () => require('./locales/es/mostlikely-packs.es.js')],
+      ['zh', () => require('./locales/zh/mostlikely-packs.zh.js')],
+      ['fr', () => require('./locales/fr/mostlikely-packs.fr.js')],
+      ['ko', () => require('./locales/ko/mostlikely-packs.ko.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

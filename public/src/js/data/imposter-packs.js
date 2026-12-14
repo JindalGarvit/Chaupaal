@@ -791,6 +791,14 @@
       ['bn', () => require('./locales/bn/imposter-packs.bn.js')],
       ['ta', () => require('./locales/ta/imposter-packs.ta.js')],
       ['te', () => require('./locales/te/imposter-packs.te.js')],
+      ['mr', () => require('./locales/mr/imposter-packs.mr.js')],
+      ['pa', () => require('./locales/pa/imposter-packs.pa.js')],
+      ['ja', () => require('./locales/ja/imposter-packs.ja.js')],
+      ['ml', () => require('./locales/ml/imposter-packs.ml.js')],
+      ['es', () => require('./locales/es/imposter-packs.es.js')],
+      ['zh', () => require('./locales/zh/imposter-packs.zh.js')],
+      ['fr', () => require('./locales/fr/imposter-packs.fr.js')],
+      ['ko', () => require('./locales/ko/imposter-packs.ko.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

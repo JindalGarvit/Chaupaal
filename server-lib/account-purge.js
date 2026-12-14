@@ -121,14 +121,15 @@ async function scheduleDeletion(adminApp, uid, opts) {
   return { status: 'scheduled', purgeAfterMs, graceDays, tokensRevoked };
 }
 
-async function cancelDeletion(adminApp, uid) {
+async function cancelDeletion(adminApp, uid, opts) {
   const db = adminApp.firestore();
   const FieldValue = adminApp.firestore.FieldValue;
+  const now = (opts && opts.now) || Date.now();
   const snap = await db.collection('users').doc(uid).get();
   const d = snap.exists ? snap.data() || {} : {};
   if (d.deletionStatus !== 'scheduled') return { ok: false, error: 'NOT_SCHEDULED' };
   if (d.deletionReason === 'under_min_age') return { ok: false, error: 'NOT_CANCELLABLE' };
-  if (Number(d.purgeAfterMs) && Date.now() >= Number(d.purgeAfterMs)) return { ok: false, error: 'GRACE_OVER' };
+  if (Number(d.purgeAfterMs) && now >= Number(d.purgeAfterMs)) return { ok: false, error: 'GRACE_OVER' };
   await db.collection('users').doc(uid).set(
     {
       deletionStatus: FieldValue.delete(),

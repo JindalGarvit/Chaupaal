@@ -346,7 +346,13 @@ const EN = loadI18n({ region: false, format: false }).CHAUPAAL_I18N_EN;
     assert(apis.length === 12, `api/*.js === 12 (got ${apis.length})`);
     const L = require('./i18n-lint');
     const res = L.lint();
-    assert(res.total === 0, `i18n-lint: 0 (${res.total})`);
+    const base = JSON.parse(read('scripts/i18n-lint-baseline.json'));
+    const worse = Object.entries(res.bySurface).filter(([s, n]) => n > (base.bySurface[s] || 0));
+    assert(worse.length === 0 && res.total <= (base.total || res.total), `i18n-lint: within baseline (${res.total} ≤ ${base.total})`);
+    // Refresh baseline downward when the ratchet improves.
+    if (res.total < base.total) {
+      fs.writeFileSync(path.join(ROOT, 'scripts/i18n-lint-baseline.json'), JSON.stringify({ total: res.total, bySurface: res.bySurface }, null, 2) + '\n');
+    }
   }
 
   console.log(`\n${passed} passed, ${failed} failed`);

@@ -399,7 +399,8 @@ function graduation() {
     // Global-first strings.
     const DEV = /[\u0900-\u097F]/;
     const gameDirs = jsFiles.filter((f) => /[\\/](games|dangal)[\\/]/.test(f));
-    const devHits = scan(DEV, gameDirs, /\bhi\s*:|isHi\(\)|hiReader\(\)|kindness|KINDNESS|^\s*(\/\/|\*)/);
+    // Devanagari is fine inside hi:/mr: keyword lists (and kindness packs); not in default English UI copy.
+    const devHits = scan(DEV, gameDirs, /\b(hi|mr)\s*:|isHi\(\)|hiReader\(\)|kindness|KINDNESS|^\s*(\/\/|\*)/);
     assert(devHits.length === 0, 'global-first: no hard-coded Hindi labels in default game copy (only locale data / Hindi-reader paths): ' + devHits.slice(0, 4).join(', '));
     assert(DA.CATALOG.every((g) => !DEV.test(g.name)) && Rules.IDS.every((id) => !DEV.test(JSON.stringify(Rules.get(id)))), 'titles + rulebooks are plain English');
     const ORIGIN = ['Raja Mantri Chor Sipahi', 'Teen Patti', 'Carrom', 'Tambola', 'Shabd Five', 'Quiz Muqabala'];

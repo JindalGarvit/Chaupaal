@@ -1,4 +1,4 @@
-const CACHE = 'chaupaal-vce4d55';
+const CACHE = 'chaupaal-v444c81';
 const ASSETS = [
   '/index.html',
   '/icon-charpai-v2as.png',

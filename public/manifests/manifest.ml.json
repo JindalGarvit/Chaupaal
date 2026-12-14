@@ -1,7 +1,7 @@
 {
   "name": "Chaupaal",
   "short_name": "Chaupaal",
-  "description": "Gather under the same light — news, discussions, games and friends.",
+  "description": "ഒരേ വെളിച്ചത്തിന് കീഴെ — വാർത്ത, ചർച്ച, ഗെയിം, സുഹൃത്തുക്കൾ.",
   "start_url": "/?lang=ml",
   "display": "standalone",
   "background_color": "#F5F5F5",
@@ -50,7 +50,7 @@
     {
       "name": "Akhbaar",
       "short_name": "Akhbaar",
-      "description": "Today’s news quiz",
+      "description": "ഇന്നത്തെ വാർത്താ ക്വിസ്",
       "url": "/?section=akhbaar",
       "icons": [
         {
@@ -62,7 +62,7 @@
     {
       "name": "Peepal",
       "short_name": "Peepal",
-      "description": "Community questions",
+      "description": "കമ്മ്യൂണിറ്റി ചോദ്യങ്ങൾ",
       "url": "/?section=peepal",
       "icons": [
         {
@@ -74,7 +74,7 @@
     {
       "name": "Dangal",
       "short_name": "Dangal",
-      "description": "Games",
+      "description": "ഗെയിമുകൾ",
       "url": "/?section=dangal",
       "icons": [
         {

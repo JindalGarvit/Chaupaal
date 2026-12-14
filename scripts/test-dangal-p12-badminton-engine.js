@@ -625,7 +625,7 @@ async function driveLive(F, call, mid, humans, rng, clock) {
     assert(!/Lin Dan|Lee Chong Wei|Axelsen|Momota|Sindhu|Yonex|Li-Ning|Victor\b/.test(all), 'no real player names or brands');
     assert(/Dangal P12/.test(read('CONVENTIONS.md')), 'CONVENTIONS documents P12');
     const pkg = JSON.parse(read('package.json'));
-    assert(/test-dangal-p12-badminton-engine\.js/.test(pkg.scripts.test), 'npm test runs the P12 suite');
+    assert(require('./lib/test-listed').testListed(pkg, 'test-dangal-p12-badminton-engine.js'), 'npm test runs the P12 suite');
   }
 
   if (failed) {

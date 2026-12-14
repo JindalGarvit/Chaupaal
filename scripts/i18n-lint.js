@@ -37,7 +37,7 @@ const GLOSSARY = [
  * language passes (not UI keys), demo samples, the language catalogue's native names, and script-font
  * family names. Everything else — incl. game cores / engines and data/ files — is scanned.
  */
-const SKIP_FILES = /(^|[\\/])(data[\\/](akhbaar-bank|charades-packs|imposter-packs|mostlikely-packs|samples)\.js$|games[\\/]data[\\/]shabd-gloss\.js$|core[\\/]i18n\.js$|core[\\/]i18n-layout\.js$)/;
+const SKIP_FILES = /(^|[\\/])(data[\\/](akhbaar-bank|charades-packs|imposter-packs|mostlikely-packs|samples)\.js$|data[\\/]locales[\\/]|games[\\/]data[\\/]shabd-gloss\.js$|core[\\/]i18n\.js$|core[\\/]i18n-layout\.js$)/;
 
 function surfaceOf(rel) {
   const f = rel.replace(/\\/g, '/').toLowerCase();

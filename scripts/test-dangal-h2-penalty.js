@@ -461,7 +461,7 @@ function rtdbTrip(v) {
     const iGame = html.indexOf('/src/js/games/penalty.js');
     assert(iCore > 0 && iGame > iCore && html.indexOf('/src/js/games/game-registry.js') < iCore, 'scripts: core before client, after the registry');
     const pkg = JSON.parse(read('package.json'));
-    assert(/test-dangal-h2-penalty\.js/.test(pkg.scripts.test), 'npm test runs the H2 suite');
+    assert(require('./lib/test-listed').testListed(pkg, 'test-dangal-h2-penalty.js'), 'npm test runs the H2 suite');
 
     const client = read('public/src/js/games/penalty.js');
     const core = read('public/src/js/games/penalty-core.js');

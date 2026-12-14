@@ -252,9 +252,12 @@ async function run() {
     assert(worse.length === 0, 'no surface above its baseline (ratchet) ' + worse.map((w) => w.join('=')).join(' '));
     assert(res.hits.every((h) => h.file && h.line > 0 && h.text), 'every hit has file:line + text');
     const cov = coverage();
-    // Extraction (L2+) grows the English catalog every arc, so hi is held to its translated count, not a %.
-    assert(cov.enKeys > 900 && cov.langs.hi.translated >= 800 && cov.langs.ja.coverage < 10, `coverage: hi ${cov.langs.hi.coverage}% · ja ${cov.langs.ja.coverage}%`);
-    assert(Object.values(cov.langs).every((l) => !l.placeholderMismatches.length && !l.pluralGaps.length && !l.glossaryViolations.length), 'no placeholder / plural / glossary problems in shipped packs');
+    // Language passes (L10+) fill every shipped pack to 100%; hold the catalog size + zero structural gaps.
+    assert(cov.enKeys > 900 && cov.langs.hi.translated >= 800 && cov.langs.ja.coverage >= 99, `coverage: hi ${cov.langs.hi.coverage}% · ja ${cov.langs.ja.coverage}%`);
+    const gaps = Object.entries(cov.langs)
+      .filter(([, l]) => l.placeholderMismatches.length || l.pluralGaps.length || l.glossaryViolations.length)
+      .map(([code, l]) => code + ':' + (l.placeholderMismatches[0] || l.pluralGaps[0] || l.glossaryViolations[0]));
+    assert(gaps.length === 0, 'no placeholder / plural / glossary problems in shipped packs' + (gaps.length ? ' (' + gaps.slice(0, 3).join('; ') + ')' : ''));
   }
 
   console.log('\nGuards');

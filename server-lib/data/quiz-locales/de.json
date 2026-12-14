@@ -1,0 +1,6006 @@
+{
+ "v": 1,
+ "lang": "de",
+ "items": {
+  "q102nvu4": {
+   "prompt": "Wer hat Honda gegründet?",
+   "options": [
+    "Soichiro Honda",
+    "Mark Zuckerberg and co-founders",
+    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
+    "Ole Kirk Christiansen"
+   ],
+   "explanation": "Honda wurde von Soichiro Honda gegründet."
+  },
+  "q10f01ot": {
+   "prompt": "Aus welchem Land kommt Burna Boy?",
+   "options": [
+    "Nigeria",
+    "Island",
+    "Norwegen",
+    "Irland"
+   ],
+   "explanation": "Burna Boy kommt aus Nigeria."
+  },
+  "q10hjkum": {
+   "prompt": "Wie schreibt man 99 in römischen Zahlen?",
+   "options": [
+    "XCIX",
+    "CIX",
+    "XCVIII",
+    "XLIX"
+   ],
+   "explanation": "99 ist XCIX in römischen Zahlen."
+  },
+  "q10mj44n": {
+   "prompt": "Wofür ist Louis Braille am bekanntesten?",
+   "options": [
+    "the Braille reading system",
+    "the alternating current induction motor",
+    "the analytical engine design",
+    "the television (first working mechanical system)"
+   ],
+   "explanation": "Louis Braille ist bekannt für the Braille reading system."
+  },
+  "q10yd6sb": {
+   "prompt": "Quizfrage: Which language gave English the word \"pyjamas\"?",
+   "options": [
+    "Hindi / Urdu (from Persian)",
+    "Französisch",
+    "Spanisch",
+    "Arabisch"
+   ],
+   "explanation": "Antwort: Hindi / Urdu (from Persian). From \"pāy-jāma\", leg garment."
+  },
+  "q10yr0rt": {
+   "prompt": "Quizfrage: Which Mughal emperor built the Taj Mahal?",
+   "options": [
+    "Shah Jahan",
+    "Akbar",
+    "Babur",
+    "Aurangzeb"
+   ],
+   "explanation": "Antwort: Shah Jahan. Built in memory of Mumtaz Mahal."
+  },
+  "q115vrgu": {
+   "prompt": "Was ist die Hauptstadt von Zimbabwe?",
+   "options": [
+    "Harare",
+    "Kinshasa",
+    "Tripoli",
+    "Abuja"
+   ],
+   "explanation": "Harare ist die Hauptstadt von Zimbabwe."
+  },
+  "q116mc38": {
+   "prompt": "Aus welchem Land kommt Radiohead?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Norwegen",
+    "Irland",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Radiohead kommt aus Vereinigtes Königreich."
+  },
+  "q11azqvk": {
+   "prompt": "Welches dieser Gerichte kommt aus Südafrika?",
+   "options": [
+    "Bobotie",
+    "Adobo",
+    "Coq au vin",
+    "Pho"
+   ],
+   "explanation": "Bobotie kommt aus Südafrika."
+  },
+  "q11dbew8": {
+   "prompt": "Wer ist am bekanntesten für: long-term study of wild chimpanzees?",
+   "options": [
+    "Jane Goodall",
+    "Srinivasa Ramanujan",
+    "Ernest Rutherford",
+    "Dmitri Mendeleev"
+   ],
+   "explanation": "Jane Goodall ist bekannt für long-term study of wild chimpanzees."
+  },
+  "q11hquy4": {
+   "prompt": "Was ist das chemische Symbol für Palladium?",
+   "options": [
+    "Pd",
+    "H",
+    "Ne",
+    "K"
+   ],
+   "explanation": "Das Symbol für Palladium ist Pd."
+  },
+  "q11qlaln": {
+   "prompt": "Welche Währung wird in Albania verwendet?",
+   "options": [
+    "Albanian lek",
+    "Czech koruna",
+    "Danish krone",
+    "Convertible mark"
+   ],
+   "explanation": "Albanian lek ist die Währung von Albania."
+  },
+  "q127b5hd": {
+   "prompt": "Aus welchem Land kommt Enchiladas?",
+   "options": [
+    "Mexiko",
+    "Hungary",
+    "Nigeria",
+    "Venezuela"
+   ],
+   "explanation": "Enchiladas kommt aus Mexiko."
+  },
+  "q128h1cl": {
+   "prompt": "Wie nennt man eine Gruppe von kangaroos?",
+   "options": [
+    "A mob",
+    "A pride",
+    "A smack",
+    "A crash"
+   ],
+   "explanation": "Eine Gruppe von kangaroos heißt A mob."
+  },
+  "q129mrts": {
+   "prompt": "Für welchen Sport ist Martina Navratilova bekannt?",
+   "options": [
+    "Tennis",
+    "Eishockey",
+    "Eiskunstlauf",
+    "Turnen"
+   ],
+   "explanation": "Martina Navratilova ist bekannt für Tennis."
+  },
+  "q132me0v": {
+   "prompt": "Aus welchem Land kommt Risotto?",
+   "options": [
+    "Italien",
+    "Griechenland",
+    "Argentinien",
+    "Spanien"
+   ],
+   "explanation": "Risotto kommt aus Italien."
+  },
+  "q13a4k6s": {
+   "prompt": "Quizfrage: Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "options": [
+    "They weigh the same",
+    "Stone",
+    "Feathers",
+    "It depends on the weather"
+   ],
+   "explanation": "Antwort: They weigh the same. A kilogram is a kilogram."
+  },
+  "q13ghszp": {
+   "prompt": "Quizfrage: What is the main ingredient in traditional French fries?",
+   "options": [
+    "Kartoffel",
+    "Sweet potato",
+    "Cassava",
+    "Karotte"
+   ],
+   "explanation": "Antwort: Kartoffel. Fried potato strips."
+  },
+  "q13ipt8p": {
+   "prompt": "Quizfrage: The Golden Lion is the top award of which film festival?",
+   "options": [
+    "Venice",
+    "Berlin",
+    "Cannes",
+    "Toronto"
+   ],
+   "explanation": "Antwort: Venice. The Venice Film Festival."
+  },
+  "q13wxzyh": {
+   "prompt": "Welches Element hat das chemische Symbol Si?",
+   "options": [
+    "Silicon",
+    "Krypton",
+    "Cobalt",
+    "Caesium"
+   ],
+   "explanation": "Silicon hat das Symbol Si."
+  },
+  "q13x2chn": {
+   "prompt": "Wofür steht \"i.e.\"?",
+   "options": [
+    "That is",
+    "For example",
+    "In essence",
+    "Et cetera"
+   ],
+   "explanation": "\"i.e.\" steht für That is."
+  },
+  "q140vrrx": {
+   "prompt": "Wer hat Nintendo gegründet?",
+   "options": [
+    "Fusajiro Yamauchi",
+    "Jeff Bezos",
+    "Daniel Ek and Martin Lorentzon",
+    "Michael Dell"
+   ],
+   "explanation": "Nintendo wurde von Fusajiro Yamauchi gegründet."
+  },
+  "q142hkag": {
+   "prompt": "Welches dieser Werke wurde von Jane Austen geschrieben?",
+   "options": [
+    "Pride and Prejudice",
+    "The Kite Runner",
+    "The Little Prince",
+    "Twenty Thousand Leagues Under the Seas"
+   ],
+   "explanation": "„Pride and Prejudice“ wurde von Jane Austen geschrieben."
+  },
+  "q1449iul": {
+   "prompt": "Quizfrage: Which is the official language of Brazil?",
+   "options": [
+    "Portugiesisch",
+    "Spanisch",
+    "Brazilian",
+    "Französisch"
+   ],
+   "explanation": "Antwort: Portugiesisch. Brazil was a Portuguese colony."
+  },
+  "q145eg6q": {
+   "prompt": "Mit welchem heutigen Land wird Winston Churchill am ehesten verbunden?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Peru",
+    "Mexiko",
+    "Truthahn"
+   ],
+   "explanation": "Winston Churchill wird mit Vereinigtes Königreich verbunden."
+  },
+  "q148efxi": {
+   "prompt": "Der/Die/Das Iraqi dinar ist die Währung welches Landes?",
+   "options": [
+    "Irak",
+    "Lebanon",
+    "Indien",
+    "Vietnam"
+   ],
+   "explanation": "Iraqi dinar ist die Währung von Irak."
+  },
+  "q149j7uj": {
+   "prompt": "Wofür ist Ernest Rutherford am bekanntesten?",
+   "options": [
+    "Discovering the atomic nucleus",
+    "The equations of electromagnetism",
+    "The system for naming species",
+    "The theory of relativity"
+   ],
+   "explanation": "Ernest Rutherford ist bekannt für Discovering the atomic nucleus."
+  },
+  "q14lcerf": {
+   "prompt": "Mit welchem heutigen Land wird Queen Victoria am ehesten verbunden?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Kenia",
+    "Venezuela",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Queen Victoria wird mit Vereinigtes Königreich verbunden."
+  },
+  "q14o3kzz": {
+   "prompt": "Was ist die Hauptstadt von Iran?",
+   "options": [
+    "Tehran",
+    "Beirut",
+    "Phnom Penh",
+    "Dhaka"
+   ],
+   "explanation": "Tehran ist die Hauptstadt von Iran."
+  },
+  "q14orwoa": {
+   "prompt": "Wofür ist Rachel Carson am bekanntesten?",
+   "options": [
+    "Silent Spring and the environmental movement",
+    "Long-term study of wild chimpanzees",
+    "The principle of buoyancy",
+    "The theory of relativity"
+   ],
+   "explanation": "Rachel Carson ist bekannt für Silent Spring and the environmental movement."
+  },
+  "q14u97i6": {
+   "prompt": "In welchem Jahr: The Human Genome Project was declared complete?",
+   "options": [
+    "2003",
+    "1983",
+    "2000",
+    "2023"
+   ],
+   "explanation": "Das war im Jahr 2003."
+  },
+  "q14yghkj": {
+   "prompt": "Welche Währung wird in Uzbekistan verwendet?",
+   "options": [
+    "Uzbekistani som",
+    "Burmese kyat",
+    "South Korean won",
+    "Renminbi (yuan)"
+   ],
+   "explanation": "Uzbekistani som ist die Währung von Uzbekistan."
+  },
+  "q152g1ib": {
+   "prompt": "Für welchen Sport ist Manny Pacquiao bekannt?",
+   "options": [
+    "Boxen",
+    "Turnen",
+    "Badminton",
+    "Radfahren"
+   ],
+   "explanation": "Manny Pacquiao ist bekannt für Boxen."
+  },
+  "q152hzar": {
+   "prompt": "Auf welchem Kontinent liegt Somalia?",
+   "options": [
+    "Afrika",
+    "Europa",
+    "Ozeanien",
+    "Asien"
+   ],
+   "explanation": "Somalia liegt in Afrika."
+  },
+  "q1531uin": {
+   "prompt": "Mit welchem heutigen Land wird Frida Kahlo am ehesten verbunden?",
+   "options": [
+    "Mexiko",
+    "Kenia",
+    "Irland",
+    "Italien"
+   ],
+   "explanation": "Frida Kahlo wird mit Mexiko verbunden."
+  },
+  "q159les6": {
+   "prompt": "Aus welchem Land kommt Roxette?",
+   "options": [
+    "Schweden",
+    "Nigeria",
+    "Frankreich",
+    "Australien"
+   ],
+   "explanation": "Roxette kommt aus Schweden."
+  },
+  "q15a1vvj": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört french horn?",
+   "options": [
+    "Blechbläser",
+    "String",
+    "Holzbläser",
+    "Schlagzeug"
+   ],
+   "explanation": "french horn gehört zu Blechbläser."
+  },
+  "q15h6wzk": {
+   "prompt": "Wer hat „Titanic“ inszeniert?",
+   "options": [
+    "James Cameron",
+    "David Fincher",
+    "Akira Kurosawa",
+    "Charlie Chaplin"
+   ],
+   "explanation": "Die Regie von „Titanic“ führte James Cameron."
+  },
+  "q15ijxq0": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2021 ausgerichtet?",
+   "options": [
+    "Tokio",
+    "Barcelona",
+    "Paris",
+    "Peking"
+   ],
+   "explanation": "Die Spiele 2021 fanden in Tokio statt."
+  },
+  "q15nxcgw": {
+   "prompt": "Quizfrage: How many lines does a sonnet traditionally have?",
+   "options": [
+    "14",
+    "10",
+    "12",
+    "16"
+   ],
+   "explanation": "Antwort: 14. Shakespearean and Petrarchan sonnets have 14 lines."
+  },
+  "q15ohih2": {
+   "prompt": "In welchem Film oder welcher Serie kommt Forrest Gump vor?",
+   "options": [
+    "Forrest Gump",
+    "The Simpsons",
+    "Ratatouille",
+    "Kung Fu Panda"
+   ],
+   "explanation": "Forrest Gump kommt in Forrest Gump vor."
+  },
+  "q15t8vik": {
+   "prompt": "Was ist die Hauptstadt von Griechenland?",
+   "options": [
+    "Athen",
+    "Oslo",
+    "Rom",
+    "Budapest"
+   ],
+   "explanation": "Athen ist die Hauptstadt von Griechenland."
+  },
+  "q15ub51q": {
+   "prompt": "Auf welchem Kontinent liegt Samoa?",
+   "options": [
+    "Ozeanien",
+    "Nordamerika",
+    "Asien",
+    "Europa"
+   ],
+   "explanation": "Samoa liegt in Ozeanien."
+  },
+  "q168owdw": {
+   "prompt": "Auf welchem Kontinent liegt Namibia?",
+   "options": [
+    "Afrika",
+    "Nordamerika",
+    "Europa",
+    "Südamerika"
+   ],
+   "explanation": "Namibia liegt in Afrika."
+  },
+  "q168yd21": {
+   "prompt": "Was für ein Tier ist Käfer?",
+   "options": [
+    "Insekt",
+    "Reptil",
+    "Amphibie",
+    "Fisch"
+   ],
+   "explanation": "Käfer ist Insekt."
+  },
+  "q16c4pp8": {
+   "prompt": "In welchem Film oder welcher Serie kommt Homer Simpson vor?",
+   "options": [
+    "The Simpsons",
+    "The Godfather",
+    "Toy Story",
+    "Harry Potter"
+   ],
+   "explanation": "Homer Simpson kommt in The Simpsons vor."
+  },
+  "q16dd0pf": {
+   "prompt": "„Dzień dobry“ heißt Hallo in welcher Sprache?",
+   "options": [
+    "Polnisch",
+    "Griechisch",
+    "Hawaiian",
+    "Swahili"
+   ],
+   "explanation": "„Dzień dobry“ ist eine Begrüßung auf Polnisch."
+  },
+  "q16g463f": {
+   "prompt": "Welches dieser Gerichte kommt aus Dänemark?",
+   "options": [
+    "Smørrebrød",
+    "Swedish meatballs",
+    "Ramen",
+    "Tzatziki"
+   ],
+   "explanation": "Smørrebrød kommt aus Dänemark."
+  },
+  "q16gtnbc": {
+   "prompt": "Wie nennt man eine Gruppe von whales?",
+   "options": [
+    "A pod",
+    "A parliament",
+    "A crash",
+    "A murder"
+   ],
+   "explanation": "Eine Gruppe von whales heißt A pod."
+  },
+  "q16j183n": {
+   "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Russland verbunden?",
+   "options": [
+    "Catherine the Great",
+    "Simón Bolívar",
+    "Frida Kahlo",
+    "Shaka Zulu"
+   ],
+   "explanation": "Catherine the Great wird mit Russland verbunden."
+  },
+  "q16nsi4a": {
+   "prompt": "In welchem Jahr hat Berlin die Olympischen Sommerspiele ausgerichtet?",
+   "options": [
+    "1936",
+    "2000",
+    "2016",
+    "2008"
+   ],
+   "explanation": "Berlin hat 1936 ausgerichtet."
+  },
+  "q16rl9go": {
+   "prompt": "Quizfrage: What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "options": [
+    "Aslan",
+    "Simba",
+    "Mufasa",
+    "Leo"
+   ],
+   "explanation": "Antwort: Aslan. Aslan is the great lion of Narnia."
+  },
+  "q16tob2t": {
+   "prompt": "Was ist die Ordnungszahl von Chromium?",
+   "options": [
+    "24",
+    "21",
+    "25",
+    "20"
+   ],
+   "explanation": "Die Ordnungszahl von Chromium ist 24."
+  },
+  "q16w0766": {
+   "prompt": "Welches dieser Gerichte kommt aus Thailand?",
+   "options": [
+    "Pad Thai",
+    "Tempura",
+    "Kung Pao chicken",
+    "Goulash"
+   ],
+   "explanation": "Pad Thai kommt aus Thailand."
+  },
+  "q16xv85v": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „brave“?",
+   "options": [
+    "Courageous",
+    "Innocent",
+    "Error",
+    "Omnipresent"
+   ],
+   "explanation": "Courageous bedeutet dasselbe wie „brave“."
+  },
+  "q171tb7a": {
+   "prompt": "Welcher dieser Filme wurde von Sofia Coppola inszeniert?",
+   "options": [
+    "Lost in Translation",
+    "Oppenheimer",
+    "Blade Runner",
+    "Spirited Away"
+   ],
+   "explanation": "„Lost in Translation“ wurde von Sofia Coppola inszeniert."
+  },
+  "q171xsvz": {
+   "prompt": "Für welchen Sport ist Simone Biles bekannt?",
+   "options": [
+    "Turnen",
+    "Tennis",
+    "Cricket",
+    "Boxen"
+   ],
+   "explanation": "Simone Biles ist bekannt für Turnen."
+  },
+  "q172lfhd": {
+   "prompt": "Was ist die Hauptstadt von Serbia?",
+   "options": [
+    "Belgrade",
+    "Dublin",
+    "Berlin",
+    "Tallinn"
+   ],
+   "explanation": "Belgrade ist die Hauptstadt von Serbia."
+  },
+  "q1739k5d": {
+   "prompt": "Quizfrage: What is the layer of gas that protects Earth from UV rays?",
+   "options": [
+    "Ozonschicht",
+    "Troposphere",
+    "Ionosphere",
+    "Magnetosphere"
+   ],
+   "explanation": "Antwort: Ozonschicht. Ozone absorbs ultraviolet light."
+  },
+  "q179uqdm": {
+   "prompt": "Welche Währung wird in Nicaragua verwendet?",
+   "options": [
+    "Nicaraguan córdoba",
+    "Trinidad and Tobago dollar",
+    "Cuban peso",
+    "Bahamian dollar"
+   ],
+   "explanation": "Nicaraguan córdoba ist die Währung von Nicaragua."
+  },
+  "q17a3ubh": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört celesta?",
+   "options": [
+    "Tastatur",
+    "Holzbläser",
+    "Blechbläser",
+    "String"
+   ],
+   "explanation": "celesta gehört zu Tastatur."
+  },
+  "q17ajb6e": {
+   "prompt": "Quizfrage: How many sides does a hexagon have?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "explanation": "Antwort: 6. \"Hex\" means six."
+  },
+  "q17eoqg5": {
+   "prompt": "Was für ein Tier ist albatross?",
+   "options": [
+    "Vogel",
+    "Fisch",
+    "Reptil",
+    "Insekt"
+   ],
+   "explanation": "albatross ist Vogel."
+  },
+  "q17q7g34": {
+   "prompt": "Wer hat „Soziales Netzwerk“ inszeniert?",
+   "options": [
+    "David Fincher",
+    "Martin Scorsese",
+    "Guillermo del Toro",
+    "Michael Curtiz"
+   ],
+   "explanation": "Die Regie von „Soziales Netzwerk“ führte David Fincher."
+  },
+  "q185366f": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „hate“?",
+   "options": [
+    "Loathe",
+    "Late",
+    "Timid",
+    "Lucid"
+   ],
+   "explanation": "Loathe bedeutet dasselbe wie „hate“."
+  },
+  "q188jw8w": {
+   "prompt": "Quizfrage: What type of food is Brie?",
+   "options": [
+    "Käse",
+    "Brot",
+    "Wurst",
+    "Wine"
+   ],
+   "explanation": "Antwort: Käse. A soft French cheese."
+  },
+  "q189mmdd": {
+   "prompt": "In welchem Land findest du Sheikh Zayed Grand Mosque?",
+   "options": [
+    "United Arab Emirates",
+    "Indien",
+    "Ecuador",
+    "Ägypten"
+   ],
+   "explanation": "Sheikh Zayed Grand Mosque liegt in United Arab Emirates."
+  },
+  "q18olk5n": {
+   "prompt": "Quizfrage: What is cloud storage?",
+   "options": [
+    "Storing files on remote servers online",
+    "Storing files in the sky",
+    "A weather app",
+    "A type of USB stick"
+   ],
+   "explanation": "Antwort: Storing files on remote servers online. Files are kept on internet servers."
+  },
+  "q18shp3e": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Foil (light thrusting weapon)“?",
+   "options": [
+    "Fechten",
+    "Eishockey",
+    "Cricket",
+    "Badminton"
+   ],
+   "explanation": "„Foil (light thrusting weapon)“ gehört zu Fechten."
+  },
+  "q18zgvou": {
+   "prompt": "Was für ein Tier ist tuna?",
+   "options": [
+    "Fisch",
+    "Amphibie",
+    "Säugetier",
+    "Reptil"
+   ],
+   "explanation": "tuna ist Fisch."
+  },
+  "q199mrtj": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2008 ausgerichtet?",
+   "options": [
+    "Peking",
+    "Los Angeles",
+    "Mexico City",
+    "London"
+   ],
+   "explanation": "Die Spiele 2008 fanden in Peking statt."
+  },
+  "q19grkri": {
+   "prompt": "Was ist das Gegenteil von „zenith“?",
+   "options": [
+    "Nadir",
+    "Minute",
+    "Ascend",
+    "Minority"
+   ],
+   "explanation": "Das Gegenteil von „zenith“ ist Nadir."
+  },
+  "q19i33k5": {
+   "prompt": "In welchem Film oder welcher Serie kommt Captain Jack Aubrey vor?",
+   "options": [
+    "Master and Commander",
+    "Harry Potter",
+    "Mary Poppins",
+    "How to Train Your Dragon"
+   ],
+   "explanation": "Captain Jack Aubrey kommt in Master and Commander vor."
+  },
+  "q19iehag": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „hungry“?",
+   "options": [
+    "Famished",
+    "Precise",
+    "Asleep",
+    "Joyful"
+   ],
+   "explanation": "Famished bedeutet dasselbe wie „hungry“."
+  },
+  "q19ioikx": {
+   "prompt": "Aus welchem Land kommt Tiramisu?",
+   "options": [
+    "Italien",
+    "Südafrika",
+    "Schweden",
+    "Jamaica"
+   ],
+   "explanation": "Tiramisu kommt aus Italien."
+  },
+  "q19ui0h9": {
+   "prompt": "Welches berühmte Werk stammt von Frida Kahlo?",
+   "options": [
+    "The Two Fridas",
+    "Mona Lisa",
+    "The Persistence of Memory",
+    "The Hay Wain"
+   ],
+   "explanation": "The Two Fridas stammt von Frida Kahlo."
+  },
+  "q19wbemz": {
+   "prompt": "Welches berühmte Werk stammt von Édouard Manet?",
+   "options": [
+    "Olympia",
+    "Wanderer above the Sea of Fog",
+    "The Night Watch",
+    "The Last Supper"
+   ],
+   "explanation": "Olympia stammt von Édouard Manet."
+  },
+  "q19xp36b": {
+   "prompt": "Kyiv ist die Hauptstadt welches Landes?",
+   "options": [
+    "Ukraine",
+    "Serbia",
+    "Albania",
+    "Bosnia and Herzegovina"
+   ],
+   "explanation": "Kyiv ist die Hauptstadt von Ukraine."
+  },
+  "q19zhgvc": {
+   "prompt": "In welchem Film oder welcher Serie kommt Mary Poppins vor?",
+   "options": [
+    "Mary Poppins",
+    "My Neighbor Totoro",
+    "The Office (US)",
+    "Up"
+   ],
+   "explanation": "Mary Poppins kommt in Mary Poppins vor."
+  },
+  "q1a4pl2v": {
+   "prompt": "In welchem Jahr hat Paris die Olympischen Sommerspiele ausgerichtet?",
+   "options": [
+    "2024",
+    "1992",
+    "1968",
+    "1948"
+   ],
+   "explanation": "Paris hat 2024 ausgerichtet."
+  },
+  "q1a7jskv": {
+   "prompt": "Wer hat \"Balloon Dog\" geschaffen?",
+   "options": [
+    "Jeff Koons",
+    "Raphael",
+    "Grant Wood",
+    "Leonardo da Vinci"
+   ],
+   "explanation": "\"Balloon Dog\" wurde von Jeff Koons geschaffen."
+  },
+  "q1aegvn5": {
+   "prompt": "Quizfrage: What is the name of the imaginary line around the middle of the Earth?",
+   "options": [
+    "Equator",
+    "Prime meridian",
+    "Tropic of Cancer",
+    "Arctic Circle"
+   ],
+   "explanation": "Antwort: Equator. The equator is at 0° latitude."
+  },
+  "q1aelpzc": {
+   "prompt": "Quizfrage: Which civilisation built Machu Picchu?",
+   "options": [
+    "Inca",
+    "Maya",
+    "Aztec",
+    "Olmec"
+   ],
+   "explanation": "Antwort: Inca. Built in the 15th century in the Andes."
+  },
+  "q1afvuna": {
+   "prompt": "Quizfrage: How many zeros are in one million?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "9"
+   ],
+   "explanation": "Antwort: 6. 1,000,000 has six zeros."
+  },
+  "q1ai2rnl": {
+   "prompt": "Wofür ist Anders Celsius am bekanntesten?",
+   "options": [
+    "the Celsius temperature scale",
+    "the diesel engine",
+    "the steam engine improvements (separate condenser)",
+    "radioactivity research and polonium"
+   ],
+   "explanation": "Anders Celsius ist bekannt für the Celsius temperature scale."
+  },
+  "q1ao1s5k": {
+   "prompt": "Welches dieser Wahrzeichen steht in Indien?",
+   "options": [
+    "Taj Mahal",
+    "Borobudur",
+    "Stonehenge",
+    "Sydney Opera House"
+   ],
+   "explanation": "Taj Mahal steht in Indien."
+  },
+  "q1aufef0": {
+   "prompt": "Aus welchem Land stammte der Komponist Sergei Rachmaninoff?",
+   "options": [
+    "Russland",
+    "Österreich",
+    "Czech Republic",
+    "Frankreich"
+   ],
+   "explanation": "Sergei Rachmaninoff stammte aus Russland."
+  },
+  "q1bboydj": {
+   "prompt": "Quizfrage: What carries oxygen in red blood cells?",
+   "options": [
+    "Haemoglobin",
+    "Insulin",
+    "Keratin",
+    "Collagen"
+   ],
+   "explanation": "Antwort: Haemoglobin. Haemoglobin binds oxygen."
+  },
+  "q1bkhe1h": {
+   "prompt": "Kathmandu ist die Hauptstadt welches Landes?",
+   "options": [
+    "Nepal",
+    "Lebanon",
+    "Kambodscha",
+    "Pakistan"
+   ],
+   "explanation": "Kathmandu ist die Hauptstadt von Nepal."
+  },
+  "q1bp8y1l": {
+   "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Venezuela verbunden?",
+   "options": [
+    "Simón Bolívar",
+    "Napoleon Bonaparte",
+    "Amelia Earhart",
+    "Mahatma Gandhi"
+   ],
+   "explanation": "Simón Bolívar wird mit Venezuela verbunden."
+  },
+  "q1bt5oss": {
+   "prompt": "Quizfrage: Which musical instrument has pedals and pipes and is often found in churches?",
+   "options": [
+    "Pipe organ",
+    "Harpsichord",
+    "Piano",
+    "Harmonium"
+   ],
+   "explanation": "Antwort: Pipe organ. The pipe organ."
+  },
+  "q1bto8o4": {
+   "prompt": "Für welchen Sport ist Tiger Woods bekannt?",
+   "options": [
+    "Golf",
+    "Tischtennis",
+    "Turnen",
+    "Eishockey"
+   ],
+   "explanation": "Tiger Woods ist bekannt für Golf."
+  },
+  "q1buz50t": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört djembe?",
+   "options": [
+    "Schlagzeug",
+    "Holzbläser",
+    "Tastatur",
+    "String"
+   ],
+   "explanation": "djembe gehört zu Schlagzeug."
+  },
+  "q1bv9jsb": {
+   "prompt": "Welche Zahl ist MM in römischen Zahlen?",
+   "options": [
+    "2000",
+    "1500",
+    "1900",
+    "1999"
+   ],
+   "explanation": "MM ist 2000."
+  },
+  "q1bvbqg6": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „stubborn“?",
+   "options": [
+    "Obstinate",
+    "Sad",
+    "Truthful",
+    "Victory"
+   ],
+   "explanation": "Obstinate bedeutet dasselbe wie „stubborn“."
+  },
+  "q1bwar": {
+   "prompt": "Was ist das chemische Symbol für Bügeleisen?",
+   "options": [
+    "Fe",
+    "Al",
+    "Mn",
+    "Pu"
+   ],
+   "explanation": "Das Symbol für Bügeleisen ist Fe."
+  },
+  "q1bxuynp": {
+   "prompt": "Quizfrage: What is the main ingredient of guacamole?",
+   "options": [
+    "Avocado",
+    "Erbse",
+    "Gurke",
+    "Limette"
+   ],
+   "explanation": "Antwort: Avocado. Mashed avocado."
+  },
+  "q1c3cylb": {
+   "prompt": "Was ist der Plural von „tooth“?",
+   "options": [
+    "Teeth",
+    "Tooths",
+    "Teeths",
+    "Nuclei"
+   ],
+   "explanation": "Der Plural von „tooth“ ist Teeth."
+  },
+  "q1ccys1l": {
+   "prompt": "Was ist die Hauptstadt von Belarus?",
+   "options": [
+    "Minsk",
+    "Prague",
+    "Stockholm",
+    "Bucharest"
+   ],
+   "explanation": "Minsk ist die Hauptstadt von Belarus."
+  },
+  "q1cfxp2g": {
+   "prompt": "Auf welchem Kontinent fließt Loire river?",
+   "options": [
+    "Europa",
+    "Ozeanien",
+    "Asien",
+    "Südamerika"
+   ],
+   "explanation": "Loire river fließt in Europa."
+  },
+  "q1ci7mhm": {
+   "prompt": "In welchem Land wurde Tata Group gegründet?",
+   "options": [
+    "Indien",
+    "Vereinigtes Königreich",
+    "China",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Tata Group wurde in Indien gegründet."
+  },
+  "q1ck0nq9": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Dohyō (ring)“?",
+   "options": [
+    "Sumo wrestling",
+    "Golf",
+    "Ski fahren",
+    "Basketball"
+   ],
+   "explanation": "„Dohyō (ring)“ gehört zu Sumo wrestling."
+  },
+  "q1ckyv81": {
+   "prompt": "Quizfrage: Who was the first woman to win a Nobel Prize?",
+   "options": [
+    "Marie Curie",
+    "Mother Teresa",
+    "Rosalind Franklin",
+    "Florence Nightingale"
+   ],
+   "explanation": "Antwort: Marie Curie. She won in Physics in 1903."
+  },
+  "q1cqwxs7": {
+   "prompt": "Quizfrage: Which vegetable is used to make pickles most commonly?",
+   "options": [
+    "Gurke",
+    "Karotte",
+    "Zwiebel",
+    "Paprika"
+   ],
+   "explanation": "Antwort: Gurke. Pickled cucumbers are the classic pickle."
+  },
+  "q1czrd5v": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Quarterback“?",
+   "options": [
+    "American football",
+    "Fechten",
+    "Cricket",
+    "Schach"
+   ],
+   "explanation": "„Quarterback“ gehört zu American football."
+  },
+  "q1d1ma3b": {
+   "prompt": "Was ist das Gegenteil von „mandatory“?",
+   "options": [
+    "Optional",
+    "Enormous",
+    "Private",
+    "Wealth"
+   ],
+   "explanation": "Das Gegenteil von „mandatory“ ist Optional."
+  },
+  "q1d29rf8": {
+   "prompt": "Auf welchem Kontinent fließt Mekong river?",
+   "options": [
+    "Asien",
+    "Nordamerika",
+    "Südamerika",
+    "Europa"
+   ],
+   "explanation": "Mekong river fließt in Asien."
+  },
+  "q1d2wv8o": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Leg before wicket“?",
+   "options": [
+    "Cricket",
+    "Football (soccer)",
+    "Curling",
+    "Basketball"
+   ],
+   "explanation": "„Leg before wicket“ gehört zu Cricket."
+  },
+  "q1d7ttpu": {
+   "prompt": "Welcher dieser Filme wurde von Ridley Scott inszeniert?",
+   "options": [
+    "Außerirdischer",
+    "Casablanca",
+    "Oppenheimer",
+    "Seven Samurai"
+   ],
+   "explanation": "„Außerirdischer“ wurde von Ridley Scott inszeniert."
+  },
+  "q1daqmrv": {
+   "prompt": "Was ist das chemische Symbol für Cadmium?",
+   "options": [
+    "Cd",
+    "Ca",
+    "Fe",
+    "Zn"
+   ],
+   "explanation": "Das Symbol für Cadmium ist Cd."
+  },
+  "q1dcfkv8": {
+   "prompt": "Aus welchem Land kommt Pierogi?",
+   "options": [
+    "Polen",
+    "Uzbekistan",
+    "Neuseeland",
+    "Peru"
+   ],
+   "explanation": "Pierogi kommt aus Polen."
+  },
+  "q1dcl7g0": {
+   "prompt": "Wie heißt das Junge von hare?",
+   "options": [
+    "Leveret",
+    "Pup",
+    "Kaulquappe",
+    "Cygnet"
+   ],
+   "explanation": "Das Junge von hare heißt Leveret."
+  },
+  "q1ddopqy": {
+   "prompt": "Was ist die wichtigste Amtssprache von Lithuania?",
+   "options": [
+    "Lithuanian",
+    "Französisch",
+    "Griechisch",
+    "Armenian"
+   ],
+   "explanation": "Lithuanian ist die wichtigste Amtssprache von Lithuania."
+  },
+  "q1dhx0mt": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Pauschenpferd“?",
+   "options": [
+    "Turnen",
+    "Polo",
+    "Baseball",
+    "Judo"
+   ],
+   "explanation": "„Pauschenpferd“ gehört zu Turnen."
+  },
+  "q1dldho8": {
+   "prompt": "Welches dieser Gerichte kommt aus China?",
+   "options": [
+    "Pekingente",
+    "Hummus",
+    "Waffles (Brussels)",
+    "Crème brûlée"
+   ],
+   "explanation": "Pekingente kommt aus China."
+  },
+  "q1dqruqr": {
+   "prompt": "Wem wird the first computer program (for the analytical engine) zugeschrieben?",
+   "options": [
+    "Ada Lovelace",
+    "Tim Berners-Lee",
+    "Louis Braille",
+    "Edward Jenner"
+   ],
+   "explanation": "Ada Lovelace ist bekannt für the first computer program (for the analytical engine)."
+  },
+  "q1e5umle": {
+   "prompt": "Wer hat \"Mona Lisa\" geschaffen?",
+   "options": [
+    "Leonardo da Vinci",
+    "Auguste Rodin",
+    "James McNeill Whistler",
+    "Hieronymus Bosch"
+   ],
+   "explanation": "\"Mona Lisa\" wurde von Leonardo da Vinci geschaffen."
+  },
+  "q1e7wqda": {
+   "prompt": "Aus welchem Land kommt Sauerkraut?",
+   "options": [
+    "Deutschland",
+    "Argentinien",
+    "Uzbekistan",
+    "Thailand"
+   ],
+   "explanation": "Sauerkraut kommt aus Deutschland."
+  },
+  "q1eeez8p": {
+   "prompt": "Welche Zahl ist D in römischen Zahlen?",
+   "options": [
+    "500",
+    "600",
+    "499",
+    "490"
+   ],
+   "explanation": "D ist 500."
+  },
+  "q1egk6uy": {
+   "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Kenia verbunden?",
+   "options": [
+    "Jomo Kenyatta",
+    "Kwame Nkrumah",
+    "Marco Polo",
+    "Montezuma II"
+   ],
+   "explanation": "Jomo Kenyatta wird mit Kenia verbunden."
+  },
+  "q1em4wud": {
+   "prompt": "Quizfrage: What is the largest planet in our solar system?",
+   "options": [
+    "Jupiter",
+    "Saturn",
+    "Neptune",
+    "Earth"
+   ],
+   "explanation": "Antwort: Jupiter. Jupiter is more than twice as massive as all other planets combined."
+  },
+  "q1et7gas": {
+   "prompt": "Was ist das chemische Symbol für Germanium?",
+   "options": [
+    "Ge",
+    "Zn",
+    "H",
+    "Fe"
+   ],
+   "explanation": "Das Symbol für Germanium ist Ge."
+  },
+  "q1ev41dy": {
+   "prompt": "In welchem Jahr: The Boston Tea Party took place?",
+   "options": [
+    "1773",
+    "1776",
+    "1753",
+    "1778"
+   ],
+   "explanation": "Das war im Jahr 1773."
+  },
+  "q1ew0ffo": {
+   "prompt": "Welcher Komponist stammte aus Vereinigtes Königreich?",
+   "options": [
+    "Edward Elgar",
+    "Richard Wagner",
+    "Johannes Brahms",
+    "Giacomo Puccini"
+   ],
+   "explanation": "Edward Elgar stammte aus Vereinigtes Königreich."
+  },
+  "q1f18sga": {
+   "prompt": "Welches dieser Gerichte kommt aus Malaysia?",
+   "options": [
+    "Laksa",
+    "Feijoada",
+    "Fondue",
+    "Enchiladas"
+   ],
+   "explanation": "Laksa kommt aus Malaysia."
+  },
+  "q1f593pp": {
+   "prompt": "Was ist die Hauptstadt von Uzbekistan?",
+   "options": [
+    "Tashkent",
+    "Doha",
+    "Hanoi",
+    "Phnom Penh"
+   ],
+   "explanation": "Tashkent ist die Hauptstadt von Uzbekistan."
+  },
+  "q1fd2bxx": {
+   "prompt": "In welchem Jahr: The Soviet Union dissolved?",
+   "options": [
+    "1991",
+    "1994",
+    "1992",
+    "1988"
+   ],
+   "explanation": "Das war im Jahr 1991."
+  },
+  "q1ffpjbt": {
+   "prompt": "Auf welchem Kontinent liegt Vereinigtes Königreich?",
+   "options": [
+    "Europa",
+    "Südamerika",
+    "Nordamerika",
+    "Asien"
+   ],
+   "explanation": "Vereinigtes Königreich liegt in Europa."
+  },
+  "q1ffzmg4": {
+   "prompt": "Was für ein Tier ist cassowary?",
+   "options": [
+    "Vogel",
+    "Fisch",
+    "Insekt",
+    "Amphibie"
+   ],
+   "explanation": "cassowary ist Vogel."
+  },
+  "q1fhdo4w": {
+   "prompt": "Quizfrage: Which ancient civilisation built the pyramids of Giza?",
+   "options": [
+    "Ancient Egyptians",
+    "Romans",
+    "Aztecs",
+    "Greeks"
+   ],
+   "explanation": "Antwort: Ancient Egyptians. They were built around 2500 BCE."
+  },
+  "q1fro95b": {
+   "prompt": "Wofür ist Hippocrates am bekanntesten?",
+   "options": [
+    "The father of Western medicine",
+    "Evidence that the universe is expanding",
+    "The theorem about right-angled triangles",
+    "The origin of quantum theory"
+   ],
+   "explanation": "Hippocrates ist bekannt für The father of Western medicine."
+  },
+  "q1ft0yv7": {
+   "prompt": "Welches Element hat das chemische Symbol Co?",
+   "options": [
+    "Cobalt",
+    "Tungsten",
+    "Silver",
+    "Oxygen"
+   ],
+   "explanation": "Cobalt hat das Symbol Co."
+  },
+  "q1ggoefz": {
+   "prompt": "In welchem Jahr hat Los Angeles die Olympischen Sommerspiele ausgerichtet?",
+   "options": [
+    "1984",
+    "1896",
+    "1976",
+    "1988"
+   ],
+   "explanation": "Los Angeles hat 1984 ausgerichtet."
+  },
+  "q1gn0ixn": {
+   "prompt": "Der/Die/Das Libyan dinar ist die Währung welches Landes?",
+   "options": [
+    "Libya",
+    "Tanzania",
+    "Ägypten",
+    "Madagascar"
+   ],
+   "explanation": "Libyan dinar ist die Währung von Libya."
+  },
+  "q1gvd1bn": {
+   "prompt": "Welches berühmte Werk stammt von Edward Hopper?",
+   "options": [
+    "Nighthawks",
+    "The Dance (1910)",
+    "Mona Lisa",
+    "Water Lilies"
+   ],
+   "explanation": "Nighthawks stammt von Edward Hopper."
+  },
+  "q1h0sm2b": {
+   "prompt": "Wer hat „The Lord of the Rings: The Fellowship of the Ring“ inszeniert?",
+   "options": [
+    "Peter Jackson",
+    "Orson Welles",
+    "Alfred Hitchcock",
+    "David Fincher"
+   ],
+   "explanation": "Die Regie von „The Lord of the Rings: The Fellowship of the Ring“ führte Peter Jackson."
+  },
+  "q1h50bme": {
+   "prompt": "Mit welchem heutigen Land wird Shaka Zulu am ehesten verbunden?",
+   "options": [
+    "Südafrika",
+    "Portugal",
+    "Deutschland",
+    "Truthahn"
+   ],
+   "explanation": "Shaka Zulu wird mit Südafrika verbunden."
+  },
+  "q1h63r1r": {
+   "prompt": "Quizfrage: Which art movement is Pablo Picasso associated with founding?",
+   "options": [
+    "Cubism",
+    "Impressionism",
+    "Surrealism",
+    "Pop Art"
+   ],
+   "explanation": "Antwort: Cubism. Picasso and Braque developed Cubism."
+  },
+  "q1h8r6ir": {
+   "prompt": "Aus welchem Land kommt Gipsy Kings?",
+   "options": [
+    "Frankreich",
+    "Vereinigtes Königreich",
+    "Norwegen",
+    "Schweden"
+   ],
+   "explanation": "Gipsy Kings kommt aus Frankreich."
+  },
+  "q1h9b3lm": {
+   "prompt": "Quizfrage: Which Korean group performed \"Dynamite\" in 2020?",
+   "options": [
+    "BTS",
+    "Blackpink",
+    "EXO",
+    "Stray Kids"
+   ],
+   "explanation": "Antwort: BTS. BTS's first all-English single."
+  },
+  "q1h9dv6k": {
+   "prompt": "Wie heißt das Junge von salmon?",
+   "options": [
+    "Fry",
+    "Poult",
+    "Fohlen",
+    "Elver"
+   ],
+   "explanation": "Das Junge von salmon heißt Fry."
+  },
+  "q1ha4181": {
+   "prompt": "In welchem Jahr: The World Wide Web was proposed by Tim Berners-Lee?",
+   "options": [
+    "1989",
+    "2009",
+    "1986",
+    "1979"
+   ],
+   "explanation": "Das war im Jahr 1989."
+  },
+  "q1hb2jvs": {
+   "prompt": "Welches dieser Gerichte kommt aus Neuseeland?",
+   "options": [
+    "Pavlova",
+    "Biryani",
+    "Crème brûlée",
+    "Pierogi"
+   ],
+   "explanation": "Pavlova kommt aus Neuseeland."
+  },
+  "q1hbo6sn": {
+   "prompt": "Aus welchem Land kommt Metallica?",
+   "options": [
+    "Vereinigte Staaten",
+    "Puerto Rico",
+    "Schweden",
+    "Australien"
+   ],
+   "explanation": "Metallica kommt aus Vereinigte Staaten."
+  },
+  "q1hm3wis": {
+   "prompt": "Welches Unternehmen wurde von Rudolf Dassler gegründet?",
+   "options": [
+    "Puma",
+    "Ford Motor Company",
+    "Netflix",
+    "Alibaba"
+   ],
+   "explanation": "Puma wurde von Rudolf Dassler gegründet."
+  },
+  "q1hnxfg8": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Raid“?",
+   "options": [
+    "Kabaddi",
+    "Fechten",
+    "Turnen",
+    "Darts"
+   ],
+   "explanation": "„Raid“ gehört zu Kabaddi."
+  },
+  "q1hqcxis": {
+   "prompt": "Auf welchem Kontinent liegt Nordkorea?",
+   "options": [
+    "Asien",
+    "Südamerika",
+    "Nordamerika",
+    "Europa"
+   ],
+   "explanation": "Nordkorea liegt in Asien."
+  },
+  "q1hx2ba3": {
+   "prompt": "Was für ein Tier ist piranha?",
+   "options": [
+    "Fisch",
+    "Amphibie",
+    "Säugetier",
+    "Reptil"
+   ],
+   "explanation": "piranha ist Fisch."
+  },
+  "q1i4x4n0": {
+   "prompt": "Wofür ist Marie Curie am bekanntesten?",
+   "options": [
+    "radioactivity research and polonium",
+    "the jet engine (British turbojet)",
+    "the telescope improvements to study Jupiter's moons",
+    "the three laws of planetary motion"
+   ],
+   "explanation": "Marie Curie ist bekannt für radioactivity research and polonium."
+  },
+  "q1i5d6ja": {
+   "prompt": "Quizfrage: Which famous music festival was held in 1969 on a farm in New York State?",
+   "options": [
+    "Woodstock",
+    "Glastonbury",
+    "Coachella",
+    "Live Aid"
+   ],
+   "explanation": "Antwort: Woodstock. Woodstock drew around 400,000 people."
+  },
+  "q1iapo4n": {
+   "prompt": "Welches dieser Gerichte kommt aus Jamaica?",
+   "options": [
+    "Jerk chicken",
+    "Enchiladas",
+    "Croissant",
+    "Risotto"
+   ],
+   "explanation": "Jerk chicken kommt aus Jamaica."
+  },
+  "q1iehkf7": {
+   "prompt": "Quizfrage: What is the process of liquid turning into gas called?",
+   "options": [
+    "Evaporation",
+    "Condensation",
+    "Freezing",
+    "Melting"
+   ],
+   "explanation": "Antwort: Evaporation. Evaporation turns liquid to vapour."
+  },
+  "q1ihfnga": {
+   "prompt": "Welches dieser Werke wurde von Geoffrey Chaucer geschrieben?",
+   "options": [
+    "The Canterbury Tales",
+    "Winnie-the-Pooh",
+    "Emma",
+    "Harry Potter and the Philosopher's Stone"
+   ],
+   "explanation": "„The Canterbury Tales“ wurde von Geoffrey Chaucer geschrieben."
+  },
+  "q1iigwqa": {
+   "prompt": "Wie nennt man eine Gruppe von five musicians?",
+   "options": [
+    "Quintet",
+    "Quartet",
+    "Sextet",
+    "Octet"
+   ],
+   "explanation": "Eine Gruppe von five musicians heißt Quintet."
+  },
+  "q1ij0ll3": {
+   "prompt": "Für welchen Sport ist Ayrton Senna bekannt?",
+   "options": [
+    "Formula One",
+    "Leichtathletik",
+    "Eishockey",
+    "Badminton"
+   ],
+   "explanation": "Ayrton Senna ist bekannt für Formula One."
+  },
+  "q1ikn48w": {
+   "prompt": "Wer hat „Lost in Translation“ inszeniert?",
+   "options": [
+    "Sofia Coppola",
+    "Ang Lee",
+    "Wes Anderson",
+    "Guillermo del Toro"
+   ],
+   "explanation": "Die Regie von „Lost in Translation“ führte Sofia Coppola."
+  },
+  "q1imeaj1": {
+   "prompt": "Welche Währung wird in Slovakia verwendet?",
+   "options": [
+    "Euro",
+    "Macedonian denar",
+    "Ukrainian hryvnia",
+    "Swedish krona"
+   ],
+   "explanation": "Euro ist die Währung von Slovakia."
+  },
+  "q1iy7gt3": {
+   "prompt": "In welchem Film oder welcher Serie kommt Rocky Balboa vor?",
+   "options": [
+    "Rocky",
+    "Shrek",
+    "Cars",
+    "James Bond (007)"
+   ],
+   "explanation": "Rocky Balboa kommt in Rocky vor."
+  },
+  "q1iz1m7b": {
+   "prompt": "Was ist das Gegenteil von „arrive“?",
+   "options": [
+    "Depart",
+    "Minority",
+    "Victory",
+    "Enormous"
+   ],
+   "explanation": "Das Gegenteil von „arrive“ ist Depart."
+  },
+  "q1j17ujf": {
+   "prompt": "Quizfrage: What is the only continent without native snakes?",
+   "options": [
+    "Antarktis",
+    "Australien",
+    "Europa",
+    "Südamerika"
+   ],
+   "explanation": "Antwort: Antarktis. Too cold for reptiles."
+  },
+  "q1j7sdd6": {
+   "prompt": "Quizfrage: Which Disney film features the song \"Let It Go\"?",
+   "options": [
+    "Frozen",
+    "Moana",
+    "Tangled",
+    "Encanto"
+   ],
+   "explanation": "Antwort: Frozen. Sung by Elsa in 2013."
+  },
+  "q1j9nayf": {
+   "prompt": "Wer hat „The Count of Monte Cristo“ geschrieben?",
+   "options": [
+    "Alexandre Dumas",
+    "Dante Alighieri",
+    "Jules Verne",
+    "Gustave Flaubert"
+   ],
+   "explanation": "„The Count of Monte Cristo“ wurde von Alexandre Dumas geschrieben."
+  },
+  "q1jdx1bg": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört banjo?",
+   "options": [
+    "String",
+    "Schlagzeug",
+    "Tastatur",
+    "Blechbläser"
+   ],
+   "explanation": "banjo gehört zu String."
+  },
+  "q1jgp462": {
+   "prompt": "Für welchen Sport ist Rafael Nadal bekannt?",
+   "options": [
+    "Tennis",
+    "Football (soccer)",
+    "Eishockey",
+    "Eiskunstlauf"
+   ],
+   "explanation": "Rafael Nadal ist bekannt für Tennis."
+  },
+  "q1jj2rx7": {
+   "prompt": "Was ist 25 × 25?",
+   "options": [
+    "625",
+    "635",
+    "674",
+    "624"
+   ],
+   "explanation": "25 × 25 = 625."
+  },
+  "q1jla9u3": {
+   "prompt": "Aus welchem Land kommt Mole poblano?",
+   "options": [
+    "Mexiko",
+    "Belgien",
+    "Südkorea",
+    "Philippinen"
+   ],
+   "explanation": "Mole poblano kommt aus Mexiko."
+  },
+  "q1jpa1fd": {
+   "prompt": "Der/Die/Das Zambian kwacha ist die Währung welches Landes?",
+   "options": [
+    "Zambia",
+    "Libya",
+    "Rwanda",
+    "Südafrika"
+   ],
+   "explanation": "Zambian kwacha ist die Währung von Zambia."
+  },
+  "q1jscaqj": {
+   "prompt": "Wie viele Spieler hat jede Mannschaft beim handball auf dem Feld?",
+   "options": [
+    "7",
+    "9",
+    "6",
+    "8"
+   ],
+   "explanation": "Beim handball sind es 7 Spieler pro Team."
+  },
+  "q1jt2e1n": {
+   "prompt": "Was für ein Tier ist gila monster?",
+   "options": [
+    "Reptil",
+    "Fisch",
+    "Insekt",
+    "Vogel"
+   ],
+   "explanation": "gila monster ist Reptil."
+  },
+  "q1jvm5ni": {
+   "prompt": "Auf welchem Kontinent liegt Südkorea?",
+   "options": [
+    "Asien",
+    "Ozeanien",
+    "Europa",
+    "Nordamerika"
+   ],
+   "explanation": "Südkorea liegt in Asien."
+  },
+  "q1jwkgyf": {
+   "prompt": "Welcher Komponist stammte aus Czech Republic?",
+   "options": [
+    "Antonín Dvořák",
+    "Edvard Grieg",
+    "Ludwig van Beethoven",
+    "Franz Schubert"
+   ],
+   "explanation": "Antonín Dvořák stammte aus Czech Republic."
+  },
+  "q1jxxxht": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1968 ausgerichtet?",
+   "options": [
+    "Mexico City",
+    "Berlin",
+    "Montreal",
+    "Barcelona"
+   ],
+   "explanation": "Die Spiele 1968 fanden in Mexico City statt."
+  },
+  "q1jz67iu": {
+   "prompt": "Mit welchem heutigen Land wird Amelia Earhart am ehesten verbunden?",
+   "options": [
+    "Vereinigte Staaten",
+    "Vereinigtes Königreich",
+    "Russland",
+    "Irland"
+   ],
+   "explanation": "Amelia Earhart wird mit Vereinigte Staaten verbunden."
+  },
+  "q1k0ly9u": {
+   "prompt": "Was für ein Tier ist tuatara?",
+   "options": [
+    "Reptil",
+    "Amphibie",
+    "Fisch",
+    "Insekt"
+   ],
+   "explanation": "tuatara ist Reptil."
+  },
+  "q1k4cyc9": {
+   "prompt": "Welches Unternehmen wurde von Lee Byung-chul gegründet?",
+   "options": [
+    "Samsung",
+    "Twitter",
+    "Puma",
+    "Disney"
+   ],
+   "explanation": "Samsung wurde von Lee Byung-chul gegründet."
+  },
+  "q1kcrsk4": {
+   "prompt": "Aus welchem Land kommt Falafel?",
+   "options": [
+    "Ägypten",
+    "China",
+    "Indonesien",
+    "Brasilien"
+   ],
+   "explanation": "Falafel kommt aus Ägypten."
+  },
+  "q1kelua1": {
+   "prompt": "Wofür ist John Logie Baird am bekanntesten?",
+   "options": [
+    "the television (first working mechanical system)",
+    "the World Wide Web",
+    "the structure of DNA (1953 model)",
+    "the electric battery (voltaic pile)"
+   ],
+   "explanation": "John Logie Baird ist bekannt für the television (first working mechanical system)."
+  },
+  "q1kif681": {
+   "prompt": "In welchem Land wurde Havaianas gegründet?",
+   "options": [
+    "Brasilien",
+    "Vereinigtes Königreich",
+    "Deutschland",
+    "Italien"
+   ],
+   "explanation": "Havaianas wurde in Brasilien gegründet."
+  },
+  "q1kpzxt8": {
+   "prompt": "Wofür steht AR?",
+   "options": [
+    "Erweiterte Realität",
+    "Personal Identification Number",
+    "As Soon As Possible",
+    "Radio Detection and Ranging"
+   ],
+   "explanation": "AR steht für Erweiterte Realität."
+  },
+  "q1krwapz": {
+   "prompt": "Quizfrage: What colour is a polar bear's skin?",
+   "options": [
+    "Schwarz",
+    "Weiß",
+    "Rosa",
+    "Grau"
+   ],
+   "explanation": "Antwort: Schwarz. Black skin under translucent fur."
+  },
+  "q1kszvwv": {
+   "prompt": "In welchem Jahr: Christopher Columbus first reached the Americas?",
+   "options": [
+    "1492",
+    "1491",
+    "1512",
+    "1495"
+   ],
+   "explanation": "Das war im Jahr 1492."
+  },
+  "q1ky0otz": {
+   "prompt": "Quizfrage: What is the symbol # commonly called on social media?",
+   "options": [
+    "Hashtag",
+    "At sign",
+    "Slash",
+    "Tilde"
+   ],
+   "explanation": "Antwort: Hashtag. Used to tag topics."
+  },
+  "q1l0yu9b": {
+   "prompt": "Wie schreibt man 50 in römischen Zahlen?",
+   "options": [
+    "L",
+    "XLIX",
+    "C",
+    "XL"
+   ],
+   "explanation": "50 ist L in römischen Zahlen."
+  },
+  "q1l8acks": {
+   "prompt": "Quizfrage: What is the main ingredient of hummus?",
+   "options": [
+    "Chickpeas",
+    "Lentils",
+    "Beans",
+    "Peas"
+   ],
+   "explanation": "Antwort: Chickpeas. Blended chickpeas with tahini."
+  },
+  "q1leuq9s": {
+   "prompt": "Quizfrage: Which big cat has spots called rosettes and climbs trees with its prey?",
+   "options": [
+    "Leopard",
+    "Gepard",
+    "Löwe",
+    "Luchs"
+   ],
+   "explanation": "Antwort: Leopard. Leopards cache prey in trees."
+  },
+  "q1lh70g3": {
+   "prompt": "Was für ein Tier ist condor?",
+   "options": [
+    "Vogel",
+    "Amphibie",
+    "Insekt",
+    "Fisch"
+   ],
+   "explanation": "condor ist Vogel."
+  },
+  "q1lj16e9": {
+   "prompt": "Quizfrage: What is a picture made from small pieces of coloured glass or stone called?",
+   "options": [
+    "Mosaic",
+    "Fresco",
+    "Collage",
+    "Stencil"
+   ],
+   "explanation": "Antwort: Mosaic. Common in Roman and Byzantine art."
+  },
+  "q1lj3vba": {
+   "prompt": "Wer hat „A Farewell to Arms“ geschrieben?",
+   "options": [
+    "Ernest Hemingway",
+    "Chinua Achebe",
+    "Virginia Woolf",
+    "C. S. Lewis"
+   ],
+   "explanation": "„A Farewell to Arms“ wurde von Ernest Hemingway geschrieben."
+  },
+  "q1ls36ye": {
+   "prompt": "In welchem Jahr: Martin Luther King Jr. gave his \"I Have a Dream\" speech?",
+   "options": [
+    "1963",
+    "1962",
+    "1953",
+    "1943"
+   ],
+   "explanation": "Das war im Jahr 1963."
+  },
+  "q1lu42a2": {
+   "prompt": "Welche Währung wird in Bosnia and Herzegovina verwendet?",
+   "options": [
+    "Convertible mark",
+    "Hungarian forint",
+    "Icelandic króna",
+    "Moldovan leu"
+   ],
+   "explanation": "Convertible mark ist die Währung von Bosnia and Herzegovina."
+  },
+  "q1m0tlds": {
+   "prompt": "Wer ist am bekanntesten für: the system for naming species?",
+   "options": [
+    "Carl Linnaeus",
+    "Euclid",
+    "Srinivasa Ramanujan",
+    "Stephen Hawking"
+   ],
+   "explanation": "Carl Linnaeus ist bekannt für the system for naming species."
+  },
+  "q1m21mrt": {
+   "prompt": "Wer hat „Interstellar“ inszeniert?",
+   "options": [
+    "Christopher Nolan",
+    "George Lucas",
+    "Sofia Coppola",
+    "Guillermo del Toro"
+   ],
+   "explanation": "Die Regie von „Interstellar“ führte Christopher Nolan."
+  },
+  "q1m51uev": {
+   "prompt": "Wofür ist Gregor Mendel am bekanntesten?",
+   "options": [
+    "the laws of inheritance (pea plant experiments)",
+    "the heliocentric model (Renaissance)",
+    "the smallpox vaccine",
+    "the Turing machine concept"
+   ],
+   "explanation": "Gregor Mendel ist bekannt für the laws of inheritance (pea plant experiments)."
+  },
+  "q1m69oqx": {
+   "prompt": "Quizfrage: Which popular Italian dessert means \"pick me up\"?",
+   "options": [
+    "Tiramisu",
+    "Panna cotta",
+    "Cannoli",
+    "Gelato"
+   ],
+   "explanation": "Antwort: Tiramisu. Made with coffee-soaked ladyfingers."
+  },
+  "q1m6zot1": {
+   "prompt": "Quizfrage: Which nut is used to make marzipan?",
+   "options": [
+    "Almond",
+    "Hazelnut",
+    "Walnut",
+    "Cashew"
+   ],
+   "explanation": "Antwort: Almond. Marzipan is almond paste and sugar."
+  },
+  "q1m81x6h": {
+   "prompt": "Wer hat \"Water Lilies\" geschaffen?",
+   "options": [
+    "Claude Monet",
+    "Rembrandt",
+    "Andy Warhol",
+    "Raphael"
+   ],
+   "explanation": "\"Water Lilies\" wurde von Claude Monet geschaffen."
+  },
+  "q1m8utwa": {
+   "prompt": "Aus welchem Land kommt Feijoada?",
+   "options": [
+    "Brasilien",
+    "Niederlande",
+    "Mexiko",
+    "Marokko"
+   ],
+   "explanation": "Feijoada kommt aus Brasilien."
+  },
+  "q1m9jmfx": {
+   "prompt": "Welcher dieser Filme wurde von Satyajit Ray inszeniert?",
+   "options": [
+    "Pather Panchali",
+    "Inception",
+    "The Great Dictator",
+    "Psycho"
+   ],
+   "explanation": "„Pather Panchali“ wurde von Satyajit Ray inszeniert."
+  },
+  "q1miytua": {
+   "prompt": "Was ist die wichtigste Amtssprache von Bangladesch?",
+   "options": [
+    "Bengalisch",
+    "Italienisch",
+    "Amharic",
+    "Dänisch"
+   ],
+   "explanation": "Bengalisch ist die wichtigste Amtssprache von Bangladesch."
+  },
+  "q1mjgey7": {
+   "prompt": "Welche Währung wird in Uruguay verwendet?",
+   "options": [
+    "Uruguayan peso",
+    "Paraguayan guaraní",
+    "Surinamese dollar",
+    "Argentine peso"
+   ],
+   "explanation": "Uruguayan peso ist die Währung von Uruguay."
+  },
+  "q1mjqiy5": {
+   "prompt": "Wer ist am bekanntesten für: x-ray images revealing DNA's structure?",
+   "options": [
+    "Rosalind Franklin",
+    "Michael Faraday",
+    "Archimedes",
+    "Isaac Newton"
+   ],
+   "explanation": "Rosalind Franklin ist bekannt für x-ray images revealing DNA's structure."
+  },
+  "q1mnxkqh": {
+   "prompt": "Aus welchem Land kommt Couscous?",
+   "options": [
+    "Marokko",
+    "Kanada",
+    "Deutschland",
+    "Frankreich"
+   ],
+   "explanation": "Couscous kommt aus Marokko."
+  },
+  "q1mqmo1y": {
+   "prompt": "Wem wird the telephone zugeschrieben?",
+   "options": [
+    "Alexander Graham Bell",
+    "Charles Richter",
+    "Jonas Salk",
+    "Rudolf Diesel"
+   ],
+   "explanation": "Alexander Graham Bell ist bekannt für the telephone."
+  },
+  "q1muuzyf": {
+   "prompt": "Quizfrage: Which martial art's name means \"the gentle way\"?",
+   "options": [
+    "Judo",
+    "Karate",
+    "Taekwondo",
+    "Kung fu"
+   ],
+   "explanation": "Antwort: Judo. Jū (gentle) + dō (way)."
+  },
+  "q1mwp3i2": {
+   "prompt": "Quizfrage: Which vitamin is abundant in citrus fruit?",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin E"
+   ],
+   "explanation": "Antwort: Vitamin C. Oranges and lemons are rich in vitamin C."
+  },
+  "q1my016n": {
+   "prompt": "Was ist die wichtigste Amtssprache von Mozambique?",
+   "options": [
+    "Portugiesisch",
+    "Niederländisch",
+    "Albanian",
+    "Norwegisch"
+   ],
+   "explanation": "Portugiesisch ist die wichtigste Amtssprache von Mozambique."
+  },
+  "q1na3thk": {
+   "prompt": "Was für ein Tier ist Eule?",
+   "options": [
+    "Vogel",
+    "Säugetier",
+    "Insekt",
+    "Fisch"
+   ],
+   "explanation": "Eule ist Vogel."
+  },
+  "q1nc0t7x": {
+   "prompt": "Welches Element hat das chemische Symbol As?",
+   "options": [
+    "Arsenic",
+    "Lead",
+    "Sodium",
+    "Argon"
+   ],
+   "explanation": "Arsenic hat das Symbol As."
+  },
+  "q1ncx6cd": {
+   "prompt": "Wie nennt man eine Gruppe von rhinos?",
+   "options": [
+    "A crash",
+    "A smack",
+    "A murder",
+    "A dazzle"
+   ],
+   "explanation": "Eine Gruppe von rhinos heißt A crash."
+  },
+  "q1niqcxa": {
+   "prompt": "In welchem Film oder welcher Serie kommt Carl Fredricksen vor?",
+   "options": [
+    "Up",
+    "Breaking Bad",
+    "Cars",
+    "The Matrix"
+   ],
+   "explanation": "Carl Fredricksen kommt in Up vor."
+  },
+  "q1njbwxo": {
+   "prompt": "Quizfrage: Which studio made \"Spirited Away\"?",
+   "options": [
+    "Studio Ghibli",
+    "Pixar",
+    "Toei Animation",
+    "Laika"
+   ],
+   "explanation": "Antwort: Studio Ghibli. Directed by Hayao Miyazaki."
+  },
+  "q1nnq6xc": {
+   "prompt": "Welches Element hat das chemische Symbol I?",
+   "options": [
+    "Iodine",
+    "Arsenic",
+    "Beryllium",
+    "Bügeleisen"
+   ],
+   "explanation": "Iodine hat das Symbol I."
+  },
+  "q1ntco5k": {
+   "prompt": "Quizfrage: Which chess piece moves in an L shape?",
+   "options": [
+    "Ritter",
+    "Bishop",
+    "Königin",
+    "Pawn"
+   ],
+   "explanation": "Antwort: Ritter. Two squares one way, then one at a right angle."
+  },
+  "q1nw4l57": {
+   "prompt": "In welchem Jahr: Napoleon was defeated at the Battle of Waterloo?",
+   "options": [
+    "1815",
+    "1810",
+    "1818",
+    "1812"
+   ],
+   "explanation": "Das war im Jahr 1815."
+  },
+  "q1o2g4by": {
+   "prompt": "Welcher dieser Acts kommt aus Puerto Rico?",
+   "options": [
+    "Bad Bunny",
+    "Roxette",
+    "Led Zeppelin",
+    "Rammstein"
+   ],
+   "explanation": "Bad Bunny kommt aus Puerto Rico."
+  },
+  "q1o5q7kl": {
+   "prompt": "Wofür steht VPN?",
+   "options": [
+    "Virtual Private Network",
+    "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "Internet Service Provider",
+    "Digital Versatile Disc"
+   ],
+   "explanation": "VPN steht für Virtual Private Network."
+  },
+  "q1o69iqa": {
+   "prompt": "Auf welchem Kontinent liegt Algeria?",
+   "options": [
+    "Afrika",
+    "Asien",
+    "Ozeanien",
+    "Südamerika"
+   ],
+   "explanation": "Algeria liegt in Afrika."
+  },
+  "q1o7ir4u": {
+   "prompt": "Welche Währung wird in Algeria verwendet?",
+   "options": [
+    "Algerian dinar",
+    "Ethiopian birr",
+    "Botswana pula",
+    "Namibian dollar"
+   ],
+   "explanation": "Algerian dinar ist die Währung von Algeria."
+  },
+  "q1o7n0mj": {
+   "prompt": "Quizfrage: In tennis, what is a score of zero called?",
+   "options": [
+    "Love",
+    "Nil",
+    "Ente",
+    "Zero"
+   ],
+   "explanation": "Antwort: Love. \"Love\" means zero in tennis."
+  },
+  "q1od5upq": {
+   "prompt": "Für welchen Sport ist Björn Borg bekannt?",
+   "options": [
+    "Tennis",
+    "Football (soccer)",
+    "Leichtathletik",
+    "Schach"
+   ],
+   "explanation": "Björn Borg ist bekannt für Tennis."
+  },
+  "q1ojk6lk": {
+   "prompt": "Quizfrage: Which part of the plant absorbs water from the soil?",
+   "options": [
+    "Roots",
+    "Leaves",
+    "Flowers",
+    "Stem"
+   ],
+   "explanation": "Antwort: Roots. Roots take up water and minerals."
+  },
+  "q1opadjg": {
+   "prompt": "Wie schreibt man 150 in römischen Zahlen?",
+   "options": [
+    "CL",
+    "C",
+    "CLX",
+    "CXL"
+   ],
+   "explanation": "150 ist CL in römischen Zahlen."
+  },
+  "q1oqkcqe": {
+   "prompt": "Was ist die Hauptstadt von Venezuela?",
+   "options": [
+    "Caracas",
+    "Lima",
+    "Bogotá",
+    "Paramaribo"
+   ],
+   "explanation": "Caracas ist die Hauptstadt von Venezuela."
+  },
+  "q1p2arku": {
+   "prompt": "Quizfrage: Which fruit is used to make guava jelly?",
+   "options": [
+    "Guava",
+    "Apfel",
+    "Grape",
+    "Quince"
+   ],
+   "explanation": "Antwort: Guava. It's in the name!"
+  },
+  "q1p9isyj": {
+   "prompt": "Was ist das chemische Symbol für Nitrogen?",
+   "options": [
+    "N",
+    "Ga",
+    "Ar",
+    "Mn"
+   ],
+   "explanation": "Das Symbol für Nitrogen ist N."
+  },
+  "q1pihr9o": {
+   "prompt": "Wie heißt das Junge von Aal?",
+   "options": [
+    "Elver",
+    "Leveret",
+    "Fohlen",
+    "Poult"
+   ],
+   "explanation": "Das Junge von Aal heißt Elver."
+  },
+  "q1pnzyr1": {
+   "prompt": "Aus welchem Land kommt Asado?",
+   "options": [
+    "Argentinien",
+    "Schweden",
+    "Japan",
+    "Neuseeland"
+   ],
+   "explanation": "Asado kommt aus Argentinien."
+  },
+  "q1pomhap": {
+   "prompt": "Quizfrage: How many hearts does an octopus have?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "8"
+   ],
+   "explanation": "Antwort: 3. Two pump blood to the gills, one to the body."
+  },
+  "q1q57l5t": {
+   "prompt": "Was ist das chemische Symbol für Calcium?",
+   "options": [
+    "Ca",
+    "Hg",
+    "Li",
+    "P"
+   ],
+   "explanation": "Das Symbol für Calcium ist Ca."
+  },
+  "q1qb1iy6": {
+   "prompt": "Was ist das chemische Symbol für Argon?",
+   "options": [
+    "Ar",
+    "Si",
+    "Ne",
+    "He"
+   ],
+   "explanation": "Das Symbol für Argon ist Ar."
+  },
+  "q1qf5uza": {
+   "prompt": "Wofür ist Tim Berners-Lee am bekanntesten?",
+   "options": [
+    "Inventing the World Wide Web",
+    "The laws of genetic inheritance",
+    "Silent Spring and the environmental movement",
+    "The system for naming species"
+   ],
+   "explanation": "Tim Berners-Lee ist bekannt für Inventing the World Wide Web."
+  },
+  "q1qhpn1n": {
+   "prompt": "Quizfrage: What does the idiom \"piece of cake\" mean?",
+   "options": [
+    "Something very easy",
+    "A reward",
+    "A small portion",
+    "A celebration"
+   ],
+   "explanation": "Antwort: Something very easy. An easy task."
+  },
+  "q1qorgzd": {
+   "prompt": "Quizfrage: What is the maximum break in snooker (standard)?",
+   "options": [
+    "147",
+    "155",
+    "100",
+    "180"
+   ],
+   "explanation": "Antwort: 147. 15 reds with blacks, then all colours."
+  },
+  "q1qsieuo": {
+   "prompt": "Der/Die/Das Danish krone ist die Währung welches Landes?",
+   "options": [
+    "Dänemark",
+    "Belarus",
+    "Irland",
+    "Malta"
+   ],
+   "explanation": "Danish krone ist die Währung von Dänemark."
+  },
+  "q1qzckf0": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „ephemeral“?",
+   "options": [
+    "Fleeting",
+    "Candid",
+    "Praise",
+    "Majority"
+   ],
+   "explanation": "Fleeting bedeutet dasselbe wie „ephemeral“."
+  },
+  "q1r1o07f": {
+   "prompt": "Was ist das Gegenteil von „private“?",
+   "options": [
+    "Public",
+    "Tired",
+    "Wealthy",
+    "Quiet"
+   ],
+   "explanation": "Das Gegenteil von „private“ ist Public."
+  },
+  "q1r2prjf": {
+   "prompt": "Wie nennt man eine Gruppe von crocodiles?",
+   "options": [
+    "A bask",
+    "A murder",
+    "A gaggle",
+    "A crash"
+   ],
+   "explanation": "Eine Gruppe von crocodiles heißt A bask."
+  },
+  "q1r3k3a": {
+   "prompt": "Was ist die Hauptstadt von Nigeria?",
+   "options": [
+    "Abuja",
+    "Kigali",
+    "Dodoma",
+    "Dakar"
+   ],
+   "explanation": "Abuja ist die Hauptstadt von Nigeria."
+  },
+  "q1r7odcv": {
+   "prompt": "Wofür ist Daniel Gabriel Fahrenheit am bekanntesten?",
+   "options": [
+    "the mercury thermometer",
+    "the rabies vaccine",
+    "the dynamite",
+    "penicillin (discovery)"
+   ],
+   "explanation": "Daniel Gabriel Fahrenheit ist bekannt für the mercury thermometer."
+  },
+  "q1r8nud3": {
+   "prompt": "Was ist das chemische Symbol für Iodine?",
+   "options": [
+    "I",
+    "H",
+    "As",
+    "Ba"
+   ],
+   "explanation": "Das Symbol für Iodine ist I."
+  },
+  "q1rcmgp5": {
+   "prompt": "Aus welchem Land kommt Pão de queijo?",
+   "options": [
+    "Brasilien",
+    "Vietnam",
+    "China",
+    "Niederlande"
+   ],
+   "explanation": "Pão de queijo kommt aus Brasilien."
+  },
+  "q1rg6hio": {
+   "prompt": "Was für ein Tier ist catfish?",
+   "options": [
+    "Fisch",
+    "Amphibie",
+    "Vogel",
+    "Reptil"
+   ],
+   "explanation": "catfish ist Fisch."
+  },
+  "q1rgubkz": {
+   "prompt": "Quizfrage: What is the Mexican drink \"agua de jamaica\" made from?",
+   "options": [
+    "Hibiscus flowers",
+    "Mango",
+    "Tamarind",
+    "Ananas"
+   ],
+   "explanation": "Antwort: Hibiscus flowers. Agua de jamaica is a chilled hibiscus drink."
+  },
+  "q1rl9nr0": {
+   "prompt": "Quizfrage: Which country has won the most FIFA World Cup titles?",
+   "options": [
+    "Brasilien",
+    "Deutschland",
+    "Italien",
+    "Argentinien"
+   ],
+   "explanation": "Antwort: Brasilien. Brazil has won five."
+  },
+  "q1roaavi": {
+   "prompt": "Wofür ist Michael Faraday am bekanntesten?",
+   "options": [
+    "Electromagnetic induction",
+    "The theory of relativity",
+    "The system for naming species",
+    "The theorem about right-angled triangles"
+   ],
+   "explanation": "Michael Faraday ist bekannt für Electromagnetic induction."
+  },
+  "q1rrjnxk": {
+   "prompt": "Der/Die/Das Nigerian naira ist die Währung welches Landes?",
+   "options": [
+    "Nigeria",
+    "Mozambique",
+    "Libya",
+    "Tunisia"
+   ],
+   "explanation": "Nigerian naira ist die Währung von Nigeria."
+  },
+  "q1rv74h5": {
+   "prompt": "Malé ist die Hauptstadt welches Landes?",
+   "options": [
+    "Maldives",
+    "Japan",
+    "Lebanon",
+    "Afghanistan"
+   ],
+   "explanation": "Malé ist die Hauptstadt von Maldives."
+  },
+  "q1s2r07b": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Libero“?",
+   "options": [
+    "Volleyball",
+    "Kabaddi",
+    "Sumo wrestling",
+    "Snooker"
+   ],
+   "explanation": "„Libero“ gehört zu Volleyball."
+  },
+  "q1s4p5ee": {
+   "prompt": "Quizfrage: How many sides does a pentagon have?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "explanation": "Antwort: 5. \"Penta\" means five."
+  },
+  "q1s8px92": {
+   "prompt": "Aus welchem Land stammte der Komponist George Frideric Handel?",
+   "options": [
+    "Deutschland",
+    "Vereinigtes Königreich",
+    "Czech Republic",
+    "Frankreich"
+   ],
+   "explanation": "George Frideric Handel stammte aus Deutschland."
+  },
+  "q1sawtzw": {
+   "prompt": "In welchem Jahr: Gutenberg's printing press began printing the Bible (c.)?",
+   "options": [
+    "1455",
+    "1454",
+    "1458",
+    "1475"
+   ],
+   "explanation": "Das war im Jahr 1455."
+  },
+  "q1sczdwc": {
+   "prompt": "Quizfrage: What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "options": [
+    "Lunar New Year (Spring Festival)",
+    "Mid-Autumn Festival",
+    "Qingming",
+    "Dragon Boat Festival"
+   ],
+   "explanation": "Antwort: Lunar New Year (Spring Festival). Marks the start of the lunar year."
+  },
+  "q1sexerp": {
+   "prompt": "Auf welchem Kontinent fließt Yangtze river?",
+   "options": [
+    "Asien",
+    "Ozeanien",
+    "Südamerika",
+    "Afrika"
+   ],
+   "explanation": "Yangtze river fließt in Asien."
+  },
+  "q1skqnwr": {
+   "prompt": "Wie heißt das Junge von Robbe?",
+   "options": [
+    "Pup",
+    "Kid",
+    "Squab",
+    "Elver"
+   ],
+   "explanation": "Das Junge von Robbe heißt Pup."
+  },
+  "q1sl72wj": {
+   "prompt": "In welchem Jahr: Pompeii was buried by the eruption of Mount Vesuvius?",
+   "options": [
+    "79",
+    "100",
+    "34",
+    "89"
+   ],
+   "explanation": "Das war im Jahr 79."
+  },
+  "q1sle0b5": {
+   "prompt": "Welche Figur kommt in Forrest Gump vor?",
+   "options": [
+    "Forrest Gump",
+    "Buzz Lightyear",
+    "Mary Poppins",
+    "Eleven"
+   ],
+   "explanation": "Forrest Gump kommt in Forrest Gump vor."
+  },
+  "q1sxtfr0": {
+   "prompt": "Wie heißt das Junge von Truthahn?",
+   "options": [
+    "Poult",
+    "Junges",
+    "Eaglet",
+    "Duckling"
+   ],
+   "explanation": "Das Junge von Truthahn heißt Poult."
+  },
+  "q1sy6efv": {
+   "prompt": "Was ist die Hauptstadt von Marokko?",
+   "options": [
+    "Rabat",
+    "Maputo",
+    "Algiers",
+    "Nairobi"
+   ],
+   "explanation": "Rabat ist die Hauptstadt von Marokko."
+  },
+  "q1szaiv4": {
+   "prompt": "Auf welchem Kontinent liegt Griechenland?",
+   "options": [
+    "Europa",
+    "Asien",
+    "Südamerika",
+    "Ozeanien"
+   ],
+   "explanation": "Griechenland liegt in Europa."
+  },
+  "q1t0v4t4": {
+   "prompt": "Aus welchem Land kommt AC/DC?",
+   "options": [
+    "Australien",
+    "Jamaica",
+    "Irland",
+    "Kanada"
+   ],
+   "explanation": "AC/DC kommt aus Australien."
+  },
+  "q1t1dhdd": {
+   "prompt": "Mit welchem heutigen Land wird Tokugawa Ieyasu am ehesten verbunden?",
+   "options": [
+    "Japan",
+    "Italien",
+    "Ghana",
+    "Venezuela"
+   ],
+   "explanation": "Tokugawa Ieyasu wird mit Japan verbunden."
+  },
+  "q1t1w9g5": {
+   "prompt": "Aus welchem Land kommt Bratwurst?",
+   "options": [
+    "Deutschland",
+    "Argentinien",
+    "Truthahn",
+    "Thailand"
+   ],
+   "explanation": "Bratwurst kommt aus Deutschland."
+  },
+  "q1thxfm6": {
+   "prompt": "Aus welchem Land kommt Jollof rice?",
+   "options": [
+    "Nigeria",
+    "Lebanon",
+    "Kanada",
+    "Vereinigtes Königreich"
+   ],
+   "explanation": "Jollof rice kommt aus Nigeria."
+  },
+  "q1tkmv0f": {
+   "prompt": "Aus welchem Land kommt Pizza Margherita?",
+   "options": [
+    "Italien",
+    "Ukraine",
+    "Indien",
+    "Spanien"
+   ],
+   "explanation": "Pizza Margherita kommt aus Italien."
+  },
+  "q1tpd7jv": {
+   "prompt": "In welchem Film oder welcher Serie kommt Gandalf vor?",
+   "options": [
+    "The Lord of the Rings",
+    "Shrek",
+    "Spirited Away",
+    "Pirates of the Caribbean"
+   ],
+   "explanation": "Gandalf kommt in The Lord of the Rings vor."
+  },
+  "q1ttz3y3": {
+   "prompt": "Wofür ist Pythagoras am bekanntesten?",
+   "options": [
+    "The theorem about right-angled triangles",
+    "The foundations of geometry (Elements)",
+    "Long-term study of wild chimpanzees",
+    "The laws of genetic inheritance"
+   ],
+   "explanation": "Pythagoras ist bekannt für The theorem about right-angled triangles."
+  },
+  "q1tus4x3": {
+   "prompt": "Wie viele Spieler hat jede Mannschaft beim kabaddi auf dem Feld?",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "6"
+   ],
+   "explanation": "Beim kabaddi sind es 7 Spieler pro Team."
+  },
+  "q1tviq1l": {
+   "prompt": "Quizfrage: What does \"hit the sack\" mean?",
+   "options": [
+    "Go to bed",
+    "Start a fight",
+    "Go shopping",
+    "Work hard"
+   ],
+   "explanation": "Antwort: Go to bed. To go to sleep."
+  },
+  "q1uc6jcl": {
+   "prompt": "Wem wird the World Wide Web zugeschrieben?",
+   "options": [
+    "Tim Berners-Lee",
+    "Charles Richter",
+    "Alfred Nobel",
+    "John Logie Baird"
+   ],
+   "explanation": "Tim Berners-Lee ist bekannt für the World Wide Web."
+  },
+  "q1va5o69": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „generous“?",
+   "options": [
+    "Charitable",
+    "Evident",
+    "Mistake",
+    "Inquisitive"
+   ],
+   "explanation": "Charitable bedeutet dasselbe wie „generous“."
+  },
+  "q1vkdevj": {
+   "prompt": "Wofür ist Frank Whittle am bekanntesten?",
+   "options": [
+    "the jet engine (British turbojet)",
+    "the laws of inheritance (pea plant experiments)",
+    "penicillin (discovery)",
+    "the Morse code"
+   ],
+   "explanation": "Frank Whittle ist bekannt für the jet engine (British turbojet)."
+  },
+  "q1vllur6": {
+   "prompt": "Wer hat „Norwegian Wood“ geschrieben?",
+   "options": [
+    "Haruki Murakami",
+    "Mark Twain",
+    "Jonathan Swift",
+    "Daniel Defoe"
+   ],
+   "explanation": "„Norwegian Wood“ wurde von Haruki Murakami geschrieben."
+  },
+  "q1vlmclg": {
+   "prompt": "Was ist die wichtigste Amtssprache von Croatia?",
+   "options": [
+    "Croatian",
+    "Icelandic",
+    "Vietnamesisch",
+    "Serbian"
+   ],
+   "explanation": "Croatian ist die wichtigste Amtssprache von Croatia."
+  },
+  "q1vyjf9q": {
+   "prompt": "Wofür ist Guglielmo Marconi am bekanntesten?",
+   "options": [
+    "the radio (long-distance wireless telegraphy)",
+    "the Turing machine concept",
+    "the World Wide Web",
+    "the alternating current induction motor"
+   ],
+   "explanation": "Guglielmo Marconi ist bekannt für the radio (long-distance wireless telegraphy)."
+  },
+  "q1w0gcv7": {
+   "prompt": "Welche Währung wird in Niederlande verwendet?",
+   "options": [
+    "Euro",
+    "Macedonian denar",
+    "Czech koruna",
+    "Moldovan leu"
+   ],
+   "explanation": "Euro ist die Währung von Niederlande."
+  },
+  "q1w10t80": {
+   "prompt": "Was ist die Hauptstadt von Malta?",
+   "options": [
+    "Valletta",
+    "Bratislava",
+    "Bern",
+    "Bucharest"
+   ],
+   "explanation": "Valletta ist die Hauptstadt von Malta."
+  },
+  "q1w29com": {
+   "prompt": "Welcher dieser Acts kommt aus Vereinigtes Königreich?",
+   "options": [
+    "The Beatles",
+    "Michael Jackson",
+    "Daft Punk",
+    "a-ha"
+   ],
+   "explanation": "The Beatles kommt aus Vereinigtes Königreich."
+  },
+  "q1w2efto": {
+   "prompt": "Welcher dieser Filme wurde von Jean-Pierre Jeunet inszeniert?",
+   "options": [
+    "Amélie",
+    "Crouching Tiger, Hidden Dragon",
+    "Titanic",
+    "Avatar"
+   ],
+   "explanation": "„Amélie“ wurde von Jean-Pierre Jeunet inszeniert."
+  },
+  "q1w2gxzo": {
+   "prompt": "Der/Die/Das Mexican peso ist die Währung welches Landes?",
+   "options": [
+    "Mexiko",
+    "Kuba",
+    "Honduras",
+    "Nicaragua"
+   ],
+   "explanation": "Mexican peso ist die Währung von Mexiko."
+  },
+  "q1wqbhzf": {
+   "prompt": "Der/Die/Das Afghan afghani ist die Währung welches Landes?",
+   "options": [
+    "Afghanistan",
+    "Kambodscha",
+    "Pakistan",
+    "Myanmar"
+   ],
+   "explanation": "Afghan afghani ist die Währung von Afghanistan."
+  },
+  "q1wrk265": {
+   "prompt": "Welches dieser Wahrzeichen steht in Truthahn?",
+   "options": [
+    "Hagia Sophia",
+    "Plitvice Lakes",
+    "Great Sphinx",
+    "Manneken Pis"
+   ],
+   "explanation": "Hagia Sophia steht in Truthahn."
+  },
+  "q1wrxhj4": {
+   "prompt": "Welcher dieser Filme wurde von Michael Curtiz inszeniert?",
+   "options": [
+    "Casablanca",
+    "Little Women (2019)",
+    "Vertigo",
+    "Crouching Tiger, Hidden Dragon"
+   ],
+   "explanation": "„Casablanca“ wurde von Michael Curtiz inszeniert."
+  },
+  "q1wtkulp": {
+   "prompt": "Was für ein Tier ist Landschildkröte?",
+   "options": [
+    "Reptil",
+    "Fisch",
+    "Insekt",
+    "Vogel"
+   ],
+   "explanation": "Landschildkröte ist Reptil."
+  },
+  "q1wzm0qh": {
+   "prompt": "Quizfrage: Which martial art originated in Korea?",
+   "options": [
+    "Taekwondo",
+    "Judo",
+    "Karate",
+    "Kung fu"
+   ],
+   "explanation": "Antwort: Taekwondo. Taekwondo is Korea's national martial art."
+  },
+  "q1x02hit": {
+   "prompt": "Aus welchem Land stammte der Komponist Edward Elgar?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Italien",
+    "Deutschland",
+    "Norwegen"
+   ],
+   "explanation": "Edward Elgar stammte aus Vereinigtes Königreich."
+  },
+  "q1x19s45": {
+   "prompt": "„Sawubona“ heißt Hallo in welcher Sprache?",
+   "options": [
+    "Zulu",
+    "Vietnamesisch",
+    "Swahili",
+    "Russisch"
+   ],
+   "explanation": "„Sawubona“ ist eine Begrüßung auf Zulu."
+  },
+  "q1x3lag4": {
+   "prompt": "Wer hat „Taxifahrer“ inszeniert?",
+   "options": [
+    "Martin Scorsese",
+    "Bong Joon-ho",
+    "Stanley Kubrick",
+    "The Wachowskis"
+   ],
+   "explanation": "Die Regie von „Taxifahrer“ führte Martin Scorsese."
+  },
+  "q1x7o15y": {
+   "prompt": "Was ist die Ordnungszahl von Manganese?",
+   "options": [
+    "25",
+    "26",
+    "24",
+    "28"
+   ],
+   "explanation": "Die Ordnungszahl von Manganese ist 25."
+  },
+  "q1x9093j": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „meticulous“?",
+   "options": [
+    "Thorough",
+    "Minute",
+    "Curious",
+    "Famished"
+   ],
+   "explanation": "Thorough bedeutet dasselbe wie „meticulous“."
+  },
+  "q1xbk8o9": {
+   "prompt": "Quizfrage: Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "options": [
+    "Stranger Things",
+    "Twin Peaks",
+    "Riverdale",
+    "Wednesday"
+   ],
+   "explanation": "Antwort: Stranger Things. Netflix, 2016 onwards."
+  },
+  "q1xbw02y": {
+   "prompt": "Welche Währung wird in Costa Rica verwendet?",
+   "options": [
+    "Costa Rican colón",
+    "Canadian dollar",
+    "Cuban peso",
+    "Mexican peso"
+   ],
+   "explanation": "Costa Rican colón ist die Währung von Costa Rica."
+  },
+  "q1xfbvq3": {
+   "prompt": "In welchem Jahr: The Black Death reached Europe (c.)?",
+   "options": [
+    "1347",
+    "1367",
+    "1337",
+    "1357"
+   ],
+   "explanation": "Das war im Jahr 1347."
+  },
+  "q1xkd3js": {
+   "prompt": "„Sawasdee“ heißt Hallo in welcher Sprache?",
+   "options": [
+    "Thai",
+    "Hebräisch",
+    "Zulu",
+    "Niederländisch"
+   ],
+   "explanation": "„Sawasdee“ ist eine Begrüßung auf Thai."
+  },
+  "q1xlz4lj": {
+   "prompt": "Quizfrage: Which planet is the hottest in our solar system?",
+   "options": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "explanation": "Antwort: Venus. Venus's thick atmosphere traps heat."
+  },
+  "q1xp845v": {
+   "prompt": "Wofür steht USB?",
+   "options": [
+    "Universal Serial Bus",
+    "Digital Versatile Disc",
+    "MPEG Audio Layer III",
+    "Portable Document Format"
+   ],
+   "explanation": "USB steht für Universal Serial Bus."
+  },
+  "q1xrjav7": {
+   "prompt": "Wie nennt man eine Gruppe von zebras?",
+   "options": [
+    "A dazzle",
+    "A parliament",
+    "A murder",
+    "A cackle"
+   ],
+   "explanation": "Eine Gruppe von zebras heißt A dazzle."
+  },
+  "q1xs0zyj": {
+   "prompt": "Aus welchem Land kommt Khachapuri?",
+   "options": [
+    "Georgia",
+    "Frankreich",
+    "Griechenland",
+    "Truthahn"
+   ],
+   "explanation": "Khachapuri kommt aus Georgia."
+  },
+  "q1xsceb4": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört triangle?",
+   "options": [
+    "Schlagzeug",
+    "String",
+    "Holzbläser",
+    "Tastatur"
+   ],
+   "explanation": "triangle gehört zu Schlagzeug."
+  },
+  "q1xyee61": {
+   "prompt": "Welches dieser Werke wurde von Umberto Eco geschrieben?",
+   "options": [
+    "The Name of the Rose",
+    "Life of Pi",
+    "The Hobbit",
+    "Adventures of Huckleberry Finn"
+   ],
+   "explanation": "„The Name of the Rose“ wurde von Umberto Eco geschrieben."
+  },
+  "q1xzkje8": {
+   "prompt": "Wer hat „Little Women (2019)“ inszeniert?",
+   "options": [
+    "Greta Gerwig",
+    "Danny Boyle",
+    "Sofia Coppola",
+    "Satyajit Ray"
+   ],
+   "explanation": "Die Regie von „Little Women (2019)“ führte Greta Gerwig."
+  },
+  "q1xzu33u": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2016 ausgerichtet?",
+   "options": [
+    "Rio de Janeiro",
+    "Los Angeles",
+    "Athen",
+    "London"
+   ],
+   "explanation": "Die Spiele 2016 fanden in Rio de Janeiro statt."
+  },
+  "q1y2wxu": {
+   "prompt": "In welchem Jahr: The French Revolution began (storming of the Bastille)?",
+   "options": [
+    "1789",
+    "1794",
+    "1769",
+    "1792"
+   ],
+   "explanation": "Das war im Jahr 1789."
+  },
+  "q1yhb81y": {
+   "prompt": "Aus welchem Land kommt Plov?",
+   "options": [
+    "Uzbekistan",
+    "Belgien",
+    "Schweden",
+    "Deutschland"
+   ],
+   "explanation": "Plov kommt aus Uzbekistan."
+  },
+  "q1yhcov1": {
+   "prompt": "Was ist die Hauptstadt von Syria?",
+   "options": [
+    "Damascus",
+    "Islamabad",
+    "New Delhi",
+    "Seoul"
+   ],
+   "explanation": "Damascus ist die Hauptstadt von Syria."
+  },
+  "q1ykgmme": {
+   "prompt": "Aus welchem Land kommt Paella?",
+   "options": [
+    "Spanien",
+    "Griechenland",
+    "Österreich",
+    "Jamaica"
+   ],
+   "explanation": "Paella kommt aus Spanien."
+  },
+  "q1yrq12e": {
+   "prompt": "Was ist das chemische Symbol für Aluminium?",
+   "options": [
+    "Al",
+    "As",
+    "Sn",
+    "B"
+   ],
+   "explanation": "Das Symbol für Aluminium ist Al."
+  },
+  "q1ywxkyy": {
+   "prompt": "Was ist die Hauptstadt von Myanmar?",
+   "options": [
+    "Naypyidaw",
+    "Riyadh",
+    "Hanoi",
+    "Seoul"
+   ],
+   "explanation": "Naypyidaw ist die Hauptstadt von Myanmar."
+  },
+  "q1yxzr05": {
+   "prompt": "Aus welchem Land stammte der Komponist Pyotr Ilyich Tchaikovsky?",
+   "options": [
+    "Russland",
+    "Italien",
+    "Frankreich",
+    "Czech Republic"
+   ],
+   "explanation": "Pyotr Ilyich Tchaikovsky stammte aus Russland."
+  },
+  "q1z3thl": {
+   "prompt": "Was für ein Tier ist cicada?",
+   "options": [
+    "Insekt",
+    "Reptil",
+    "Vogel",
+    "Amphibie"
+   ],
+   "explanation": "cicada ist Insekt."
+  },
+  "q22nbc6": {
+   "prompt": "Wie schreibt man 19 in römischen Zahlen?",
+   "options": [
+    "XIX",
+    "XXIV",
+    "IX",
+    "XVIII"
+   ],
+   "explanation": "19 ist XIX in römischen Zahlen."
+  },
+  "q26bdn5": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „gregarious“?",
+   "options": [
+    "Sociable",
+    "Maximum",
+    "Timid",
+    "Arrive"
+   ],
+   "explanation": "Sociable bedeutet dasselbe wie „gregarious“."
+  },
+  "q2a9hqo": {
+   "prompt": "Was für ein Tier ist Chamäleon?",
+   "options": [
+    "Reptil",
+    "Fisch",
+    "Insekt",
+    "Vogel"
+   ],
+   "explanation": "Chamäleon ist Reptil."
+  },
+  "q2i7a2k": {
+   "prompt": "Wem wird the alternating current induction motor zugeschrieben?",
+   "options": [
+    "Nikola Tesla",
+    "Anders Celsius",
+    "Elisha Otis",
+    "Isaac Newton"
+   ],
+   "explanation": "Nikola Tesla ist bekannt für the alternating current induction motor."
+  },
+  "q2kp5sq": {
+   "prompt": "Was ist der Plural von „Ochse“?",
+   "options": [
+    "Oxen",
+    "Oxes",
+    "Oxens",
+    "Theses"
+   ],
+   "explanation": "Der Plural von „Ochse“ ist Oxen."
+  },
+  "q380t94": {
+   "prompt": "Aus welchem Land kommt Kraftwerk?",
+   "options": [
+    "Deutschland",
+    "Nigeria",
+    "Vereinigte Staaten",
+    "Vereinigtes Königreich"
+   ],
+   "explanation": "Kraftwerk kommt aus Deutschland."
+  },
+  "q3908v8": {
+   "prompt": "In welchem Land findest du Abu Simbel temples?",
+   "options": [
+    "Ägypten",
+    "Kambodscha",
+    "Island",
+    "Australien"
+   ],
+   "explanation": "Abu Simbel temples liegt in Ägypten."
+  },
+  "q3bly0n": {
+   "prompt": "Wer hat „Außerirdischer“ inszeniert?",
+   "options": [
+    "Ridley Scott",
+    "Francis Ford Coppola",
+    "Ang Lee",
+    "Danny Boyle"
+   ],
+   "explanation": "Die Regie von „Außerirdischer“ führte Ridley Scott."
+  },
+  "q3gzw6x": {
+   "prompt": "In welchem Land findest du Hallgrímskirkja church?",
+   "options": [
+    "Island",
+    "Südafrika",
+    "Italien",
+    "Ägypten"
+   ],
+   "explanation": "Hallgrímskirkja church liegt in Island."
+  },
+  "q3trwdw": {
+   "prompt": "Quizfrage: Which wall was built to protect Chinese states from northern invasions?",
+   "options": [
+    "Great Wall",
+    "Hadrian's Wall",
+    "Berlin Wall",
+    "Wall of Babylon"
+   ],
+   "explanation": "Antwort: Great Wall. Built and rebuilt over many dynasties."
+  },
+  "q3xe4oe": {
+   "prompt": "Was ist die Hauptstadt von Russland?",
+   "options": [
+    "Moskau",
+    "Baku",
+    "Yerevan",
+    "Tbilisi"
+   ],
+   "explanation": "Moskau ist die Hauptstadt von Russland."
+  },
+  "q45nz2z": {
+   "prompt": "Welches dieser Unternehmen stammt aus Indien?",
+   "options": [
+    "Tata Group",
+    "Siemens",
+    "Microsoft",
+    "Nintendo"
+   ],
+   "explanation": "Tata Group stammt aus Indien."
+  },
+  "q46ify4": {
+   "prompt": "Quizfrage: Which bird has the largest wingspan?",
+   "options": [
+    "Wandering albatross",
+    "Andean condor",
+    "Golden eagle",
+    "Pelikan"
+   ],
+   "explanation": "Antwort: Wandering albatross. Up to about 3.5 m."
+  },
+  "q46j3jc": {
+   "prompt": "Mit welchem heutigen Land wird Florence Nightingale am ehesten verbunden?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Indien",
+    "Irland",
+    "Spanien"
+   ],
+   "explanation": "Florence Nightingale wird mit Vereinigtes Königreich verbunden."
+  },
+  "q48r92v": {
+   "prompt": "Quizfrage: What does \"www\" stand for in a website address?",
+   "options": [
+    "World Wide Web",
+    "World Web Wide",
+    "Wide World Web",
+    "Web World Wide"
+   ],
+   "explanation": "Antwort: World Wide Web. The web was invented in 1989."
+  },
+  "q4dc759": {
+   "prompt": "Welche Figur kommt in Spirited Away vor?",
+   "options": [
+    "Chihiro",
+    "Ross Geller",
+    "Groot",
+    "Woody"
+   ],
+   "explanation": "Chihiro kommt in Spirited Away vor."
+  },
+  "q4lzqmq": {
+   "prompt": "In welchem Land wurde Heineken gegründet?",
+   "options": [
+    "Niederlande",
+    "Südkorea",
+    "China",
+    "Brasilien"
+   ],
+   "explanation": "Heineken wurde in Niederlande gegründet."
+  },
+  "q4pfat8": {
+   "prompt": "Quizfrage: Extreme exaggeration for effect is called what?",
+   "options": [
+    "Hyperbole",
+    "Irony",
+    "Alliteration",
+    "Onomatopoeia"
+   ],
+   "explanation": "Antwort: Hyperbole. \"I've told you a million times\" is hyperbole."
+  },
+  "q4wj65v": {
+   "prompt": "„Olá“ heißt Hallo in welcher Sprache?",
+   "options": [
+    "Portugiesisch",
+    "Japanisch",
+    "Französisch",
+    "Māori"
+   ],
+   "explanation": "„Olá“ ist eine Begrüßung auf Portugiesisch."
+  },
+  "q4zdspa": {
+   "prompt": "In welchem Land findest du Plitvice Lakes?",
+   "options": [
+    "Croatia",
+    "Belgien",
+    "Spanien",
+    "Bolivia"
+   ],
+   "explanation": "Plitvice Lakes liegt in Croatia."
+  },
+  "q53aq6y": {
+   "prompt": "Quizfrage: What is the main ingredient in a traditional pesto?",
+   "options": [
+    "Basil",
+    "Parsley",
+    "Spinach",
+    "Mint"
+   ],
+   "explanation": "Antwort: Basil. Basil, pine nuts, garlic, cheese and oil."
+  },
+  "q53yfq5": {
+   "prompt": "Was ist das Gegenteil von „construct“?",
+   "options": [
+    "Demolish",
+    "Tenacious",
+    "Shy",
+    "Silent"
+   ],
+   "explanation": "Das Gegenteil von „construct“ ist Demolish."
+  },
+  "q54kdy2": {
+   "prompt": "Was ist die wichtigste Amtssprache von Italien?",
+   "options": [
+    "Italienisch",
+    "Icelandic",
+    "Deutsch",
+    "Ukrainian"
+   ],
+   "explanation": "Italienisch ist die wichtigste Amtssprache von Italien."
+  },
+  "q551z6q": {
+   "prompt": "Wer hat „The Great Dictator“ inszeniert?",
+   "options": [
+    "Charlie Chaplin",
+    "Danny Boyle",
+    "Alfonso Cuarón",
+    "Guillermo del Toro"
+   ],
+   "explanation": "Die Regie von „The Great Dictator“ führte Charlie Chaplin."
+  },
+  "q58ji40": {
+   "prompt": "Welche Währung wird in Malaysia verwendet?",
+   "options": [
+    "Malaysian ringgit",
+    "Cambodian riel",
+    "Sri Lankan rupee",
+    "Burmese kyat"
+   ],
+   "explanation": "Malaysian ringgit ist die Währung von Malaysia."
+  },
+  "q5cwxqz": {
+   "prompt": "Quizfrage: Who invented the first practical printing press in Europe?",
+   "options": [
+    "Johannes Gutenberg",
+    "William Caxton",
+    "Leonardo da Vinci",
+    "Benjamin Franklin"
+   ],
+   "explanation": "Antwort: Johannes Gutenberg. Around 1440 in Mainz."
+  },
+  "q5d6qt9": {
+   "prompt": "Aus welchem Land stammte der Komponist Antonín Dvořák?",
+   "options": [
+    "Czech Republic",
+    "Vereinigtes Königreich",
+    "Frankreich",
+    "Russland"
+   ],
+   "explanation": "Antonín Dvořák stammte aus Czech Republic."
+  },
+  "q5tmxq6": {
+   "prompt": "Aus welchem Land kommt Bánh mì?",
+   "options": [
+    "Vietnam",
+    "Truthahn",
+    "Ethiopia",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Bánh mì kommt aus Vietnam."
+  },
+  "q5xv6z5": {
+   "prompt": "Wofür ist The Wright brothers am bekanntesten?",
+   "options": [
+    "the first successful powered aeroplane",
+    "the heliocentric model (Renaissance)",
+    "the theory of relativity",
+    "penicillin (discovery)"
+   ],
+   "explanation": "The Wright brothers ist bekannt für the first successful powered aeroplane."
+  },
+  "q64brxl": {
+   "prompt": "Mit welchem heutigen Land wird Abraham Lincoln am ehesten verbunden?",
+   "options": [
+    "Vereinigte Staaten",
+    "Japan",
+    "Argentinien",
+    "Peru"
+   ],
+   "explanation": "Abraham Lincoln wird mit Vereinigte Staaten verbunden."
+  },
+  "q66agmw": {
+   "prompt": "Quizfrage: What does \"piano\" mean as a musical instruction?",
+   "options": [
+    "Soft",
+    "Loud",
+    "Fast",
+    "Smoothly"
+   ],
+   "explanation": "Antwort: Soft. Piano (p) means soft."
+  },
+  "q67d7ot": {
+   "prompt": "Welches dieser Gerichte kommt aus Georgia?",
+   "options": [
+    "Khachapuri",
+    "Mole poblano",
+    "Ceviche",
+    "Couscous"
+   ],
+   "explanation": "Khachapuri kommt aus Georgia."
+  },
+  "q68yhu2": {
+   "prompt": "Wem wird the discovery of X-rays zugeschrieben?",
+   "options": [
+    "Wilhelm Röntgen",
+    "Benjamin Franklin",
+    "Nikola Tesla",
+    "Louis Braille"
+   ],
+   "explanation": "Wilhelm Röntgen ist bekannt für the discovery of X-rays."
+  },
+  "q6e15nd": {
+   "prompt": "Quizfrage: Which blood component helps clotting?",
+   "options": [
+    "Platelets",
+    "Red blood cells",
+    "Plasma",
+    "White blood cells"
+   ],
+   "explanation": "Antwort: Platelets. Platelets clump together to stop bleeding."
+  },
+  "q6e1c4h": {
+   "prompt": "Aus welchem Land stammte der Komponist Edvard Grieg?",
+   "options": [
+    "Norwegen",
+    "Vereinigtes Königreich",
+    "Czech Republic",
+    "Österreich"
+   ],
+   "explanation": "Edvard Grieg stammte aus Norwegen."
+  },
+  "q6gyo5v": {
+   "prompt": "In welchem Land findest du Meteora monasteries?",
+   "options": [
+    "Griechenland",
+    "Indien",
+    "Polen",
+    "Tanzania"
+   ],
+   "explanation": "Meteora monasteries liegt in Griechenland."
+  },
+  "q6hvg63": {
+   "prompt": "Wer hat „The Shining“ inszeniert?",
+   "options": [
+    "Stanley Kubrick",
+    "James Cameron",
+    "Steven Spielberg",
+    "Peter Jackson"
+   ],
+   "explanation": "Die Regie von „The Shining“ führte Stanley Kubrick."
+  },
+  "q6kg2a4": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört castanets?",
+   "options": [
+    "Schlagzeug",
+    "Holzbläser",
+    "String",
+    "Blechbläser"
+   ],
+   "explanation": "castanets gehört zu Schlagzeug."
+  },
+  "q6n7e39": {
+   "prompt": "Aus welchem Land kommt Vegemite on toast?",
+   "options": [
+    "Australien",
+    "Argentinien",
+    "Belgien",
+    "Brasilien"
+   ],
+   "explanation": "Vegemite on toast kommt aus Australien."
+  },
+  "q6po7rz": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1988 ausgerichtet?",
+   "options": [
+    "Seoul",
+    "Munich",
+    "London",
+    "Atlanta"
+   ],
+   "explanation": "Die Spiele 1988 fanden in Seoul statt."
+  },
+  "q6qu50h": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „brief“?",
+   "options": [
+    "Concise",
+    "Artificial",
+    "Famished",
+    "Precise"
+   ],
+   "explanation": "Concise bedeutet dasselbe wie „brief“."
+  },
+  "q6uefgp": {
+   "prompt": "Auf welchem Kontinent liegt Kenia?",
+   "options": [
+    "Afrika",
+    "Südamerika",
+    "Europa",
+    "Asien"
+   ],
+   "explanation": "Kenia liegt in Afrika."
+  },
+  "q6z5qq0": {
+   "prompt": "Was für ein Tier ist puffin?",
+   "options": [
+    "Vogel",
+    "Insekt",
+    "Säugetier",
+    "Fisch"
+   ],
+   "explanation": "puffin ist Vogel."
+  },
+  "q769pyy": {
+   "prompt": "In welchem Jahr: The United Nations was founded?",
+   "options": [
+    "1945",
+    "1944",
+    "1948",
+    "1950"
+   ],
+   "explanation": "Das war im Jahr 1945."
+  },
+  "q7adp7x": {
+   "prompt": "Mit welchem heutigen Land wird Vasco da Gama am ehesten verbunden?",
+   "options": [
+    "Portugal",
+    "Ägypten",
+    "Japan",
+    "Mexiko"
+   ],
+   "explanation": "Vasco da Gama wird mit Portugal verbunden."
+  },
+  "q7bd2ox": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2024 ausgerichtet?",
+   "options": [
+    "Paris",
+    "Moskau",
+    "Munich",
+    "Barcelona"
+   ],
+   "explanation": "Die Spiele 2024 fanden in Paris statt."
+  },
+  "q7euuyk": {
+   "prompt": "Welcher dieser Filme wurde von Steven Spielberg inszeniert?",
+   "options": [
+    "Jaws",
+    "2001: A Space Odyssey",
+    "Inception",
+    "The Wolf of Wall Street"
+   ],
+   "explanation": "„Jaws“ wurde von Steven Spielberg inszeniert."
+  },
+  "q7fuv1j": {
+   "prompt": "Wer hat „Amélie“ inszeniert?",
+   "options": [
+    "Jean-Pierre Jeunet",
+    "Steven Spielberg",
+    "Satyajit Ray",
+    "Francis Ford Coppola"
+   ],
+   "explanation": "Die Regie von „Amélie“ führte Jean-Pierre Jeunet."
+  },
+  "q7gq9mg": {
+   "prompt": "Welche Währung wird in Griechenland verwendet?",
+   "options": [
+    "Euro",
+    "Ukrainian hryvnia",
+    "Belarusian ruble",
+    "Danish krone"
+   ],
+   "explanation": "Euro ist die Währung von Griechenland."
+  },
+  "q7l7ap2": {
+   "prompt": "Quizfrage: Which famous ship sank on its maiden voyage in 1912?",
+   "options": [
+    "Titanic",
+    "Lusitania",
+    "Queen Mary",
+    "Mayflower"
+   ],
+   "explanation": "Antwort: Titanic. RMS Titanic struck an iceberg in the North Atlantic."
+  },
+  "q7orf8r": {
+   "prompt": "„Ciao“ heißt Hallo in welcher Sprache?",
+   "options": [
+    "Italienisch",
+    "Polnisch",
+    "Zulu",
+    "Schwedisch"
+   ],
+   "explanation": "„Ciao“ ist eine Begrüßung auf Italienisch."
+  },
+  "q7qaq26": {
+   "prompt": "Was ist die wichtigste Amtssprache von Estonia?",
+   "options": [
+    "Estonian",
+    "Czech",
+    "Armenian",
+    "Bulgarian"
+   ],
+   "explanation": "Estonian ist die wichtigste Amtssprache von Estonia."
+  },
+  "q7uei02": {
+   "prompt": "Aus welchem Land kommt U2?",
+   "options": [
+    "Irland",
+    "Schweden",
+    "Jamaica",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "U2 kommt aus Irland."
+  },
+  "q843pry": {
+   "prompt": "Welches Element hat das chemische Symbol Cd?",
+   "options": [
+    "Cadmium",
+    "Iodine",
+    "Selenium",
+    "Radium"
+   ],
+   "explanation": "Cadmium hat das Symbol Cd."
+  },
+  "q89sdm": {
+   "prompt": "Mit welchem heutigen Land wird Leonardo da Vinci am ehesten verbunden?",
+   "options": [
+    "Italien",
+    "Kenia",
+    "Peru",
+    "Ghana"
+   ],
+   "explanation": "Leonardo da Vinci wird mit Italien verbunden."
+  },
+  "q8rrf37": {
+   "prompt": "Quizfrage: In which sport do teams compete for the Webb Ellis Cup?",
+   "options": [
+    "Rugby union",
+    "Cricket",
+    "Football (soccer)",
+    "Rugby league"
+   ],
+   "explanation": "Antwort: Rugby union. The Rugby World Cup trophy."
+  },
+  "q96y4v1": {
+   "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Ghana verbunden?",
+   "options": [
+    "Kwame Nkrumah",
+    "Akbar",
+    "Genghis Khan",
+    "Nelson Mandela"
+   ],
+   "explanation": "Kwame Nkrumah wird mit Ghana verbunden."
+  },
+  "q97jmbu": {
+   "prompt": "Was ist die wichtigste Amtssprache von Bulgaria?",
+   "options": [
+    "Bulgarian",
+    "Bengalisch",
+    "Croatian",
+    "Thai"
+   ],
+   "explanation": "Bulgarian ist die wichtigste Amtssprache von Bulgaria."
+  },
+  "q98zwm2": {
+   "prompt": "Quizfrage: Which tree's leaf appears on Canada's flag?",
+   "options": [
+    "Maple",
+    "Oak",
+    "Birch",
+    "Pine"
+   ],
+   "explanation": "Antwort: Maple. The red maple leaf."
+  },
+  "q99cmgk": {
+   "prompt": "Wer hat \"The Garden of Earthly Delights\" geschaffen?",
+   "options": [
+    "Hieronymus Bosch",
+    "Gustav Klimt",
+    "Jeff Koons",
+    "Jan van Eyck"
+   ],
+   "explanation": "\"The Garden of Earthly Delights\" wurde von Hieronymus Bosch geschaffen."
+  },
+  "q9b7ckf": {
+   "prompt": "Wie schreibt man 29 in römischen Zahlen?",
+   "options": [
+    "XXIX",
+    "XXX",
+    "XXXIX",
+    "XXXIV"
+   ],
+   "explanation": "29 ist XXIX in römischen Zahlen."
+  },
+  "q9p9ncg": {
+   "prompt": "Auf welchem Kontinent fließt Ganges river?",
+   "options": [
+    "Asien",
+    "Südamerika",
+    "Europa",
+    "Ozeanien"
+   ],
+   "explanation": "Ganges river fließt in Asien."
+  },
+  "q9r4m8u": {
+   "prompt": "Quizfrage: What was the name of the first artificial satellite, launched in 1957?",
+   "options": [
+    "Sputnik 1",
+    "Explorer 1",
+    "Vostok 1",
+    "Apollo 1"
+   ],
+   "explanation": "Antwort: Sputnik 1. Launched by the Soviet Union."
+  },
+  "q9znh1p": {
+   "prompt": "In welchem Land findest du Easter Island moai?",
+   "options": [
+    "Chile",
+    "Bolivia",
+    "Ecuador",
+    "United Arab Emirates"
+   ],
+   "explanation": "Easter Island moai liegt in Chile."
+  },
+  "qa1aekl": {
+   "prompt": "Quizfrage: Which scientist proposed E = mc²?",
+   "options": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Niels Bohr",
+    "Galileo Galilei"
+   ],
+   "explanation": "Antwort: Albert Einstein. Part of Einstein's special relativity."
+  },
+  "qa98ct0": {
+   "prompt": "Welches Element hat das chemische Symbol Na?",
+   "options": [
+    "Sodium",
+    "Neon",
+    "Phosphorus",
+    "Strontium"
+   ],
+   "explanation": "Sodium hat das Symbol Na."
+  },
+  "qa9v47o": {
+   "prompt": "Was ist die wichtigste Amtssprache von Ethiopia?",
+   "options": [
+    "Amharic",
+    "Koreanisch",
+    "Malaiisch",
+    "Russisch"
+   ],
+   "explanation": "Amharic ist die wichtigste Amtssprache von Ethiopia."
+  },
+  "qabw1tr": {
+   "prompt": "Aus welchem Land kommt Rammstein?",
+   "options": [
+    "Deutschland",
+    "Irland",
+    "Australien",
+    "Kanada"
+   ],
+   "explanation": "Rammstein kommt aus Deutschland."
+  },
+  "qagsb9s": {
+   "prompt": "Welche Zahl ist LXIV in römischen Zahlen?",
+   "options": [
+    "64",
+    "74",
+    "114",
+    "14"
+   ],
+   "explanation": "LXIV ist 64."
+  },
+  "qajcvku": {
+   "prompt": "Wer hat „A Clockwork Orange“ inszeniert?",
+   "options": [
+    "Stanley Kubrick",
+    "James Cameron",
+    "The Wachowskis",
+    "Ang Lee"
+   ],
+   "explanation": "Die Regie von „A Clockwork Orange“ führte Stanley Kubrick."
+  },
+  "qaqim2l": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört piccolo?",
+   "options": [
+    "Holzbläser",
+    "Schlagzeug",
+    "Blechbläser",
+    "String"
+   ],
+   "explanation": "piccolo gehört zu Holzbläser."
+  },
+  "qaseqmi": {
+   "prompt": "Welche Figur kommt in Außerirdischer vor?",
+   "options": [
+    "Ellen Ripley",
+    "Jack Sparrow",
+    "Jon Snow",
+    "Moana"
+   ],
+   "explanation": "Ellen Ripley kommt in Außerirdischer vor."
+  },
+  "qat4af4": {
+   "prompt": "Aus welchem Land kommt Lasagne?",
+   "options": [
+    "Italien",
+    "Frankreich",
+    "Ethiopia",
+    "Hungary"
+   ],
+   "explanation": "Lasagne kommt aus Italien."
+  },
+  "qauyqvk": {
+   "prompt": "Welches Element hat das chemische Symbol Ra?",
+   "options": [
+    "Radium",
+    "Aluminium",
+    "Xenon",
+    "Radon"
+   ],
+   "explanation": "Radium hat das Symbol Ra."
+  },
+  "qb2eb06": {
+   "prompt": "Was ist der Plural von „nucleus“?",
+   "options": [
+    "Nuclei",
+    "Nucleis",
+    "Bacteria",
+    "Cacti"
+   ],
+   "explanation": "Der Plural von „nucleus“ ist Nuclei."
+  },
+  "qb2l59u": {
+   "prompt": "Welches dieser Werke wurde von C. S. Lewis geschrieben?",
+   "options": [
+    "The Chronicles of Narnia",
+    "The Kite Runner",
+    "Düne",
+    "The Old Man and the Sea"
+   ],
+   "explanation": "„The Chronicles of Narnia“ wurde von C. S. Lewis geschrieben."
+  },
+  "qb3pl7v": {
+   "prompt": "Quizfrage: Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "options": [
+    "Kombucha",
+    "Kefir",
+    "Chai",
+    "Matcha"
+   ],
+   "explanation": "Antwort: Kombucha. Kombucha is fermented sweet tea."
+  },
+  "qb5mekh": {
+   "prompt": "Wer hat „The Great Gatsby“ geschrieben?",
+   "options": [
+    "F. Scott Fitzgerald",
+    "Douglas Adams",
+    "Gustave Flaubert",
+    "William Shakespeare"
+   ],
+   "explanation": "„The Great Gatsby“ wurde von F. Scott Fitzgerald geschrieben."
+  },
+  "qb5tik5": {
+   "prompt": "Welches Element hat das chemische Symbol Mg?",
+   "options": [
+    "Magnesium",
+    "Rubidium",
+    "Copper",
+    "Plutonium"
+   ],
+   "explanation": "Magnesium hat das Symbol Mg."
+  },
+  "qbakvys": {
+   "prompt": "Wie heißt das Junge von Taube?",
+   "options": [
+    "Squab",
+    "Kaulquappe",
+    "Piglet",
+    "Leveret"
+   ],
+   "explanation": "Das Junge von Taube heißt Squab."
+  },
+  "qbaqc9r": {
+   "prompt": "Quizfrage: How many pieces are on a chessboard at the start of a game?",
+   "options": [
+    "32",
+    "16",
+    "24",
+    "36"
+   ],
+   "explanation": "Antwort: 32. Each side starts with 16 pieces."
+  },
+  "qbhhaq3": {
+   "prompt": "Was ist der Plural von „thesis“?",
+   "options": [
+    "Theses",
+    "Thesises",
+    "Theseses",
+    "Criteria"
+   ],
+   "explanation": "Der Plural von „thesis“ ist Theses."
+  },
+  "qbipwuy": {
+   "prompt": "Wofür steht AM (radio)?",
+   "options": [
+    "Amplitude Modulation",
+    "Solid-State Drive",
+    "Künstliche Intelligenz",
+    "As Soon As Possible"
+   ],
+   "explanation": "AM (radio) steht für Amplitude Modulation."
+  },
+  "qbrfcwj": {
+   "prompt": "Wie schreibt man 500 in römischen Zahlen?",
+   "options": [
+    "D",
+    "CDXCIX",
+    "DC",
+    "CD"
+   ],
+   "explanation": "500 ist D in römischen Zahlen."
+  },
+  "qbrr6v7": {
+   "prompt": "Harare ist die Hauptstadt welches Landes?",
+   "options": [
+    "Zimbabwe",
+    "Cameroon",
+    "Algeria",
+    "Tanzania"
+   ],
+   "explanation": "Harare ist die Hauptstadt von Zimbabwe."
+  },
+  "qbzhmtc": {
+   "prompt": "Was für ein Tier ist Pelikan?",
+   "options": [
+    "Vogel",
+    "Insekt",
+    "Fisch",
+    "Säugetier"
+   ],
+   "explanation": "Pelikan ist Vogel."
+  },
+  "qc1su83": {
+   "prompt": "Aus welchem Land stammte der Komponist Jean Sibelius?",
+   "options": [
+    "Finnland",
+    "Norwegen",
+    "Czech Republic",
+    "Polen"
+   ],
+   "explanation": "Jean Sibelius stammte aus Finnland."
+  },
+  "qc6bbpa": {
+   "prompt": "Was ist die Hauptstadt von Vereinigte Staaten?",
+   "options": [
+    "Washington, D.C.",
+    "Kingston",
+    "Havana",
+    "Mexico City"
+   ],
+   "explanation": "Washington, D.C. ist die Hauptstadt von Vereinigte Staaten."
+  },
+  "qc6nucp": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Chukka“?",
+   "options": [
+    "Polo",
+    "Turnen",
+    "Golf",
+    "Football (soccer)"
+   ],
+   "explanation": "„Chukka“ gehört zu Polo."
+  },
+  "qcekg3a": {
+   "prompt": "Was für ein Tier ist Python?",
+   "options": [
+    "Reptil",
+    "Insekt",
+    "Amphibie",
+    "Säugetier"
+   ],
+   "explanation": "Python ist Reptil."
+  },
+  "qcu03ry": {
+   "prompt": "In welchem Film oder welcher Serie kommt Po the panda vor?",
+   "options": [
+    "Kung Fu Panda",
+    "The Godfather",
+    "Frozen",
+    "Ratatouille"
+   ],
+   "explanation": "Po the panda kommt in Kung Fu Panda vor."
+  },
+  "qd2ugob": {
+   "prompt": "Wer hat Sony gegründet?",
+   "options": [
+    "Masaru Ibuka and Akio Morita",
+    "Mark Zuckerberg and co-founders",
+    "Kevin Systrom and Mike Krieger",
+    "Elon Musk"
+   ],
+   "explanation": "Sony wurde von Masaru Ibuka and Akio Morita gegründet."
+  },
+  "qd3jxzq": {
+   "prompt": "Wie nennt man eine Gruppe von cows?",
+   "options": [
+    "A herd",
+    "A pride",
+    "A parliament",
+    "A crash"
+   ],
+   "explanation": "Eine Gruppe von cows heißt A herd."
+  },
+  "qd9zd5a": {
+   "prompt": "Wer ist am bekanntesten für: the foundations of geometry (Elements)?",
+   "options": [
+    "Euclid",
+    "Archimedes",
+    "Max Planck",
+    "Alexander Fleming"
+   ],
+   "explanation": "Euclid ist bekannt für the foundations of geometry (Elements)."
+  },
+  "qdaqbxy": {
+   "prompt": "Quizfrage: What was the birth name of the Brazilian footballer Pelé?",
+   "options": [
+    "Edson Arantes do Nascimento",
+    "Ronaldo Nazário",
+    "Ronaldinho Gaúcho",
+    "Neymar Jr."
+   ],
+   "explanation": "Antwort: Edson Arantes do Nascimento. Pelé won three World Cups."
+  },
+  "qdelc65": {
+   "prompt": "Wie schreibt man 12 in römischen Zahlen?",
+   "options": [
+    "XII",
+    "XI",
+    "XXII",
+    "XIII"
+   ],
+   "explanation": "12 ist XII in römischen Zahlen."
+  },
+  "qdg7kjt": {
+   "prompt": "Wer hat „Rashomon“ inszeniert?",
+   "options": [
+    "Akira Kurosawa",
+    "Martin Scorsese",
+    "Francis Ford Coppola",
+    "Peter Jackson"
+   ],
+   "explanation": "Die Regie von „Rashomon“ führte Akira Kurosawa."
+  },
+  "qdhd688": {
+   "prompt": "Der/Die/Das Maldivian rufiyaa ist die Währung welches Landes?",
+   "options": [
+    "Maldives",
+    "Thailand",
+    "Laos",
+    "Malaysia"
+   ],
+   "explanation": "Maldivian rufiyaa ist die Währung von Maldives."
+  },
+  "qdke1iz": {
+   "prompt": "Was ist die Ordnungszahl von Zinc?",
+   "options": [
+    "30",
+    "34",
+    "26",
+    "31"
+   ],
+   "explanation": "Die Ordnungszahl von Zinc ist 30."
+  },
+  "qdkp3h": {
+   "prompt": "Wer hat Puma gegründet?",
+   "options": [
+    "Rudolf Dassler",
+    "Chad Hurley, Steve Chen and Jawed Karim",
+    "Mark Zuckerberg and co-founders",
+    "Ingvar Kamprad"
+   ],
+   "explanation": "Puma wurde von Rudolf Dassler gegründet."
+  },
+  "qdsu1kr": {
+   "prompt": "Wem wird the steam engine improvements (separate condenser) zugeschrieben?",
+   "options": [
+    "James Watt",
+    "The Montgolfier brothers",
+    "Charles Richter",
+    "Charles Babbage"
+   ],
+   "explanation": "James Watt ist bekannt für the steam engine improvements (separate condenser)."
+  },
+  "qdzjws1": {
+   "prompt": "Welche Währung wird in Madagascar verwendet?",
+   "options": [
+    "Malagasy ariary",
+    "Mozambican metical",
+    "Ugandan shilling",
+    "Zambian kwacha"
+   ],
+   "explanation": "Malagasy ariary ist die Währung von Madagascar."
+  },
+  "qe0imsi": {
+   "prompt": "In welchem Land findest du Petronas Towers?",
+   "options": [
+    "Malaysia",
+    "Südafrika",
+    "Dänemark",
+    "China"
+   ],
+   "explanation": "Petronas Towers liegt in Malaysia."
+  },
+  "qe2qgb5": {
+   "prompt": "Was ist das chemische Symbol für Hydrogen?",
+   "options": [
+    "H",
+    "Au",
+    "Ba",
+    "Cs"
+   ],
+   "explanation": "Das Symbol für Hydrogen ist H."
+  },
+  "qe4jeah": {
+   "prompt": "Auf welchem Kontinent fließt Seine river?",
+   "options": [
+    "Europa",
+    "Südamerika",
+    "Ozeanien",
+    "Afrika"
+   ],
+   "explanation": "Seine river fließt in Europa."
+  },
+  "qe5wn48": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Strike (all ten pins)“?",
+   "options": [
+    "Bowling",
+    "Radfahren",
+    "Turnen",
+    "Baseball"
+   ],
+   "explanation": "„Strike (all ten pins)“ gehört zu Bowling."
+  },
+  "qe9vwez": {
+   "prompt": "Quizfrage: Which Russian doll nests inside copies of itself?",
+   "options": [
+    "Matryoshka",
+    "Babushka hat",
+    "Kokeshi",
+    "Pysanka"
+   ],
+   "explanation": "Antwort: Matryoshka. Nesting dolls."
+  },
+  "qemdqbf": {
+   "prompt": "Wer hat „Roma“ inszeniert?",
+   "options": [
+    "Alfonso Cuarón",
+    "Jordan Peele",
+    "George Lucas",
+    "Francis Ford Coppola"
+   ],
+   "explanation": "Die Regie von „Roma“ führte Alfonso Cuarón."
+  },
+  "qes5s1b": {
+   "prompt": "Quizfrage: Which lake is the largest by area in Africa?",
+   "options": [
+    "Lake Victoria",
+    "Lake Tanganyika",
+    "Lake Malawi",
+    "Lake Chad"
+   ],
+   "explanation": "Antwort: Lake Victoria. Lake Victoria borders Uganda, Kenya and Tanzania."
+  },
+  "qexnm1f": {
+   "prompt": "Quizfrage: In cricket, what is a score of zero called?",
+   "options": [
+    "Ente",
+    "Love",
+    "Blank",
+    "Nil"
+   ],
+   "explanation": "Antwort: Ente. A batter out for zero scores a duck."
+  },
+  "qf0ks9m": {
+   "prompt": "Auf welchem Kontinent liegt Vereinigte Staaten?",
+   "options": [
+    "Nordamerika",
+    "Afrika",
+    "Europa",
+    "Südamerika"
+   ],
+   "explanation": "Vereinigte Staaten liegt in Nordamerika."
+  },
+  "qf1vxti": {
+   "prompt": "In welchem Land findest du Wieliczka Salt Mine?",
+   "options": [
+    "Polen",
+    "Australien",
+    "China",
+    "Spanien"
+   ],
+   "explanation": "Wieliczka Salt Mine liegt in Polen."
+  },
+  "qfaqrs7": {
+   "prompt": "Welches dieser Gerichte kommt aus Australien?",
+   "options": [
+    "Lamington",
+    "Adobo",
+    "Tom yum",
+    "Tzatziki"
+   ],
+   "explanation": "Lamington kommt aus Australien."
+  },
+  "qfs0og5": {
+   "prompt": "Wofür steht ATM?",
+   "options": [
+    "Automated Teller Machine",
+    "Internet Protocol",
+    "Uniform Resource Locator",
+    "Near-Field Communication"
+   ],
+   "explanation": "ATM steht für Automated Teller Machine."
+  },
+  "qfv1b63": {
+   "prompt": "Welches Unternehmen wurde von Larry Ellison and co-founders gegründet?",
+   "options": [
+    "Oracle",
+    "Disney",
+    "Nike",
+    "Facebook"
+   ],
+   "explanation": "Oracle wurde von Larry Ellison and co-founders gegründet."
+  },
+  "qg088qk": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1972 ausgerichtet?",
+   "options": [
+    "Munich",
+    "Los Angeles",
+    "Seoul",
+    "Sydney"
+   ],
+   "explanation": "Die Spiele 1972 fanden in Munich statt."
+  },
+  "qg2285z": {
+   "prompt": "In welchem Jahr: The Panama Canal opened?",
+   "options": [
+    "1914",
+    "1917",
+    "1904",
+    "1919"
+   ],
+   "explanation": "Das war im Jahr 1914."
+  },
+  "qg7v83h": {
+   "prompt": "Quizfrage: Which river flows through Baghdad?",
+   "options": [
+    "Tigris",
+    "Euphrates",
+    "Jordan",
+    "Nile"
+   ],
+   "explanation": "Antwort: Tigris. Baghdad sits on the Tigris."
+  },
+  "qgcmr3t": {
+   "prompt": "Quizfrage: Who was the British prime minister for most of World War II?",
+   "options": [
+    "Winston Churchill",
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Anthony Eden"
+   ],
+   "explanation": "Antwort: Winston Churchill. Churchill led from 1940 to 1945."
+  },
+  "qgft4xx": {
+   "prompt": "Welches dieser Werke wurde von Roald Dahl geschrieben?",
+   "options": [
+    "Charlie and the Chocolate Factory",
+    "The Tale of Genji",
+    "The Hunchback of Notre-Dame",
+    "A Tale of Two Cities"
+   ],
+   "explanation": "„Charlie and the Chocolate Factory“ wurde von Roald Dahl geschrieben."
+  },
+  "qgtkth0": {
+   "prompt": "Welches dieser Gerichte kommt aus Venezuela?",
+   "options": [
+    "Arepa",
+    "Mole poblano",
+    "Moussaka",
+    "Jollof rice"
+   ],
+   "explanation": "Arepa kommt aus Venezuela."
+  },
+  "qgu92fy": {
+   "prompt": "Welcher dieser Filme wurde von Ang Lee inszeniert?",
+   "options": [
+    "Life of Pi",
+    "Jaws",
+    "Modern Times",
+    "Little Women (2019)"
+   ],
+   "explanation": "„Life of Pi“ wurde von Ang Lee inszeniert."
+  },
+  "qgxbods": {
+   "prompt": "Aus welchem Land stammte der Komponist Johannes Brahms?",
+   "options": [
+    "Deutschland",
+    "Vereinigtes Königreich",
+    "Russland",
+    "Italien"
+   ],
+   "explanation": "Johannes Brahms stammte aus Deutschland."
+  },
+  "qgy1hp4": {
+   "prompt": "Wie schreibt man 40 in römischen Zahlen?",
+   "options": [
+    "XL",
+    "XLV",
+    "XXXIX",
+    "XXX"
+   ],
+   "explanation": "40 ist XL in römischen Zahlen."
+  },
+  "qgyna9z": {
+   "prompt": "Auf welchem Kontinent liegt Slovakia?",
+   "options": [
+    "Europa",
+    "Ozeanien",
+    "Afrika",
+    "Asien"
+   ],
+   "explanation": "Slovakia liegt in Europa."
+  },
+  "qh37sgn": {
+   "prompt": "Aus welchem Land kommt Édith Piaf?",
+   "options": [
+    "Frankreich",
+    "Vereinigtes Königreich",
+    "Puerto Rico",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Édith Piaf kommt aus Frankreich."
+  },
+  "qh7276q": {
+   "prompt": "Wer hat „Life of Pi“ inszeniert?",
+   "options": [
+    "Ang Lee",
+    "Stanley Kubrick",
+    "David Lean",
+    "Quentin Tarantino"
+   ],
+   "explanation": "Die Regie von „Life of Pi“ führte Ang Lee."
+  },
+  "qhai04m": {
+   "prompt": "Wer hat Amazon gegründet?",
+   "options": [
+    "Jeff Bezos",
+    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
+    "Soichiro Honda",
+    "Lee Byung-chul"
+   ],
+   "explanation": "Amazon wurde von Jeff Bezos gegründet."
+  },
+  "qhd9076": {
+   "prompt": "Was ist das Gegenteil von „shallow“?",
+   "options": [
+    "Deep",
+    "Shy",
+    "Obscure",
+    "Honest"
+   ],
+   "explanation": "Das Gegenteil von „shallow“ ist Deep."
+  },
+  "qhfuqu2": {
+   "prompt": "Quizfrage: Which language gave English the word \"chocolate\"?",
+   "options": [
+    "Nahuatl (Aztec)",
+    "Spanisch",
+    "Französisch",
+    "Quechua"
+   ],
+   "explanation": "Antwort: Nahuatl (Aztec). From Nahuatl via Spanish."
+  },
+  "qhgemx1": {
+   "prompt": "Der/Die/Das Egyptian pound ist die Währung welches Landes?",
+   "options": [
+    "Ägypten",
+    "Uganda",
+    "Kenia",
+    "Zambia"
+   ],
+   "explanation": "Egyptian pound ist die Währung von Ägypten."
+  },
+  "qhther6": {
+   "prompt": "Welches dieser Werke wurde von Chinua Achebe geschrieben?",
+   "options": [
+    "Things Fall Apart",
+    "Life of Pi",
+    "The Hitchhiker's Guide to the Galaxy",
+    "Hamlet"
+   ],
+   "explanation": "„Things Fall Apart“ wurde von Chinua Achebe geschrieben."
+  },
+  "qhyzj9g": {
+   "prompt": "Aus welchem Land kommt Adobo?",
+   "options": [
+    "Philippinen",
+    "Georgia",
+    "Peru",
+    "Österreich"
+   ],
+   "explanation": "Adobo kommt aus Philippinen."
+  },
+  "qi21mlj": {
+   "prompt": "Welches dieser Gerichte kommt aus Indonesien?",
+   "options": [
+    "Nasi goreng",
+    "Jollof rice",
+    "Smørrebrød",
+    "Gazpacho"
+   ],
+   "explanation": "Nasi goreng kommt aus Indonesien."
+  },
+  "qi72tak": {
+   "prompt": "Auf welchem Kontinent liegt Croatia?",
+   "options": [
+    "Europa",
+    "Nordamerika",
+    "Südamerika",
+    "Afrika"
+   ],
+   "explanation": "Croatia liegt in Europa."
+  },
+  "qi9dpa1": {
+   "prompt": "Welche Währung wird in Uganda verwendet?",
+   "options": [
+    "Ugandan shilling",
+    "Moroccan dirham",
+    "Botswana pula",
+    "Tunisian dinar"
+   ],
+   "explanation": "Ugandan shilling ist die Währung von Uganda."
+  },
+  "qia72ne": {
+   "prompt": "In welchem Jahr: The Wall Street Crash began?",
+   "options": [
+    "1929",
+    "1939",
+    "1928",
+    "1934"
+   ],
+   "explanation": "Das war im Jahr 1929."
+  },
+  "qicyhai": {
+   "prompt": "Quizfrage: Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "options": [
+    "Pompeii",
+    "Rom",
+    "Athen",
+    "Carthage"
+   ],
+   "explanation": "Antwort: Pompeii. Ash preserved the Roman town of Pompeii."
+  },
+  "qie80ev": {
+   "prompt": "Quizfrage: Which city is known as the Big Apple?",
+   "options": [
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Boston"
+   ],
+   "explanation": "Antwort: New York. A nickname popularised in the 1920s."
+  },
+  "qiiiwog": {
+   "prompt": "Quizfrage: How many continents are there on Earth (the common seven-continent model)?",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "explanation": "Antwort: 7. Africa, Antarctica, Asia, Europe, North America, Oceania and South America."
+  },
+  "qilpeku": {
+   "prompt": "Was für ein Tier ist Molch?",
+   "options": [
+    "Amphibie",
+    "Vogel",
+    "Insekt",
+    "Säugetier"
+   ],
+   "explanation": "Molch ist Amphibie."
+  },
+  "qixy5eb": {
+   "prompt": "Mit welchem heutigen Land wird Ramesses II am ehesten verbunden?",
+   "options": [
+    "Ägypten",
+    "China",
+    "Japan",
+    "Irland"
+   ],
+   "explanation": "Ramesses II wird mit Ägypten verbunden."
+  },
+  "qixywt4": {
+   "prompt": "Welches dieser Werke wurde von Rabindranath Tagore geschrieben?",
+   "options": [
+    "Gitanjali",
+    "Hamlet",
+    "A Tale of Two Cities",
+    "Dracula"
+   ],
+   "explanation": "„Gitanjali“ wurde von Rabindranath Tagore geschrieben."
+  },
+  "qj0qxpj": {
+   "prompt": "Wofür steht SSD?",
+   "options": [
+    "Solid-State Drive",
+    "World Wide Web",
+    "Ultraviolet",
+    "Internet Protocol"
+   ],
+   "explanation": "SSD steht für Solid-State Drive."
+  },
+  "qj5fv": {
+   "prompt": "Wer ist am bekanntesten für: evidence that the universe is expanding?",
+   "options": [
+    "Edwin Hubble",
+    "Tim Berners-Lee",
+    "Gregor Mendel",
+    "Niels Bohr"
+   ],
+   "explanation": "Edwin Hubble ist bekannt für evidence that the universe is expanding."
+  },
+  "qj6guvz": {
+   "prompt": "Quizfrage: What does \"a cappella\" mean?",
+   "options": [
+    "Singing without instruments",
+    "Singing very loudly",
+    "Singing in a church",
+    "Singing in Italian"
+   ],
+   "explanation": "Antwort: Singing without instruments. Voices only, no instruments."
+  },
+  "qj9httu": {
+   "prompt": "Welche Figur kommt in The Office (US) vor?",
+   "options": [
+    "Michael Scott",
+    "Lightning McQueen",
+    "Eleven",
+    "Mary Poppins"
+   ],
+   "explanation": "Michael Scott kommt in The Office (US) vor."
+  },
+  "qjay824": {
+   "prompt": "Für welchen Sport ist Jonah Lomu bekannt?",
+   "options": [
+    "Rugby union",
+    "Baseball",
+    "Snowboarden",
+    "Turnen"
+   ],
+   "explanation": "Jonah Lomu ist bekannt für Rugby union."
+  },
+  "qjbmhnv": {
+   "prompt": "Quizfrage: Which film features a boy and a tiger stranded on a lifeboat?",
+   "options": [
+    "Life of Pi",
+    "Cast Away",
+    "The Jungle Book",
+    "Castaway on the Moon"
+   ],
+   "explanation": "Antwort: Life of Pi. Based on Yann Martel's novel."
+  },
+  "qjhxysm": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2012 ausgerichtet?",
+   "options": [
+    "London",
+    "Munich",
+    "Seoul",
+    "Berlin"
+   ],
+   "explanation": "Die Spiele 2012 fanden in London statt."
+  },
+  "qjl2bax": {
+   "prompt": "Mit welchem heutigen Land wird Kwame Nkrumah am ehesten verbunden?",
+   "options": [
+    "Ghana",
+    "China",
+    "Japan",
+    "Ägypten"
+   ],
+   "explanation": "Kwame Nkrumah wird mit Ghana verbunden."
+  },
+  "qjoadr7": {
+   "prompt": "Wem wird the Richter scale zugeschrieben?",
+   "options": [
+    "Charles Richter",
+    "Isaac Newton",
+    "Rudolf Diesel",
+    "Alfred Nobel"
+   ],
+   "explanation": "Charles Richter ist bekannt für the Richter scale."
+  },
+  "qjpdchq": {
+   "prompt": "Welches Unternehmen wurde von Michael Dell gegründet?",
+   "options": [
+    "Dell",
+    "Sony",
+    "Twitter",
+    "Nintendo"
+   ],
+   "explanation": "Dell wurde von Michael Dell gegründet."
+  },
+  "qjrsfxr": {
+   "prompt": "Was für ein Tier ist kookaburra?",
+   "options": [
+    "Vogel",
+    "Säugetier",
+    "Amphibie",
+    "Fisch"
+   ],
+   "explanation": "kookaburra ist Vogel."
+  },
+  "qjurzyl": {
+   "prompt": "Quizfrage: How many lines are on a standard musical staff?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "explanation": "Antwort: 5. The staff has five lines and four spaces."
+  },
+  "qjvb8jf": {
+   "prompt": "Was ist die Hauptstadt von Dominican Republic?",
+   "options": [
+    "Santo Domingo",
+    "Ottawa",
+    "Kingston",
+    "Nassau"
+   ],
+   "explanation": "Santo Domingo ist die Hauptstadt von Dominican Republic."
+  },
+  "qjxdp94": {
+   "prompt": "Wer hat \"The Hay Wain\" geschaffen?",
+   "options": [
+    "John Constable",
+    "Claude Monet",
+    "Jan van Eyck",
+    "Edvard Munch"
+   ],
+   "explanation": "\"The Hay Wain\" wurde von John Constable geschaffen."
+  },
+  "qk01ljj": {
+   "prompt": "Wer hat „Casablanca“ inszeniert?",
+   "options": [
+    "Michael Curtiz",
+    "David Lean",
+    "Martin Scorsese",
+    "Danny Boyle"
+   ],
+   "explanation": "Die Regie von „Casablanca“ führte Michael Curtiz."
+  },
+  "qk06mgk": {
+   "prompt": "Aus welchem Land kommt Fela Kuti?",
+   "options": [
+    "Nigeria",
+    "Vereinigte Staaten",
+    "Schweden",
+    "Irland"
+   ],
+   "explanation": "Fela Kuti kommt aus Nigeria."
+  },
+  "qk5tqnz": {
+   "prompt": "In welchem Jahr: The telephone was patented by Bell?",
+   "options": [
+    "1876",
+    "1896",
+    "1873",
+    "1866"
+   ],
+   "explanation": "Das war im Jahr 1876."
+  },
+  "qk9b2a8": {
+   "prompt": "Wie nennt man eine Gruppe von Qualle?",
+   "options": [
+    "A smack",
+    "A flamboyance",
+    "A gaggle",
+    "A bask"
+   ],
+   "explanation": "Eine Gruppe von Qualle heißt A smack."
+  },
+  "qkch9mm": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört tabla?",
+   "options": [
+    "Schlagzeug",
+    "Holzbläser",
+    "Tastatur",
+    "String"
+   ],
+   "explanation": "tabla gehört zu Schlagzeug."
+  },
+  "qkdwoci": {
+   "prompt": "Welche Figur kommt in How to Train Your Dragon vor?",
+   "options": [
+    "Hiccup",
+    "Dorothy Gale",
+    "Totoro",
+    "Marty McFly"
+   ],
+   "explanation": "Hiccup kommt in How to Train Your Dragon vor."
+  },
+  "qke83o3": {
+   "prompt": "Welche Währung wird in Japan verwendet?",
+   "options": [
+    "Japanese yen",
+    "Burmese kyat",
+    "Lebanese pound",
+    "South Korean won"
+   ],
+   "explanation": "Japanese yen ist die Währung von Japan."
+  },
+  "qkeyuz2": {
+   "prompt": "Was ist das chemische Symbol für Sodium?",
+   "options": [
+    "Na",
+    "Ag",
+    "Sb",
+    "Au"
+   ],
+   "explanation": "Das Symbol für Sodium ist Na."
+  },
+  "qkgtyvw": {
+   "prompt": "Copenhagen ist die Hauptstadt welches Landes?",
+   "options": [
+    "Dänemark",
+    "Belgien",
+    "Spanien",
+    "Italien"
+   ],
+   "explanation": "Copenhagen ist die Hauptstadt von Dänemark."
+  },
+  "qkgywjv": {
+   "prompt": "Wem wird the lightning rod zugeschrieben?",
+   "options": [
+    "Benjamin Franklin",
+    "Elisha Otis",
+    "Ada Lovelace",
+    "Nikola Tesla"
+   ],
+   "explanation": "Benjamin Franklin ist bekannt für the lightning rod."
+  },
+  "qkp1a9e": {
+   "prompt": "In welchem Land wurde Coca-Cola gegründet?",
+   "options": [
+    "Vereinigte Staaten",
+    "Südkorea",
+    "Österreich",
+    "Indien"
+   ],
+   "explanation": "Coca-Cola wurde in Vereinigte Staaten gegründet."
+  },
+  "qkrxf3f": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört harpsichord?",
+   "options": [
+    "Tastatur",
+    "Schlagzeug",
+    "Blechbläser",
+    "String"
+   ],
+   "explanation": "harpsichord gehört zu Tastatur."
+  },
+  "qkujod2": {
+   "prompt": "Wer hat \"The Two Fridas\" geschaffen?",
+   "options": [
+    "Frida Kahlo",
+    "Hokusai",
+    "J. M. W. Turner",
+    "James McNeill Whistler"
+   ],
+   "explanation": "\"The Two Fridas\" wurde von Frida Kahlo geschaffen."
+  },
+  "qkxpbb6": {
+   "prompt": "In welchem Land findest du Forbidden City?",
+   "options": [
+    "China",
+    "Neuseeland",
+    "Myanmar",
+    "Kambodscha"
+   ],
+   "explanation": "Forbidden City liegt in China."
+  },
+  "qkyhyge": {
+   "prompt": "In welchem Film oder welcher Serie kommt Walter White vor?",
+   "options": [
+    "Breaking Bad",
+    "Moana",
+    "WALL-E",
+    "Guardians of the Galaxy"
+   ],
+   "explanation": "Walter White kommt in Breaking Bad vor."
+  },
+  "qlbkwoc": {
+   "prompt": "Was ist die wichtigste Amtssprache von Latvia?",
+   "options": [
+    "Latvian",
+    "Amharic",
+    "Spanisch",
+    "Bengalisch"
+   ],
+   "explanation": "Latvian ist die wichtigste Amtssprache von Latvia."
+  },
+  "qlgd5w8": {
+   "prompt": "Quizfrage: Which grain is used to make sushi rice?",
+   "options": [
+    "Short-grain rice",
+    "Basmati rice",
+    "Wild rice",
+    "Quinoa"
+   ],
+   "explanation": "Antwort: Short-grain rice. Sticky short-grain rice."
+  },
+  "qm1e2jz": {
+   "prompt": "Was für ein Tier ist Anglerfisch?",
+   "options": [
+    "Fisch",
+    "Vogel",
+    "Säugetier",
+    "Amphibie"
+   ],
+   "explanation": "Anglerfisch ist Fisch."
+  },
+  "qm2joy0": {
+   "prompt": "Für welchen Sport ist Mark Spitz bekannt?",
+   "options": [
+    "Schwimmen",
+    "Eiskunstlauf",
+    "Snowboarden",
+    "Formula One"
+   ],
+   "explanation": "Mark Spitz ist bekannt für Schwimmen."
+  },
+  "qmfe1ii": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört euphonium?",
+   "options": [
+    "Blechbläser",
+    "Tastatur",
+    "Holzbläser",
+    "String"
+   ],
+   "explanation": "euphonium gehört zu Blechbläser."
+  },
+  "qmm01jv": {
+   "prompt": "Kigali ist die Hauptstadt welches Landes?",
+   "options": [
+    "Rwanda",
+    "Ethiopia",
+    "Zambia",
+    "Cameroon"
+   ],
+   "explanation": "Kigali ist die Hauptstadt von Rwanda."
+  },
+  "qmrafnm": {
+   "prompt": "Welches dieser Werke wurde von Leo Tolstoy geschrieben?",
+   "options": [
+    "War and Peace",
+    "Peter Pan",
+    "The Lord of the Rings",
+    "Adventures of Huckleberry Finn"
+   ],
+   "explanation": "„War and Peace“ wurde von Leo Tolstoy geschrieben."
+  },
+  "qmzehzf": {
+   "prompt": "Welcher Komponist stammte aus Russland?",
+   "options": [
+    "Pyotr Ilyich Tchaikovsky",
+    "Jean Sibelius",
+    "Antonio Vivaldi",
+    "Richard Wagner"
+   ],
+   "explanation": "Pyotr Ilyich Tchaikovsky stammte aus Russland."
+  },
+  "qn4fvsg": {
+   "prompt": "Tokio ist die Hauptstadt welches Landes?",
+   "options": [
+    "Japan",
+    "Saudi-Arabien",
+    "Mongolia",
+    "Afghanistan"
+   ],
+   "explanation": "Tokio ist die Hauptstadt von Japan."
+  },
+  "qn5iwlv": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1984 ausgerichtet?",
+   "options": [
+    "Los Angeles",
+    "Sydney",
+    "London",
+    "Mexico City"
+   ],
+   "explanation": "Die Spiele 1984 fanden in Los Angeles statt."
+  },
+  "qnbizbe": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört guitar?",
+   "options": [
+    "String",
+    "Schlagzeug",
+    "Holzbläser",
+    "Blechbläser"
+   ],
+   "explanation": "guitar gehört zu String."
+  },
+  "qnjiajr": {
+   "prompt": "Quizfrage: Which language is written in Hangul?",
+   "options": [
+    "Koreanisch",
+    "Japanisch",
+    "Chinesisch",
+    "Thai"
+   ],
+   "explanation": "Antwort: Koreanisch. Hangul was created in the 15th century."
+  },
+  "qnrqc7l": {
+   "prompt": "Wer hat \"The Fighting Temeraire\" geschaffen?",
+   "options": [
+    "J. M. W. Turner",
+    "Henri Matisse",
+    "Paul Cézanne",
+    "Grant Wood"
+   ],
+   "explanation": "\"The Fighting Temeraire\" wurde von J. M. W. Turner geschaffen."
+  },
+  "qntsieq": {
+   "prompt": "Was für ein Tier ist echidna?",
+   "options": [
+    "Säugetier",
+    "Vogel",
+    "Amphibie",
+    "Reptil"
+   ],
+   "explanation": "echidna ist Säugetier."
+  },
+  "qntzumi": {
+   "prompt": "In welchem Jahr: The Great Fire of London broke out?",
+   "options": [
+    "1666",
+    "1669",
+    "1676",
+    "1646"
+   ],
+   "explanation": "Das war im Jahr 1666."
+  },
+  "qnyd9wp": {
+   "prompt": "Zu welcher Instrumentenfamilie gehört harp?",
+   "options": [
+    "String",
+    "Tastatur",
+    "Schlagzeug",
+    "Blechbläser"
+   ],
+   "explanation": "harp gehört zu String."
+  },
+  "qnyxc66": {
+   "prompt": "Welche Zahl ist IX in römischen Zahlen?",
+   "options": [
+    "9",
+    "10",
+    "4",
+    "8"
+   ],
+   "explanation": "IX ist 9."
+  },
+  "qo9s0jj": {
+   "prompt": "Was ist die Ordnungszahl von Helium?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "explanation": "Die Ordnungszahl von Helium ist 2."
+  },
+  "qoghapx": {
+   "prompt": "Welches Element hat das chemische Symbol Cu?",
+   "options": [
+    "Copper",
+    "Radium",
+    "Carbon",
+    "Chromium"
+   ],
+   "explanation": "Copper hat das Symbol Cu."
+  },
+  "qos7z4u": {
+   "prompt": "In welchem Land findest du Atomium?",
+   "options": [
+    "Belgien",
+    "Myanmar",
+    "Deutschland",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Atomium liegt in Belgien."
+  },
+  "qouzw34": {
+   "prompt": "Quizfrage: What do koalas mainly eat?",
+   "options": [
+    "Eucalyptus leaves",
+    "Bambus",
+    "Insects",
+    "Gras"
+   ],
+   "explanation": "Antwort: Eucalyptus leaves. Eucalyptus is toxic to most animals."
+  },
+  "qp2fsyp": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Castling“?",
+   "options": [
+    "Schach",
+    "Baseball",
+    "Badminton",
+    "Radfahren"
+   ],
+   "explanation": "„Castling“ gehört zu Schach."
+  },
+  "qp6dmlv": {
+   "prompt": "Aus welchem Land kommt Laksa?",
+   "options": [
+    "Malaysia",
+    "Truthahn",
+    "Hungary",
+    "Niederlande"
+   ],
+   "explanation": "Laksa kommt aus Malaysia."
+  },
+  "qp7xxvu": {
+   "prompt": "Was ist das chemische Symbol für Potassium?",
+   "options": [
+    "K",
+    "Ra",
+    "Ba",
+    "Xe"
+   ],
+   "explanation": "Das Symbol für Potassium ist K."
+  },
+  "qpa2ey1": {
+   "prompt": "Quizfrage: Which pasta shape's name means \"little tongues\"?",
+   "options": [
+    "Linguine",
+    "Penne",
+    "Fusilli",
+    "Farfalle"
+   ],
+   "explanation": "Antwort: Linguine. From the Italian lingua."
+  },
+  "qpa8rl6": {
+   "prompt": "Welche Figur kommt in The Silence of the Lambs vor?",
+   "options": [
+    "Hannibal Lecter",
+    "Darth Vader",
+    "Wednesday Addams",
+    "Groot"
+   ],
+   "explanation": "Hannibal Lecter kommt in The Silence of the Lambs vor."
+  },
+  "qpcb98g": {
+   "prompt": "Welches dieser Werke wurde von Kenneth Grahame geschrieben?",
+   "options": [
+    "The Wind in the Willows",
+    "Les Misérables",
+    "The Hound of the Baskervilles",
+    "The Name of the Rose"
+   ],
+   "explanation": "„The Wind in the Willows“ wurde von Kenneth Grahame geschrieben."
+  },
+  "qpkfuny": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „honest“?",
+   "options": [
+    "Truthful",
+    "Enemy",
+    "Precise",
+    "Destroy"
+   ],
+   "explanation": "Truthful bedeutet dasselbe wie „honest“."
+  },
+  "qpkw4fg": {
+   "prompt": "Wofür ist Charles Darwin am bekanntesten?",
+   "options": [
+    "Evolution by natural selection",
+    "The theory of relativity",
+    "The foundations of computer science",
+    "Silent Spring and the environmental movement"
+   ],
+   "explanation": "Charles Darwin ist bekannt für Evolution by natural selection."
+  },
+  "qpky4u1": {
+   "prompt": "Baghdad ist die Hauptstadt welches Landes?",
+   "options": [
+    "Irak",
+    "United Arab Emirates",
+    "Saudi-Arabien",
+    "Laos"
+   ],
+   "explanation": "Baghdad ist die Hauptstadt von Irak."
+  },
+  "qplzfou": {
+   "prompt": "Was ist die Hauptstadt von Bulgaria?",
+   "options": [
+    "Sofia",
+    "Riga",
+    "Ljubljana",
+    "Paris"
+   ],
+   "explanation": "Sofia ist die Hauptstadt von Bulgaria."
+  },
+  "qpmlzp9": {
+   "prompt": "Mit welchem heutigen Land wird Mustafa Kemal Atatürk am ehesten verbunden?",
+   "options": [
+    "Truthahn",
+    "Peru",
+    "Vereinigtes Königreich",
+    "Vereinigte Staaten"
+   ],
+   "explanation": "Mustafa Kemal Atatürk wird mit Truthahn verbunden."
+  },
+  "qpo5w9z": {
+   "prompt": "Welches dieser Wahrzeichen steht in Vietnam?",
+   "options": [
+    "Ha Long Bay",
+    "Brandenburg Gate",
+    "Little Mermaid statue",
+    "Wieliczka Salt Mine"
+   ],
+   "explanation": "Ha Long Bay steht in Vietnam."
+  },
+  "qpqoqqw": {
+   "prompt": "Wie nennt man eine Gruppe von Fisch?",
+   "options": [
+    "A school",
+    "A dazzle",
+    "A gaggle",
+    "A smack"
+   ],
+   "explanation": "Eine Gruppe von Fisch heißt A school."
+  },
+  "qpy7qum": {
+   "prompt": "Mit welchem heutigen Land wird Robert the Bruce am ehesten verbunden?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Portugal",
+    "Spanien",
+    "Ethiopia"
+   ],
+   "explanation": "Robert the Bruce wird mit Vereinigtes Königreich verbunden."
+  },
+  "qq4g53v": {
+   "prompt": "Quizfrage: Which composer wrote \"The Four Seasons\"?",
+   "options": [
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Wolfgang Amadeus Mozart",
+    "George Frideric Handel"
+   ],
+   "explanation": "Antwort: Antonio Vivaldi. Four violin concertos from 1720s."
+  },
+  "qq6hvwz": {
+   "prompt": "Quizfrage: What is the perfect score in ten-pin bowling?",
+   "options": [
+    "300",
+    "200",
+    "250",
+    "500"
+   ],
+   "explanation": "Antwort: 300. Twelve strikes in a row."
+  },
+  "qqajkxl": {
+   "prompt": "Welcher dieser Filme wurde von Danny Boyle inszeniert?",
+   "options": [
+    "Slumdog Millionaire",
+    "Rear Window",
+    "Parasite",
+    "Casablanca"
+   ],
+   "explanation": "„Slumdog Millionaire“ wurde von Danny Boyle inszeniert."
+  },
+  "qqjnnwu": {
+   "prompt": "In welchem Land findest du Moraine Lake?",
+   "options": [
+    "Kanada",
+    "Vereinigtes Königreich",
+    "Irland",
+    "Ägypten"
+   ],
+   "explanation": "Moraine Lake liegt in Kanada."
+  },
+  "qqk5pz2": {
+   "prompt": "Was ist die Hauptstadt von Senegal?",
+   "options": [
+    "Dakar",
+    "Kigali",
+    "Algiers",
+    "Abuja"
+   ],
+   "explanation": "Dakar ist die Hauptstadt von Senegal."
+  },
+  "qqm4gce": {
+   "prompt": "Quizfrage: What do we call animals that eat only plants?",
+   "options": [
+    "Herbivores",
+    "Carnivores",
+    "Omnivores",
+    "Insectivores"
+   ],
+   "explanation": "Antwort: Herbivores. Herbivores feed on plants."
+  },
+  "qqo5nb1": {
+   "prompt": "In welcher Sportart gibt es den Begriff „Bullseye“?",
+   "options": [
+    "Darts",
+    "Field hockey",
+    "Cricket",
+    "Schwimmen"
+   ],
+   "explanation": "„Bullseye“ gehört zu Darts."
+  },
+  "qqoq2rn": {
+   "prompt": "Mit welchem heutigen Land wird Confucius am ehesten verbunden?",
+   "options": [
+    "China",
+    "Venezuela",
+    "Ethiopia",
+    "Argentinien"
+   ],
+   "explanation": "Confucius wird mit China verbunden."
+  },
+  "qqpl8nr": {
+   "prompt": "Was ist das chemische Symbol für Gold?",
+   "options": [
+    "Au",
+    "Be",
+    "F",
+    "Ra"
+   ],
+   "explanation": "Das Symbol für Gold ist Au."
+  },
+  "qqwvkr7": {
+   "prompt": "Wie viele Spieler hat jede Mannschaft beim rugby union auf dem Feld?",
+   "options": [
+    "15",
+    "14",
+    "17",
+    "20"
+   ],
+   "explanation": "Beim rugby union sind es 15 Spieler pro Team."
+  },
+  "qqxsfcx": {
+   "prompt": "Welcher dieser Acts kommt aus Nigeria?",
+   "options": [
+    "Fela Kuti",
+    "Beyoncé",
+    "Coldplay",
+    "Bob Marley"
+   ],
+   "explanation": "Fela Kuti kommt aus Nigeria."
+  },
+  "qqz92wx": {
+   "prompt": "Was für ein Tier ist Glühwürmchen?",
+   "options": [
+    "Insekt",
+    "Säugetier",
+    "Vogel",
+    "Fisch"
+   ],
+   "explanation": "Glühwürmchen ist Insekt."
+  },
+  "qqznide": {
+   "prompt": "Quizfrage: How many strings does a standard guitar have?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "7"
+   ],
+   "explanation": "Antwort: 6. Standard guitars have six strings."
+  },
+  "qqzpdcp": {
+   "prompt": "In welchem Land wurde Boeing gegründet?",
+   "options": [
+    "Vereinigte Staaten",
+    "Deutschland",
+    "Österreich",
+    "Italien"
+   ],
+   "explanation": "Boeing wurde in Vereinigte Staaten gegründet."
+  },
+  "qr0em9q": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „smart“?",
+   "options": [
+    "Intelligent",
+    "Loathe",
+    "Export",
+    "Reject"
+   ],
+   "explanation": "Intelligent bedeutet dasselbe wie „smart“."
+  },
+  "qr4egdh": {
+   "prompt": "Was für ein Tier ist Stachelrochen?",
+   "options": [
+    "Fisch",
+    "Insekt",
+    "Amphibie",
+    "Reptil"
+   ],
+   "explanation": "Stachelrochen ist Fisch."
+  },
+  "qr6pnl7": {
+   "prompt": "Quizfrage: Which explorer first reached India by sea from Europe around Africa?",
+   "options": [
+    "Vasco da Gama",
+    "Marco Polo",
+    "Ferdinand Magellan",
+    "Amerigo Vespucci"
+   ],
+   "explanation": "Antwort: Vasco da Gama. He reached Calicut in 1498."
+  },
+  "qri006e": {
+   "prompt": "Aus welchem Land kommt Clam chowder?",
+   "options": [
+    "Vereinigte Staaten",
+    "Brasilien",
+    "Ethiopia",
+    "Uzbekistan"
+   ],
+   "explanation": "Clam chowder kommt aus Vereinigte Staaten."
+  },
+  "qror98g": {
+   "prompt": "Was für ein Tier ist pangolin?",
+   "options": [
+    "Säugetier",
+    "Insekt",
+    "Vogel",
+    "Reptil"
+   ],
+   "explanation": "pangolin ist Säugetier."
+  },
+  "qrxow98": {
+   "prompt": "Was für ein Tier ist Aal?",
+   "options": [
+    "Fisch",
+    "Insekt",
+    "Vogel",
+    "Reptil"
+   ],
+   "explanation": "Aal ist Fisch."
+  },
+  "qrybpa5": {
+   "prompt": "Wem wird the mercury thermometer zugeschrieben?",
+   "options": [
+    "Daniel Gabriel Fahrenheit",
+    "Rudolf Diesel",
+    "Alessandro Volta",
+    "Albert Einstein"
+   ],
+   "explanation": "Daniel Gabriel Fahrenheit ist bekannt für the mercury thermometer."
+  },
+  "qsahw8g": {
+   "prompt": "Welches dieser Werke wurde von Suzanne Collins geschrieben?",
+   "options": [
+    "The Hunger Games",
+    "The Catcher in the Rye",
+    "The Hobbit",
+    "Love in the Time of Cholera"
+   ],
+   "explanation": "„The Hunger Games“ wurde von Suzanne Collins geschrieben."
+  },
+  "qsay9h9": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „strange“?",
+   "options": [
+    "Peculiar",
+    "Visible",
+    "Late",
+    "Meticulous"
+   ],
+   "explanation": "Peculiar bedeutet dasselbe wie „strange“."
+  },
+  "qscehf7": {
+   "prompt": "Wer ist am bekanntesten für: pioneering research on radioactivity?",
+   "options": [
+    "Marie Curie",
+    "Alexander Fleming",
+    "Nicolaus Copernicus",
+    "Max Planck"
+   ],
+   "explanation": "Marie Curie ist bekannt für pioneering research on radioactivity."
+  },
+  "qsra3nc": {
+   "prompt": "Welche Währung wird in Schweiz verwendet?",
+   "options": [
+    "Swiss franc",
+    "Convertible mark",
+    "Belarusian ruble",
+    "Pound sterling"
+   ],
+   "explanation": "Swiss franc ist die Währung von Schweiz."
+  },
+  "qsrqygv": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „happy“?",
+   "options": [
+    "Joyful",
+    "Nadir",
+    "Include",
+    "Loquacious"
+   ],
+   "explanation": "Joyful bedeutet dasselbe wie „happy“."
+  },
+  "qt174bp": {
+   "prompt": "Aus welchem Land kommt INXS?",
+   "options": [
+    "Australien",
+    "Puerto Rico",
+    "Jamaica",
+    "Nigeria"
+   ],
+   "explanation": "INXS kommt aus Australien."
+  },
+  "qt1s5b8": {
+   "prompt": "Quizfrage: Venice is famous for canals. In which country is it?",
+   "options": [
+    "Italien",
+    "Niederlande",
+    "Belgien",
+    "Croatia"
+   ],
+   "explanation": "Antwort: Italien. Venice is in north-east Italy."
+  },
+  "qt2azjc": {
+   "prompt": "Welche Zahl ist XLIV in römischen Zahlen?",
+   "options": [
+    "44",
+    "45",
+    "43",
+    "39"
+   ],
+   "explanation": "XLIV ist 44."
+  },
+  "qt3k5l": {
+   "prompt": "In welchem Land findest du Galápagos Islands?",
+   "options": [
+    "Ecuador",
+    "Vereinigtes Königreich",
+    "Vietnam",
+    "Kanada"
+   ],
+   "explanation": "Galápagos Islands liegt in Ecuador."
+  },
+  "qt5mcv0": {
+   "prompt": "Wer hat „Lawrence of Arabia“ inszeniert?",
+   "options": [
+    "David Lean",
+    "Robert Zemeckis",
+    "Alfonso Cuarón",
+    "Hayao Miyazaki"
+   ],
+   "explanation": "Die Regie von „Lawrence of Arabia“ führte David Lean."
+  },
+  "qt6it79": {
+   "prompt": "Quizfrage: Which colour results from mixing red and yellow?",
+   "options": [
+    "Orange",
+    "Grün",
+    "Rosa",
+    "Lila"
+   ],
+   "explanation": "Antwort: Orange. A secondary colour."
+  },
+  "qt7nx5x": {
+   "prompt": "Welche Zahl ist CDXLIV in römischen Zahlen?",
+   "options": [
+    "444",
+    "454",
+    "445",
+    "434"
+   ],
+   "explanation": "CDXLIV ist 444."
+  },
+  "qtfc3xc": {
+   "prompt": "Quizfrage: Which colour do you get by mixing blue and yellow paint?",
+   "options": [
+    "Grün",
+    "Lila",
+    "Orange",
+    "Braun"
+   ],
+   "explanation": "Antwort: Grün. Blue and yellow are primaries that make green."
+  },
+  "qtkz7h9": {
+   "prompt": "Wer hat The Thinker (sculpture) geschaffen?",
+   "options": [
+    "Auguste Rodin",
+    "Sandro Botticelli",
+    "Pierre-Auguste Renoir",
+    "Jeff Koons"
+   ],
+   "explanation": "The Thinker (sculpture) wurde von Auguste Rodin geschaffen."
+  },
+  "qtl3qde": {
+   "prompt": "Aus welchem Land kommt Crème brûlée?",
+   "options": [
+    "Frankreich",
+    "Hungary",
+    "Venezuela",
+    "Belgien"
+   ],
+   "explanation": "Crème brûlée kommt aus Frankreich."
+  },
+  "qtlysk4": {
+   "prompt": "Welcher dieser Filme wurde von Greta Gerwig inszeniert?",
+   "options": [
+    "Barbie (2023)",
+    "Goodfellas",
+    "Back to the Future",
+    "Gladiator"
+   ],
+   "explanation": "„Barbie (2023)“ wurde von Greta Gerwig inszeniert."
+  },
+  "qttt2kc": {
+   "prompt": "Quizfrage: Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "options": [
+    "Cleopatra",
+    "Nefertiti",
+    "Hatshepsut",
+    "Nefertari"
+   ],
+   "explanation": "Antwort: Cleopatra. Cleopatra VII was the last active Ptolemaic ruler."
+  },
+  "qtutf9c": {
+   "prompt": "Welcher dieser Filme wurde von David Lean inszeniert?",
+   "options": [
+    "Lawrence of Arabia",
+    "Whiplash",
+    "The Terminator",
+    "Rear Window"
+   ],
+   "explanation": "„Lawrence of Arabia“ wurde von David Lean inszeniert."
+  },
+  "qu4dftg": {
+   "prompt": "Welche Zahl ist XXIV in römischen Zahlen?",
+   "options": [
+    "24",
+    "34",
+    "14",
+    "25"
+   ],
+   "explanation": "XXIV ist 24."
+  },
+  "qufaasv": {
+   "prompt": "Was ist das Gegenteil von „early“?",
+   "options": [
+    "Late",
+    "Clear",
+    "Cowardly",
+    "unsichtbar"
+   ],
+   "explanation": "Das Gegenteil von „early“ ist Late."
+  },
+  "qv25n5b": {
+   "prompt": "Wem wird the jet engine (British turbojet) zugeschrieben?",
+   "options": [
+    "Frank Whittle",
+    "Charles Richter",
+    "The Montgolfier brothers",
+    "Gregor Mendel"
+   ],
+   "explanation": "Frank Whittle ist bekannt für the jet engine (British turbojet)."
+  },
+  "qv4jwud": {
+   "prompt": "Was ist die Hauptstadt von Peru?",
+   "options": [
+    "Lima",
+    "Buenos Aires",
+    "Georgetown",
+    "Quito"
+   ],
+   "explanation": "Lima ist die Hauptstadt von Peru."
+  },
+  "qv8jiww": {
+   "prompt": "In welchem Land findest du Big Ben?",
+   "options": [
+    "Vereinigtes Königreich",
+    "Peru",
+    "Indien",
+    "Ecuador"
+   ],
+   "explanation": "Big Ben liegt in Vereinigtes Königreich."
+  },
+  "qvelimf": {
+   "prompt": "Wofür steht DVD?",
+   "options": [
+    "Digital Versatile Disc",
+    "Internet Protocol",
+    "Internet Service Provider",
+    "Body Mass Index"
+   ],
+   "explanation": "DVD steht für Digital Versatile Disc."
+  },
+  "qvisjfy": {
+   "prompt": "Quizfrage: Who painted the ceiling of the Sistine Chapel?",
+   "options": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Raphael",
+    "Donatello"
+   ],
+   "explanation": "Antwort: Michelangelo. He painted it between 1508 and 1512."
+  },
+  "qvl0xy0": {
+   "prompt": "Mit welchem heutigen Land wird Marco Polo am ehesten verbunden?",
+   "options": [
+    "Italien",
+    "Irland",
+    "Indien",
+    "Kenia"
+   ],
+   "explanation": "Marco Polo wird mit Italien verbunden."
+  },
+  "qvtliaj": {
+   "prompt": "Aus welchem Land kommt Baklava?",
+   "options": [
+    "Truthahn",
+    "Schweden",
+    "Brasilien",
+    "Schweiz"
+   ],
+   "explanation": "Baklava kommt aus Truthahn."
+  },
+  "qvvyh3u": {
+   "prompt": "Für welchen Sport ist Yuzuru Hanyu bekannt?",
+   "options": [
+    "Eiskunstlauf",
+    "Tennis",
+    "Eishockey",
+    "Golf"
+   ],
+   "explanation": "Yuzuru Hanyu ist bekannt für Eiskunstlauf."
+  },
+  "qwd376w": {
+   "prompt": "Aus welchem Land kommt Elvis Presley?",
+   "options": [
+    "Vereinigte Staaten",
+    "Vereinigtes Königreich",
+    "Norwegen",
+    "Kanada"
+   ],
+   "explanation": "Elvis Presley kommt aus Vereinigte Staaten."
+  },
+  "qwepzlr": {
+   "prompt": "Quizfrage: Which British band was known as the \"Fab Four\"?",
+   "options": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Königin",
+    "The Kinks"
+   ],
+   "explanation": "Antwort: The Beatles. John, Paul, George and Ringo."
+  },
+  "qweutef": {
+   "prompt": "Was ist die Hauptstadt von Dänemark?",
+   "options": [
+    "Copenhagen",
+    "Riga",
+    "Stockholm",
+    "Sarajevo"
+   ],
+   "explanation": "Copenhagen ist die Hauptstadt von Dänemark."
+  },
+  "qwk93vm": {
+   "prompt": "Für welchen Sport ist Usain Bolt bekannt?",
+   "options": [
+    "Leichtathletik",
+    "Basketball",
+    "Golf",
+    "Badminton"
+   ],
+   "explanation": "Usain Bolt ist bekannt für Leichtathletik."
+  },
+  "qwmlt6": {
+   "prompt": "Wer hat Facebook gegründet?",
+   "options": [
+    "Mark Zuckerberg and co-founders",
+    "Larry Ellison and co-founders",
+    "Soichiro Honda",
+    "Reed Hastings and Marc Randolph"
+   ],
+   "explanation": "Facebook wurde von Mark Zuckerberg and co-founders gegründet."
+  },
+  "qwontg7": {
+   "prompt": "Wofür ist Niels Bohr am bekanntesten?",
+   "options": [
+    "The model of the atom with electron shells",
+    "The laws of genetic inheritance",
+    "Evidence that the universe is expanding",
+    "The foundations of geometry (Elements)"
+   ],
+   "explanation": "Niels Bohr ist bekannt für The model of the atom with electron shells."
+  },
+  "qwuf0dz": {
+   "prompt": "Aus welchem Land stammte der Komponist Maurice Ravel?",
+   "options": [
+    "Frankreich",
+    "Finnland",
+    "Vereinigtes Königreich",
+    "Norwegen"
+   ],
+   "explanation": "Maurice Ravel stammte aus Frankreich."
+  },
+  "qwvw1n8": {
+   "prompt": "In welchem Land wurde Tencent gegründet?",
+   "options": [
+    "China",
+    "Finnland",
+    "Vereinigte Staaten",
+    "Japan"
+   ],
+   "explanation": "Tencent wurde in China gegründet."
+  },
+  "qwyzk1p": {
+   "prompt": "Welches dieser Wahrzeichen steht in Tanzania?",
+   "options": [
+    "Kilimanjaro",
+    "Fushimi Inari Shrine",
+    "Golden Gate Bridge",
+    "Abu Simbel temples"
+   ],
+   "explanation": "Kilimanjaro steht in Tanzania."
+  },
+  "qwz20ng": {
+   "prompt": "Welches Unternehmen wurde von Walt Disney and Roy O. Disney gegründet?",
+   "options": [
+    "Disney",
+    "Twitter",
+    "Wikipedia",
+    "Alibaba"
+   ],
+   "explanation": "Disney wurde von Walt Disney and Roy O. Disney gegründet."
+  },
+  "qx72t6m": {
+   "prompt": "Wie nennt man eine Gruppe von hyenas?",
+   "options": [
+    "A cackle",
+    "A gaggle",
+    "A bask",
+    "A flamboyance"
+   ],
+   "explanation": "Eine Gruppe von hyenas heißt A cackle."
+  },
+  "qx7df2e": {
+   "prompt": "Welches Element hat das chemische Symbol Mn?",
+   "options": [
+    "Manganese",
+    "Sodium",
+    "Lead",
+    "Chlorine"
+   ],
+   "explanation": "Manganese hat das Symbol Mn."
+  },
+  "qx8114o": {
+   "prompt": "Aus welchem Land kommt Smørrebrød?",
+   "options": [
+    "Dänemark",
+    "Vereinigtes Königreich",
+    "Thailand",
+    "Österreich"
+   ],
+   "explanation": "Smørrebrød kommt aus Dänemark."
+  },
+  "qx8j2m4": {
+   "prompt": "Was ist das Gegenteil von „asleep“?",
+   "options": [
+    "Awake",
+    "Opaque",
+    "Commend",
+    "Big"
+   ],
+   "explanation": "Das Gegenteil von „asleep“ ist Awake."
+  },
+  "qxekerq": {
+   "prompt": "Was ist das Gegenteil von „vague“?",
+   "options": [
+    "Precise",
+    "Expert",
+    "Stingy",
+    "Ascend"
+   ],
+   "explanation": "Das Gegenteil von „vague“ ist Precise."
+  },
+  "qxfg1nt": {
+   "prompt": "Welches Wort bedeutet dasselbe wie „mistake“?",
+   "options": [
+    "Error",
+    "Criticise",
+    "Frank",
+    "Idle"
+   ],
+   "explanation": "Error bedeutet dasselbe wie „mistake“."
+  },
+  "qxfgbt7": {
+   "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1896 ausgerichtet?",
+   "options": [
+    "Athen",
+    "London",
+    "Rio de Janeiro",
+    "Mexico City"
+   ],
+   "explanation": "Die Spiele 1896 fanden in Athen statt."
+  },
+  "qy28hji": {
+   "prompt": "Welches Element hat das chemische Symbol Xe?",
+   "options": [
+    "Xenon",
+    "Plutonium",
+    "Rubidium",
+    "Germanium"
+   ],
+   "explanation": "Xenon hat das Symbol Xe."
+  },
+  "qy5iyjv": {
+   "prompt": "Wofür steht OS?",
+   "options": [
+    "Operating System",
+    "Internet Protocol",
+    "Liquid Crystal Display",
+    "Random Access Memory"
+   ],
+   "explanation": "OS steht für Operating System."
+  },
+  "qym6cm8": {
+   "prompt": "In welchem Land findest du Banff National Park?",
+   "options": [
+    "Kanada",
+    "Brasilien",
+    "Japan",
+    "Frankreich"
+   ],
+   "explanation": "Banff National Park liegt in Kanada."
+  },
+  "qyr27ek": {
+   "prompt": "Auf welchem Kontinent liegt Deutschland?",
+   "options": [
+    "Europa",
+    "Nordamerika",
+    "Südamerika",
+    "Afrika"
+   ],
+   "explanation": "Deutschland liegt in Europa."
+  },
+  "qys2la1": {
+   "prompt": "In welchem Jahr: The first successful Mount Everest summit (Hillary and Norgay)?",
+   "options": [
+    "1953",
+    "1943",
+    "1952",
+    "1948"
+   ],
+   "explanation": "Das war im Jahr 1953."
+  },
+  "qyx14dq": {
+   "prompt": "Wem wird pasteurisation zugeschrieben?",
+   "options": [
+    "Louis Pasteur",
+    "Jonas Salk",
+    "James Watson and Francis Crick",
+    "Christiaan Barnard"
+   ],
+   "explanation": "Louis Pasteur ist bekannt für pasteurisation."
+  },
+  "qz01mwa": {
+   "prompt": "In welchem Jahr: The Suez Canal opened?",
+   "options": [
+    "1869",
+    "1889",
+    "1866",
+    "1864"
+   ],
+   "explanation": "Das war im Jahr 1869."
+  },
+  "qz4iimi": {
+   "prompt": "Wer hat „Paradise Lost“ geschrieben?",
+   "options": [
+    "John Milton",
+    "Oscar Wilde",
+    "Khaled Hosseini",
+    "Mark Twain"
+   ],
+   "explanation": "„Paradise Lost“ wurde von John Milton geschrieben."
+  },
+  "qz65gwa": {
+   "prompt": "Quizfrage: How many players are on a basketball team on the court?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "explanation": "Antwort: 5. Each team has five players on court."
+  },
+  "qz6ayy8": {
+   "prompt": "Welches Unternehmen wurde von Masaru Ibuka and Akio Morita gegründet?",
+   "options": [
+    "Sony",
+    "Facebook",
+    "Honda",
+    "Samsung"
+   ],
+   "explanation": "Sony wurde von Masaru Ibuka and Akio Morita gegründet."
+  },
+  "qz8qp0w": {
+   "prompt": "Wie viele Spieler hat jede Mannschaft beim Wasserball auf dem Feld?",
+   "options": [
+    "7",
+    "3",
+    "5",
+    "12"
+   ],
+   "explanation": "Beim Wasserball sind es 7 Spieler pro Team."
+  },
+  "qzdbzjw": {
+   "prompt": "Quizfrage: Which is the largest lake in the world by area?",
+   "options": [
+    "Caspian Sea",
+    "Lake Superior",
+    "Lake Victoria",
+    "Lake Baikal"
+   ],
+   "explanation": "Antwort: Caspian Sea. Despite its name, the Caspian is a lake."
+  },
+  "qzhcpw6": {
+   "prompt": "Was für ein Tier ist Kolibri?",
+   "options": [
+    "Vogel",
+    "Amphibie",
+    "Reptil",
+    "Fisch"
+   ],
+   "explanation": "Kolibri ist Vogel."
+  },
+  "qzkt68": {
+   "prompt": "Welche Figur kommt in Master and Commander vor?",
+   "options": [
+    "Captain Jack Aubrey",
+    "Lightning McQueen",
+    "Luke Skywalker",
+    "Jack Sparrow"
+   ],
+   "explanation": "Captain Jack Aubrey kommt in Master and Commander vor."
+  },
+  "qzl4mjp": {
+   "prompt": "Quizfrage: What is the centre of an atom called?",
+   "options": [
+    "Nucleus",
+    "Electron",
+    "Proton",
+    "Orbit"
+   ],
+   "explanation": "Antwort: Nucleus. The nucleus contains protons and neutrons."
+  },
+  "qzu5j18": {
+   "prompt": "Welche Figur kommt in The Simpsons vor?",
+   "options": [
+    "Homer Simpson",
+    "Chihiro",
+    "Hannibal Lecter",
+    "Woody"
+   ],
+   "explanation": "Homer Simpson kommt in The Simpsons vor."
+  },
+  "qzyb0ni": {
+   "prompt": "Was für ein Tier ist Biene?",
+   "options": [
+    "Insekt",
+    "Säugetier",
+    "Amphibie",
+    "Fisch"
+   ],
+   "explanation": "Biene ist Insekt."
+  },
+  "qzzq3cw": {
+   "prompt": "Wer hat „Jane Eyre“ geschrieben?",
+   "options": [
+    "Charlotte Brontë",
+    "Antoine de Saint-Exupéry",
+    "A. A. Milne",
+    "Rudyard Kipling"
+   ],
+   "explanation": "„Jane Eyre“ wurde von Charlotte Brontë geschrieben."
+  }
+ }
+}

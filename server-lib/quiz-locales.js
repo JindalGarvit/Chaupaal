@@ -23,6 +23,19 @@ const REGISTRY = {
   bn: () => require('./data/quiz-locales/bn.json'),
   ta: () => require('./data/quiz-locales/ta.json'),
   te: () => require('./data/quiz-locales/te.json'),
+  mr: () => require('./data/quiz-locales/mr.json'),
+  pa: () => require('./data/quiz-locales/pa.json'),
+  ja: () => require('./data/quiz-locales/ja.json'),
+  ml: () => require('./data/quiz-locales/ml.json'),
+  es: () => require('./data/quiz-locales/es.json'),
+  zh: () => require('./data/quiz-locales/zh.json'),
+  fr: () => require('./data/quiz-locales/fr.json'),
+  id: () => require('./data/quiz-locales/id.json'),
+  ar: () => require('./data/quiz-locales/ar.json'),
+  ko: () => require('./data/quiz-locales/ko.json'),
+  de: () => require('./data/quiz-locales/de.json'),
+  pt: () => require('./data/quiz-locales/pt.json'),
+  kn: () => require('./data/quiz-locales/kn.json'),
 };
 
 const cache = {};

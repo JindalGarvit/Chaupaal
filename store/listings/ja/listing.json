@@ -1,19 +1,19 @@
 {
   "lang": "ja",
   "source": "en",
-  "translated": false,
+  "translated": true,
   "apple": {
-    "name": "Chaupaal: News, Chat & Games",
-    "subtitle": "Talk, play and catch up",
-    "promotionalText": "Your daily news quiz, real discussions, friends and party games — in one warm place. Play with virtual chips only: no real money, ever.",
-    "keywords": "news quiz,chat,friends,party games,discussion,community,trivia,word games,voice rooms,carrom",
-    "description": "Chaupaal is a friendly square for your day: catch up on the news, talk about what matters, and play with friends.\n\nAKHBAAR — A short daily news quiz in your language, with clear sources.\n\nPEEPAL — Ask questions and get real answers from people who know. Teens get stricter filters automatically.\n\nDUNIYA — Share posts and stories with friends or everyone. You choose who sees what.\n\nBAITHAK — Chat with friends and groups, start voice rooms (Mehfil) and plan game nights.\n\nDANGAL — 25+ games: word puzzles, trivia, party games like Charades and Most Likely To, classics like Carrom, Chess and Ludo. Some games use virtual chips — they have no cash value, can't be bought or withdrawn, and 18+ chip games are hidden for teens.\n\nSAFE BY DESIGN\n• Teen mode for under-18s: messages only from friends, stricter content filters, 18+ games hidden.\n• Report anything in two taps; every decision comes with reasons and a way to appeal.\n• Download your data or delete your account anytime in Settings → Privacy & data.\n• We don't sell your data and there are no third-party ads.\n\nAvailable in 19 languages.",
-    "whatsNew": "• Report flow on every post, message, profile and room, with reasons and appeals\n• \"Why am I seeing this?\" on recommendations\n• Privacy & data: download your data, delete your account, tracking choices\n• Teen mode improvements"
+    "name": "Chaupaal: ニュース・チャット・ゲーム",
+    "subtitle": "話して、遊んで、キャッチアップ",
+    "promotionalText": "毎日のニュースクイズ、本音の議論、友だち、パーティーゲームがひとつに。遊びは仮想チップのみ：現金は一切ありません。",
+    "keywords": "ニュース,クイズ,チャット,友だち,ゲーム,carrom",
+    "description": "Chaupaalは一日のあたたかい広場。ニュースをキャッチアップし、大切なことを話し、友だちと遊びます。\n\nAKHBAAR — あなたの言語で短い毎日のニュースクイズ。出典もはっきり。\n\nPEEPAL — 質問して、詳しい人から本物の答えを。ティーンには自動で厳しめのフィルター。\n\nDUNIYA — 友だちやみんなに投稿やストーリーをシェア。誰が何を見るかはあなた次第。\n\nBAITHAK — 友だちやグループとチャットし、ボイスルーム（Mehfil）を始め、ゲームナイトを計画。\n\nDANGAL — 25以上のゲーム：ワードパズル、クイズ、CharadesやMost Likely Toなどのパーティーゲーム、Carrom・チェス・Ludoなどの定番。一部は仮想チップ — 現金価値なし、購入・引出不可。18+のチップゲームはティーンには非表示。\n\nはじめから安全\n• 18歳未満はティーンモード：メッセージは友だちからだけ、厳しめフィルター、18+ゲームは非表示。\n• 何でも2タップで報告。すべての決定に理由と異議の道。\n• 設定 → プライバシーとデータでいつでもデータダウンロード／アカウント削除。\n• データを売らず、第三者広告もありません。\n\n19言語対応。",
+    "whatsNew": "• 投稿・メッセージ・プロフィール・ルームごとの報告（理由と異議）\n• おすすめに「なぜこれが表示される？」\n• プライバシーとデータ：ダウンロード／削除／トラッキング選択\n• ティーンモードの改善\n• アプリが日本語に"
   },
   "google": {
-    "title": "Chaupaal: News, Chat & Games",
-    "shortDescription": "Daily news quiz, real discussions, friends and party games in one place.",
-    "fullDescription": "Chaupaal is a friendly square for your day: catch up on the news, talk about what matters, and play with friends.\n\nAKHBAAR — A short daily news quiz in your language, with clear sources.\n\nPEEPAL — Ask questions and get real answers from people who know. Teens get stricter filters automatically.\n\nDUNIYA — Share posts and stories with friends or everyone. You choose who sees what.\n\nBAITHAK — Chat with friends and groups, start voice rooms (Mehfil) and plan game nights.\n\nDANGAL — 25+ games: word puzzles, trivia, party games like Charades and Most Likely To, classics like Carrom, Chess and Ludo. Some games use virtual chips — they have no cash value, can't be bought or withdrawn, and 18+ chip games are hidden for teens.\n\nSAFE BY DESIGN\n• Teen mode for under-18s: messages only from friends, stricter content filters, 18+ games hidden.\n• Report anything in two taps; every decision comes with reasons and a way to appeal.\n• Download your data or delete your account anytime in Settings → Privacy & data, or on the web.\n• We don't sell your data and there are no third-party ads.\n\nAvailable in 19 languages.",
-    "whatsNew": "Report flow with reasons and appeals, \"Why am I seeing this?\", Privacy & data (download / delete), Teen mode improvements."
+    "title": "Chaupaal: ニュース・チャット・ゲーム",
+    "shortDescription": "毎日のニュースクイズ、議論、友だち、パーティーゲームがひとつに。",
+    "fullDescription": "Chaupaalは一日のあたたかい広場。ニュースをキャッチアップし、大切なことを話し、友だちと遊びます。\n\nAKHBAAR — あなたの言語で短い毎日のニュースクイズ。出典もはっきり。\n\nPEEPAL — 質問して、詳しい人から本物の答えを。ティーンには自動で厳しめのフィルター。\n\nDUNIYA — 友だちやみんなに投稿やストーリーをシェア。誰が何を見るかはあなた次第。\n\nBAITHAK — 友だちやグループとチャットし、ボイスルーム（Mehfil）を始め、ゲームナイトを計画。\n\nDANGAL — 25以上のゲーム：ワードパズル、クイズ、CharadesやMost Likely Toなどのパーティーゲーム、Carrom・チェス・Ludoなどの定番。一部は仮想チップ — 現金価値なし、購入・引出不可。18+のチップゲームはティーンには非表示。\n\nはじめから安全\n• 18歳未満はティーンモード：メッセージは友だちからだけ、厳しめフィルター、18+ゲームは非表示。\n• 何でも2タップで報告。すべての決定に理由と異議の道。\n• 設定 → プライバシーとデータ、またはウェブでいつでもデータダウンロード／アカウント削除。\n• データを売らず、第三者広告もありません。\n\n19言語対応。",
+    "whatsNew": "報告（理由と異議）、「なぜこれが表示される？」、プライバシーとデータ、ティーンモード改善、日本語対応。"
   }
 }

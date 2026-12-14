@@ -395,7 +395,7 @@ function browser(opts) {
     const sched = await purge.scheduleDeletion(admin, 'gone', { now: NOW });
     const g1 = (await db.collection('users').doc('gone').get()).data();
     assert(sched.status === 'scheduled' && g1.purgeAfterMs === NOW + 30 * DAY && admin.authApi.revoked.includes('gone') && (await db.collection('users_public').doc('gone').get()).data().hiddenFromDiscovery, '30-day grace: scheduled, signed out everywhere, hidden');
-    const cancel = await purge.cancelDeletion(admin, 'gone');
+    const cancel = await purge.cancelDeletion(admin, 'gone', { now: NOW });
     assert(cancel.ok && !(await db.collection('users').doc('gone').get()).data().deletionStatus, 'log in within 30 days → cancel restores the account');
     await purge.scheduleDeletion(admin, 'gone', { now: NOW });
     assert((await purge.processDueDeletions(admin, { now: NOW + 29 * DAY, skipMedia: true })).purged === 0, 'nothing purged inside the grace period');
