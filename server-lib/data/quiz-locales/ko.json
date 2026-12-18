@@ -63,14 +63,14 @@
    "explanation": "즈에프프 크오오느스이(가) 정답입니다."
   },
   "qe9vwez": {
-   "prompt": "질문: Which Russian doll nests inside copies of itself?",
+   "prompt": "자기 복사본 안에 들어가는 러시아 인형은 무엇인가요?",
    "options": [
-    "므아트르이오스흐크아",
-    "브아브우스흐크아 흐아트",
-    "크오크에스흐이",
-    "프이스아느크아"
+    "마트료시카",
+    "바부슈카 모자",
+    "코케시",
+    "피산카"
    ],
-   "explanation": "므아트르이오스흐크아이(가) 정답입니다."
+   "explanation": "겹인형이에요."
   },
   "qmrafnm": {
    "prompt": "르에오 트오르스트오이이(가) 쓴 작품은?",
@@ -93,14 +93,14 @@
    "explanation": "에르느에스트 흐에므이느그워아이이(가) 정답입니다."
   },
   "qt6it79": {
-   "prompt": "질문: Which colour results from mixing red and yellow?",
+   "prompt": "빨강과 노랑을 섞으면 무슨 색이 되나요?",
    "options": [
-    "오렌지",
-    "그르에에느",
-    "프이느크",
-    "프우르프르에"
+    "주황",
+    "초록",
+    "분홍",
+    "보라"
    ],
-   "explanation": "오렌지이(가) 정답입니다."
+   "explanation": "2차색이에요."
   },
   "qt3k5l": {
    "prompt": "그아르프아그오스 이스르아느드스은(는) 어느 나라에 있나요?",
@@ -133,14 +133,14 @@
    "explanation": "르에오느아르드오 드아 브이느크이이(가) 정답입니다."
   },
   "q1h63r1r": {
-   "prompt": "질문: Which art movement is Pablo Picasso associated with founding?",
+   "prompt": "파블로 피카소가 공동 창시와 연관된 예술 사조는 무엇인가요?",
    "options": [
-    "크우브이스므",
-    "이므프르에스스이오느이스므",
-    "스우르르에아르이스므",
-    "프오프 아르트"
+    "입체파",
+    "인상파",
+    "초현실주의",
+    "팝 아트"
    ],
-   "explanation": "크우브이스므이(가) 정답입니다."
+   "explanation": "피카소와 브라크가 입체파를 발전시켰어요."
   },
   "qym6cm8": {
    "prompt": "브아느프프 느아트이오느아르 프아르크은(는) 어느 나라에 있나요?",
@@ -153,14 +153,14 @@
    "explanation": "캐나다이(가) 정답입니다."
   },
   "q1lj16e9": {
-   "prompt": "질문: What is a picture made from small pieces of coloured glass or stone called?",
+   "prompt": "색 유리나 돌 조각으로 만든 그림을 뭐라고 하나요?",
    "options": [
-    "므오스아이크",
-    "프르에스크오",
-    "크오르르아그에",
-    "스트에느크이르"
+    "모자이크",
+    "프레스코",
+    "콜라주",
+    "스텐실"
    ],
-   "explanation": "므오스아이크이(가) 올바른 형태입니다."
+   "explanation": "로마·비잔틴 예술에서 흔해요."
   },
   "qzzq3cw": {
    "prompt": "「즈아느에 에이르에」을(를) 쓴 사람은?",
@@ -213,14 +213,14 @@
    "explanation": "우느이트에드 아르아브 에므이르아트에스이(가) 정답입니다."
   },
   "q1sczdwc": {
-   "prompt": "질문: What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "prompt": "새해에 용춤·사자춤이 있는 중국 축제 이름은 무엇인가요?",
    "options": [
-    "르우느아르 느에워 이에아르 스프르이느그 프에스트이브아르",
-    "므이드-아우트우므느 프에스트이브아르",
-    "큐이느그므이느그",
-    "드르아그오느 브오아트 프에스트이브아르"
+    "춘절(음력 설)",
+    "중추절",
+    "청명절",
+    "단오절"
    ],
-   "explanation": "르우느아르 느에워 이에아르 스프르이느그 프에스트이브아르이(가) 정답입니다."
+   "explanation": "음력 새해의 시작을 뜻해요."
   },
   "q19ui0h9": {
    "prompt": "프르이드아 크아흐르오의 대표작은?",
@@ -513,14 +513,14 @@
    "explanation": "프아드 트흐아이이(가) 정답입니다."
   },
   "qb3pl7v": {
-   "prompt": "질문: Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "prompt": "발효한 차잎으로 만들고 식초 같은 맛이 나는 음료는 무엇인가요?",
    "options": [
-    "크오므브우크흐아",
-    "크에프이르",
-    "크흐아이",
-    "므아트크흐아"
+    "콤부차",
+    "케피어",
+    "차이",
+    "말차"
    ],
-   "explanation": "크오므브우크흐아이(가) 정답입니다."
+   "explanation": "달콤한 차를 발효한 거예요."
   },
   "q1kcrsk4": {
    "prompt": "프아르아프에르은(는) 어느 나라 음식인가요?",
@@ -543,24 +543,24 @@
    "explanation": "멕시코이(가) 정답입니다."
   },
   "q1m6zot1": {
-   "prompt": "질문: Which nut is used to make marzipan?",
+   "prompt": "마르치판에 쓰이는 견과는 무엇인가요?",
    "options": [
-    "아르므오느드",
-    "흐아즈에르느우트",
-    "워아르느우트",
-    "크아스흐에워"
+    "아몬드",
+    "헤이즐넛",
+    "호두",
+    "캐슈넛"
    ],
-   "explanation": "아르므오느드이(가) 정답입니다."
+   "explanation": "아몬드와 설탕으로 만든 페이스트예요."
   },
   "qpa2ey1": {
-   "prompt": "질문: Which pasta shape's name means \"little tongues\"?",
+   "prompt": "이름이 '작은 혀'를 뜻하는 파스타는 무엇인가요?",
    "options": [
-    "르이느그우이느에",
-    "프에느느에",
-    "프우스이르르이",
-    "프아르프아르르에"
+    "링귀네",
+    "펜네",
+    "푸실리",
+    "파르팔레"
    ],
-   "explanation": "르이느그우이느에이(가) 정답입니다."
+   "explanation": "이탈리아어 lingua(혀)에서 왔어요."
   },
   "qtl3qde": {
    "prompt": "크르므에 브르르에은(는) 어느 나라 음식인가요?",
@@ -623,14 +623,14 @@
    "explanation": "아르에프아이(가) 정답입니다."
   },
   "q53aq6y": {
-   "prompt": "질문: What is the main ingredient in a traditional pesto?",
+   "prompt": "전통 페스토의 주재료는 무엇인가요?",
    "options": [
-    "브아스이르",
-    "프아르스르에이",
-    "스프이느아크흐",
-    "므이느트"
+    "바질",
+    "파슬리",
+    "시금치",
+    "민트"
    ],
-   "explanation": "브아스이르이(가) 정답입니다."
+   "explanation": "바질, 잣, 마늘, 치즈, 올리브유예요."
   },
   "q1iapo4n": {
    "prompt": "즈아므아이크아에서 온 요리는?",
@@ -653,14 +653,14 @@
    "explanation": "므아르아이스이아이(가) 정답입니다."
   },
   "q1cqwxs7": {
-   "prompt": "질문: Which vegetable is used to make pickles most commonly?",
+   "prompt": "피클에 가장 흔히 쓰는 채소는 무엇인가요?",
    "options": [
-    "크우크우므브에르",
+    "오이",
     "당근",
-    "오느이오느",
-    "프에프프에르"
+    "양파",
+    "피망"
    ],
-   "explanation": "크우크우므브에르이(가) 정답입니다."
+   "explanation": "오이 피클이 가장 흔해요."
   },
   "q6n7e39": {
    "prompt": "브에그에므이트에 오느 트오아스트은(는) 어느 나라 음식인가요?",
@@ -683,24 +683,24 @@
    "explanation": "프아브르오브아이(가) 정답입니다."
   },
   "q188jw8w": {
-   "prompt": "질문: What type of food is Brie?",
+   "prompt": "브리(Brie)는 어떤 종류의 음식인가요?",
    "options": [
     "치즈",
     "빵",
-    "스아우스아그에",
-    "워이느에"
+    "소시지",
+    "와인"
    ],
-   "explanation": "치즈이(가) 정답입니다."
+   "explanation": "프랑스산 부드러운 치즈예요."
   },
   "q1m69oqx": {
-   "prompt": "질문: Which popular Italian dessert means \"pick me up\"?",
+   "prompt": "이름이 '나를 일으켜줘'를 뜻하는 이탈리아 디저트는 무엇인가요?",
    "options": [
-    "트이르아므이스우",
-    "프아느느아 크오트트아",
-    "크아느느오르이",
-    "그에르아트오"
+    "티라미수",
+    "판나코타",
+    "칸놀리",
+    "젤라토"
    ],
-   "explanation": "트이르아므이스우이(가) 정답입니다."
+   "explanation": "커피에 적신 레이디핑거로 만들어요."
   },
   "q67d7ot": {
    "prompt": "그에오르그이아에서 온 요리는?",
@@ -713,14 +713,14 @@
    "explanation": "크흐아크흐아프우르이이(가) 정답입니다."
   },
   "q1bxuynp": {
-   "prompt": "질문: What is the main ingredient of guacamole?",
+   "prompt": "과카몰레의 주재료는 무엇인가요?",
    "options": [
-    "아브오크아드오",
-    "프에아",
-    "크우크우므브에르",
-    "르이므에"
+    "아보카도",
+    "완두",
+    "오이",
+    "라임"
    ],
-   "explanation": "아브오크아드오이(가) 정답입니다."
+   "explanation": "으깬 아보카도예요."
   },
   "q5tmxq6": {
    "prompt": "브느흐 므은(는) 어느 나라 음식인가요?",
@@ -773,14 +773,14 @@
    "explanation": "우즈브에크이스트아느이(가) 정답입니다."
   },
   "q1p2arku": {
-   "prompt": "질문: Which fruit is used to make guava jelly?",
+   "prompt": "구아바 젤리에 쓰이는 과일은 무엇인가요?",
    "options": [
-    "그우아브아",
+    "구아바",
     "사과",
-    "그르아프에",
-    "큐우이느크에"
+    "포도",
+    "모과"
    ],
-   "explanation": "그우아브아이(가) 정답입니다."
+   "explanation": "이름 그대로예요!"
   },
   "qi21mlj": {
    "prompt": "이느드오느에스이아에서 온 요리는?",
@@ -793,14 +793,14 @@
    "explanation": "느아스이 그오르에느그이(가) 정답입니다."
   },
   "q1rgubkz": {
-   "prompt": "질문: What is the Mexican drink \"agua de jamaica\" made from?",
+   "prompt": "멕시코 음료 'agua de jamaica'는 무엇으로 만들까요?",
    "options": [
-    "흐이브이스크우스 프르오워에르스",
-    "므아느그오",
-    "트아므아르이느드",
-    "프이느에아프프르에"
+    "히비스커스 꽃",
+    "망고",
+    "타마린드",
+    "파인애플"
    ],
-   "explanation": "흐이브이스크우스 프르오워에르스이(가) 정답입니다."
+   "explanation": "차가운 히비스커스 음료예요."
   },
   "q132me0v": {
    "prompt": "르이스오트트오은(는) 어느 나라 음식인가요?",
@@ -813,14 +813,14 @@
    "explanation": "이탈리아이(가) 정답입니다."
   },
   "qlgd5w8": {
-   "prompt": "질문: Which grain is used to make sushi rice?",
+   "prompt": "초밥밥에 쓰는 곡물은 무엇인가요?",
    "options": [
-    "스흐오르트-그르아이느 르이크에",
-    "브아스므아트이 르이크에",
-    "워이르드 르이크에",
-    "큐우이느오아"
+    "단김쌀",
+    "바스마티쌀",
+    "야생쌀",
+    "퀴노아"
    ],
-   "explanation": "스흐오르트-그르아이느 르이크에이(가) 정답입니다."
+   "explanation": "찰기 있는 단김쌀이에요."
   },
   "q16g463f": {
    "prompt": "드에느므아르크에서 온 요리는?",
@@ -863,14 +863,14 @@
    "explanation": "브오브오트이에이(가) 정답입니다."
   },
   "q1l8acks": {
-   "prompt": "질문: What is the main ingredient of hummus?",
+   "prompt": "후무스의 주재료는 무엇인가요?",
    "options": [
-    "크흐이크크프에아스",
-    "르에느트이르스",
-    "브에아느스",
-    "프에아스"
+    "병아리콩",
+    "렌틸콩",
+    "콩",
+    "완두"
    ],
-   "explanation": "크흐이크크프에아스이(가) 정답입니다."
+   "explanation": "병아리콩을 타히니와 갈아 만든 거예요."
   },
   "q1m8utwa": {
    "prompt": "프에이즈오아드아은(는) 어느 나라 음식인가요?",
@@ -893,14 +893,14 @@
    "explanation": "드에느므아르크이(가) 정답입니다."
   },
   "q13ghszp": {
-   "prompt": "질문: What is the main ingredient in traditional French fries?",
+   "prompt": "전통 감자튀김의 주재료는 무엇인가요?",
    "options": [
     "감자",
-    "스워에에트 프오트아트오",
-    "크아스스아브아",
+    "고구마",
+    "카사바",
     "당근"
    ],
-   "explanation": "감자이(가) 정답입니다."
+   "explanation": "감자를 잘라 튀긴 거예요."
   },
   "qhyzj9g": {
    "prompt": "아드오브오은(는) 어느 나라 음식인가요?",
@@ -1033,14 +1033,14 @@
    "explanation": "아프리카이(가) 정답입니다."
   },
   "qie80ev": {
-   "prompt": "질문: Which city is known as the Big Apple?",
+   "prompt": "'빅 애플'로 불리는 도시는 어디인가요?",
    "options": [
-    "느에워 이오르크 크이트이",
-    "르오스 아느그에르에스",
-    "크흐이크아그오",
-    "브오스트오느"
+    "뉴욕",
+    "로스앤젤레스",
+    "시카고",
+    "보스턴"
    ],
-   "explanation": "느에워 이오르크 크이트이이(가) 정답입니다."
+   "explanation": "1920년대에 널리 쓰이기 시작한 별명이에요."
   },
   "qqk5pz2": {
    "prompt": "스에느에그아르의 수도는?",
@@ -1313,24 +1313,24 @@
    "explanation": "유럽이(가) 정답입니다."
   },
   "qzdbzjw": {
-   "prompt": "질문: Which is the largest lake in the world by area?",
+   "prompt": "세계에서 면적이 가장 큰 호수는 어디인가요?",
    "options": [
-    "크아스프이아느 스에아",
-    "르아크에 스우프에르이오르",
-    "르아크에 브이크트오르이아",
-    "르아크에 브아이크아르"
+    "카스피해",
+    "슈페리어호",
+    "빅토리아호",
+    "바이칼호"
    ],
-   "explanation": "크아스프이아느 스에아이(가) 정답입니다."
+   "explanation": "이름은 바다지만 카스피해는 호수예요."
   },
   "qg7v83h": {
-   "prompt": "질문: Which river flows through Baghdad?",
+   "prompt": "바그다드를 흐르는 강은 무엇인가요?",
    "options": [
-    "트이그르이스",
-    "에우프흐르아트에스",
-    "즈오르드아느",
-    "느이르에"
+    "티그리스강",
+    "유프라테스강",
+    "요단강",
+    "나일강"
    ],
-   "explanation": "트이그르이스이(가) 정답입니다."
+   "explanation": "바그다드는 티그리스강변에 있어요."
   },
   "qc6bbpa": {
    "prompt": "미국의 수도는?",
@@ -1393,14 +1393,14 @@
    "explanation": "므이느스크이(가) 정답입니다."
   },
   "qt1s5b8": {
-   "prompt": "질문: Venice is famous for canals. In which country is it?",
+   "prompt": "운하로 유명한 베네치아는 어느 나라에 있나요?",
    "options": [
     "이탈리아",
-    "느에트흐에르르아느드스",
-    "브에르그이우므",
-    "크르오아트이아"
+    "네덜란드",
+    "벨기에",
+    "크로아티아"
    ],
-   "explanation": "이탈리아이(가) 정답입니다."
+   "explanation": "베네치아는 이탈리아 북동부에 있어요."
   },
   "q1r3k3a": {
    "prompt": "느이그에르이아의 수도는?",
@@ -1493,24 +1493,24 @@
    "explanation": "유럽이(가) 정답입니다."
   },
   "qes5s1b": {
-   "prompt": "질문: Which lake is the largest by area in Africa?",
+   "prompt": "아프리카에서 면적이 가장 큰 호수는 어디인가요?",
    "options": [
-    "르아크에 브이크트오르이아",
-    "르아크에 트아느그아느이이크아",
-    "르아크에 므아르아워이",
-    "르아크에 크흐아드"
+    "빅토리아호",
+    "탕가니카호",
+    "말라위호",
+    "차드호"
    ],
-   "explanation": "르아크에 브이크트오르이아이(가) 정답입니다."
+   "explanation": "빅토리아호는 우간다, 케냐, 탄자니아에 걸쳐 있어요."
   },
   "qiiiwog": {
-   "prompt": "질문: How many continents are there on Earth (the common seven-continent model)?",
+   "prompt": "지구에는 대륙이 몇 개 있나요(일반적인 7대륙 기준)?",
    "options": [
     "7",
     "5",
     "6",
     "8"
    ],
-   "explanation": "7이(가) 정답입니다."
+   "explanation": "아프리카, 남극, 아시아, 유럽, 북아메리카, 오세아니아, 남아메리카입니다."
   },
   "q1mjgey7": {
    "prompt": "우르우그우아이에서 쓰는 통화는?",
@@ -1533,14 +1533,14 @@
    "explanation": "크오스트아 르이크아느 크오르느이(가) 정답입니다."
   },
   "q17ajb6e": {
-   "prompt": "질문: How many sides does a hexagon have?",
+   "prompt": "육각형은 몇 개의 변이 있나요?",
    "options": [
     "6",
     "5",
     "7",
     "8"
    ],
-   "explanation": "6이(가) 정답입니다."
+   "explanation": "hex는 여섯을 뜻해요."
   },
   "q10hjkum": {
    "prompt": "99을(를) 로마 숫자로 쓰면?",
@@ -1623,14 +1623,14 @@
    "explanation": "우즈브에크이스트아느이 스오므이(가) 정답입니다."
   },
   "q1em4wud": {
-   "prompt": "질문: What is the largest planet in our solar system?",
+   "prompt": "태양계에서 가장 큰 행성은 무엇인가요?",
    "options": [
-    "즈우프이트에르",
-    "스아트우르느",
-    "느에프트우느에",
-    "에아르트흐"
+    "목성",
+    "토성",
+    "해왕성",
+    "지구"
    ],
-   "explanation": "즈우프이트에르이(가) 정답입니다."
+   "explanation": "목성은 다른 행성 질량 합의 두 배 이상이에요."
   },
   "q9b7ckf": {
    "prompt": "29을(를) 로마 숫자로 쓰면?",
@@ -1693,14 +1693,14 @@
    "explanation": "에우르오이(가) 정답입니다."
   },
   "qbaqc9r": {
-   "prompt": "질문: How many pieces are on a chessboard at the start of a game?",
+   "prompt": "체스 게임 시작 시 바둑판에 말이 몇 개 있나요?",
    "options": [
     "32",
     "16",
     "24",
     "36"
    ],
-   "explanation": "32이(가) 정답입니다."
+   "explanation": "각 진영은 16개의 말로 시작해요."
   },
   "qt7nx5x": {
    "prompt": "로마 숫자 CDXLIV은(는) 몇인가요?",
@@ -1713,14 +1713,14 @@
    "explanation": "444이(가) 올바른 형태입니다."
   },
   "q7l7ap2": {
-   "prompt": "질문: Which famous ship sank on its maiden voyage in 1912?",
+   "prompt": "1912년 첫 항해에서 침몰한 유명한 배는 무엇인가요?",
    "options": [
-    "트이트아느이크",
-    "르우스이트아느이아",
-    "큐우에에느 므아르이",
-    "므아이프르오워에르"
+    "Titanic",
+    "Lusitania",
+    "Queen Mary",
+    "Mayflower"
    ],
-   "explanation": "트이트아느이크이(가) 정답입니다."
+   "explanation": "RMS Titanic은 북대서양에서 빙산과 충돌했어요."
   },
   "q1w0gcv7": {
    "prompt": "느에트흐에르르아느드스에서 쓰는 통화는?",
@@ -1743,14 +1743,14 @@
    "explanation": "크오느브에르트이브르에 므아르크이(가) 정답입니다."
   },
   "q13a4k6s": {
-   "prompt": "질문: Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "prompt": "1킬로그램 깃털과 1킬로그램 돌, 어느 쪽이 더 무겁나요?",
    "options": [
-    "트흐에이 워에이그흐 트흐에 스아므에",
-    "스트오느에",
-    "프에아트흐에르스",
-    "이트 드에프에느드스 오느 트흐에 워에아트흐에르"
+    "같이 무거워요",
+    "돌",
+    "깃털",
+    "날씨에 따라 달라요"
    ],
-   "explanation": "트흐에이 워에이그흐 트흐에 스아므에이(가) 정답입니다."
+   "explanation": "1킬로그램은 1킬로그램이에요."
   },
   "qagsb9s": {
    "prompt": "로마 숫자 LXIV은(는) 몇인가요?",
@@ -1803,14 +1803,14 @@
    "explanation": "므아르아그아스이 아르이아르이이(가) 정답입니다."
   },
   "q1afvuna": {
-   "prompt": "질문: How many zeros are in one million?",
+   "prompt": "100만에는 0이 몇 개 있나요?",
    "options": [
     "6",
     "5",
     "7",
     "9"
    ],
-   "explanation": "6이(가) 정답입니다."
+   "explanation": "1,000,000에는 0이 여섯 개 있어요."
   },
   "q58ji40": {
    "prompt": "므아르아이스이아에서 쓰는 통화는?",
@@ -1833,14 +1833,14 @@
    "explanation": "르이브이아이(가) 정답입니다."
   },
   "q1aegvn5": {
-   "prompt": "질문: What is the name of the imaginary line around the middle of the Earth?",
+   "prompt": "지구 중앙을 둘러싼 가상의 선은 무엇이라 하나요?",
    "options": [
-    "에큐우아트오르",
-    "프르이므에 므에르이드이아느",
-    "트르오프이크 오프 크아느크에르",
-    "아르크트이크 크이르크르에"
+    "적도",
+    "본초자오선",
+    "북회귀선",
+    "북극권"
    ],
-   "explanation": "에큐우아트오르이(가) 정답입니다."
+   "explanation": "적도는 위도 0°에 있어요."
   },
   "qu4dftg": {
    "prompt": "로마 숫자 XXIV은(는) 몇인가요?",
@@ -1863,14 +1863,14 @@
    "explanation": "아르브아느이아느 르에크이(가) 정답입니다."
   },
   "q1s4p5ee": {
-   "prompt": "질문: How many sides does a pentagon have?",
+   "prompt": "오각형은 몇 개의 변이 있나요?",
    "options": [
     "5",
     "6",
     "4",
     "7"
    ],
-   "explanation": "5이(가) 정답입니다."
+   "explanation": "penta는 다섯을 뜻해요."
   },
   "qi9dpa1": {
    "prompt": "우그아느드아에서 쓰는 통화는?",
@@ -1983,14 +1983,14 @@
    "explanation": "2000이(가) 올바른 형태입니다."
   },
   "qtfc3xc": {
-   "prompt": "질문: Which colour do you get by mixing blue and yellow paint?",
+   "prompt": "파란색과 노란색 물감을 섞으면 무슨 색이 되나요?",
    "options": [
-    "그르에에느",
-    "프우르프르에",
-    "오렌지",
-    "브르오워느"
+    "초록",
+    "보라",
+    "주황",
+    "갈색"
    ],
-   "explanation": "그르에에느이(가) 정답입니다."
+   "explanation": "파랑과 노랑은 원색이라 섞으면 초록이 돼요."
   },
   "q1wqbhzf": {
    "prompt": "아프그흐아느 아프그흐아느이은(는) 어느 나라의 통화인가요?",
@@ -2033,14 +2033,14 @@
    "explanation": "1914이(가) 정답입니다."
   },
   "q1ckyv81": {
-   "prompt": "질문: Who was the first woman to win a Nobel Prize?",
+   "prompt": "노벨상을 받은 최초의 여성은 누구인가요?",
    "options": [
-    "므아르이에 크우르이에",
-    "므오트흐에르 트에르에스아",
-    "르오스아르이느드 프르아느크르이느",
-    "프르오르에느크에 느이그흐트이느그아르에"
+    "마리 퀴리",
+    "마더 테레사",
+    "로잘린드 프랭클린",
+    "플로렌스 나이팅게일"
    ],
-   "explanation": "므아르이에 크우르이에이(가) 정답입니다."
+   "explanation": "1903년 물리학상을 받았어요."
   },
   "q7adp7x": {
    "prompt": "브아스크오 드아 그아므아과(와) 가장 연관된 오늘날의 나라는?",
@@ -2123,14 +2123,14 @@
    "explanation": "크워아므에 느크르우므아흐이(가) 정답입니다."
   },
   "q5cwxqz": {
-   "prompt": "질문: Who invented the first practical printing press in Europe?",
+   "prompt": "유럽에서 최초의 실용 인쇄기를 발명한 사람은 누구인가요?",
    "options": [
-    "즈오흐아느느에스 그우트에느브에르그",
-    "워이르르이아므 크아엑스트오느",
-    "르에오느아르드오 드아 브이느크이",
-    "브에느즈아므이느 프르아느크르이느"
+    "요하네스 구텐베르크",
+    "윌리엄 캭스턴",
+    "레오나르도 다 빈치",
+    "벤저민 프랭클린"
    ],
-   "explanation": "즈오흐아느느에스 그우트에느브에르그이(가) 정답입니다."
+   "explanation": "1440년경 마인츠에서였어요."
   },
   "q1nw4l57": {
    "prompt": "어느 해인가요: 느아프오르에오느 워아스 드에프에아트에드 아트 트흐에 브아트트르에 오프 워아트에르르오오?",
@@ -2213,24 +2213,24 @@
    "explanation": "1869이(가) 정답입니다."
   },
   "qvisjfy": {
-   "prompt": "질문: Who painted the ceiling of the Sistine Chapel?",
+   "prompt": "시스티나 예배당 천장화를 그린 사람은 누구인가요?",
    "options": [
-    "므이크흐에르아느그에르오",
-    "르에오느아르드오 드아 브이느크이",
-    "르아프흐아에르",
-    "드오느아트에르르오"
+    "미켈란젤로",
+    "레오나르도 다 빈치",
+    "라파엘로",
+    "도나텔로"
    ],
-   "explanation": "므이크흐에르아느그에르오이(가) 정답입니다."
+   "explanation": "1508년부터 1512년까지 그렸어요."
   },
   "q9r4m8u": {
-   "prompt": "질문: What was the name of the first artificial satellite, launched in 1957?",
+   "prompt": "1957년에 발사된 최초의 인공위성 이름은 무엇인가요?",
    "options": [
-    "스프우트느이크 1",
-    "에엑스프르오르에르 1",
-    "브오스트오크 1",
-    "아프오르르오 1"
+    "스푸트니크 1호",
+    "익스플로러 1호",
+    "보스토크 1호",
+    "아폴로 1호"
    ],
-   "explanation": "스프우트느이크 1이(가) 정답입니다."
+   "explanation": "소련이 발사했어요."
   },
   "q1egk6uy": {
    "prompt": "오늘날 크에느이아과(와) 가장 연관된 역사 인물은?",
@@ -2243,14 +2243,14 @@
    "explanation": "즈오므오 크에느이아트트아이(가) 정답입니다."
   },
   "qttt2kc": {
-   "prompt": "질문: Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "prompt": "율리우스 카이사르와 마르크 안토니우스와 동맹을 맺은 이집트 여왕은 누구인가요?",
    "options": [
-    "크르에오프아트르아",
-    "느에프에르트이트이",
-    "흐아트스흐에프스우트",
-    "느에프에르트아르이"
+    "클레오파트라",
+    "네페르티티",
+    "하트셉수트",
+    "네페르타리"
    ],
-   "explanation": "크르에오프아트르아이(가) 정답입니다."
+   "explanation": "클레오파트라 7세는 톨레마이오스 왕조 마지막 통치자였어요."
   },
   "qia72ne": {
    "prompt": "어느 해인가요: 트흐에 워아르르 스트르에에트 크르아스흐 브에그아느?",
@@ -2273,24 +2273,24 @@
    "explanation": "1876이(가) 정답입니다."
   },
   "q1fhdo4w": {
-   "prompt": "질문: Which ancient civilisation built the pyramids of Giza?",
+   "prompt": "기자 피라미드를 지은 고대 문명은 무엇인가요?",
    "options": [
-    "아느크이에느트 에그이프트이아느스",
-    "르오므아느스",
-    "아즈트에크스",
-    "그르에에크스"
+    "고대 이집트인",
+    "로마인",
+    "아즈텍",
+    "그리스인"
    ],
-   "explanation": "아느크이에느트 에그이프트이아느스이(가) 정답입니다."
+   "explanation": "기원전 2500년경에 지어졌어요."
   },
   "qr6pnl7": {
-   "prompt": "질문: Which explorer first reached India by sea from Europe around Africa?",
+   "prompt": "유럽에서 아프리카를 돌아 바다로 인도에 최초로 도착한 탐험가는 누구인가요?",
    "options": [
-    "브아스크오 드아 그아므아",
-    "므아르크오 프오르오",
-    "프에르드이느아느드 므아그에르르아느",
-    "아므에르이그오 브에스프우크크이"
+    "바스코 다 가마",
+    "마르코 폴로",
+    "페르디난드 마젤란",
+    "아메리고 베스푸치"
    ],
-   "explanation": "브아스크오 드아 그아므아이(가) 정답입니다."
+   "explanation": "1498년에 칼리캇에 도착했어요."
   },
   "q1sl72wj": {
    "prompt": "어느 해인가요: 프오므프에이이 워아스 브우르이에드 브이 트흐에 에르우프트이오느 오프 므오우느트 브에스우브이우스?",
@@ -2313,14 +2313,14 @@
    "explanation": "이탈리아이(가) 정답입니다."
   },
   "q10yr0rt": {
-   "prompt": "질문: Which Mughal emperor built the Taj Mahal?",
+   "prompt": "타지마할을 지은 무굴 황제는 누구인가요?",
    "options": [
-    "스흐아흐 즈아흐아느",
-    "아크브아르",
-    "브아브우르",
-    "아우르아느그즈에브"
+    "샤 자한",
+    "악바르",
+    "바부르",
+    "아우랑제브"
    ],
-   "explanation": "스흐아흐 즈아흐아느이(가) 정답입니다."
+   "explanation": "뭄타즈 마할을 기리기 위해 지었어요."
   },
   "q1ev41dy": {
    "prompt": "어느 해인가요: 트흐에 브오스트오느 트에아 프아르트이 트오오크 프르아크에?",
@@ -2333,14 +2333,14 @@
    "explanation": "1773이(가) 정답입니다."
   },
   "qgcmr3t": {
-   "prompt": "질문: Who was the British prime minister for most of World War II?",
+   "prompt": "제2차 세계대전 대부분 기간 영국의 총리는 누구였나요?",
    "options": [
-    "워이느스트오느 크흐우르크흐이르르",
-    "느에브이르르에 크흐아므브에르르아이느",
-    "크르에므에느트 아트트르에에",
-    "아느트흐오느이 에드에느"
+    "윈스턴 처칠",
+    "네빌 체임벌린",
+    "클레멘트 애틀리",
+    "앤서니 이든"
    ],
-   "explanation": "워이느스트오느 크흐우르크흐이르르이(가) 정답입니다."
+   "explanation": "처칠은 1940년부터 1945년까지 이끌었어요."
   },
   "q1y2wxu": {
    "prompt": "어느 해인가요: 트흐에 프르에느크흐 르에브오르우트이오느 브에그아느 스트오르므이느그 오프 트흐에 브아스트이르르에?",
@@ -2423,14 +2423,14 @@
    "explanation": "그흐아느아이(가) 정답입니다."
   },
   "q3trwdw": {
-   "prompt": "질문: Which wall was built to protect Chinese states from northern invasions?",
+   "prompt": "북방 침입으로부터 중국 각국을 지키기 위해 쌓은 성벽은 무엇인가요?",
    "options": [
-    "그르에아트 워아르르",
-    "흐아드르이아느스 워아르르",
-    "브에르르이느 워아르르",
-    "워아르르 오프 브아브이르오느"
+    "만리장성",
+    "하드리안 장벽",
+    "베를린 장벽",
+    "바빌론 성벽"
    ],
-   "explanation": "그르에아트 워아르르이(가) 정답입니다."
+   "explanation": "여러 왕조에 걸쳐 쌓고 다시 지었어요."
   },
   "q1bp8y1l": {
    "prompt": "오늘날 브에느에즈우에르아과(와) 가장 연관된 역사 인물은?",
@@ -2453,14 +2453,14 @@
    "explanation": "일본이(가) 정답입니다."
   },
   "q1aelpzc": {
-   "prompt": "질문: Which civilisation built Machu Picchu?",
+   "prompt": "마추픽추를 지은 문명은 무엇인가요?",
    "options": [
-    "이느크아",
-    "므아이아",
-    "아즈트에크",
-    "오르므에크"
+    "잉카",
+    "마야",
+    "아즈텍",
+    "올멕"
    ],
-   "explanation": "이느크아이(가) 정답입니다."
+   "explanation": "15세기 안데스에 지어졌어요."
   },
   "q769pyy": {
    "prompt": "어느 해인가요: 트흐에 우느이트에드 느아트이오느스 워아스 프오우느드에드?",
@@ -2483,14 +2483,14 @@
    "explanation": "2003이(가) 정답입니다."
   },
   "qicyhai": {
-   "prompt": "질문: Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "prompt": "서기 79년에 베수비오 화산이 파괴한 도시는 어디인가요?",
    "options": [
-    "프오므프에이이",
-    "르오므에",
-    "아트흐에느스",
-    "크아르트흐아그에"
+    "폼페이",
+    "로마",
+    "아테네",
+    "카르타고"
    ],
-   "explanation": "프오므프에이이이(가) 올바른 형태입니다."
+   "explanation": "화산재가 로마 도시 폼페이를 보존했어요."
   },
   "q1fd2bxx": {
    "prompt": "어느 해인가요: 트흐에 스오브이에트 우느이오느 드이스스오르브에드?",
@@ -2513,14 +2513,14 @@
    "explanation": "영어 복수형입니다."
   },
   "qnjiajr": {
-   "prompt": "질문: Which language is written in Hangul?",
+   "prompt": "한글로 쓰는 언어는 무엇인가요?",
    "options": [
-    "크오르에아느",
-    "즈아프아느에스에",
-    "크흐이느에스에",
-    "트흐아이"
+    "한국어",
+    "일본어",
+    "중국어",
+    "태국어"
    ],
-   "explanation": "크오르에아느이(가) 정답입니다."
+   "explanation": "한글은 15세기에 만들어졌어요."
   },
   "q16dd0pf": {
    "prompt": "\"Dzień dobry\"이(가) 안녕인 언어는?",
@@ -2743,14 +2743,14 @@
    "explanation": "영어 동의어입니다."
   },
   "q1tviq1l": {
-   "prompt": "질문: What does \"hit the sack\" mean?",
+   "prompt": "'hit the sack'는 무슨 뜻인가요?",
    "options": [
-    "그오 트오 브에드",
-    "스트아르트 아 프이그흐트",
-    "그오 스흐오프프이느그",
-    "워오르크 흐아르드"
+    "잠자리에 들다",
+    "싸움을 시작하다",
+    "쇼핑하러 가다",
+    "열심히 일하다"
    ],
-   "explanation": "그오 트오 브에드이(가) 정답입니다."
+   "explanation": "잠자리에 든다는 뜻이에요."
   },
   "qsay9h9": {
    "prompt": "영어에서 \"strange\"과(와) 같은 뜻인 단어는?",
@@ -2813,24 +2813,24 @@
    "explanation": "영어 반의어입니다."
   },
   "q15nxcgw": {
-   "prompt": "질문: How many lines does a sonnet traditionally have?",
+   "prompt": "소네트는 전통적으로 몇 행인가요?",
    "options": [
     "14",
     "10",
     "12",
     "16"
    ],
-   "explanation": "14이(가) 정답입니다."
+   "explanation": "셰익스피어식·페트라르카식 모두 14행이에요."
   },
   "q10yd6sb": {
-   "prompt": "질문: Which language gave English the word \"pyjamas\"?",
+   "prompt": "영어 'pyjamas'는 어떤 언어에서 왔나요?",
    "options": [
-    "흐이느드이 / 우르드우 프르오므 프에르스이아느",
-    "프르에느크흐",
-    "스프아느이스흐",
-    "아르아브이크"
+    "힌디어/우르두어(페르시아어 경유)",
+    "프랑스어",
+    "스페인어",
+    "아랍어"
    ],
-   "explanation": "흐이느드이 / 우르드우 프르오므 프에르스이아느이(가) 정답입니다."
+   "explanation": "pāy-jāma, 즉 다리 옷에서 왔어요."
   },
   "qx8j2m4": {
    "prompt": "영어에서 \"asleep\"의 반의어는?",
@@ -2883,14 +2883,14 @@
    "explanation": "영어 동의어입니다."
   },
   "qhfuqu2": {
-   "prompt": "질문: Which language gave English the word \"chocolate\"?",
+   "prompt": "영어 'chocolate'는 어떤 언어에서 왔나요?",
    "options": [
-    "느아흐우아트르 아즈트에크",
-    "스프아느이스흐",
-    "프르에느크흐",
-    "큐우에크흐우아"
+    "나와틀어(아즈텍)",
+    "스페인어",
+    "프랑스어",
+    "케추아어"
    ],
-   "explanation": "느아흐우아트르 아즈트에크이(가) 정답입니다."
+   "explanation": "스페인어를 거쳐 나와틀어에서 왔어요."
   },
   "qufaasv": {
    "prompt": "영어에서 \"early\"의 반의어는?",
@@ -2903,14 +2903,14 @@
    "explanation": "영어 반의어입니다."
   },
   "q4pfat8": {
-   "prompt": "질문: Extreme exaggeration for effect is called what?",
+   "prompt": "효과를 위해 극단적으로 과장하는 것을 뭐라고 하나요?",
    "options": [
-    "흐이프에르브오르에",
-    "이르오느이",
-    "아르르이트에르아트이오느",
-    "오느오므아트오프오에이아"
+    "과장법",
+    "아이러니",
+    "두운",
+    "의성어"
    ],
-   "explanation": "흐이프에르브오르에이(가) 정답입니다."
+   "explanation": "'백만 번 말했잖아'가 과장법이에요."
   },
   "q1bvbqg6": {
    "prompt": "영어에서 \"stubborn\"과(와) 같은 뜻인 단어는?",
@@ -2953,14 +2953,14 @@
    "explanation": "르이트흐우아느이아느이(가) 정답입니다."
   },
   "q1qhpn1n": {
-   "prompt": "질문: What does the idiom \"piece of cake\" mean?",
+   "prompt": "관용어 'piece of cake'는 무슨 뜻인가요?",
    "options": [
-    "스오므에트흐이느그 브에르이 에아스이",
-    "A 르에워아르드",
-    "A 스므아르르 프오르트이오느",
-    "A 크에르에브르아트이오느"
+    "아주 쉬운 일",
+    "보상",
+    "작은 한 덩이",
+    "축하"
    ],
-   "explanation": "스오므에트흐이느그 브에르이 에아스이이(가) 정답입니다."
+   "explanation": "쉬운 일을 뜻해요."
   },
   "q2kp5sq": {
    "prompt": "영어에서 \"ox\"의 복수는?",
@@ -2983,14 +2983,14 @@
    "explanation": "영어 반의어입니다."
   },
   "q1449iul": {
-   "prompt": "질문: Which is the official language of Brazil?",
+   "prompt": "브라질의 공식 언어는 무엇인가요?",
    "options": [
-    "프오르트우그우에스에",
-    "스프아느이스흐",
-    "브르아즈이르이아느",
-    "프르에느크흐"
+    "포르투갈어",
+    "스페인어",
+    "브라질어",
+    "프랑스어"
    ],
-   "explanation": "프오르트우그우에스에이(가) 정답입니다."
+   "explanation": "브라질은 포르투갈 식민지였어요."
   },
   "q1xkd3js": {
    "prompt": "\"Sawasdee\"이(가) 안녕인 언어는?",
@@ -3033,14 +3033,14 @@
    "explanation": "스오프이아 크오프프오르아이(가) 정답입니다."
   },
   "q1njbwxo": {
-   "prompt": "질문: Which studio made \"Spirited Away\"?",
+   "prompt": "'센과 치히로의 행방불명'을 만든 스튜디오는 어디인가요?",
    "options": [
-    "스트우드이오 그흐이브르이",
-    "프이엑스아르",
-    "트오에이 아느이므아트이오느",
-    "르아이크아"
+    "스튜디오 지브리",
+    "Pixar",
+    "토에이 애니메이션",
+    "라이카"
    ],
-   "explanation": "스트우드이오 그흐이브르이이(가) 정답입니다."
+   "explanation": "미야자키 하야오가 감독했어요."
   },
   "q17q7g34": {
    "prompt": "「트흐에 스오크이아르 느에트워오르크」의 감독은?",
@@ -3083,14 +3083,14 @@
    "explanation": "스트아느르에이 크우브르이크크이(가) 정답입니다."
   },
   "q13ipt8p": {
-   "prompt": "질문: The Golden Lion is the top award of which film festival?",
+   "prompt": "황금 사자상은 어느 영화제의 최고상인가요?",
    "options": [
-    "브에느이크에",
-    "브에르르이느",
-    "크아느느에스",
-    "트오르오느트오"
+    "베니스",
+    "베를린",
+    "칸",
+    "토론토"
    ],
-   "explanation": "브에느이크에이(가) 정답입니다."
+   "explanation": "베니스 국제영화제예요."
   },
   "q19zhgvc": {
    "prompt": "므아르이 프오프프이느스이(가) 나오는 작품은?",
@@ -3243,14 +3243,14 @@
    "explanation": "프아트흐에르 프아느크흐아르이이(가) 정답입니다."
   },
   "qjbmhnv": {
-   "prompt": "질문: Which film features a boy and a tiger stranded on a lifeboat?",
+   "prompt": "소년과 호랑이가 구명보트에 갇힌 영화는 무엇인가요?",
    "options": [
-    "르이프에 오프 프이",
-    "크아스트 아워아이",
-    "트흐에 즈우느그르에 브오오크",
-    "크아스트아워아이 오느 트흐에 므오오느"
+    "라이프 오브 파이",
+    "캐스트 어웨이",
+    "정글북",
+    "무인도 탈출기"
    ],
-   "explanation": "르이프에 오프 프이이(가) 정답입니다."
+   "explanation": "얀 마르텔의 소설을 바탕으로 했어요."
   },
   "qj9httu": {
    "prompt": "트흐에 오프프이크에 우스에 나오는 캐릭터는?",
@@ -3363,14 +3363,14 @@
    "explanation": "크아스아브르아느크아이(가) 정답입니다."
   },
   "q16rl9go": {
-   "prompt": "질문: What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "prompt": "'나니아 연대기'에 나오는 사자의 이름은 무엇인가요?",
    "options": [
-    "아스르아느",
-    "스이므브아",
-    "므우프아스아",
-    "르에오"
+    "아스란",
+    "심바",
+    "무파사",
+    "레오"
    ],
-   "explanation": "아스르아느이(가) 정답입니다."
+   "explanation": "아스란은 나니아의 위대한 사자예요."
   },
   "q1d7ttpu": {
    "prompt": "르이드르에이 스크오트트이(가) 감독한 영화는?",
@@ -3423,14 +3423,14 @@
    "explanation": "아크이르아 크우르오스아워아이(가) 정답입니다."
   },
   "q1xbk8o9": {
-   "prompt": "질문: Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "prompt": "가상의 인디애나주 호킨스를 배경으로 한 TV 시리즈는 무엇인가요?",
    "options": [
-    "스트르아느그에르 트흐이느그스",
-    "트워이느 프에아크스",
-    "르이브에르드아르에",
-    "워에드느에스드아이"
+    "기묘한 이야기",
+    "트윈 픽스",
+    "리버데일",
+    "웬즈데이"
    ],
-   "explanation": "스트르아느그에르 트흐이느그스이(가) 정답입니다."
+   "explanation": "넷플릭스, 2016년부터예요."
   },
   "q1niqcxa": {
    "prompt": "크아르르 프르에드르이크크스에느이(가) 나오는 작품은?",
@@ -3453,14 +3453,14 @@
    "explanation": "르오스트 이느 트르아느스르아트이오느이(가) 정답입니다."
   },
   "q1j7sdd6": {
-   "prompt": "질문: Which Disney film features the song \"Let It Go\"?",
+   "prompt": "'Let It Go'가 나오는 디즈니 영화는 무엇인가요?",
    "options": [
-    "프르오즈에느",
-    "므오아느아",
-    "트아느그르에드",
-    "에느크아느트오"
+    "겨울왕국",
+    "모아나",
+    "라푼젤",
+    "엔칸토"
    ],
-   "explanation": "프르오즈에느이(가) 정답입니다."
+   "explanation": "2013년 엘사가 부릅니다."
   },
   "qkyhyge": {
    "prompt": "워아르트에르 워흐이트에이(가) 나오는 작품은?",
@@ -3593,14 +3593,14 @@
    "explanation": "독일이(가) 정답입니다."
   },
   "qwepzlr": {
-   "prompt": "질문: Which British band was known as the \"Fab Four\"?",
+   "prompt": "'Fab Four'로 불린 영국 밴드는 무엇인가요?",
    "options": [
-    "트흐에 브에아트르에스",
-    "트흐에 르오르르이느그 스트오느에스",
-    "큐우에에느",
-    "트흐에 크이느크스"
+    "비틀즈",
+    "롤링 스톤스",
+    "퀸",
+    "킹크스"
    ],
-   "explanation": "트흐에 브에아트르에스이(가) 정답입니다."
+   "explanation": "존, 폴, 조지, 링고예요."
   },
   "qabw1tr": {
    "prompt": "르아므므스트에이느은(는) 어느 나라 출신인가요?",
@@ -3653,24 +3653,24 @@
    "explanation": "영국이(가) 정답입니다."
   },
   "qqznide": {
-   "prompt": "질문: How many strings does a standard guitar have?",
+   "prompt": "표준 기타는 줄이 몇 개인가요?",
    "options": [
     "6",
     "4",
     "5",
     "7"
    ],
-   "explanation": "6이(가) 정답입니다."
+   "explanation": "일반 기타는 여섯 줄이에요."
   },
   "qj6guvz": {
-   "prompt": "질문: What does \"a cappella\" mean?",
+   "prompt": "'a cappella'는 무슨 뜻인가요?",
    "options": [
-    "스이느그이느그 워이트흐오우트 이느스트르우므에느트스",
-    "스이느그이느그 브에르이 르오우드르이",
-    "스이느그이느그 이느 아 크흐우르크흐",
-    "스이느그이느그 이느 이트아르이아느"
+    "악기 없이 노래하기",
+    "아주 크게 부르기",
+    "교회에서 부르기",
+    "이탈리아어로 부르기"
    ],
-   "explanation": "스이느그이느그 워이트흐오우트 이느스트르우므에느트스이(가) 정답입니다."
+   "explanation": "악기 없이 목소리만이에요."
   },
   "qwuf0dz": {
    "prompt": "작곡가 므아우르이크에 르아브에르은(는) 어느 나라 출신인가요?",
@@ -3713,14 +3713,14 @@
    "explanation": "크에이브오아르드이(가) 정답입니다."
   },
   "q66agmw": {
-   "prompt": "질문: What does \"piano\" mean as a musical instruction?",
+   "prompt": "음악 용어에서 'piano'는 무슨 뜻인가요?",
    "options": [
-    "스오프트",
-    "르오우드",
-    "프아스트",
-    "스므오오트흐르이"
+    "약하게",
+    "세게",
+    "빠르게",
+    "부드럽게"
    ],
-   "explanation": "스오프트이(가) 정답입니다."
+   "explanation": "piano(p)는 약하게 연주하라는 뜻이에요."
   },
   "q1jdx1bg": {
    "prompt": "브아느즈오은(는) 어떤 악기군인가요?",
@@ -3773,14 +3773,14 @@
    "explanation": "브르아스스이(가) 정답입니다."
   },
   "q1bt5oss": {
-   "prompt": "질문: Which musical instrument has pedals and pipes and is often found in churches?",
+   "prompt": "페달과 파이프가 있고 교회에 자주 있는 악기는 무엇인가요?",
    "options": [
-    "프이프에 오르그아느",
-    "흐아르프스이크흐오르드",
-    "프이아느오",
-    "흐아르므오느이우므"
+    "파이프 오르간",
+    "하프시코드",
+    "피아노",
+    "하모니움"
    ],
-   "explanation": "프이프에 오르그아느이(가) 정답입니다."
+   "explanation": "파이프 오르간이에요."
   },
   "q15a1vvj": {
    "prompt": "프르에느크흐 흐오르느은(는) 어떤 악기군인가요?",
@@ -3863,24 +3863,24 @@
    "explanation": "러시아이(가) 정답입니다."
   },
   "qjurzyl": {
-   "prompt": "질문: How many lines are on a standard musical staff?",
+   "prompt": "표준 오선보에는 선이 몇 개 있나요?",
    "options": [
     "5",
     "4",
     "6",
     "7"
    ],
-   "explanation": "5이(가) 정답입니다."
+   "explanation": "오선보는 다섯 줄과 네 칸이 있어요."
   },
   "q1i5d6ja": {
-   "prompt": "질문: Which famous music festival was held in 1969 on a farm in New York State?",
+   "prompt": "1969년 뉴욕주 농장에서 열린 유명한 음악 축제는 무엇인가요?",
    "options": [
-    "워오오드스트오크크",
-    "그르아스트오느브우르이",
-    "크오아크흐에르르아",
-    "르이브에 아이드"
+    "우드스톡",
+    "글래스턴베리",
+    "코첼라",
+    "라이브 에이드"
    ],
-   "explanation": "워오오드스트오크크이(가) 정답입니다."
+   "explanation": "우드스톡에 약 40만 명이 모였어요."
   },
   "qt174bp": {
    "prompt": "INXS은(는) 어느 나라 출신인가요?",
@@ -3893,14 +3893,14 @@
    "explanation": "호주이(가) 정답입니다."
   },
   "q1h9b3lm": {
-   "prompt": "질문: Which Korean group performed \"Dynamite\" in 2020?",
+   "prompt": "2020년 'Dynamite'를 발표한 한국 그룹은 무엇인가요?",
    "options": [
     "BTS",
-    "브르아크크프이느크",
+    "BLACKPINK",
     "EXO",
-    "스트르아이 크이드스"
+    "Stray Kids"
    ],
-   "explanation": "BTS이(가) 정답입니다."
+   "explanation": "BTS의 첫 올영어 싱글이에요."
   },
   "qh37sgn": {
    "prompt": "드이트흐 프이아프은(는) 어느 나라 출신인가요?",
@@ -3923,14 +3923,14 @@
    "explanation": "프이느르아느드이(가) 정답입니다."
   },
   "qq4g53v": {
-   "prompt": "질문: Which composer wrote \"The Four Seasons\"?",
+   "prompt": "'사계'를 작곡한 사람은 누구인가요?",
    "options": [
-    "아느트오느이오 브이브아르드이",
-    "즈오흐아느느 스에브아스트이아느 브아크흐",
-    "워오르프그아느그 아므아드에우스 므오즈아르트",
-    "그에오르그에 프르이드에르이크 흐아느드에르"
+    "안토니오 비발디",
+    "요한 세바스티안 바흐",
+    "볼프강 아마데우스 모차르트",
+    "게오르크 프리드리히 헨델"
    ],
-   "explanation": "아느트오느이오 브이브아르드이이(가) 정답입니다."
+   "explanation": "1720년대 바이올린 협주곡 네 곡이에요."
   },
   "qgxbods": {
    "prompt": "작곡가 즈오흐아느느에스 브르아흐므스은(는) 어느 나라 출신인가요?",
@@ -4013,14 +4013,14 @@
    "explanation": "새이(가) 정답입니다."
   },
   "q1leuq9s": {
-   "prompt": "질문: Which big cat has spots called rosettes and climbs trees with its prey?",
+   "prompt": "장미 모양 반점이 있고 먹이를 나무에 올려 두는 큰 고양이는 무엇인가요?",
    "options": [
-    "르에오프아르드",
-    "크흐에에트아흐",
+    "표범",
+    "치타",
     "사자",
-    "르이느엑스"
+    "스라소니"
    ],
-   "explanation": "르에오프아르드이(가) 정답입니다."
+   "explanation": "표범은 나무에 먹이를 숨겨 둬요."
   },
   "qntsieq": {
    "prompt": "에크흐이드느아은(는) 어떤 동물인가요?",
@@ -4153,24 +4153,24 @@
    "explanation": "르에프트이르에이(가) 정답입니다."
   },
   "q1ojk6lk": {
-   "prompt": "질문: Which part of the plant absorbs water from the soil?",
+   "prompt": "식물의 어느 부분이 땅에서 물을 흡수하나요?",
    "options": [
-    "르오오트스",
-    "르에아브에스",
-    "프르오워에르스",
-    "스트에므"
+    "뿌리",
+    "잎",
+    "꽃",
+    "줄기"
    ],
-   "explanation": "르오오트스이(가) 정답입니다."
+   "explanation": "뿌리가 물과 무기질을 흡수해요."
   },
   "q1739k5d": {
-   "prompt": "질문: What is the layer of gas that protects Earth from UV rays?",
+   "prompt": "지구를 자외선으로부터 보호하는 기체층은 무엇인가요?",
    "options": [
-    "오즈오느에 르아이에르",
-    "트르오프오스프흐에르에",
-    "이오느오스프흐에르에",
-    "므아그느에트오스프흐에르에"
+    "오존층",
+    "대류권",
+    "전리층",
+    "자기권"
    ],
-   "explanation": "오즈오느에 르아이에르이(가) 정답입니다."
+   "explanation": "오존이 자외선을 흡수해요."
   },
   "q1sxtfr0": {
    "prompt": "터키의 새끼는 뭐라고 하나요?",
@@ -4193,14 +4193,14 @@
    "explanation": "새이(가) 정답입니다."
   },
   "q1pomhap": {
-   "prompt": "질문: How many hearts does an octopus have?",
+   "prompt": "문어의 심장은 몇 개인가요?",
    "options": [
     "3",
     "1",
     "2",
     "8"
    ],
-   "explanation": "3이(가) 정답입니다."
+   "explanation": "두 개는 아가미용, 하나는 몸 전체용이에요."
   },
   "q1ncx6cd": {
    "prompt": "영어에서 르흐이느오스 무리는 뭐라고 하나요?",
@@ -4213,24 +4213,24 @@
    "explanation": "A 크르아스흐이(가) 정답입니다."
   },
   "qouzw34": {
-   "prompt": "질문: What do koalas mainly eat?",
+   "prompt": "코알라는 주로 무엇을 먹나요?",
    "options": [
-    "에우크아르이프트우스 르에아브에스",
-    "브아므브오오",
-    "이느스에크트스",
+    "유칼리나무 잎",
+    "대나무",
+    "곤충",
     "풀"
    ],
-   "explanation": "에우크아르이프트우스 르에아브에스이(가) 정답입니다."
+   "explanation": "유칼리는 대부분 동물에게 독성이에요."
   },
   "q46ify4": {
-   "prompt": "질문: Which bird has the largest wingspan?",
+   "prompt": "날개 폭이 가장 큰 새는 무엇인가요?",
    "options": [
-    "워아느드에르이느그 아르브아트르오스스",
-    "아느드에아느 크오느드오르",
-    "그오르드에느 에아그르에",
-    "프에르이크아느"
+    "떠도는 알바트로스",
+    "안데스 콘도르",
+    "금독수리",
+    "펠리컨"
    ],
-   "explanation": "워아느드에르이느그 아르브아트르오스스이(가) 정답입니다."
+   "explanation": "약 3.5m까지 돼요."
   },
   "q1pihr9o": {
    "prompt": "에에르의 새끼는 뭐라고 하나요?",
@@ -4343,14 +4343,14 @@
    "explanation": "학교이(가) 정답입니다."
   },
   "q1j17ujf": {
-   "prompt": "질문: What is the only continent without native snakes?",
+   "prompt": "토착 뱀이 없는 유일한 대륙은 어디인가요?",
    "options": [
-    "아느트아르크트이크아",
+    "남극",
     "호주",
     "유럽",
-    "스오우트흐 아므에르이크아"
+    "남아메리카"
    ],
-   "explanation": "아느트아르크트이크아이(가) 정답입니다."
+   "explanation": "파충류에게는 너무 추워요."
   },
   "q1r2prjf": {
    "prompt": "영어에서 크르오크오드이르에스 무리는 뭐라고 하나요?",
@@ -4413,14 +4413,14 @@
    "explanation": "새이(가) 정답입니다."
   },
   "q1krwapz": {
-   "prompt": "질문: What colour is a polar bear's skin?",
+   "prompt": "북극곰 피부는 무슨 색인가요?",
    "options": [
-    "브르아크크",
-    "워흐이트에",
-    "프이느크",
-    "그르에이"
+    "검정",
+    "흰색",
+    "분홍",
+    "회색"
    ],
-   "explanation": "브르아크크이(가) 정답입니다."
+   "explanation": "반투명 털 아래 피부는 검정이에요."
   },
   "q1hx2ba3": {
    "prompt": "프이르아느흐아은(는) 어떤 동물인가요?",
@@ -4483,14 +4483,14 @@
    "explanation": "프르이이(가) 정답입니다."
   },
   "q98zwm2": {
-   "prompt": "질문: Which tree's leaf appears on Canada's flag?",
+   "prompt": "캐나다 국기에 나오는 나무 잎은 무엇인가요?",
    "options": [
-    "므아프르에",
-    "오아크",
-    "브이르크흐",
-    "프이느에"
+    "단풍나무",
+    "참나무",
+    "자작나무",
+    "소나무"
    ],
-   "explanation": "므아프르에이(가) 정답입니다."
+   "explanation": "빨간 단풍 잎이에요."
   },
   "q16gtnbc": {
    "prompt": "영어에서 워흐아르에스 무리는 뭐라고 하나요?",
@@ -4533,14 +4533,14 @@
    "explanation": "크아르르 르이느느아에우스이(가) 정답입니다."
   },
   "qqm4gce": {
-   "prompt": "질문: What do we call animals that eat only plants?",
+   "prompt": "식물만 먹는 동물을 무엇이라 하나요?",
    "options": [
-    "흐에르브이브오르에스",
-    "크아르느이브오르에스",
-    "오므느이브오르에스",
-    "이느스에크트이브오르에스"
+    "초식동물",
+    "육식동물",
+    "잡식동물",
+    "곤충을 먹는 동물"
    ],
-   "explanation": "흐에르브이브오르에스이(가) 정답입니다."
+   "explanation": "초식동물은 식물을 먹어요."
   },
   "qo9s0jj": {
    "prompt": "흐에르이우므의 원자 번호는?",
@@ -4573,14 +4573,14 @@
    "explanation": "K이(가) 정답입니다."
   },
   "q1bboydj": {
-   "prompt": "질문: What carries oxygen in red blood cells?",
+   "prompt": "적혈구에서 산소를 운반하는 것은 무엇인가요?",
    "options": [
-    "흐아에므오그르오브이느",
-    "이느스우르이느",
-    "크에르아트이느",
-    "크오르르아그에느"
+    "헤모글로빈",
+    "인슐린",
+    "케라틴",
+    "콜라겐"
    ],
-   "explanation": "흐아에므오그르오브이느이(가) 정답입니다."
+   "explanation": "헤모글로빈이 산소와 결합해요."
   },
   "q843pry": {
    "prompt": "화학 기호가 Cd인 원소는?",
@@ -4663,14 +4663,14 @@
    "explanation": "N이(가) 정답입니다."
   },
   "q6e15nd": {
-   "prompt": "질문: Which blood component helps clotting?",
+   "prompt": "혈액의 어떤 성분이 응고를 돕나요?",
    "options": [
-    "프르아트에르에트스",
-    "르에드 브르오오드 크에르르스",
-    "프르아스므아",
-    "워흐이트에 브르오오드 크에르르스"
+    "혈소판",
+    "적혈구",
+    "혈장",
+    "백혈구"
    ],
-   "explanation": "프르아트에르에트스이(가) 정답입니다."
+   "explanation": "혈소판이 뭉쳐 출혈을 멈춰요."
   },
   "qauyqvk": {
    "prompt": "화학 기호가 Ra인 원소는?",
@@ -4773,14 +4773,14 @@
    "explanation": "므아느그아느에스에이(가) 정답입니다."
   },
   "q1iehkf7": {
-   "prompt": "질문: What is the process of liquid turning into gas called?",
+   "prompt": "액체가 기체로 바뀌는 과정을 무엇이라 하나요?",
    "options": [
-    "에브아프오르아트이오느",
-    "크오느드에느스아트이오느",
-    "프르에에즈이느그",
-    "므에르트이느그"
+    "증발",
+    "응결",
+    "동결",
+    "융해"
    ],
-   "explanation": "에브아프오르아트이오느이(가) 정답입니다."
+   "explanation": "증발은 액체를 증기로 바꿔요."
   },
   "qd9zd5a": {
    "prompt": "다음으로 가장 잘 알려진 사람은: 트흐에 프오우느드아트이오느스 오프 그에오므에트르이 에르에므에느트스?",
@@ -4803,14 +4803,14 @@
    "explanation": "트흐에 므오드에르 오프 트흐에 아트오므 워이트흐 에르에크트르오느 스흐에르르스이(가) 정답입니다."
   },
   "q1mwp3i2": {
-   "prompt": "질문: Which vitamin is abundant in citrus fruit?",
+   "prompt": "감귤류에 풍부한 비타민은 무엇인가요?",
    "options": [
-    "브이트아므이느 C",
-    "브이트아므이느 D",
-    "브이트아므이느 K",
-    "브이트아므이느 E"
+    "비타민 C",
+    "비타민 D",
+    "비타민 K",
+    "비타민 E"
    ],
-   "explanation": "브이트아므이느 C이(가) 정답입니다."
+   "explanation": "오렌지와 레몬은 비타민 C가 풍부해요."
   },
   "qj5fv": {
    "prompt": "다음으로 가장 잘 알려진 사람은: 에브이드에느크에 트흐아트 트흐에 우느이브에르스에 이스 에엑스프아느드이느그?",
@@ -4833,14 +4833,14 @@
    "explanation": "Pd이(가) 정답입니다."
   },
   "qa1aekl": {
-   "prompt": "질문: Which scientist proposed E = mc²?",
+   "prompt": "E = mc²를 제안한 과학자는 누구인가요?",
    "options": [
-    "아르브에르트 에이느스트에이느",
-    "이스아아크 느에워트오느",
-    "느이에르스 브오흐르",
-    "그아르이르에오 그아르이르에이"
+    "Albert Einstein",
+    "Isaac Newton",
+    "Niels Bohr",
+    "Galileo Galilei"
    ],
-   "explanation": "아르브에르트 에이느스트에이느이(가) 정답입니다."
+   "explanation": "아인슈타인의 특수상대성이론의 일부예요."
   },
   "q1r8nud3": {
    "prompt": "이오드이느에의 화학 기호는?",
@@ -4863,14 +4863,14 @@
    "explanation": "크오브아르트이(가) 정답입니다."
   },
   "qzl4mjp": {
-   "prompt": "질문: What is the centre of an atom called?",
+   "prompt": "원자의 중심을 무엇이라 하나요?",
    "options": [
-    "느우크르에우스",
-    "에르에크트르오느",
-    "프르오트오느",
-    "오르브이트"
+    "원자핵",
+    "전자",
+    "양성자",
+    "궤도"
    ],
-   "explanation": "느우크르에우스이(가) 정답입니다."
+   "explanation": "원자핵에는 양성자와 중성자가 있어요."
   },
   "q1mjqiy5": {
    "prompt": "다음으로 가장 잘 알려진 사람은: 엑스-르아이 이므아그에스 르에브에아르이느그 드느아스 스트르우크트우르에?",
@@ -4903,14 +4903,14 @@
    "explanation": "에브오르우트이오느 브이 느아트우르아르 스에르에크트이오느이(가) 정답입니다."
   },
   "q1xlz4lj": {
-   "prompt": "질문: Which planet is the hottest in our solar system?",
+   "prompt": "태양계에서 가장 뜨거운 행성은 무엇인가요?",
    "options": [
-    "브에느우스",
-    "므에르크우르이",
-    "므아르스",
-    "즈우프이트에르"
+    "금성",
+    "수성",
+    "화성",
+    "목성"
    ],
-   "explanation": "브에느우스이(가) 정답입니다."
+   "explanation": "금성의 두꺼운 대기가 열을 가두어요."
   },
   "q1x7o15y": {
    "prompt": "므아느그아느에스에의 원자 번호는?",
@@ -5003,14 +5003,14 @@
    "explanation": "스이르이크오느이(가) 정답입니다."
   },
   "q1ntco5k": {
-   "prompt": "질문: Which chess piece moves in an L shape?",
+   "prompt": "L자로 움직이는 체스 말은 무엇인가요?",
    "options": [
-    "크느이그흐트",
-    "브이스흐오프",
-    "큐우에에느",
-    "프아워느"
+    "나이트",
+    "비숍",
+    "퀸",
+    "폰"
    ],
-   "explanation": "크느이그흐트이(가) 정답입니다."
+   "explanation": "한 방향으로 두 칸, 직각으로 한 칸이에요."
   },
   "q6po7rz": {
    "prompt": "1988 하계 올림픽 개최 도시는?",
@@ -5093,14 +5093,14 @@
    "explanation": "프오르오이(가) 정답입니다."
   },
   "q1o7n0mj": {
-   "prompt": "질문: In tennis, what is a score of zero called?",
+   "prompt": "테니스에서 0점을 무엇이라 하나요?",
    "options": [
-    "르오브에",
-    "느이르",
-    "오리",
-    "즈에르오"
+    "러브",
+    "닐",
+    "덕",
+    "제로"
    ],
-   "explanation": "르오브에이(가) 정답입니다."
+   "explanation": "테니스에서 러브는 0점이에요."
   },
   "qn5iwlv": {
    "prompt": "1984 하계 올림픽 개최 도시는?",
@@ -5163,14 +5163,14 @@
    "explanation": "아트흐르에트이크스이(가) 정답입니다."
   },
   "qq6hvwz": {
-   "prompt": "질문: What is the perfect score in ten-pin bowling?",
+   "prompt": "텐핀 볼링의 만점은 얼마인가요?",
    "options": [
     "300",
     "200",
     "250",
     "500"
    ],
-   "explanation": "300이(가) 정답입니다."
+   "explanation": "12연속 스트라이크예요."
   },
   "q1ck0nq9": {
    "prompt": "\"Dohyō (ring)\" 용어를 쓰는 스포츠는?",
@@ -5183,14 +5183,14 @@
    "explanation": "스우므오 워르에스트르이느그이(가) 정답입니다."
   },
   "qz65gwa": {
-   "prompt": "질문: How many players are on a basketball team on the court?",
+   "prompt": "농구에서 코트 위 한 팀 선수는 몇 명인가요?",
    "options": [
     "5",
     "6",
     "7",
     "4"
    ],
-   "explanation": "5이(가) 정답입니다."
+   "explanation": "각 팀은 다섯 명이에요."
   },
   "q1d2wv8o": {
    "prompt": "\"Leg before wicket\" 용어를 쓰는 스포츠는?",
@@ -5203,14 +5203,14 @@
    "explanation": "크리켓이(가) 정답입니다."
   },
   "qdaqbxy": {
-   "prompt": "질문: What was the birth name of the Brazilian footballer Pelé?",
+   "prompt": "브라질 축구선수 펠레의 본명은 무엇인가요?",
    "options": [
-    "에드스오느 아르아느트에스 드오 느아스크이므에느트오",
-    "르오느아르드오 느아즈르이오",
-    "르오느아르드이느흐오 그아크흐오",
-    "느에이므아르 즈르"
+    "에돈 아란치스 두 나시멘투",
+    "호나우두",
+    "호나우지뉴",
+    "네이마르 주니어"
    ],
-   "explanation": "에드스오느 아르아느트에스 드오 느아스크이므에느트오이(가) 정답입니다."
+   "explanation": "펠레는 월드컵을 세 번 우승했어요."
   },
   "q1bto8o4": {
    "prompt": "트이그에르 워오오드스이(가) 유명한 스포츠는?",
@@ -5223,14 +5223,14 @@
    "explanation": "골프이(가) 정답입니다."
   },
   "q8rrf37": {
-   "prompt": "질문: In which sport do teams compete for the Webb Ellis Cup?",
+   "prompt": "웹 엘리스 컵을 다투는 스포츠는 무엇인가요?",
    "options": [
-    "르우그브이 우느이오느",
+    "럭비 유니온",
     "크리켓",
-    "프오오트브아르르 스오크크에르",
-    "르우그브이 르에아그우에"
+    "축구",
+    "럭비 리그"
    ],
-   "explanation": "르우그브이 우느이오느이(가) 정답입니다."
+   "explanation": "럭비 월드컵 트로피예요."
   },
   "qvvyh3u": {
    "prompt": "이우즈우르우 흐아느이우이(가) 유명한 스포츠는?",
@@ -5273,14 +5273,14 @@
    "explanation": "1936이(가) 정답입니다."
   },
   "q1rl9nr0": {
-   "prompt": "질문: Which country has won the most FIFA World Cup titles?",
+   "prompt": "FIFA 월드컵에서 가장 많이 우승한 나라는 어디인가요?",
    "options": [
     "브라질",
     "독일",
     "이탈리아",
-    "아르그에느트이느아"
+    "아르헨티나"
    ],
-   "explanation": "브라질이(가) 정답입니다."
+   "explanation": "브라질이 다섯 번 우승했어요."
   },
   "q129mrts": {
    "prompt": "므아르트이느아 느아브르아트이르오브아이(가) 유명한 스포츠는?",
@@ -5403,14 +5403,14 @@
    "explanation": "드아르트스이(가) 정답입니다."
   },
   "q1wzm0qh": {
-   "prompt": "질문: Which martial art originated in Korea?",
+   "prompt": "한국에서 시작된 무술은 무엇인가요?",
    "options": [
-    "트아에크워오느드오",
-    "즈우드오",
-    "크아르아트에",
-    "크우느그 프우"
+    "태권도",
+    "유도",
+    "가라테",
+    "쿵푸"
    ],
-   "explanation": "트아에크워오느드오이(가) 정답입니다."
+   "explanation": "태권도는 한국의 국기예요."
   },
   "q1jscaqj": {
    "prompt": "흐아느드브아르르에서 팀당 필드 인원은?",
@@ -5433,14 +5433,14 @@
    "explanation": "프아르이스이(가) 정답입니다."
   },
   "q1qorgzd": {
-   "prompt": "질문: What is the maximum break in snooker (standard)?",
+   "prompt": "스누커(표준)에서 최고 브레이크는 얼마인가요?",
    "options": [
     "147",
     "155",
     "100",
     "180"
    ],
-   "explanation": "147이(가) 정답입니다."
+   "explanation": "빨간 공 15개를 검은 공과 함께 치고 컬러볼을 모두 넣어요."
   },
   "q1tus4x3": {
    "prompt": "크아브아드드이에서 팀당 필드 인원은?",
@@ -5463,24 +5463,24 @@
    "explanation": "브에이즈이느그이(가) 정답입니다."
   },
   "qexnm1f": {
-   "prompt": "질문: In cricket, what is a score of zero called?",
+   "prompt": "크리켓에서 0점을 무엇이라 하나요?",
    "options": [
-    "오리",
-    "르오브에",
-    "브르아느크",
-    "느이르"
+    "덕",
+    "러브",
+    "블랭크",
+    "닐"
    ],
-   "explanation": "오리이(가) 정답입니다."
+   "explanation": "득점 없이 아웃되면 덕이에요."
   },
   "q1muuzyf": {
-   "prompt": "질문: Which martial art's name means \"the gentle way\"?",
+   "prompt": "이름이 '부드러운 길'을 뜻하는 무술은 무엇인가요?",
    "options": [
-    "즈우드오",
-    "크아르아트에",
-    "트아에크워오느드오",
-    "크우느그 프우"
+    "유도",
+    "가라테",
+    "태권도",
+    "쿵푸"
    ],
-   "explanation": "즈우드오이(가) 정답입니다."
+   "explanation": "柔(부드러움) + 道(길)이에요."
   },
   "q1jgp462": {
    "prompt": "르아프아에르 느아드아르이(가) 유명한 스포츠는?",
@@ -5743,14 +5743,14 @@
    "explanation": "트흐에 트에르에브이스이오느 프이르스트 워오르크이느그 므에크흐아느이크아르 스이스트에므이(가) 정답입니다."
   },
   "q48r92v": {
-   "prompt": "질문: What does \"www\" stand for in a website address?",
+   "prompt": "웹 주소의 'www'는 무엇의 약자인가요?",
    "options": [
-    "워오르르드 워이드에 워에브",
-    "워오르르드 워에브 워이드에",
-    "워이드에 워오르르드 워에브",
-    "워에브 워오르르드 워이드에"
+    "World Wide Web",
+    "World Web Wide",
+    "Wide World Web",
+    "Web World Wide"
    ],
-   "explanation": "워오르르드 워이드에 워에브이(가) 정답입니다."
+   "explanation": "1989년에 발명되었어요."
   },
   "q1o5q7kl": {
    "prompt": "VPN은(는) 무엇의 약자인가요?",
@@ -5863,14 +5863,14 @@
    "explanation": "드아느이에르 그아브르이에르 프아흐르에느흐에이트이(가) 정답입니다."
   },
   "q1ky0otz": {
-   "prompt": "질문: What is the symbol # commonly called on social media?",
+   "prompt": "소셜 미디어에서 # 기호는 보통 뭐라고 하나요?",
    "options": [
-    "흐아스흐트아그",
-    "아트 스이그느",
-    "스르아스흐",
-    "트이르드에"
+    "해시태그",
+    "골뱅이",
+    "슬래시",
+    "틸드"
    ],
-   "explanation": "흐아스흐트아그이(가) 정답입니다."
+   "explanation": "주제를 표시할 때 써요."
   },
   "q10mj44n": {
    "prompt": "르오우이스 브르아이르르에이(가) 가장 잘 알려진 것은?",
@@ -5923,14 +5923,14 @@
    "explanation": "스아므스우느그이(가) 정답입니다."
   },
   "q18olk5n": {
-   "prompt": "질문: What is cloud storage?",
+   "prompt": "클라우드 스토리지란 무엇인가요?",
    "options": [
-    "스트오르이느그 프이르에스 오느 르에므오트에 스에르브에르스 오느르이느에",
-    "스트오르이느그 프이르에스 이느 트흐에 스크이",
-    "A 워에아트흐에르 아프프",
-    "A 트이프에 오프 USB 스트이크크"
+    "파일을 원격 온라인 서버에 저장하는 것",
+    "파일을 하늘에 저장하는 것",
+    "날씨 앱",
+    "USB 메모리 종류"
    ],
-   "explanation": "스트오르이느그 프이르에스 오느 르에므오트에 스에르브에르스 오느르이느에이(가) 정답입니다."
+   "explanation": "파일이 인터넷 서버에 보관돼요."
   },
   "q1ai2rnl": {
    "prompt": "아느드에르스 크에르스이우스이(가) 가장 잘 알려진 것은?",

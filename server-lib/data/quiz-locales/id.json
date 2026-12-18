@@ -63,14 +63,14 @@
    "explanation": "Jeff Koons adalah jawaban yang benar."
   },
   "qe9vwez": {
-   "prompt": "Pertanyaan: Which Russian doll nests inside copies of itself?",
+   "prompt": "Boneka Rusia mana yang bersarang di dalam salinan dirinya?",
    "options": [
     "Matryoshka",
-    "Babushka hat",
+    "topi babushka",
     "Kokeshi",
     "Pysanka"
    ],
-   "explanation": "Matryoshka adalah jawaban yang benar."
+   "explanation": "Boneka yang saling bersarang."
   },
   "qmrafnm": {
    "prompt": "Manakah yang ditulis oleh Leo Tolstoy?",
@@ -93,14 +93,14 @@
    "explanation": "Ernest Hemingway adalah jawaban yang benar."
   },
   "qt6it79": {
-   "prompt": "Pertanyaan: Which colour results from mixing red and yellow?",
+   "prompt": "Warna apa hasil mencampur merah dan kuning?",
    "options": [
-    "jeruk",
-    "Green",
-    "Pink",
-    "Purple"
+    "Oranye",
+    "Hijau",
+    "Merah muda",
+    "Ungu"
    ],
-   "explanation": "jeruk adalah jawaban yang benar."
+   "explanation": "Warna sekunder."
   },
   "qt3k5l": {
    "prompt": "Di negara mana kamu menemukan Galápagos Islands?",
@@ -133,14 +133,14 @@
    "explanation": "Leonardo da Vinci adalah jawaban yang benar."
   },
   "q1h63r1r": {
-   "prompt": "Pertanyaan: Which art movement is Pablo Picasso associated with founding?",
+   "prompt": "Gerakan seni apa yang dikaitkan dengan Pablo Picasso sebagai pelopornya?",
    "options": [
-    "Cubism",
-    "Impressionism",
-    "Surrealism",
-    "Pop Art"
+    "Kubisme",
+    "Impresionisme",
+    "Surrealisme",
+    "Seni Pop"
    ],
-   "explanation": "Cubism adalah jawaban yang benar."
+   "explanation": "Picasso dan Braque mengembangkan kubisme."
   },
   "qym6cm8": {
    "prompt": "Di negara mana kamu menemukan Banff National Park?",
@@ -153,14 +153,14 @@
    "explanation": "Kanada adalah jawaban yang benar."
   },
   "q1lj16e9": {
-   "prompt": "Pertanyaan: What is a picture made from small pieces of coloured glass or stone called?",
+   "prompt": "Apa nama gambar yang terbuat dari potongan kecil kaca atau batu berwarna?",
    "options": [
-    "Mosaic",
-    "Fresco",
-    "Collage",
-    "Stencil"
+    "Mosaik",
+    "Lukisan dinding",
+    "Kolase",
+    "Setensilan"
    ],
-   "explanation": "Mosaic adalah bentuk yang benar."
+   "explanation": "Umum dalam seni Romawi dan Bizantium."
   },
   "qzzq3cw": {
    "prompt": "Siapa yang menulis \"Jane Eyre\"?",
@@ -213,14 +213,14 @@
    "explanation": "United Arab Emirates adalah jawaban yang benar."
   },
   "q1sczdwc": {
-   "prompt": "Pertanyaan: What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "prompt": "Apa nama festival Tiongkok dengan tarian naga dan singa pada Tahun Baru?",
    "options": [
-    "Lunar New Year (Spring Festival)",
-    "Mid-Autumn Festival",
+    "Tahun Baru Imlek (Festival Musim Semi)",
+    "Festival Pertengahan Musim Gugur",
     "Qingming",
-    "Dragon Boat Festival"
+    "Festival Perahu Naga"
    ],
-   "explanation": "Lunar New Year (Spring Festival) adalah jawaban yang benar."
+   "explanation": "Menandai awal tahun kalender lunar."
   },
   "q19ui0h9": {
    "prompt": "Karya terkenal mana yang dibuat Frida Kahlo?",
@@ -513,14 +513,14 @@
    "explanation": "Pad Thai adalah jawaban yang benar."
   },
   "qb3pl7v": {
-   "prompt": "Pertanyaan: Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "prompt": "Minuman apa yang dibuat dari daun teh fermentasi dengan rasa seperti cuka?",
    "options": [
     "Kombucha",
     "Kefir",
     "Chai",
-    "Matcha"
+    "cocok"
    ],
-   "explanation": "Kombucha adalah jawaban yang benar."
+   "explanation": "Kombucha adalah teh manis yang difermentasi."
   },
   "q1kcrsk4": {
    "prompt": "Falafel berasal dari negara mana?",
@@ -543,24 +543,24 @@
    "explanation": "Meksiko adalah jawaban yang benar."
   },
   "q1m6zot1": {
-   "prompt": "Pertanyaan: Which nut is used to make marzipan?",
+   "prompt": "Kacang apa yang dipakai untuk marzipan?",
    "options": [
-    "Almond",
-    "Hazelnut",
-    "Walnut",
-    "Cashew"
+    "Badam",
+    "Kemiri",
+    "kenari",
+    "jambu mete"
    ],
-   "explanation": "Almond adalah jawaban yang benar."
+   "explanation": "Marzipan adalah pasta almond dan gula."
   },
   "qpa2ey1": {
-   "prompt": "Pertanyaan: Which pasta shape's name means \"little tongues\"?",
+   "prompt": "Bentuk pasta mana yang namanya berarti `lidah kecil`?",
    "options": [
-    "Linguine",
-    "Penne",
-    "Fusilli",
+    "Linguin",
+    "penne",
+    "Fusili",
     "Farfalle"
    ],
-   "explanation": "Linguine adalah jawaban yang benar."
+   "explanation": "Dari kata Italia `lingua`."
   },
   "qtl3qde": {
    "prompt": "Crème brûlée berasal dari negara mana?",
@@ -623,14 +623,14 @@
    "explanation": "Arepa adalah jawaban yang benar."
   },
   "q53aq6y": {
-   "prompt": "Pertanyaan: What is the main ingredient in a traditional pesto?",
+   "prompt": "Apa bahan utama pesto tradisional?",
    "options": [
-    "Basil",
-    "Parsley",
-    "Spinach",
-    "Mint"
+    "Kemangi",
+    "Peterseli",
+    "Bayam",
+    "daun mint"
    ],
-   "explanation": "Basil adalah jawaban yang benar."
+   "explanation": "Kemangi, kacang pinus, bawang, keju, dan minyak."
   },
   "q1iapo4n": {
    "prompt": "Hidangan mana yang berasal dari Jamaika?",
@@ -653,14 +653,14 @@
    "explanation": "Malaysia adalah jawaban yang benar."
   },
   "q1cqwxs7": {
-   "prompt": "Pertanyaan: Which vegetable is used to make pickles most commonly?",
+   "prompt": "Sayuran apa yang paling sering dipakai untuk acar?",
    "options": [
-    "mentimun",
+    "Timun",
     "wortel",
-    "bawang",
-    "paprika"
+    "Bawang bombai",
+    "Merica"
    ],
-   "explanation": "mentimun adalah jawaban yang benar."
+   "explanation": "Mentimun acar adalah acar klasik."
   },
   "q6n7e39": {
    "prompt": "Vegemite on toast berasal dari negara mana?",
@@ -683,24 +683,24 @@
    "explanation": "Pavlova adalah jawaban yang benar."
   },
   "q188jw8w": {
-   "prompt": "Pertanyaan: What type of food is Brie?",
+   "prompt": "Brie adalah jenis makanan apa?",
    "options": [
     "keju",
     "roti",
-    "sosis",
-    "Wine"
+    "Sosis",
+    "Anggur"
    ],
-   "explanation": "keju adalah jawaban yang benar."
+   "explanation": "Keju lembut asal Prancis."
   },
   "q1m69oqx": {
-   "prompt": "Pertanyaan: Which popular Italian dessert means \"pick me up\"?",
+   "prompt": "Hidangan penutup Italia populer mana yang artinya `angkat aku`?",
    "options": [
     "Tiramisu",
     "Panna cotta",
     "Cannoli",
     "Gelato"
    ],
-   "explanation": "Tiramisu adalah jawaban yang benar."
+   "explanation": "Dibuat dengan jari wanita yang direndam kopi."
   },
   "q67d7ot": {
    "prompt": "Hidangan mana yang berasal dari Georgia?",
@@ -713,14 +713,14 @@
    "explanation": "Khachapuri adalah jawaban yang benar."
   },
   "q1bxuynp": {
-   "prompt": "Pertanyaan: What is the main ingredient of guacamole?",
+   "prompt": "Apa bahan utama guacamole?",
    "options": [
-    "alpukat",
-    "kacang polong",
-    "mentimun",
-    "jeruk nipis"
+    "Alpukat",
+    "Kacang",
+    "Timun",
+    "Kapur"
    ],
-   "explanation": "alpukat adalah jawaban yang benar."
+   "explanation": "Alpukat yang dihaluskan."
   },
   "q5tmxq6": {
    "prompt": "Bánh mì berasal dari negara mana?",
@@ -773,14 +773,14 @@
    "explanation": "Uzbekistan adalah jawaban yang benar."
   },
   "q1p2arku": {
-   "prompt": "Pertanyaan: Which fruit is used to make guava jelly?",
+   "prompt": "Buah apa yang dipakai untuk membuat selai jambu?",
    "options": [
-    "Guava",
+    "Jambu biji",
     "apel",
-    "Grape",
+    "Anggur",
     "Quince"
    ],
-   "explanation": "Guava adalah jawaban yang benar."
+   "explanation": "Ada di namanya!"
   },
   "qi21mlj": {
    "prompt": "Hidangan mana yang berasal dari Indonesia?",
@@ -793,14 +793,14 @@
    "explanation": "Nasi goreng adalah jawaban yang benar."
   },
   "q1rgubkz": {
-   "prompt": "Pertanyaan: What is the Mexican drink \"agua de jamaica\" made from?",
+   "prompt": "Dari apa minuman Meksiko `agua de jamaica` dibuat?",
    "options": [
-    "Hibiscus flowers",
-    "mangga",
-    "Tamarind",
-    "nanas"
+    "Bunga kembang sepatu",
+    "buah mangga",
+    "Asam jawa",
+    "Nanas"
    ],
-   "explanation": "Hibiscus flowers adalah jawaban yang benar."
+   "explanation": "Minuman dingin dari bunga karkade (hibiscus)."
   },
   "q132me0v": {
    "prompt": "Risotto berasal dari negara mana?",
@@ -813,14 +813,14 @@
    "explanation": "Italia adalah jawaban yang benar."
   },
   "qlgd5w8": {
-   "prompt": "Pertanyaan: Which grain is used to make sushi rice?",
+   "prompt": "Biji apa yang dipakai untuk nasi sushi?",
    "options": [
-    "Short-grain rice",
-    "Basmati rice",
-    "Wild rice",
-    "Quinoa"
+    "Nasi berbiji pendek",
+    "Nasi basmati",
+    "Nasi liar",
+    "biji gandum"
    ],
-   "explanation": "Short-grain rice adalah jawaban yang benar."
+   "explanation": "Beras butir pendek yang lengket."
   },
   "q16g463f": {
    "prompt": "Hidangan mana yang berasal dari Denmark?",
@@ -863,14 +863,14 @@
    "explanation": "Bobotie adalah jawaban yang benar."
   },
   "q1l8acks": {
-   "prompt": "Pertanyaan: What is the main ingredient of hummus?",
+   "prompt": "Apa bahan utama hummus?",
    "options": [
-    "Chickpeas",
-    "Lentils",
-    "Beans",
-    "Peas"
+    "buncis",
+    "Lentil",
+    "kacang polong",
+    "Kacang polong"
    ],
-   "explanation": "Chickpeas adalah jawaban yang benar."
+   "explanation": "Kacang arab yang dihaluskan dengan tahini."
   },
   "q1m8utwa": {
    "prompt": "Feijoada berasal dari negara mana?",
@@ -893,14 +893,14 @@
    "explanation": "Denmark adalah jawaban yang benar."
   },
   "q13ghszp": {
-   "prompt": "Pertanyaan: What is the main ingredient in traditional French fries?",
+   "prompt": "Apa bahan utama kentang goreng tradisional?",
    "options": [
     "kentang",
-    "Sweet potato",
-    "Cassava",
+    "Ubi jalar",
+    "Singkong",
     "wortel"
    ],
-   "explanation": "kentang adalah jawaban yang benar."
+   "explanation": "Irisan kentang yang digoreng."
   },
   "qhyzj9g": {
    "prompt": "Adobo berasal dari negara mana?",
@@ -1033,14 +1033,14 @@
    "explanation": "Afrika adalah jawaban yang benar."
   },
   "qie80ev": {
-   "prompt": "Pertanyaan: Which city is known as the Big Apple?",
+   "prompt": "Kota mana yang dikenal sebagai `Big Apple`?",
    "options": [
     "New York",
     "Los Angeles",
     "Chicago",
     "Boston"
    ],
-   "explanation": "New York adalah jawaban yang benar."
+   "explanation": "Julukan yang populer pada 1920-an."
   },
   "qqk5pz2": {
    "prompt": "Apa ibu kota Senegal?",
@@ -1313,24 +1313,24 @@
    "explanation": "Eropa adalah jawaban yang benar."
   },
   "qzdbzjw": {
-   "prompt": "Pertanyaan: Which is the largest lake in the world by area?",
+   "prompt": "Danau mana yang terbesar di dunia menurut luas?",
    "options": [
-    "Caspian Sea",
-    "Lake Superior",
-    "Lake Victoria",
-    "Lake Baikal"
+    "Laut Kaspia",
+    "Danau Unggul",
+    "Danau Victoria",
+    "Danau Baikal"
    ],
-   "explanation": "Caspian Sea adalah jawaban yang benar."
+   "explanation": "Meski namanya laut, Kaspia adalah danau."
   },
   "qg7v83h": {
-   "prompt": "Pertanyaan: Which river flows through Baghdad?",
+   "prompt": "Sungai mana yang mengalir melalui Baghdad?",
    "options": [
-    "Tigris",
-    "Euphrates",
-    "Jordan",
-    "Nile"
+    "harimau",
+    "Efrat",
+    "Yordania",
+    "Nil"
    ],
-   "explanation": "Tigris adalah jawaban yang benar."
+   "explanation": "Baghdad terletak di tepi Sungai Tigris."
   },
   "qc6bbpa": {
    "prompt": "Apa ibu kota Amerika Serikat?",
@@ -1393,14 +1393,14 @@
    "explanation": "Minsk adalah jawaban yang benar."
   },
   "qt1s5b8": {
-   "prompt": "Pertanyaan: Venice is famous for canals. In which country is it?",
+   "prompt": "Venesia terkenal dengan kanal-kanalnya. Di negara mana ia berada?",
    "options": [
     "Italia",
     "Belanda",
     "Belgia",
-    "Croatia"
+    "Kroasia"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Venesia berada di timur laut Italia."
   },
   "q1r3k3a": {
    "prompt": "Apa ibu kota Nigeria?",
@@ -1493,24 +1493,24 @@
    "explanation": "Eropa adalah jawaban yang benar."
   },
   "qes5s1b": {
-   "prompt": "Pertanyaan: Which lake is the largest by area in Africa?",
+   "prompt": "Danau mana yang terbesar di Afrika menurut luas?",
    "options": [
-    "Lake Victoria",
-    "Lake Tanganyika",
-    "Lake Malawi",
-    "Lake Chad"
+    "Danau Victoria",
+    "Danau Tanganyika",
+    "Danau Malawi",
+    "Danau Cad"
    ],
-   "explanation": "Lake Victoria adalah jawaban yang benar."
+   "explanation": "Danau Victoria berbatasan dengan Uganda, Kenya, dan Tanzania."
   },
   "qiiiwog": {
-   "prompt": "Pertanyaan: How many continents are there on Earth (the common seven-continent model)?",
+   "prompt": "Berapa banyak benua di Bumi (model umum tujuh benua)?",
    "options": [
     "7",
     "5",
     "6",
     "8"
    ],
-   "explanation": "7 adalah jawaban yang benar."
+   "explanation": "Afrika, Antarktika, Asia, Eropa, Amerika Utara, Oseania, dan Amerika Selatan."
   },
   "q1mjgey7": {
    "prompt": "Mata uang apa yang dipakai di Uruguay?",
@@ -1533,14 +1533,14 @@
    "explanation": "Costa Rican colón adalah jawaban yang benar."
   },
   "q17ajb6e": {
-   "prompt": "Pertanyaan: How many sides does a hexagon have?",
+   "prompt": "Berapa sisi yang dimiliki segi enam?",
    "options": [
     "6",
     "5",
     "7",
     "8"
    ],
-   "explanation": "6 adalah jawaban yang benar."
+   "explanation": "`Hexa` berarti enam."
   },
   "q10hjkum": {
    "prompt": "Bagaimana menulis 99 dalam angka Romawi?",
@@ -1623,14 +1623,14 @@
    "explanation": "Uzbekistani som adalah jawaban yang benar."
   },
   "q1em4wud": {
-   "prompt": "Pertanyaan: What is the largest planet in our solar system?",
+   "prompt": "Planet apa yang terbesar di tata surya kita?",
    "options": [
     "Jupiter",
-    "Saturn",
-    "Neptune",
-    "Earth"
+    "Saturnus",
+    "Neptunus",
+    "Bumi"
    ],
-   "explanation": "Jupiter adalah jawaban yang benar."
+   "explanation": "Jupiter lebih dari dua kali massa semua planet lain digabung."
   },
   "q9b7ckf": {
    "prompt": "Bagaimana menulis 29 dalam angka Romawi?",
@@ -1693,14 +1693,14 @@
    "explanation": "Euro adalah jawaban yang benar."
   },
   "qbaqc9r": {
-   "prompt": "Pertanyaan: How many pieces are on a chessboard at the start of a game?",
+   "prompt": "Berapa buah bidak di papan catur saat permainan dimulai?",
    "options": [
     "32",
     "16",
     "24",
     "36"
    ],
-   "explanation": "32 adalah jawaban yang benar."
+   "explanation": "Setiap sisi mulai dengan 16 buah."
   },
   "qt7nx5x": {
    "prompt": "Angka Romawi CDXLIV adalah berapa?",
@@ -1713,14 +1713,14 @@
    "explanation": "444 adalah bentuk yang benar."
   },
   "q7l7ap2": {
-   "prompt": "Pertanyaan: Which famous ship sank on its maiden voyage in 1912?",
+   "prompt": "Kapal terkenal mana yang tenggelam dalam pelayaran perdananya pada 1912?",
    "options": [
-    "Titanic",
+    "Raksasa",
     "Lusitania",
-    "Queen Mary",
-    "Mayflower"
+    "Ratu Maria",
+    "bunga mayflower"
    ],
-   "explanation": "Titanic adalah jawaban yang benar."
+   "explanation": "RMS Titanic menabrak gunung es di Atlantik Utara."
   },
   "q1w0gcv7": {
    "prompt": "Mata uang apa yang dipakai di Belanda?",
@@ -1743,14 +1743,14 @@
    "explanation": "Convertible mark adalah jawaban yang benar."
   },
   "q13a4k6s": {
-   "prompt": "Pertanyaan: Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "prompt": "Mana yang lebih berat: satu kilogram bulu atau satu kilogram batu?",
    "options": [
-    "They weigh the same",
-    "Stone",
-    "Feathers",
-    "It depends on the weather"
+    "Beratnya sama",
+    "Batu",
+    "Bulu",
+    "Hal ini tergantung pada cuaca"
    ],
-   "explanation": "They weigh the same adalah jawaban yang benar."
+   "explanation": "Satu kilogram tetap satu kilogram."
   },
   "qagsb9s": {
    "prompt": "Angka Romawi LXIV adalah berapa?",
@@ -1803,14 +1803,14 @@
    "explanation": "Malagasy ariary adalah jawaban yang benar."
   },
   "q1afvuna": {
-   "prompt": "Pertanyaan: How many zeros are in one million?",
+   "prompt": "Berapa angka nol dalam satu juta?",
    "options": [
     "6",
     "5",
     "7",
     "9"
    ],
-   "explanation": "6 adalah jawaban yang benar."
+   "explanation": "1.000.000 memiliki enam nol."
   },
   "q58ji40": {
    "prompt": "Mata uang apa yang dipakai di Malaysia?",
@@ -1833,14 +1833,14 @@
    "explanation": "Libya adalah jawaban yang benar."
   },
   "q1aegvn5": {
-   "prompt": "Pertanyaan: What is the name of the imaginary line around the middle of the Earth?",
+   "prompt": "Apa nama garis imajiner di tengah Bumi?",
    "options": [
-    "Equator",
-    "Prime meridian",
-    "Tropic of Cancer",
-    "Arctic Circle"
+    "Khatulistiwa",
+    "Meridian utama",
+    "garis balik utara",
+    "Lingkaran Kutub Utara"
    ],
-   "explanation": "Equator adalah jawaban yang benar."
+   "explanation": "Khatulistiwa berada di lintang 0°."
   },
   "qu4dftg": {
    "prompt": "Angka Romawi XXIV adalah berapa?",
@@ -1863,14 +1863,14 @@
    "explanation": "Lek Albania adalah jawaban yang benar."
   },
   "q1s4p5ee": {
-   "prompt": "Pertanyaan: How many sides does a pentagon have?",
+   "prompt": "Berapa sisi yang dimiliki segi lima?",
    "options": [
     "5",
     "6",
     "4",
     "7"
    ],
-   "explanation": "5 adalah jawaban yang benar."
+   "explanation": "`Penta` berarti lima."
   },
   "qi9dpa1": {
    "prompt": "Mata uang apa yang dipakai di Uganda?",
@@ -1983,14 +1983,14 @@
    "explanation": "2000 adalah bentuk yang benar."
   },
   "qtfc3xc": {
-   "prompt": "Pertanyaan: Which colour do you get by mixing blue and yellow paint?",
+   "prompt": "Warna apa yang dihasilkan mencampur cat biru dan kuning?",
    "options": [
-    "Green",
-    "Purple",
-    "jeruk",
-    "Brown"
+    "Hijau",
+    "Ungu",
+    "Oranye",
+    "Cokelat"
    ],
-   "explanation": "Green adalah jawaban yang benar."
+   "explanation": "Biru dan kuning adalah warna primer yang membentuk hijau."
   },
   "q1wqbhzf": {
    "prompt": "Afghan afghani adalah mata uang negara mana?",
@@ -2033,14 +2033,14 @@
    "explanation": "1914 adalah jawaban yang benar."
   },
   "q1ckyv81": {
-   "prompt": "Pertanyaan: Who was the first woman to win a Nobel Prize?",
+   "prompt": "Siapa wanita pertama yang memenangkan Hadiah Nobel?",
    "options": [
     "Marie Curie",
-    "Mother Teresa",
+    "Bunda Teresa",
     "Rosalind Franklin",
     "Florence Nightingale"
    ],
-   "explanation": "Marie Curie adalah jawaban yang benar."
+   "explanation": "Menang dalam Fisika pada 1903."
   },
   "q7adp7x": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Vasco da Gama?",
@@ -2123,14 +2123,14 @@
    "explanation": "Kwame Nkrumah adalah jawaban yang benar."
   },
   "q5cwxqz": {
-   "prompt": "Pertanyaan: Who invented the first practical printing press in Europe?",
+   "prompt": "Siapa yang menciptakan mesin cetak praktis pertama di Eropa?",
    "options": [
     "Johannes Gutenberg",
     "William Caxton",
     "Leonardo da Vinci",
-    "Benjamin Franklin"
+    "Benyamin Franklin"
    ],
-   "explanation": "Johannes Gutenberg adalah jawaban yang benar."
+   "explanation": "Sekitar 1440 di Mainz."
   },
   "q1nw4l57": {
    "prompt": "Pada tahun berapa: Napoleon was defeated at the Battle of Waterloo?",
@@ -2213,24 +2213,24 @@
    "explanation": "1869 adalah jawaban yang benar."
   },
   "qvisjfy": {
-   "prompt": "Pertanyaan: Who painted the ceiling of the Sistine Chapel?",
+   "prompt": "Siapa yang melukis langit-langit Kapel Sistina?",
    "options": [
     "Michelangelo",
     "Leonardo da Vinci",
     "Raphael",
     "Donatello"
    ],
-   "explanation": "Michelangelo adalah jawaban yang benar."
+   "explanation": "Dilukis antara 1508 dan 1512."
   },
   "q9r4m8u": {
-   "prompt": "Pertanyaan: What was the name of the first artificial satellite, launched in 1957?",
+   "prompt": "Apa nama satelit buatan pertama, diluncurkan pada 1957?",
    "options": [
     "Sputnik 1",
-    "Explorer 1",
-    "Vostok 1",
+    "Penjelajah 1",
+    "Timur 1",
     "Apollo 1"
    ],
-   "explanation": "Sputnik 1 adalah jawaban yang benar."
+   "explanation": "Diluncurkan oleh Uni Soviet."
   },
   "q1egk6uy": {
    "prompt": "Tokoh sejarah mana yang paling terkait dengan Kenya masa kini?",
@@ -2243,14 +2243,14 @@
    "explanation": "Jomo Kenyatta adalah jawaban yang benar."
   },
   "qttt2kc": {
-   "prompt": "Pertanyaan: Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "prompt": "Ratu Mesir mana yang bersekutu dengan Julius Caesar dan Mark Antony?",
    "options": [
     "Cleopatra",
     "Nefertiti",
     "Hatshepsut",
     "Nefertari"
    ],
-   "explanation": "Cleopatra adalah jawaban yang benar."
+   "explanation": "Cleopatra VII adalah penguasa Ptolemaik terakhir yang aktif."
   },
   "qia72ne": {
    "prompt": "Pada tahun berapa: The Wall Street Crash began?",
@@ -2273,24 +2273,24 @@
    "explanation": "1876 adalah jawaban yang benar."
   },
   "q1fhdo4w": {
-   "prompt": "Pertanyaan: Which ancient civilisation built the pyramids of Giza?",
+   "prompt": "Peradaban kuno mana yang membangun piramida Giza?",
    "options": [
-    "Ancient Egyptians",
-    "Romans",
-    "Aztecs",
-    "Greeks"
+    "Orang Mesir Kuno",
+    "Roma",
+    "suku Aztec",
+    "orang Yunani"
    ],
-   "explanation": "Ancient Egyptians adalah jawaban yang benar."
+   "explanation": "Dibangun sekitar 2500 SM."
   },
   "qr6pnl7": {
-   "prompt": "Pertanyaan: Which explorer first reached India by sea from Europe around Africa?",
+   "prompt": "Penjelajah mana yang pertama mencapai India melalui laut dari Eropa mengelilingi Afrika?",
    "options": [
     "Vasco da Gama",
-    "Marco Polo",
+    "Marcopolo",
     "Ferdinand Magellan",
     "Amerigo Vespucci"
    ],
-   "explanation": "Vasco da Gama adalah jawaban yang benar."
+   "explanation": "Tiba di Calicut pada 1498."
   },
   "q1sl72wj": {
    "prompt": "Pada tahun berapa: Pompeii was buried by the eruption of Mount Vesuvius?",
@@ -2313,14 +2313,14 @@
    "explanation": "Italia adalah jawaban yang benar."
   },
   "q10yr0rt": {
-   "prompt": "Pertanyaan: Which Mughal emperor built the Taj Mahal?",
+   "prompt": "Kaisar Mughal mana yang membangun Taj Mahal?",
    "options": [
     "Shah Jahan",
     "Akbar",
     "Babur",
     "Aurangzeb"
    ],
-   "explanation": "Shah Jahan adalah jawaban yang benar."
+   "explanation": "Dibangun untuk mengenang Mumtaz Mahal."
   },
   "q1ev41dy": {
    "prompt": "Pada tahun berapa: The Boston Tea Party took place?",
@@ -2333,14 +2333,14 @@
    "explanation": "1773 adalah jawaban yang benar."
   },
   "qgcmr3t": {
-   "prompt": "Pertanyaan: Who was the British prime minister for most of World War II?",
+   "prompt": "Siapa perdana menteri Britania untuk sebagian besar Perang Dunia II?",
    "options": [
     "Winston Churchill",
     "Neville Chamberlain",
     "Clement Attlee",
     "Anthony Eden"
    ],
-   "explanation": "Winston Churchill adalah jawaban yang benar."
+   "explanation": "Churchill memimpin dari 1940 hingga 1945."
   },
   "q1y2wxu": {
    "prompt": "Pada tahun berapa: The French Revolution began (storming of the Bastille)?",
@@ -2423,14 +2423,14 @@
    "explanation": "Ghana adalah jawaban yang benar."
   },
   "q3trwdw": {
-   "prompt": "Pertanyaan: Which wall was built to protect Chinese states from northern invasions?",
+   "prompt": "Tembok apa yang dibangun untuk melindungi negara-negara Tiongkok dari invasi utara?",
    "options": [
-    "Great Wall",
-    "Hadrian's Wall",
-    "Berlin Wall",
-    "Wall of Babylon"
+    "Tembok Besar",
+    "Tembok Hadrian",
+    "Tembok Berlin",
+    "Tembok Babel"
    ],
-   "explanation": "Great Wall adalah jawaban yang benar."
+   "explanation": "Dibangun dan dibongkar ulang selama banyak dinasti."
   },
   "q1bp8y1l": {
    "prompt": "Tokoh sejarah mana yang paling terkait dengan Venezuela masa kini?",
@@ -2453,14 +2453,14 @@
    "explanation": "Jepang adalah jawaban yang benar."
   },
   "q1aelpzc": {
-   "prompt": "Pertanyaan: Which civilisation built Machu Picchu?",
+   "prompt": "Peradaban mana yang membangun Machu Picchu?",
    "options": [
-    "Inca",
+    "suku Inca",
     "Maya",
-    "Aztec",
+    "suku Aztec",
     "Olmec"
    ],
-   "explanation": "Inca adalah jawaban yang benar."
+   "explanation": "Dibangun pada abad ke-15 di Andes."
   },
   "q769pyy": {
    "prompt": "Pada tahun berapa: The United Nations was founded?",
@@ -2483,14 +2483,14 @@
    "explanation": "2003 adalah jawaban yang benar."
   },
   "qicyhai": {
-   "prompt": "Pertanyaan: Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "prompt": "Kota mana yang dihancurkan oleh Gunung Vesuvius pada 79 M?",
    "options": [
-    "Pompeii",
+    "Pompei",
     "Roma",
     "Athena",
-    "Carthage"
+    "Kartago"
    ],
-   "explanation": "Pompeii adalah bentuk yang benar."
+   "explanation": "Abu memelihara kota Romawi Pompeii."
   },
   "q1fd2bxx": {
    "prompt": "Pada tahun berapa: The Soviet Union dissolved?",
@@ -2513,14 +2513,14 @@
    "explanation": "Ini bentuk jamak dalam bahasa Inggris."
   },
   "qnjiajr": {
-   "prompt": "Pertanyaan: Which language is written in Hangul?",
+   "prompt": "Bahasa apa yang ditulis dengan Hangul?",
    "options": [
     "bahasa Korea",
     "bahasa Jepang",
     "bahasa Tionghoa",
     "Thai"
    ],
-   "explanation": "bahasa Korea adalah jawaban yang benar."
+   "explanation": "Hangul diciptakan pada abad ke-15."
   },
   "q16dd0pf": {
    "prompt": "\"Dzień dobry\" berarti halo dalam bahasa apa?",
@@ -2743,14 +2743,14 @@
    "explanation": "Ini sinonim dalam bahasa Inggris."
   },
   "q1tviq1l": {
-   "prompt": "Pertanyaan: What does \"hit the sack\" mean?",
+   "prompt": "Apa arti idiom Inggris `hit the sack`?",
    "options": [
-    "Go to bed",
-    "Start a fight",
-    "Go shopping",
-    "Work hard"
+    "Pergi tidur",
+    "Mulailah perkelahian",
+    "Pergi berbelanja",
+    "Bekerja keras"
    ],
-   "explanation": "Go to bed adalah jawaban yang benar."
+   "explanation": "Pergi tidur."
   },
   "qsay9h9": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"strange\"?",
@@ -2813,24 +2813,24 @@
    "explanation": "Ini antonim dalam bahasa Inggris."
   },
   "q15nxcgw": {
-   "prompt": "Pertanyaan: How many lines does a sonnet traditionally have?",
+   "prompt": "Berapa baris yang dimiliki soneta secara tradisional?",
    "options": [
     "14",
     "10",
     "12",
     "16"
    ],
-   "explanation": "14 adalah jawaban yang benar."
+   "explanation": "Soneta Shakespeare dan Petrarka memiliki 14 baris."
   },
   "q10yd6sb": {
-   "prompt": "Pertanyaan: Which language gave English the word \"pyjamas\"?",
+   "prompt": "Bahasa apa yang memberi bahasa Inggris kata `pyjamas`?",
    "options": [
-    "Hindi / Urdu (from Persian)",
+    "Hindi / Urdu (dari bahasa Persia)",
     "bahasa Prancis",
     "bahasa Spanyol",
     "bahasa Arab"
    ],
-   "explanation": "Hindi / Urdu (from Persian) adalah jawaban yang benar."
+   "explanation": "Dari `pāy-jāma`, pakaian kaki."
   },
   "qx8j2m4": {
    "prompt": "Dalam bahasa Inggris, apa lawan kata dari \"asleep\"?",
@@ -2883,14 +2883,14 @@
    "explanation": "Ini sinonim dalam bahasa Inggris."
   },
   "qhfuqu2": {
-   "prompt": "Pertanyaan: Which language gave English the word \"chocolate\"?",
+   "prompt": "Bahasa apa yang memberi bahasa Inggris kata `chocolate`?",
    "options": [
-    "Nahuatl (Aztec)",
+    "Nahuatl (Aztek)",
     "bahasa Spanyol",
     "bahasa Prancis",
     "Quechua"
    ],
-   "explanation": "Nahuatl (Aztec) adalah jawaban yang benar."
+   "explanation": "Dari Nahuatl melalui bahasa Spanyol."
   },
   "qufaasv": {
    "prompt": "Dalam bahasa Inggris, apa lawan kata dari \"early\"?",
@@ -2903,14 +2903,14 @@
    "explanation": "Ini antonim dalam bahasa Inggris."
   },
   "q4pfat8": {
-   "prompt": "Pertanyaan: Extreme exaggeration for effect is called what?",
+   "prompt": "Apa sebutan untuk berlebihan ekstrem demi efek?",
    "options": [
-    "Hyperbole",
-    "Irony",
-    "Alliteration",
+    "Hiperbola",
+    "Ironi",
+    "Aliterasi",
     "Onomatopoeia"
    ],
-   "explanation": "Hyperbole adalah jawaban yang benar."
+   "explanation": "\"Sudah kubilang jutaan kali\" adalah contoh hiperbola."
   },
   "q1bvbqg6": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"stubborn\"?",
@@ -2953,14 +2953,14 @@
    "explanation": "Lithuanian adalah jawaban yang benar."
   },
   "q1qhpn1n": {
-   "prompt": "Pertanyaan: What does the idiom \"piece of cake\" mean?",
+   "prompt": "Apa arti idiom Inggris `piece of cake`?",
    "options": [
-    "Something very easy",
-    "Reward",
-    "Porsi kecil",
-    "Perayaan"
+    "Sesuatu yang sangat mudah",
+    "Sebuah hadiah",
+    "Sebagian kecil",
+    "Sebuah perayaan"
    ],
-   "explanation": "Something very easy adalah jawaban yang benar."
+   "explanation": "Tugas yang sangat mudah."
   },
   "q2kp5sq": {
    "prompt": "Dalam bahasa Inggris, apa bentuk jamak dari \"ox\"?",
@@ -2983,14 +2983,14 @@
    "explanation": "Ini antonim dalam bahasa Inggris."
   },
   "q1449iul": {
-   "prompt": "Pertanyaan: Which is the official language of Brazil?",
+   "prompt": "Apa bahasa resmi Brasil?",
    "options": [
     "bahasa Portugis",
     "bahasa Spanyol",
-    "Brazilian",
+    "Brazil",
     "bahasa Prancis"
    ],
-   "explanation": "bahasa Portugis adalah jawaban yang benar."
+   "explanation": "Brasil adalah bekas koloni Portugal."
   },
   "q1xkd3js": {
    "prompt": "\"Sawasdee\" berarti halo dalam bahasa apa?",
@@ -3033,14 +3033,14 @@
    "explanation": "Sofia Coppola adalah jawaban yang benar."
   },
   "q1njbwxo": {
-   "prompt": "Pertanyaan: Which studio made \"Spirited Away\"?",
+   "prompt": "Studio mana yang membuat `Spirited Away`?",
    "options": [
     "Studio Ghibli",
     "Pixar",
-    "Toei Animation",
+    "Animasi Toei",
     "Laika"
    ],
-   "explanation": "Studio Ghibli adalah jawaban yang benar."
+   "explanation": "Disutradarai oleh Hayao Miyazaki."
   },
   "q17q7g34": {
    "prompt": "Siapa yang menyutradarai \"The Social Network\"?",
@@ -3083,14 +3083,14 @@
    "explanation": "Stanley Kubrick adalah jawaban yang benar."
   },
   "q13ipt8p": {
-   "prompt": "Pertanyaan: The Golden Lion is the top award of which film festival?",
+   "prompt": "Singa Emas adalah penghargaan tertinggi festival film mana?",
    "options": [
-    "Venice",
+    "Venesia",
     "Berlin",
     "Cannes",
     "Toronto"
    ],
-   "explanation": "Venice adalah jawaban yang benar."
+   "explanation": "Festival Film Venesia."
   },
   "q19zhgvc": {
    "prompt": "Di film atau serial mana Mary Poppins muncul?",
@@ -3243,14 +3243,14 @@
    "explanation": "Pather Panchali adalah jawaban yang benar."
   },
   "qjbmhnv": {
-   "prompt": "Pertanyaan: Which film features a boy and a tiger stranded on a lifeboat?",
+   "prompt": "Film mana yang menampilkan anak laki-laki dan harimau terdampar di sekoci?",
    "options": [
-    "Life of Pi",
-    "Cast Away",
-    "The Jungle Book",
-    "Castaway on the Moon"
+    "Kehidupan Pi",
+    "Membuang",
+    "Buku Hutan",
+    "Terbuang di Bulan"
    ],
-   "explanation": "Life of Pi adalah jawaban yang benar."
+   "explanation": "Berdasarkan novel Yann Martel."
   },
   "qj9httu": {
    "prompt": "Karakter mana yang muncul di The Office (US)?",
@@ -3363,14 +3363,14 @@
    "explanation": "Casablanca adalah jawaban yang benar."
   },
   "q16rl9go": {
-   "prompt": "Pertanyaan: What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "prompt": "Siapa nama singa dalam `The Chronicles of Narnia`?",
    "options": [
     "Aslan",
     "Simba",
     "Mufasa",
     "Leo"
    ],
-   "explanation": "Aslan adalah jawaban yang benar."
+   "explanation": "Aslan adalah singa agung Narnia."
   },
   "q1d7ttpu": {
    "prompt": "Film mana yang disutradarai Ridley Scott?",
@@ -3423,14 +3423,14 @@
    "explanation": "Akira Kurosawa adalah jawaban yang benar."
   },
   "q1xbk8o9": {
-   "prompt": "Pertanyaan: Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "prompt": "Serial TV mana yang berlatar di kota fiksi Hawkins, Indiana?",
    "options": [
-    "Stranger Things",
-    "Twin Peaks",
+    "Hal Asing",
+    "Puncak Kembar",
     "Riverdale",
-    "Wednesday"
+    "Rabu"
    ],
-   "explanation": "Stranger Things adalah jawaban yang benar."
+   "explanation": "Netflix, sejak 2016."
   },
   "q1niqcxa": {
    "prompt": "Di film atau serial mana Carl Fredricksen muncul?",
@@ -3453,14 +3453,14 @@
    "explanation": "Lost in Translation adalah jawaban yang benar."
   },
   "q1j7sdd6": {
-   "prompt": "Pertanyaan: Which Disney film features the song \"Let It Go\"?",
+   "prompt": "Film Disney mana yang menampilkan lagu `Let It Go`?",
    "options": [
-    "Frozen",
+    "Beku",
     "Moana",
-    "Tangled",
+    "Kusut",
     "Encanto"
    ],
-   "explanation": "Frozen adalah jawaban yang benar."
+   "explanation": "Dinyanyikan oleh Elsa pada 2013."
   },
   "qkyhyge": {
    "prompt": "Di film atau serial mana Walter White muncul?",
@@ -3593,14 +3593,14 @@
    "explanation": "Jerman adalah jawaban yang benar."
   },
   "qwepzlr": {
-   "prompt": "Pertanyaan: Which British band was known as the \"Fab Four\"?",
+   "prompt": "Band Britania mana yang dikenal sebagai `Fab Four`?",
    "options": [
     "The Beatles",
-    "The Rolling Stones",
+    "Batu Bergulir",
     "ratu",
-    "The Kinks"
+    "Ketegaran"
    ],
-   "explanation": "The Beatles adalah jawaban yang benar."
+   "explanation": "John, Paul, George, dan Ringo."
   },
   "qabw1tr": {
    "prompt": "Rammstein berasal dari negara mana?",
@@ -3653,24 +3653,24 @@
    "explanation": "Britania Raya adalah jawaban yang benar."
   },
   "qqznide": {
-   "prompt": "Pertanyaan: How many strings does a standard guitar have?",
+   "prompt": "Berapa senar pada gitar standar?",
    "options": [
     "6",
     "4",
     "5",
     "7"
    ],
-   "explanation": "6 adalah jawaban yang benar."
+   "explanation": "Gitar standar memiliki enam senar."
   },
   "qj6guvz": {
-   "prompt": "Pertanyaan: What does \"a cappella\" mean?",
+   "prompt": "Apa arti `a cappella`?",
    "options": [
-    "Singing without instruments",
-    "Singing very loudly",
-    "Singing in a church",
-    "Singing in Italian"
+    "Bernyanyi tanpa instrumen",
+    "Bernyanyi dengan sangat keras",
+    "Bernyanyi di gereja",
+    "Bernyanyi dalam bahasa Italia"
    ],
-   "explanation": "Singing without instruments adalah jawaban yang benar."
+   "explanation": "Hanya suara, tanpa instrumen."
   },
   "qwuf0dz": {
    "prompt": "Komposer Maurice Ravel berasal dari negara mana?",
@@ -3713,14 +3713,14 @@
    "explanation": "keyboard adalah jawaban yang benar."
   },
   "q66agmw": {
-   "prompt": "Pertanyaan: What does \"piano\" mean as a musical instruction?",
+   "prompt": "Apa arti `piano` sebagai petunjuk musik?",
    "options": [
-    "Soft",
-    "Loud",
-    "Fast",
-    "Smoothly"
+    "Lembut",
+    "Keras",
+    "Cepat",
+    "Lancar"
    ],
-   "explanation": "Soft adalah jawaban yang benar."
+   "explanation": "Piano (p) berarti lembut."
   },
   "q1jdx1bg": {
    "prompt": "banjo termasuk keluarga alat musik mana?",
@@ -3773,14 +3773,14 @@
    "explanation": "Brass adalah jawaban yang benar."
   },
   "q1bt5oss": {
-   "prompt": "Pertanyaan: Which musical instrument has pedals and pipes and is often found in churches?",
+   "prompt": "Alat musik mana yang punya pedal dan pipa serta sering ada di gereja?",
    "options": [
-    "Pipe organ",
-    "Harpsichord",
+    "Organ pipa",
+    "Piano kuno",
     "Piano",
     "Harmonium"
    ],
-   "explanation": "Pipe organ adalah jawaban yang benar."
+   "explanation": "Organ pipa."
   },
   "q15a1vvj": {
    "prompt": "french horn termasuk keluarga alat musik mana?",
@@ -3863,24 +3863,24 @@
    "explanation": "Rusia adalah jawaban yang benar."
   },
   "qjurzyl": {
-   "prompt": "Pertanyaan: How many lines are on a standard musical staff?",
+   "prompt": "Berapa garis pada paranada musik standar?",
    "options": [
     "5",
     "4",
     "6",
     "7"
    ],
-   "explanation": "5 adalah jawaban yang benar."
+   "explanation": "Paranada memiliki lima garis dan empat ruang."
   },
   "q1i5d6ja": {
-   "prompt": "Pertanyaan: Which famous music festival was held in 1969 on a farm in New York State?",
+   "prompt": "Festival musik terkenal apa yang diadakan pada 1969 di peternakan negara bagian New York?",
    "options": [
-    "Woodstock",
+    "batang kayu",
     "Glastonbury",
-    "Coachella",
-    "Live Aid"
+    "Pelatihella",
+    "Bantuan Langsung"
    ],
-   "explanation": "Woodstock adalah jawaban yang benar."
+   "explanation": "Woodstock menarik sekitar 400.000 orang."
   },
   "qt174bp": {
    "prompt": "INXS berasal dari negara mana?",
@@ -3893,14 +3893,14 @@
    "explanation": "Australia adalah jawaban yang benar."
   },
   "q1h9b3lm": {
-   "prompt": "Pertanyaan: Which Korean group performed \"Dynamite\" in 2020?",
+   "prompt": "Grup Korea mana yang merilis `Dynamite` pada 2020?",
    "options": [
     "BTS",
-    "Blackpink",
+    "hitam merah muda",
     "EXO",
-    "Stray Kids"
+    "Anak-Anak Tersesat"
    ],
-   "explanation": "BTS adalah jawaban yang benar."
+   "explanation": "Single berbahasa Inggris penuh pertama BTS."
   },
   "qh37sgn": {
    "prompt": "Édith Piaf berasal dari negara mana?",
@@ -3923,14 +3923,14 @@
    "explanation": "Finlandia adalah jawaban yang benar."
   },
   "qq4g53v": {
-   "prompt": "Pertanyaan: Which composer wrote \"The Four Seasons\"?",
+   "prompt": "Komposer mana yang menulis `The Four Seasons`?",
    "options": [
     "Antonio Vivaldi",
     "Johann Sebastian Bach",
     "Wolfgang Amadeus Mozart",
     "George Frideric Handel"
    ],
-   "explanation": "Antonio Vivaldi adalah jawaban yang benar."
+   "explanation": "Empat konserto biola dari tahun 1720-an."
   },
   "qgxbods": {
    "prompt": "Komposer Johannes Brahms berasal dari negara mana?",
@@ -4013,14 +4013,14 @@
    "explanation": "burung adalah jawaban yang benar."
   },
   "q1leuq9s": {
-   "prompt": "Pertanyaan: Which big cat has spots called rosettes and climbs trees with its prey?",
+   "prompt": "Kucing besar mana yang punya bintik `rosette` dan memanjat pohon dengan mangsanya?",
    "options": [
     "macan tutul",
-    "cheetah",
+    "Cheetah",
     "singa",
     "Lynx"
    ],
-   "explanation": "macan tutul adalah jawaban yang benar."
+   "explanation": "Macan tutul menyimpan mangsa di pohon."
   },
   "qntsieq": {
    "prompt": "echidna termasuk jenis hewan apa?",
@@ -4153,24 +4153,24 @@
    "explanation": "Reptile adalah jawaban yang benar."
   },
   "q1ojk6lk": {
-   "prompt": "Pertanyaan: Which part of the plant absorbs water from the soil?",
+   "prompt": "Bagian tanaman mana yang menyerap air dari tanah?",
    "options": [
-    "Roots",
-    "Leaves",
-    "Flowers",
-    "Stem"
+    "Akar",
+    "Daun-daun",
+    "Bunga",
+    "Tangkai"
    ],
-   "explanation": "Roots adalah jawaban yang benar."
+   "explanation": "Akar menyerap air dan mineral."
   },
   "q1739k5d": {
-   "prompt": "Pertanyaan: What is the layer of gas that protects Earth from UV rays?",
+   "prompt": "Apa nama lapisan gas yang melindungi Bumi dari sinar UV?",
    "options": [
-    "Ozone layer",
-    "Troposphere",
-    "Ionosphere",
-    "Magnetosphere"
+    "Lapisan ozon",
+    "Troposfer",
+    "Ionosfir",
+    "Magnetosfer"
    ],
-   "explanation": "Ozone layer adalah jawaban yang benar."
+   "explanation": "Ozon menyerap cahaya ultraviolet."
   },
   "q1sxtfr0": {
    "prompt": "Apa nama anak kalkun?",
@@ -4193,14 +4193,14 @@
    "explanation": "burung adalah jawaban yang benar."
   },
   "q1pomhap": {
-   "prompt": "Pertanyaan: How many hearts does an octopus have?",
+   "prompt": "Berapa jantung yang dimiliki gurita?",
    "options": [
     "3",
     "1",
     "2",
     "8"
    ],
-   "explanation": "3 adalah jawaban yang benar."
+   "explanation": "Dua memompa darah ke insang dan satu ke tubuh."
   },
   "q1ncx6cd": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok rhinos?",
@@ -4213,24 +4213,24 @@
    "explanation": "Kecelakaan adalah jawaban yang benar."
   },
   "qouzw34": {
-   "prompt": "Pertanyaan: What do koalas mainly eat?",
+   "prompt": "Apa makanan utama koala?",
    "options": [
-    "Eucalyptus leaves",
-    "bambu",
-    "Insects",
-    "rumput"
+    "Daun kayu putih",
+    "Bambu",
+    "Serangga",
+    "Rumput"
    ],
-   "explanation": "Eucalyptus leaves adalah jawaban yang benar."
+   "explanation": "Eucalyptus beracun bagi sebagian besar hewan."
   },
   "q46ify4": {
-   "prompt": "Pertanyaan: Which bird has the largest wingspan?",
+   "prompt": "Burung mana yang memiliki rentang sayap terbesar?",
    "options": [
-    "Wandering albatross",
-    "Andean condor",
-    "Golden eagle",
-    "Pelican"
+    "Elang laut yang mengembara",
+    "Kondor Andes",
+    "Elang emas",
+    "Pelikan"
    ],
-   "explanation": "Wandering albatross adalah jawaban yang benar."
+   "explanation": "Hingga sekitar 3,5 m."
   },
   "q1pihr9o": {
    "prompt": "Apa nama anak eel?",
@@ -4343,14 +4343,14 @@
    "explanation": "Sekolah adalah jawaban yang benar."
   },
   "q1j17ujf": {
-   "prompt": "Pertanyaan: What is the only continent without native snakes?",
+   "prompt": "Benua mana satu-satunya tanpa ular asli?",
    "options": [
     "Antarktika",
     "Australia",
     "Eropa",
     "Amerika Selatan"
    ],
-   "explanation": "Antarktika adalah jawaban yang benar."
+   "explanation": "Terlalu dingin untuk reptil."
   },
   "q1r2prjf": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok crocodiles?",
@@ -4413,14 +4413,14 @@
    "explanation": "burung adalah jawaban yang benar."
   },
   "q1krwapz": {
-   "prompt": "Pertanyaan: What colour is a polar bear's skin?",
+   "prompt": "Apa warna kulit beruang kutub?",
    "options": [
-    "Black",
-    "White",
-    "Pink",
-    "Grey"
+    "Hitam",
+    "Putih",
+    "Berwarna merah muda",
+    "Abu-abu"
    ],
-   "explanation": "Black adalah jawaban yang benar."
+   "explanation": "Kulit hitam di bawah bulu tembus pandang."
   },
   "q1hx2ba3": {
    "prompt": "piranha termasuk jenis hewan apa?",
@@ -4483,14 +4483,14 @@
    "explanation": "Fry adalah jawaban yang benar."
   },
   "q98zwm2": {
-   "prompt": "Pertanyaan: Which tree's leaf appears on Canada's flag?",
+   "prompt": "Daun pohon mana yang ada di bendera Kanada?",
    "options": [
     "Maple",
-    "Oak",
+    "Ek",
     "Birch",
-    "Pine"
+    "Pinus"
    ],
-   "explanation": "Maple adalah jawaban yang benar."
+   "explanation": "Daun maple merah."
   },
   "q16gtnbc": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok whales?",
@@ -4533,14 +4533,14 @@
    "explanation": "Carl Linnaeus adalah jawaban yang benar."
   },
   "qqm4gce": {
-   "prompt": "Pertanyaan: What do we call animals that eat only plants?",
+   "prompt": "Apa sebutan untuk hewan yang hanya memakan tumbuhan?",
    "options": [
-    "Herbivores",
-    "Carnivores",
-    "Omnivores",
-    "Insectivores"
+    "Herbivora",
+    "Karnivora",
+    "Omnivora",
+    "Pemakan serangga"
    ],
-   "explanation": "Herbivores adalah jawaban yang benar."
+   "explanation": "Herbivora memakan tumbuhan."
   },
   "qo9s0jj": {
    "prompt": "Berapa nomor atom Helium?",
@@ -4573,14 +4573,14 @@
    "explanation": "K adalah jawaban yang benar."
   },
   "q1bboydj": {
-   "prompt": "Pertanyaan: What carries oxygen in red blood cells?",
+   "prompt": "Apa yang membawa oksigen dalam sel darah merah?",
    "options": [
-    "Haemoglobin",
+    "Hemoglobin",
     "Insulin",
     "Keratin",
-    "Collagen"
+    "Kolagen"
    ],
-   "explanation": "Haemoglobin adalah jawaban yang benar."
+   "explanation": "Hemoglobin mengikat oksigen."
   },
   "q843pry": {
    "prompt": "Unsur mana yang punya simbol kimia Cd?",
@@ -4663,14 +4663,14 @@
    "explanation": "N adalah jawaban yang benar."
   },
   "q6e15nd": {
-   "prompt": "Pertanyaan: Which blood component helps clotting?",
+   "prompt": "Komponen darah mana yang membantu pembekuan?",
    "options": [
-    "Platelets",
-    "Red blood cells",
+    "Trombosit",
+    "Sel darah merah",
     "Plasma",
-    "White blood cells"
+    "Sel darah putih"
    ],
-   "explanation": "Platelets adalah jawaban yang benar."
+   "explanation": "Trombosit berkumpul untuk menghentikan pendarahan."
   },
   "qauyqvk": {
    "prompt": "Unsur mana yang punya simbol kimia Ra?",
@@ -4773,14 +4773,14 @@
    "explanation": "Manganese adalah jawaban yang benar."
   },
   "q1iehkf7": {
-   "prompt": "Pertanyaan: What is the process of liquid turning into gas called?",
+   "prompt": "Apa nama proses cairan berubah menjadi gas?",
    "options": [
-    "Evaporation",
-    "Condensation",
-    "Freezing",
-    "Melting"
+    "Penguapan",
+    "Kondensasi",
+    "Pembekuan",
+    "Meleleh"
    ],
-   "explanation": "Evaporation adalah jawaban yang benar."
+   "explanation": "Penguapan mengubah cairan menjadi uap."
   },
   "qd9zd5a": {
    "prompt": "Siapa yang paling dikenal karena: the foundations of geometry (Elements)?",
@@ -4803,14 +4803,14 @@
    "explanation": "The model of the atom with electron shells adalah jawaban yang benar."
   },
   "q1mwp3i2": {
-   "prompt": "Pertanyaan: Which vitamin is abundant in citrus fruit?",
+   "prompt": "Vitamin apa yang melimpah di buah sitrus?",
    "options": [
     "Vitamin C",
     "Vitamin D",
     "Vitamin K",
     "Vitamin E"
    ],
-   "explanation": "Vitamin C adalah jawaban yang benar."
+   "explanation": "Jeruk dan lemon kaya vitamin C."
   },
   "qj5fv": {
    "prompt": "Siapa yang paling dikenal karena: evidence that the universe is expanding?",
@@ -4833,14 +4833,14 @@
    "explanation": "Pd adalah jawaban yang benar."
   },
   "qa1aekl": {
-   "prompt": "Pertanyaan: Which scientist proposed E = mc²?",
+   "prompt": "Ilmuwan mana yang mengusulkan E = mc²?",
    "options": [
-    "<g id=\"1782538819\"><g id=\"1878423871\">Albert Einstein</g></g>",
+    "Albert Einstein",
     "Isaac Newton",
     "Niels Bohr",
     "Galileo Galilei"
    ],
-   "explanation": "<g id=\"1782538819\"><g id=\"1878423871\">Albert Einstein</g></g> adalah jawaban yang benar."
+   "explanation": "Bagian dari relativitas khusus Einstein."
   },
   "q1r8nud3": {
    "prompt": "Apa simbol kimia untuk Iodine?",
@@ -4863,14 +4863,14 @@
    "explanation": "Cobalt adalah jawaban yang benar."
   },
   "qzl4mjp": {
-   "prompt": "Pertanyaan: What is the centre of an atom called?",
+   "prompt": "Apa nama pusat atom?",
    "options": [
-    "Nucleus",
-    "Electron",
+    "Inti",
+    "Elektron",
     "Proton",
     "Orbit"
    ],
-   "explanation": "Nucleus adalah jawaban yang benar."
+   "explanation": "Inti berisi proton dan neutron."
   },
   "q1mjqiy5": {
    "prompt": "Siapa yang paling dikenal karena: x-ray images revealing DNA's structure?",
@@ -4903,14 +4903,14 @@
    "explanation": "Evolution by natural selection adalah jawaban yang benar."
   },
   "q1xlz4lj": {
-   "prompt": "Pertanyaan: Which planet is the hottest in our solar system?",
+   "prompt": "Planet mana yang terpanas di tata surya kita?",
    "options": [
     "Venus",
-    "Mercury",
+    "Air raksa",
     "Mars",
     "Jupiter"
    ],
-   "explanation": "Venus adalah jawaban yang benar."
+   "explanation": "Atmosfer tebal Venus menjebak panas."
   },
   "q1x7o15y": {
    "prompt": "Berapa nomor atom Manganese?",
@@ -5003,14 +5003,14 @@
    "explanation": "Silicon adalah jawaban yang benar."
   },
   "q1ntco5k": {
-   "prompt": "Pertanyaan: Which chess piece moves in an L shape?",
+   "prompt": "Bidak catur mana yang bergerak membentuk huruf L?",
    "options": [
-    "ksatria",
-    "Bishop",
+    "Ksatria",
+    "Uskup",
     "ratu",
-    "Pawn"
+    "Bidak"
    ],
-   "explanation": "ksatria adalah jawaban yang benar."
+   "explanation": "Dua kotak satu arah, lalu satu kotak siku."
   },
   "q6po7rz": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1988?",
@@ -5093,14 +5093,14 @@
    "explanation": "Polo adalah jawaban yang benar."
   },
   "q1o7n0mj": {
-   "prompt": "Pertanyaan: In tennis, what is a score of zero called?",
+   "prompt": "Dalam tenis, apa sebutan untuk skor nol?",
    "options": [
-    "Love",
-    "Nil",
+    "Cinta",
+    "Nol",
     "bebek",
-    "Zero"
+    "Nol"
    ],
-   "explanation": "Love adalah jawaban yang benar."
+   "explanation": "`Love` berarti nol dalam tenis."
   },
   "qn5iwlv": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1984?",
@@ -5163,14 +5163,14 @@
    "explanation": "Athletics adalah jawaban yang benar."
   },
   "qq6hvwz": {
-   "prompt": "Pertanyaan: What is the perfect score in ten-pin bowling?",
+   "prompt": "Berapa skor sempurna dalam bowling sepuluh pin?",
    "options": [
     "300",
     "200",
     "250",
     "500"
    ],
-   "explanation": "300 adalah jawaban yang benar."
+   "explanation": "Dua belas strike berturut-turut."
   },
   "q1ck0nq9": {
    "prompt": "Olahraga mana yang memakai istilah \"Dohyō (ring)\"?",
@@ -5183,14 +5183,14 @@
    "explanation": "Sumo wrestling adalah jawaban yang benar."
   },
   "qz65gwa": {
-   "prompt": "Pertanyaan: How many players are on a basketball team on the court?",
+   "prompt": "Berapa pemain satu tim basket di lapangan?",
    "options": [
     "5",
     "6",
     "7",
     "4"
    ],
-   "explanation": "5 adalah jawaban yang benar."
+   "explanation": "Setiap tim memiliki lima pemain di lapangan."
   },
   "q1d2wv8o": {
    "prompt": "Olahraga mana yang memakai istilah \"Leg before wicket\"?",
@@ -5203,14 +5203,14 @@
    "explanation": "kriket adalah jawaban yang benar."
   },
   "qdaqbxy": {
-   "prompt": "Pertanyaan: What was the birth name of the Brazilian footballer Pelé?",
+   "prompt": "Siapa nama lahir pesepakbola Brasil Pelé?",
    "options": [
-    "Edson Arantes do Nascimento",
-    "Ronaldo Nazário",
-    "Ronaldinho Gaúcho",
+    "Edson Arantes melakukan Nascimento",
+    "Ronaldo Nazario",
+    "Ronaldinho Gaucho",
     "Neymar Jr."
    ],
-   "explanation": "Edson Arantes do Nascimento adalah jawaban yang benar."
+   "explanation": "Pelé memenangkan tiga Piala Dunia."
   },
   "q1bto8o4": {
    "prompt": "Tiger Woods terkenal di olahraga apa?",
@@ -5223,14 +5223,14 @@
    "explanation": "golf adalah jawaban yang benar."
   },
   "q8rrf37": {
-   "prompt": "Pertanyaan: In which sport do teams compete for the Webb Ellis Cup?",
+   "prompt": "Dalam olahraga apa tim berebut Piala Webb Ellis?",
    "options": [
-    "Rugby union",
-    "kriket",
-    "Football (soccer)",
-    "Rugby league"
+    "Persatuan rugbi",
+    "Jangkrik",
+    "Sepak bola (sepak bola)",
+    "Liga rugbi"
    ],
-   "explanation": "Rugby union adalah jawaban yang benar."
+   "explanation": "Itu trofi Piala Dunia rugbi."
   },
   "qvvyh3u": {
    "prompt": "Yuzuru Hanyu terkenal di olahraga apa?",
@@ -5273,14 +5273,14 @@
    "explanation": "1936 adalah jawaban yang benar."
   },
   "q1rl9nr0": {
-   "prompt": "Pertanyaan: Which country has won the most FIFA World Cup titles?",
+   "prompt": "Negara mana yang paling sering juara Piala Dunia FIFA?",
    "options": [
     "Brasil",
     "Jerman",
     "Italia",
     "Argentina"
    ],
-   "explanation": "Brasil adalah jawaban yang benar."
+   "explanation": "Brasil telah menang lima kali."
   },
   "q129mrts": {
    "prompt": "Martina Navratilova terkenal di olahraga apa?",
@@ -5403,14 +5403,14 @@
    "explanation": "Darts adalah jawaban yang benar."
   },
   "q1wzm0qh": {
-   "prompt": "Pertanyaan: Which martial art originated in Korea?",
+   "prompt": "Seni bela diri mana yang berasal dari Korea?",
    "options": [
     "Taekwondo",
-    "judo",
-    "karate",
-    "Kung fu"
+    "Judo",
+    "Karate",
+    "Kungfu"
    ],
-   "explanation": "Taekwondo adalah jawaban yang benar."
+   "explanation": "Taekwondo adalah seni bela diri nasional Korea."
   },
   "q1jscaqj": {
    "prompt": "Dalam handball, berapa pemain per tim di lapangan?",
@@ -5433,14 +5433,14 @@
    "explanation": "Paris adalah jawaban yang benar."
   },
   "q1qorgzd": {
-   "prompt": "Pertanyaan: What is the maximum break in snooker (standard)?",
+   "prompt": "Berapa break maksimum dalam snooker (standar)?",
    "options": [
     "147",
     "155",
     "100",
     "180"
    ],
-   "explanation": "147 adalah jawaban yang benar."
+   "explanation": "15 merah dengan hitam, lalu semua warna."
   },
   "q1tus4x3": {
    "prompt": "Dalam kabaddi, berapa pemain per tim di lapangan?",
@@ -5463,24 +5463,24 @@
    "explanation": "Beijing adalah jawaban yang benar."
   },
   "qexnm1f": {
-   "prompt": "Pertanyaan: In cricket, what is a score of zero called?",
+   "prompt": "Dalam kriket, apa sebutan untuk skor nol?",
    "options": [
     "bebek",
-    "Love",
-    "Blank",
-    "Nil"
+    "Cinta",
+    "Kosong",
+    "Nol"
    ],
-   "explanation": "bebek adalah jawaban yang benar."
+   "explanation": "Pemain yang keluar tanpa mencetak skor disebut `duck`."
   },
   "q1muuzyf": {
-   "prompt": "Pertanyaan: Which martial art's name means \"the gentle way\"?",
+   "prompt": "Seni bela diri mana yang namanya berarti `jalan yang lembut`?",
    "options": [
-    "judo",
-    "karate",
+    "Judo",
+    "Karate",
     "Taekwondo",
-    "Kung fu"
+    "Kungfu"
    ],
-   "explanation": "judo adalah jawaban yang benar."
+   "explanation": "Jū (lembut) + dō (jalan)."
   },
   "q1jgp462": {
    "prompt": "Rafael Nadal terkenal di olahraga apa?",
@@ -5743,14 +5743,14 @@
    "explanation": "the television (first working mechanical system) adalah jawaban yang benar."
   },
   "q48r92v": {
-   "prompt": "Pertanyaan: What does \"www\" stand for in a website address?",
+   "prompt": "Apa kepanjangan `www` dalam alamat situs web?",
    "options": [
-    "World Wide Web",
-    "World Web Wide",
-    "Wide World Web",
-    "Web World Wide"
+    "Web di Seluruh Dunia",
+    "Web Dunia Luas",
+    "Web Dunia Luas",
+    "Web di Seluruh Dunia"
    ],
-   "explanation": "World Wide Web adalah jawaban yang benar."
+   "explanation": "Web ditemukan pada 1989."
   },
   "q1o5q7kl": {
    "prompt": "VPN adalah singkatan dari apa?",
@@ -5863,14 +5863,14 @@
    "explanation": "Daniel Gabriel Fahrenheit adalah jawaban yang benar."
   },
   "q1ky0otz": {
-   "prompt": "Pertanyaan: What is the symbol # commonly called on social media?",
+   "prompt": "Simbol # biasanya disebut apa di media sosial?",
    "options": [
-    "Hashtag",
-    "At sign",
-    "Slash",
-    "Tilde"
+    "Tanda pagar",
+    "Sebagai tanda",
+    "Memotong",
+    "gelombang laut"
    ],
-   "explanation": "Hashtag adalah jawaban yang benar."
+   "explanation": "Dipakai untuk menandai topik."
   },
   "q10mj44n": {
    "prompt": "Manakah yang paling dikenal dari Louis Braille?",
@@ -5923,14 +5923,14 @@
    "explanation": "Samsung adalah jawaban yang benar."
   },
   "q18olk5n": {
-   "prompt": "Pertanyaan: What is cloud storage?",
+   "prompt": "Apa itu penyimpanan cloud?",
    "options": [
-    "Storing files on remote servers online",
-    "Storing files in the sky",
+    "Menyimpan file di server jarak jauh secara online",
+    "Menyimpan file di langit",
     "Aplikasi cuaca",
-    "Jenis stik USB"
+    "Sejenis stik USB"
    ],
-   "explanation": "Storing files on remote servers online adalah jawaban yang benar."
+   "explanation": "File disimpan di server internet."
   },
   "q1ai2rnl": {
    "prompt": "Manakah yang paling dikenal dari Anders Celsius?",

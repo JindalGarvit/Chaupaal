@@ -63,14 +63,14 @@
    "explanation": "Jeff Koons是正确答案。"
   },
   "qe9vwez": {
-   "prompt": "问题：Which Russian doll nests inside copies of itself?",
+   "prompt": "哪种俄罗斯玩偶能一节套一节？",
    "options": [
     "Matryoshka",
     "Babushka hat",
     "Kokeshi",
     "Pysanka"
    ],
-   "explanation": "Matryoshka是正确答案。"
+   "explanation": "套娃。"
   },
   "qmrafnm": {
    "prompt": "以下哪部作品是 Leo Tolstoy 写的？",
@@ -93,14 +93,14 @@
    "explanation": "“A Farewell to Arms”由Ernest Hemingway创作。"
   },
   "qt6it79": {
-   "prompt": "问题：Which colour results from mixing red and yellow?",
+   "prompt": "红色和黄色混合会得到什么颜色？",
    "options": [
     "橙色",
-    "Green",
-    "Pink",
-    "Purple"
+    "绿色",
+    "粉色",
+    "紫色"
    ],
-   "explanation": "橙色是正确答案。"
+   "explanation": "一种间色。"
   },
   "qt3k5l": {
    "prompt": "Galápagos Islands在哪个国家？",
@@ -133,14 +133,14 @@
    "explanation": "Leonardo da Vinci是正确答案。"
   },
   "q1h63r1r": {
-   "prompt": "问题：Which art movement is Pablo Picasso associated with founding?",
+   "prompt": "巴勃罗·毕加索与创立哪种艺术运动相关？",
    "options": [
-    "Cubism",
-    "Impressionism",
-    "Surrealism",
-    "Pop Art"
+    "立体主义",
+    "印象派",
+    "超现实主义",
+    "波普艺术"
    ],
-   "explanation": "Cubism是正确答案。"
+   "explanation": "毕加索与布拉克发展了立体主义。"
   },
   "qym6cm8": {
    "prompt": "Banff National Park在哪个国家？",
@@ -153,14 +153,14 @@
    "explanation": "Banff National Park位于加拿大。"
   },
   "q1lj16e9": {
-   "prompt": "问题：What is a picture made from small pieces of coloured glass or stone called?",
+   "prompt": "用小块彩色玻璃或石头拼成的图画叫什么？",
    "options": [
-    "Mosaic",
-    "Fresco",
-    "Collage",
-    "Stencil"
+    "马赛克",
+    "湿壁画",
+    "拼贴",
+    "模板画"
    ],
-   "explanation": "Mosaic是正确写法。"
+   "explanation": "常见于罗马和拜占庭艺术。"
   },
   "qzzq3cw": {
    "prompt": "谁写了“Jane Eyre”？",
@@ -213,14 +213,14 @@
    "explanation": "Sheikh Zayed Grand Mosque位于United Arab Emirates。"
   },
   "q1sczdwc": {
-   "prompt": "问题：What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "prompt": "新年有舞龙舞狮的中国节日叫什么？",
    "options": [
-    "Lunar New Year (Spring Festival)",
-    "Mid-Autumn Festival",
-    "Qingming",
-    "Dragon Boat Festival"
+    "春节（农历新年）",
+    "中秋节",
+    "清明节",
+    "端午节"
    ],
-   "explanation": "Lunar New Year (Spring Festival)是正确答案。"
+   "explanation": "标志农历新年的开始。"
   },
   "q19ui0h9": {
    "prompt": "以下哪部名作出自 Frida Kahlo？",
@@ -513,14 +513,14 @@
    "explanation": "泰式炒河粉是正确答案。"
   },
   "qb3pl7v": {
-   "prompt": "问题：Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "prompt": "哪种饮料由发酵茶叶制成，味道偏酸？",
    "options": [
-    "Kombucha",
-    "Kefir",
-    "Chai",
-    "Matcha"
+    "康普茶",
+    "开菲尔",
+    "奶茶",
+    "抹茶"
    ],
-   "explanation": "Kombucha是正确答案。"
+   "explanation": "康普茶是发酵甜茶。"
   },
   "q1kcrsk4": {
    "prompt": "沙拉三明治来自哪个国家？",
@@ -543,24 +543,24 @@
    "explanation": "墨西哥是正确答案。"
   },
   "q1m6zot1": {
-   "prompt": "问题：Which nut is used to make marzipan?",
+   "prompt": "杏仁软糖通常用哪种坚果制作？",
    "options": [
-    "Almond",
-    "Hazelnut",
-    "Walnut",
-    "Cashew"
+    "杏仁",
+    "榛子",
+    "核桃",
+    "腰果"
    ],
-   "explanation": "Almond是正确答案。"
+   "explanation": "杏仁粉加糖制成的膏。"
   },
   "qpa2ey1": {
-   "prompt": "问题：Which pasta shape's name means \"little tongues\"?",
+   "prompt": "哪种意大利面的名字意为“小舌头”？",
    "options": [
     "Linguine",
     "Penne",
     "Fusilli",
     "Farfalle"
    ],
-   "explanation": "Linguine是正确答案。"
+   "explanation": "来自意大利语 lingua（舌头）。"
   },
   "qtl3qde": {
    "prompt": "Crème brûlée来自哪个国家？",
@@ -623,14 +623,14 @@
    "explanation": "Arepa是正确答案。"
   },
   "q53aq6y": {
-   "prompt": "问题：What is the main ingredient in a traditional pesto?",
+   "prompt": "传统青酱的主要原料是什么？",
    "options": [
-    "Basil",
-    "Parsley",
-    "Spinach",
-    "Mint"
+    "罗勒",
+    "欧芹",
+    "菠菜",
+    "薄荷"
    ],
-   "explanation": "Basil是正确答案。"
+   "explanation": "罗勒、松子、大蒜、奶酪和橄榄油。"
   },
   "q1iapo4n": {
    "prompt": "以下哪道菜来自 牙买加？",
@@ -653,14 +653,14 @@
    "explanation": "马来西亚是正确答案。"
   },
   "q1cqwxs7": {
-   "prompt": "问题：Which vegetable is used to make pickles most commonly?",
+   "prompt": "最常见用来做泡菜的蔬菜是什么？",
    "options": [
     "黄瓜",
     "胡萝卜",
     "洋葱",
-    "辣椒"
+    "甜椒"
    ],
-   "explanation": "黄瓜是正确答案。"
+   "explanation": "腌黄瓜是经典泡菜。"
   },
   "q6n7e39": {
    "prompt": "Vegemite on toast来自哪个国家？",
@@ -683,24 +683,24 @@
    "explanation": "Pavlova是正确答案。"
   },
   "q188jw8w": {
-   "prompt": "问题：What type of food is Brie?",
+   "prompt": "布里（Brie）属于哪类食物？",
    "options": [
-    "乳酪",
-    "餅",
+    "奶酪",
+    "面包",
     "香肠",
-    "Wine"
+    "葡萄酒"
    ],
-   "explanation": "乳酪是正确答案。"
+   "explanation": "法国软质奶酪。"
   },
   "q1m69oqx": {
-   "prompt": "问题：Which popular Italian dessert means \"pick me up\"?",
+   "prompt": "哪道意大利甜点的名字意为“把我提起来”？",
    "options": [
     "提拉米苏",
-    "Panna cotta",
-    "Cannoli",
-    "意式冰淇淋"
+    "奶冻",
+    "奶油卷",
+    "冰淇淋"
    ],
-   "explanation": "提拉米苏是正确答案。"
+   "explanation": "用咖啡浸渍的手指饼干做成。"
   },
   "q67d7ot": {
    "prompt": "以下哪道菜来自 Georgia？",
@@ -713,14 +713,14 @@
    "explanation": "Khachapuri是正确答案。"
   },
   "q1bxuynp": {
-   "prompt": "问题：What is the main ingredient of guacamole?",
+   "prompt": "鳄梨酱的主要原料是什么？",
    "options": [
     "牛油果",
-    "豆豆",
+    "豌豆",
     "黄瓜",
-    "幸福绿"
+    "青柠"
    ],
-   "explanation": "牛油果是正确答案。"
+   "explanation": "捣碎的牛油果。"
   },
   "q5tmxq6": {
    "prompt": "Bánh mì来自哪个国家？",
@@ -773,14 +773,14 @@
    "explanation": "Uzbekistan是正确答案。"
   },
   "q1p2arku": {
-   "prompt": "问题：Which fruit is used to make guava jelly?",
+   "prompt": "番石榴酱通常用什么水果制作？",
    "options": [
-    "Guava",
+    "番石榴",
     "苹果",
-    "Grape",
-    "Quince"
+    "葡萄",
+    "榅桲"
    ],
-   "explanation": "Guava是正确答案。"
+   "explanation": "名字里就有答案！"
   },
   "qi21mlj": {
    "prompt": "以下哪道菜来自 印度尼西亚？",
@@ -793,14 +793,14 @@
    "explanation": "Nasi goreng是正确答案。"
   },
   "q1rgubkz": {
-   "prompt": "问题：What is the Mexican drink \"agua de jamaica\" made from?",
+   "prompt": "墨西哥饮料 agua de jamaica 用什么制作？",
    "options": [
-    "Hibiscus flowers",
+    "木槿花",
     "芒果",
-    "Tamarind",
-    "凤梨"
+    "罗望子",
+    "菠萝"
    ],
-   "explanation": "Hibiscus flowers是正确答案。"
+   "explanation": "冰镇木槿花茶。"
   },
   "q132me0v": {
    "prompt": "Risotto来自哪个国家？",
@@ -813,14 +813,14 @@
    "explanation": "意大利是正确答案。"
   },
   "qlgd5w8": {
-   "prompt": "问题：Which grain is used to make sushi rice?",
+   "prompt": "寿司饭通常用哪种米？",
    "options": [
-    "Short-grain rice",
-    "Basmati rice",
-    "Wild rice",
-    "Quinoa"
+    "短粒米",
+    "印度香米",
+    "野米",
+    "藜麦"
    ],
-   "explanation": "Short-grain rice是正确答案。"
+   "explanation": "黏性较强的短粒米。"
   },
   "q16g463f": {
    "prompt": "以下哪道菜来自 丹麦？",
@@ -863,14 +863,14 @@
    "explanation": "Bobotie是正确答案。"
   },
   "q1l8acks": {
-   "prompt": "问题：What is the main ingredient of hummus?",
+   "prompt": "鹰嘴豆泥的主要原料是什么？",
    "options": [
-    "Chickpeas",
-    "Lentils",
-    "Beans",
-    "Peas"
+    "鹰嘴豆",
+    "扁豆",
+    "豆子",
+    "豌豆"
    ],
-   "explanation": "Chickpeas是正确答案。"
+   "explanation": "鹰嘴豆与芝麻酱捣成泥。"
   },
   "q1m8utwa": {
    "prompt": "Feijoada来自哪个国家？",
@@ -893,14 +893,14 @@
    "explanation": "丹麦是正确答案。"
   },
   "q13ghszp": {
-   "prompt": "问题：What is the main ingredient in traditional French fries?",
+   "prompt": "传统薯条的主要原料是什么？",
    "options": [
     "土豆",
-    "Sweet potato",
-    "Cassava",
+    "红薯",
+    "木薯",
     "胡萝卜"
    ],
-   "explanation": "土豆是正确答案。"
+   "explanation": "切成条炸制的土豆。"
   },
   "qhyzj9g": {
    "prompt": "Adobo来自哪个国家？",
@@ -1033,14 +1033,14 @@
    "explanation": "Somalia位于非洲。"
   },
   "qie80ev": {
-   "prompt": "问题：Which city is known as the Big Apple?",
+   "prompt": "哪座城市被称为“大苹果”（Big Apple）？",
    "options": [
     "纽约",
-    "Los Angeles",
-    "Chicago",
-    "Boston"
+    "洛杉矶",
+    "芝加哥",
+    "波士顿"
    ],
-   "explanation": "纽约是正确答案。"
+   "explanation": "这个昵称在20世纪20年代流行开来。"
   },
   "qqk5pz2": {
    "prompt": "Senegal的首都是哪里？",
@@ -1313,24 +1313,24 @@
    "explanation": "The Seine位于欧洲。"
   },
   "qzdbzjw": {
-   "prompt": "问题：Which is the largest lake in the world by area?",
+   "prompt": "世界上面积最大的湖泊是哪一个？",
    "options": [
-    "Caspian Sea",
-    "Lake Superior",
-    "Lake Victoria",
-    "Lake Baikal"
+    "里海",
+    "苏必利尔湖",
+    "维多利亚湖",
+    "贝加尔湖"
    ],
-   "explanation": "Caspian Sea是正确答案。"
+   "explanation": "尽管叫海，里海实际上是湖。"
   },
   "qg7v83h": {
-   "prompt": "问题：Which river flows through Baghdad?",
+   "prompt": "哪条河流经巴格达？",
    "options": [
-    "Tigris",
-    "Euphrates",
-    "Jordan",
-    "Nile"
+    "底格里斯河",
+    "幼发拉底河",
+    "约旦河",
+    "尼罗河"
    ],
-   "explanation": "Tigris是正确答案。"
+   "explanation": "巴格达坐落在底格里斯河畔。"
   },
   "qc6bbpa": {
    "prompt": "美国的首都是哪里？",
@@ -1393,14 +1393,14 @@
    "explanation": "Minsk是Belarus的首都。"
   },
   "qt1s5b8": {
-   "prompt": "问题：Venice is famous for canals. In which country is it?",
+   "prompt": "威尼斯以运河闻名。它在哪个国家？",
    "options": [
     "意大利",
     "荷兰",
     "比利时",
-    "Croatia"
+    "克罗地亚"
    ],
-   "explanation": "Venice位于north-east Italy。"
+   "explanation": "威尼斯位于意大利东北部。"
   },
   "q1r3k3a": {
    "prompt": "尼日利亚的首都是哪里？",
@@ -1493,24 +1493,24 @@
    "explanation": "希腊位于欧洲。"
   },
   "qes5s1b": {
-   "prompt": "问题：Which lake is the largest by area in Africa?",
+   "prompt": "非洲面积最大的湖泊是哪一个？",
    "options": [
-    "Lake Victoria",
-    "Lake Tanganyika",
-    "Lake Malawi",
-    "Lake Chad"
+    "维多利亚湖",
+    "坦噶尼喀湖",
+    "马拉维湖",
+    "乍得湖"
    ],
-   "explanation": "Lake Victoria是正确答案。"
+   "explanation": "维多利亚湖与乌干达、肯尼亚和坦桑尼亚接壤。"
   },
   "qiiiwog": {
-   "prompt": "问题：How many continents are there on Earth (the common seven-continent model)?",
+   "prompt": "地球上共有多少个大陆（常见的七大洲划分）？",
    "options": [
     "7",
     "5",
     "6",
     "8"
    ],
-   "explanation": "7是正确答案。"
+   "explanation": "非洲、南极洲、亚洲、欧洲、北美洲、大洋洲和南美洲。"
   },
   "q1mjgey7": {
    "prompt": "Uruguay使用什么货币？",
@@ -1533,14 +1533,14 @@
    "explanation": "Costa Rica使用Costa Rican colón。"
   },
   "q17ajb6e": {
-   "prompt": "问题：How many sides does a hexagon have?",
+   "prompt": "六边形有几条边？",
    "options": [
     "6",
     "5",
     "7",
     "8"
    ],
-   "explanation": "6是正确答案。"
+   "explanation": "Hex 意为六。"
   },
   "q10hjkum": {
    "prompt": "99 用罗马数字怎么写？",
@@ -1623,14 +1623,14 @@
    "explanation": "Uzbekistan使用Uzbekistani som。"
   },
   "q1em4wud": {
-   "prompt": "问题：What is the largest planet in our solar system?",
+   "prompt": "太阳系中最大的行星是哪一颗？",
    "options": [
-    "Jupiter",
-    "Saturn",
-    "Neptune",
-    "Earth"
+    "木星",
+    "土星",
+    "海王星",
+    "地球"
    ],
-   "explanation": "Jupiter是正确答案。"
+   "explanation": "木星的质量比其他所有行星之和还要大得多。"
   },
   "q9b7ckf": {
    "prompt": "29 用罗马数字怎么写？",
@@ -1693,14 +1693,14 @@
    "explanation": "希腊使用Euro。"
   },
   "qbaqc9r": {
-   "prompt": "问题：How many pieces are on a chessboard at the start of a game?",
+   "prompt": "一盘棋开始时棋盘上有多少颗棋子？",
    "options": [
     "32",
     "16",
     "24",
     "36"
    ],
-   "explanation": "32是正确答案。"
+   "explanation": "每方开局有16颗棋子。"
   },
   "qt7nx5x": {
    "prompt": "罗马数字 CDXLIV 是多少？",
@@ -1713,14 +1713,14 @@
    "explanation": "444是正确写法。"
   },
   "q7l7ap2": {
-   "prompt": "问题：Which famous ship sank on its maiden voyage in 1912?",
+   "prompt": "哪艘著名轮船在1912年首航时沉没？",
    "options": [
     "Titanic",
     "Lusitania",
     "Queen Mary",
     "Mayflower"
    ],
-   "explanation": "Titanic是正确答案。"
+   "explanation": "RMS Titanic 在北大西洋撞上冰山。"
   },
   "q1w0gcv7": {
    "prompt": "荷兰使用什么货币？",
@@ -1743,14 +1743,14 @@
    "explanation": "Bosnia and Herzegovina使用Convertible mark。"
   },
   "q13a4k6s": {
-   "prompt": "问题：Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "prompt": "一公斤羽毛和一公斤石头，哪个更重？",
    "options": [
-    "They weigh the same",
-    "Stone",
-    "Feathers",
-    "It depends on the weather"
+    "一样重",
+    "石头",
+    "羽毛",
+    "看天气而定"
    ],
-   "explanation": "They weigh the same是正确答案。"
+   "explanation": "一公斤就是一公斤。"
   },
   "qagsb9s": {
    "prompt": "罗马数字 LXIV 是多少？",
@@ -1803,14 +1803,14 @@
    "explanation": "Madagascar使用Malagasy ariary。"
   },
   "q1afvuna": {
-   "prompt": "问题：How many zeros are in one million?",
+   "prompt": "一百万里有几个零？",
    "options": [
     "6",
     "5",
     "7",
     "9"
    ],
-   "explanation": "6是正确答案。"
+   "explanation": "1,000,000 有六个零。"
   },
   "q58ji40": {
    "prompt": "马来西亚使用什么货币？",
@@ -1833,14 +1833,14 @@
    "explanation": "Libya使用Libyan dinar。"
   },
   "q1aegvn5": {
-   "prompt": "问题：What is the name of the imaginary line around the middle of the Earth?",
+   "prompt": "环绕地球中部的假想线叫什么？",
    "options": [
-    "Equator",
-    "Prime meridian",
-    "Tropic of Cancer",
-    "Arctic Circle"
+    "赤道",
+    "本初子午线",
+    "北回归线",
+    "北极圈"
    ],
-   "explanation": "Equator是正确答案。"
+   "explanation": "赤道位于纬度 0°。"
   },
   "qu4dftg": {
    "prompt": "罗马数字 XXIV 是多少？",
@@ -1863,14 +1863,14 @@
    "explanation": "Albania使用Albanian lek。"
   },
   "q1s4p5ee": {
-   "prompt": "问题：How many sides does a pentagon have?",
+   "prompt": "五边形有几条边？",
    "options": [
     "5",
     "6",
     "4",
     "7"
    ],
-   "explanation": "5是正确答案。"
+   "explanation": "Penta 意为五。"
   },
   "qi9dpa1": {
    "prompt": "Uganda使用什么货币？",
@@ -1983,14 +1983,14 @@
    "explanation": "2000是正确写法。"
   },
   "qtfc3xc": {
-   "prompt": "问题：Which colour do you get by mixing blue and yellow paint?",
+   "prompt": "蓝色和黄色颜料混在一起会是什么颜色？",
    "options": [
-    "Green",
-    "Purple",
+    "绿色",
+    "紫色",
     "橙色",
-    "Brown"
+    "棕色"
    ],
-   "explanation": "Green是正确答案。"
+   "explanation": "蓝和黄是原色，混合得到绿色。"
   },
   "q1wqbhzf": {
    "prompt": "Afghan afghani是哪个国家的货币？",
@@ -2033,14 +2033,14 @@
    "explanation": "1914是正确答案。"
   },
   "q1ckyv81": {
-   "prompt": "问题：Who was the first woman to win a Nobel Prize?",
+   "prompt": "第一位获得诺贝尔奖的女性是谁？",
    "options": [
     "Marie Curie",
     "Mother Teresa",
     "Rosalind Franklin",
     "Florence Nightingale"
    ],
-   "explanation": "Marie Curie是正确答案。"
+   "explanation": "她于1903年获得物理学奖。"
   },
   "q7adp7x": {
    "prompt": "Vasco da Gama与当今哪个国家关联最深？",
@@ -2123,14 +2123,14 @@
    "explanation": "Kwame Nkrumah是正确答案。"
   },
   "q5cwxqz": {
-   "prompt": "问题：Who invented the first practical printing press in Europe?",
+   "prompt": "谁发明了欧洲第一部实用印刷机？",
    "options": [
     "Johannes Gutenberg",
     "William Caxton",
     "Leonardo da Vinci",
     "Benjamin Franklin"
    ],
-   "explanation": "Johannes Gutenberg是正确答案。"
+   "explanation": "约1440年在美因茨。"
   },
   "q1nw4l57": {
    "prompt": "以下事件发生在哪一年：Napoleon was defeated at the Battle of Waterloo？",
@@ -2213,24 +2213,24 @@
    "explanation": "1869是正确答案。"
   },
   "qvisjfy": {
-   "prompt": "问题：Who painted the ceiling of the Sistine Chapel?",
+   "prompt": "谁绘制了西斯廷教堂的天顶画？",
    "options": [
     "Michelangelo",
     "Leonardo da Vinci",
     "Raphael",
     "Donatello"
    ],
-   "explanation": "Michelangelo是正确答案。"
+   "explanation": "他在1508至1512年间完成。"
   },
   "q9r4m8u": {
-   "prompt": "问题：What was the name of the first artificial satellite, launched in 1957?",
+   "prompt": "1957年发射的第一颗人造卫星叫什么？",
    "options": [
     "Sputnik 1",
     "Explorer 1",
     "Vostok 1",
     "Apollo 1"
    ],
-   "explanation": "Sputnik 1是正确答案。"
+   "explanation": "由苏联发射。"
   },
   "q1egk6uy": {
    "prompt": "与当今 肯尼亚 关联最深的历史人物是谁？",
@@ -2243,14 +2243,14 @@
    "explanation": "Jomo Kenyatta是正确答案。"
   },
   "qttt2kc": {
-   "prompt": "问题：Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "prompt": "哪位埃及女王与凯撒和马克·安东尼结盟？",
    "options": [
     "Cleopatra",
     "Nefertiti",
     "Hatshepsut",
     "Nefertari"
    ],
-   "explanation": "Cleopatra是正确答案。"
+   "explanation": "克娄巴特拉七世是托勒密王朝最后一位在位的统治者。"
   },
   "qia72ne": {
    "prompt": "以下事件发生在哪一年：The Wall Street Crash began？",
@@ -2273,24 +2273,24 @@
    "explanation": "1876是正确答案。"
   },
   "q1fhdo4w": {
-   "prompt": "问题：Which ancient civilisation built the pyramids of Giza?",
+   "prompt": "哪个古代文明建造了吉萨金字塔？",
    "options": [
-    "Ancient Egyptians",
-    "Romans",
-    "Aztecs",
-    "Greeks"
+    "古埃及人",
+    "罗马人",
+    "阿兹特克人",
+    "希腊人"
    ],
-   "explanation": "Ancient Egyptians是正确答案。"
+   "explanation": "大约建于公元前2500年。"
   },
   "qr6pnl7": {
-   "prompt": "问题：Which explorer first reached India by sea from Europe around Africa?",
+   "prompt": "哪位探险家率先绕非洲从海上抵达印度？",
    "options": [
     "Vasco da Gama",
     "Marco Polo",
     "Ferdinand Magellan",
     "Amerigo Vespucci"
    ],
-   "explanation": "Vasco da Gama是正确答案。"
+   "explanation": "他于1498年抵达卡利卡特。"
   },
   "q1sl72wj": {
    "prompt": "以下事件发生在哪一年：Pompeii was buried by the eruption of Mount Vesuvius？",
@@ -2313,14 +2313,14 @@
    "explanation": "意大利是正确答案。"
   },
   "q10yr0rt": {
-   "prompt": "问题：Which Mughal emperor built the Taj Mahal?",
+   "prompt": "哪位莫卧儿皇帝建造了泰姬陵？",
    "options": [
     "Shah Jahan",
     "Akbar",
     "Babur",
     "Aurangzeb"
    ],
-   "explanation": "Shah Jahan是正确答案。"
+   "explanation": "为纪念 Mumtaz Mahal 而建。"
   },
   "q1ev41dy": {
    "prompt": "以下事件发生在哪一年：The Boston Tea Party took place？",
@@ -2333,14 +2333,14 @@
    "explanation": "1773是正确答案。"
   },
   "qgcmr3t": {
-   "prompt": "问题：Who was the British prime minister for most of World War II?",
+   "prompt": "第二次世界大战大部分时间英国的首相是谁？",
    "options": [
     "Winston Churchill",
     "Neville Chamberlain",
     "Clement Attlee",
     "Anthony Eden"
    ],
-   "explanation": "Winston Churchill是正确答案。"
+   "explanation": "丘吉尔从1940年到1945年领导英国。"
   },
   "q1y2wxu": {
    "prompt": "以下事件发生在哪一年：The French Revolution began (storming of the Bastille)？",
@@ -2423,14 +2423,14 @@
    "explanation": "Ghana是正确答案。"
   },
   "q3trwdw": {
-   "prompt": "问题：Which wall was built to protect Chinese states from northern invasions?",
+   "prompt": "哪道长城是为了保护中原诸国免受北方入侵而修建的？",
    "options": [
-    "Great Wall",
-    "Hadrian's Wall",
-    "Berlin Wall",
-    "Wall of Babylon"
+    "万里长城",
+    "哈德良长城",
+    "柏林墙",
+    "巴比伦城墙"
    ],
-   "explanation": "Great Wall是正确答案。"
+   "explanation": "历经多个朝代修建和重建。"
   },
   "q1bp8y1l": {
    "prompt": "与当今 Venezuela 关联最深的历史人物是谁？",
@@ -2453,14 +2453,14 @@
    "explanation": "日本是正确答案。"
   },
   "q1aelpzc": {
-   "prompt": "问题：Which civilisation built Machu Picchu?",
+   "prompt": "哪个文明建造了马丘比丘？",
    "options": [
-    "Inca",
-    "Maya",
-    "Aztec",
-    "Olmec"
+    "印加",
+    "玛雅",
+    "阿兹特克",
+    "奥尔梅克"
    ],
-   "explanation": "Inca是正确答案。"
+   "explanation": "15世纪建于安第斯山脉。"
   },
   "q769pyy": {
    "prompt": "以下事件发生在哪一年：The United Nations was founded？",
@@ -2483,14 +2483,14 @@
    "explanation": "2003是正确答案。"
   },
   "qicyhai": {
-   "prompt": "问题：Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "prompt": "公元79年维苏威火山摧毁了哪座城市？",
    "options": [
-    "Pompeii",
+    "庞贝",
     "罗马",
     "雅典",
-    "Carthage"
+    "迦太基"
    ],
-   "explanation": "Pompeii是正确写法。"
+   "explanation": "火山灰保存了罗马城镇庞贝。"
   },
   "q1fd2bxx": {
    "prompt": "以下事件发生在哪一年：The Soviet Union dissolved？",
@@ -2513,14 +2513,14 @@
    "explanation": "这是英语复数形式。"
   },
   "qnjiajr": {
-   "prompt": "问题：Which language is written in Hangul?",
+   "prompt": "哪种语言使用谚文（Hangul）书写？",
    "options": [
     "韩语",
     "日语",
     "中文",
-    "Thai"
+    "泰语"
    ],
-   "explanation": "韩语是正确答案。"
+   "explanation": "谚文创制于15世纪。"
   },
   "q16dd0pf": {
    "prompt": "“Dzień dobry”在哪门语言里表示你好？",
@@ -2743,14 +2743,14 @@
    "explanation": "这是英语同义词。"
   },
   "q1tviq1l": {
-   "prompt": "问题：What does \"hit the sack\" mean?",
+   "prompt": "hit the sack 是什么意思？",
    "options": [
-    "Go to bed",
-    "Start a fight",
-    "Go shopping",
-    "Work hard"
+    "上床睡觉",
+    "开始打架",
+    "去购物",
+    "努力工作"
    ],
-   "explanation": "Go to bed是正确答案。"
+   "explanation": "去睡觉。"
   },
   "qsay9h9": {
    "prompt": "英语中哪个词与“strange”意思相同？",
@@ -2813,24 +2813,24 @@
    "explanation": "这是英语反义词。"
   },
   "q15nxcgw": {
-   "prompt": "问题：How many lines does a sonnet traditionally have?",
+   "prompt": "传统的十四行诗有多少行？",
    "options": [
     "14",
     "10",
     "12",
     "16"
    ],
-   "explanation": "14是正确答案。"
+   "explanation": "莎士比亚体与彼特拉克体都是十四行。"
   },
   "q10yd6sb": {
-   "prompt": "问题：Which language gave English the word \"pyjamas\"?",
+   "prompt": "英语单词 pyjamas 来自哪种语言？",
    "options": [
-    "Hindi / Urdu (from Persian)",
+    "印地语/乌尔都语（经由波斯语）",
     "法语",
     "西班牙语",
     "阿拉伯语"
    ],
-   "explanation": "Hindi / Urdu (from Persian)是正确答案。"
+   "explanation": "源自 pāy-jāma，指裤装。"
   },
   "qx8j2m4": {
    "prompt": "英语中“asleep”的反义词是什么？",
@@ -2883,14 +2883,14 @@
    "explanation": "这是英语同义词。"
   },
   "qhfuqu2": {
-   "prompt": "问题：Which language gave English the word \"chocolate\"?",
+   "prompt": "英语单词 chocolate 来自哪种语言？",
    "options": [
-    "Nahuatl (Aztec)",
+    "纳瓦特尔语（阿兹特克）",
     "西班牙语",
     "法语",
-    "Quechua"
+    "克丘亚语"
    ],
-   "explanation": "Nahuatl (Aztec)是正确答案。"
+   "explanation": "经西班牙语源自纳瓦特尔语。"
   },
   "qufaasv": {
    "prompt": "英语中“early”的反义词是什么？",
@@ -2903,14 +2903,14 @@
    "explanation": "这是英语反义词。"
   },
   "q4pfat8": {
-   "prompt": "问题：Extreme exaggeration for effect is called what?",
+   "prompt": "为修辞效果而极度夸张叫什么？",
    "options": [
-    "Hyperbole",
-    "Irony",
-    "Alliteration",
-    "Onomatopoeia"
+    "夸张法",
+    "反讽",
+    "头韵",
+    "拟声"
    ],
-   "explanation": "Hyperbole是正确答案。"
+   "explanation": "“我都跟你说过一百万遍了”就是夸张。"
   },
   "q1bvbqg6": {
    "prompt": "英语中哪个词与“stubborn”意思相同？",
@@ -2953,14 +2953,14 @@
    "explanation": "Lithuanian是Lithuania的主要官方语言。"
   },
   "q1qhpn1n": {
-   "prompt": "问题：What does the idiom \"piece of cake\" mean?",
+   "prompt": "习语 piece of cake 是什么意思？",
    "options": [
-    "Something very easy",
-    "A reward",
-    "A small portion",
-    "A celebration"
+    "非常容易的事",
+    "一种奖励",
+    "一小份",
+    "庆祝活动"
    ],
-   "explanation": "Something very easy是正确答案。"
+   "explanation": "指轻而易举的任务。"
   },
   "q2kp5sq": {
    "prompt": "英语中“ox”的复数形式是什么？",
@@ -2983,14 +2983,14 @@
    "explanation": "这是英语反义词。"
   },
   "q1449iul": {
-   "prompt": "问题：Which is the official language of Brazil?",
+   "prompt": "巴西的官方语言是什么？",
    "options": [
     "葡萄牙语",
     "西班牙语",
-    "Brazilian",
+    "巴西语",
     "法语"
    ],
-   "explanation": "葡萄牙语是正确答案。"
+   "explanation": "巴西曾是葡萄牙殖民地。"
   },
   "q1xkd3js": {
    "prompt": "“Sawasdee”在哪门语言里表示你好？",
@@ -3033,14 +3033,14 @@
    "explanation": "“Lost in Translation”由Sofia Coppola导演。"
   },
   "q1njbwxo": {
-   "prompt": "问题：Which studio made \"Spirited Away\"?",
+   "prompt": "《千与千寻》是由哪家工作室制作的？",
    "options": [
     "Studio Ghibli",
     "Pixar",
     "Toei Animation",
     "Laika"
    ],
-   "explanation": "Studio Ghibli是正确答案。"
+   "explanation": "由宫崎骏执导。"
   },
   "q17q7g34": {
    "prompt": "谁导演了“The Social Network”？",
@@ -3083,14 +3083,14 @@
    "explanation": "“The Shining”由Stanley Kubrick导演。"
   },
   "q13ipt8p": {
-   "prompt": "问题：The Golden Lion is the top award of which film festival?",
+   "prompt": "金狮奖是哪个电影节的最高奖项？",
    "options": [
-    "Venice",
+    "威尼斯",
     "柏林",
-    "Cannes",
-    "Toronto"
+    "戛纳",
+    "多伦多"
    ],
-   "explanation": "Venice是正确答案。"
+   "explanation": "威尼斯电影节。"
   },
   "q19zhgvc": {
    "prompt": "Mary Poppins出现在哪部电影或剧集中？",
@@ -3243,14 +3243,14 @@
    "explanation": "“Pather Panchali”由Satyajit Ray导演。"
   },
   "qjbmhnv": {
-   "prompt": "问题：Which film features a boy and a tiger stranded on a lifeboat?",
+   "prompt": "哪部电影讲述男孩与老虎困在救生艇上？",
    "options": [
     "Life of Pi",
     "Cast Away",
     "The Jungle Book",
     "Castaway on the Moon"
    ],
-   "explanation": "Life of Pi是正确答案。"
+   "explanation": "改编自 Yann Martel 的小说。"
   },
   "qj9httu": {
    "prompt": "The Office (US)里出现了哪个角色？",
@@ -3363,14 +3363,14 @@
    "explanation": "“Casablanca”由Michael Curtiz导演。"
   },
   "q16rl9go": {
-   "prompt": "问题：What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "prompt": "《纳尼亚传奇》中那头狮子的名字是什么？",
    "options": [
     "Aslan",
     "Simba",
     "Mufasa",
     "Leo"
    ],
-   "explanation": "Aslan是正确答案。"
+   "explanation": "Aslan 是纳尼亚的伟大狮子。"
   },
   "q1d7ttpu": {
    "prompt": "以下哪部电影是 Ridley Scott 导演的？",
@@ -3423,14 +3423,14 @@
    "explanation": "“Rashomon”由Akira Kurosawa导演。"
   },
   "q1xbk8o9": {
-   "prompt": "问题：Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "prompt": "哪部电视剧发生在虚构的印第安纳州霍金斯镇？",
    "options": [
     "Stranger Things",
     "Twin Peaks",
     "Riverdale",
     "Wednesday"
    ],
-   "explanation": "Stranger Things是正确答案。"
+   "explanation": "Netflix，2016年起。"
   },
   "q1niqcxa": {
    "prompt": "Carl Fredricksen出现在哪部电影或剧集中？",
@@ -3453,14 +3453,14 @@
    "explanation": "“Lost in Translation”由Sofia Coppola导演。"
   },
   "q1j7sdd6": {
-   "prompt": "问题：Which Disney film features the song \"Let It Go\"?",
+   "prompt": "哪部迪士尼电影有歌曲《Let It Go》？",
    "options": [
     "Frozen",
     "Moana",
     "Tangled",
     "Encanto"
    ],
-   "explanation": "Frozen是正确答案。"
+   "explanation": "2013年由艾莎演唱。"
   },
   "qkyhyge": {
    "prompt": "Walter White出现在哪部电影或剧集中？",
@@ -3593,14 +3593,14 @@
    "explanation": "德国是正确答案。"
   },
   "qwepzlr": {
-   "prompt": "问题：Which British band was known as the \"Fab Four\"?",
+   "prompt": "哪支英国乐队被称为“Fab Four”？",
    "options": [
     "The Beatles",
     "The Rolling Stones",
     "Queen",
     "The Kinks"
    ],
-   "explanation": "The Beatles是正确答案。"
+   "explanation": "John、Paul、George 和 Ringo。"
   },
   "qabw1tr": {
    "prompt": "Rammstein来自哪个国家？",
@@ -3653,24 +3653,24 @@
    "explanation": "英国是正确答案。"
   },
   "qqznide": {
-   "prompt": "问题：How many strings does a standard guitar have?",
+   "prompt": "标准吉他有几根弦？",
    "options": [
     "6",
     "4",
     "5",
     "7"
    ],
-   "explanation": "6是正确答案。"
+   "explanation": "标准吉他有六根弦。"
   },
   "qj6guvz": {
-   "prompt": "问题：What does \"a cappella\" mean?",
+   "prompt": "a cappella 是什么意思？",
    "options": [
-    "Singing without instruments",
-    "Singing very loudly",
-    "Singing in a church",
-    "Singing in Italian"
+    "无乐器独唱/合唱",
+    "大声唱歌",
+    "在教堂唱歌",
+    "用意大利语唱歌"
    ],
-   "explanation": "Singing without instruments是正确答案。"
+   "explanation": "只用声音，不用乐器。"
   },
   "qwuf0dz": {
    "prompt": "作曲家 Maurice Ravel 来自哪个国家？",
@@ -3713,14 +3713,14 @@
    "explanation": "键盘是正确答案。"
   },
   "q66agmw": {
-   "prompt": "问题：What does \"piano\" mean as a musical instruction?",
+   "prompt": "音乐术语 piano 表示什么意思？",
    "options": [
-    "Soft",
-    "Loud",
-    "Fast",
-    "Smoothly"
+    "弱",
+    "强",
+    "快",
+    "连贯"
    ],
-   "explanation": "Soft是正确答案。"
+   "explanation": "piano (p) 表示弱奏。"
   },
   "q1jdx1bg": {
    "prompt": "banjo属于哪类乐器？",
@@ -3773,14 +3773,14 @@
    "explanation": "Brass是正确答案。"
   },
   "q1bt5oss": {
-   "prompt": "问题：Which musical instrument has pedals and pipes and is often found in churches?",
+   "prompt": "哪种乐器有踏板和音管，常见于教堂？",
    "options": [
-    "Pipe organ",
-    "Harpsichord",
-    "Piano",
-    "Harmonium"
+    "管风琴",
+    "羽管键琴",
+    "钢琴",
+    "簧风琴"
    ],
-   "explanation": "Pipe organ是正确答案。"
+   "explanation": "管风琴。"
   },
   "q15a1vvj": {
    "prompt": "french horn属于哪类乐器？",
@@ -3863,24 +3863,24 @@
    "explanation": "俄罗斯是正确答案。"
   },
   "qjurzyl": {
-   "prompt": "问题：How many lines are on a standard musical staff?",
+   "prompt": "标准五线谱有几条线？",
    "options": [
     "5",
     "4",
     "6",
     "7"
    ],
-   "explanation": "5是正确答案。"
+   "explanation": "五线谱有五条线、四个间。"
   },
   "q1i5d6ja": {
-   "prompt": "问题：Which famous music festival was held in 1969 on a farm in New York State?",
+   "prompt": "1969年在美国纽约州一处农场举行的著名音乐节是？",
    "options": [
     "Woodstock",
     "Glastonbury",
     "Coachella",
     "Live Aid"
    ],
-   "explanation": "Woodstock是正确答案。"
+   "explanation": "伍德斯托克汇聚约四十万人。"
   },
   "qt174bp": {
    "prompt": "INXS来自哪个国家？",
@@ -3893,14 +3893,14 @@
    "explanation": "澳大利亚是正确答案。"
   },
   "q1h9b3lm": {
-   "prompt": "问题：Which Korean group performed \"Dynamite\" in 2020?",
+   "prompt": "2020年演唱《Dynamite》的韩国组合是哪个？",
    "options": [
     "BTS",
     "Blackpink",
     "EXO",
     "Stray Kids"
    ],
-   "explanation": "BTS是正确答案。"
+   "explanation": "BTS 首支全英文单曲。"
   },
   "qh37sgn": {
    "prompt": "Édith Piaf来自哪个国家？",
@@ -3923,14 +3923,14 @@
    "explanation": "芬兰是正确答案。"
   },
   "qq4g53v": {
-   "prompt": "问题：Which composer wrote \"The Four Seasons\"?",
+   "prompt": "哪位作曲家创作了《四季》？",
    "options": [
     "Antonio Vivaldi",
     "Johann Sebastian Bach",
     "Wolfgang Amadeus Mozart",
     "George Frideric Handel"
    ],
-   "explanation": "Antonio Vivaldi是正确答案。"
+   "explanation": "1720年代的四个小提琴协奏曲。"
   },
   "qgxbods": {
    "prompt": "作曲家 Johannes Brahms 来自哪个国家？",
@@ -4013,14 +4013,14 @@
    "explanation": "鸟是正确答案。"
   },
   "q1leuq9s": {
-   "prompt": "问题：Which big cat has spots called rosettes and climbs trees with its prey?",
+   "prompt": "哪种大型猫科动物有玫瑰斑，并会把猎物拖上树？",
    "options": [
     "豹",
     "猎豹",
     "狮子",
     "猞猁"
    ],
-   "explanation": "豹是正确答案。"
+   "explanation": "豹会把猎物藏在树上。"
   },
   "qntsieq": {
    "prompt": "echidna是什么类型的动物？",
@@ -4153,24 +4153,24 @@
    "explanation": "爬行动物是正确答案。"
   },
   "q1ojk6lk": {
-   "prompt": "问题：Which part of the plant absorbs water from the soil?",
+   "prompt": "植物的哪个部位从土壤中吸收水分？",
    "options": [
-    "Roots",
-    "Leaves",
-    "Flowers",
-    "Stem"
+    "根",
+    "叶",
+    "花",
+    "茎"
    ],
-   "explanation": "Roots是正确答案。"
+   "explanation": "根吸收水分和矿物质。"
   },
   "q1739k5d": {
-   "prompt": "问题：What is the layer of gas that protects Earth from UV rays?",
+   "prompt": "保护地球免受紫外线照射的气体层叫什么？",
    "options": [
-    "Ozone layer",
-    "Troposphere",
-    "Ionosphere",
-    "Magnetosphere"
+    "臭氧层",
+    "对流层",
+    "电离层",
+    "磁层"
    ],
-   "explanation": "Ozone layer是正确答案。"
+   "explanation": "臭氧吸收紫外光。"
   },
   "q1sxtfr0": {
    "prompt": "土耳其的幼崽叫什么？",
@@ -4193,14 +4193,14 @@
    "explanation": "鸟是正确答案。"
   },
   "q1pomhap": {
-   "prompt": "问题：How many hearts does an octopus have?",
+   "prompt": "章鱼有几颗心？",
    "options": [
     "3",
     "1",
     "2",
     "8"
    ],
-   "explanation": "3是正确答案。"
+   "explanation": "两颗为鳃供血，一颗为全身供血。"
   },
   "q1ncx6cd": {
    "prompt": "英语里一群 rhinos 叫什么？",
@@ -4213,24 +4213,24 @@
    "explanation": "crash (crash)是正确答案。"
   },
   "qouzw34": {
-   "prompt": "问题：What do koalas mainly eat?",
+   "prompt": "考拉主要吃什么？",
    "options": [
-    "Eucalyptus leaves",
-    "Bamboo",
-    "Insects",
-    "Grass"
+    "桉树叶",
+    "竹子",
+    "昆虫",
+    "草"
    ],
-   "explanation": "Eucalyptus leaves是正确答案。"
+   "explanation": "桉叶对大多数动物有毒。"
   },
   "q46ify4": {
-   "prompt": "问题：Which bird has the largest wingspan?",
+   "prompt": "哪种鸟的翼展最大？",
    "options": [
-    "Wandering albatross",
-    "Andean condor",
-    "Golden eagle",
-    "鵜鶘"
+    "漂泊信天翁",
+    "安第斯兀鹫",
+    "金雕",
+    "鹈鹕"
    ],
-   "explanation": "Wandering albatross是正确答案。"
+   "explanation": "翼展可达约3.5米。"
   },
   "q1pihr9o": {
    "prompt": "鳗鱼的幼崽叫什么？",
@@ -4343,14 +4343,14 @@
    "explanation": "school (school)是正确答案。"
   },
   "q1j17ujf": {
-   "prompt": "问题：What is the only continent without native snakes?",
+   "prompt": "唯一没有本土蛇类的大洲是哪一个？",
    "options": [
     "南极洲",
     "澳大利亚",
     "欧洲",
     "南美洲"
    ],
-   "explanation": "南极洲是正确答案。"
+   "explanation": "对爬行动物来说太冷。"
   },
   "q1r2prjf": {
    "prompt": "英语里一群 crocodiles 叫什么？",
@@ -4413,14 +4413,14 @@
    "explanation": "鸟是正确答案。"
   },
   "q1krwapz": {
-   "prompt": "问题：What colour is a polar bear's skin?",
+   "prompt": "北极熊的皮肤是什么颜色？",
    "options": [
-    "Black",
-    "White",
-    "Pink",
-    "Grey"
+    "黑色",
+    "白色",
+    "粉色",
+    "灰色"
    ],
-   "explanation": "Black是正确答案。"
+   "explanation": "半透明毛发下的皮肤是黑色。"
   },
   "q1hx2ba3": {
    "prompt": "piranha是什么类型的动物？",
@@ -4483,14 +4483,14 @@
    "explanation": "Fry是正确答案。"
   },
   "q98zwm2": {
-   "prompt": "问题：Which tree's leaf appears on Canada's flag?",
+   "prompt": "加拿大国旗上是哪种树的叶子？",
    "options": [
-    "Maple",
-    "Oak",
-    "Birch",
-    "Pine"
+    "枫叶",
+    "橡树叶",
+    "桦树叶",
+    "松针"
    ],
-   "explanation": "Maple是正确答案。"
+   "explanation": "红色枫叶。"
   },
   "q16gtnbc": {
    "prompt": "英语里一群 whales 叫什么？",
@@ -4533,14 +4533,14 @@
    "explanation": "Carl Linnaeus是正确答案。"
   },
   "qqm4gce": {
-   "prompt": "问题：What do we call animals that eat only plants?",
+   "prompt": "只吃植物的动物叫什么？",
    "options": [
-    "Herbivores",
-    "Carnivores",
-    "Omnivores",
-    "Insectivores"
+    "草食动物",
+    "肉食动物",
+    "杂食动物",
+    "食虫动物"
    ],
-   "explanation": "Herbivores是正确答案。"
+   "explanation": "草食动物以植物为食。"
   },
   "qo9s0jj": {
    "prompt": "Helium的原子序数是多少？",
@@ -4573,14 +4573,14 @@
    "explanation": "K是正确答案。"
   },
   "q1bboydj": {
-   "prompt": "问题：What carries oxygen in red blood cells?",
+   "prompt": "红细胞中运送氧气的是什么？",
    "options": [
-    "Haemoglobin",
-    "Insulin",
-    "Keratin",
-    "Collagen"
+    "血红蛋白",
+    "胰岛素",
+    "角蛋白",
+    "胶原蛋白"
    ],
-   "explanation": "Haemoglobin是正确答案。"
+   "explanation": "血红蛋白与氧气结合。"
   },
   "q843pry": {
    "prompt": "化学符号 Cd 代表哪种元素？",
@@ -4663,14 +4663,14 @@
    "explanation": "N是正确答案。"
   },
   "q6e15nd": {
-   "prompt": "问题：Which blood component helps clotting?",
+   "prompt": "血液中哪种成分有助于凝血？",
    "options": [
-    "Platelets",
-    "Red blood cells",
-    "Plasma",
-    "White blood cells"
+    "血小板",
+    "红细胞",
+    "血浆",
+    "白细胞"
    ],
-   "explanation": "Platelets是正确答案。"
+   "explanation": "血小板聚集起来止住出血。"
   },
   "qauyqvk": {
    "prompt": "化学符号 Ra 代表哪种元素？",
@@ -4773,14 +4773,14 @@
    "explanation": "Manganese是正确答案。"
   },
   "q1iehkf7": {
-   "prompt": "问题：What is the process of liquid turning into gas called?",
+   "prompt": "液体变成气体的过程叫什么？",
    "options": [
-    "Evaporation",
-    "Condensation",
-    "Freezing",
-    "Melting"
+    "蒸发",
+    "凝结",
+    "冻结",
+    "熔化"
    ],
-   "explanation": "Evaporation是正确答案。"
+   "explanation": "蒸发把液体变成蒸气。"
   },
   "qd9zd5a": {
    "prompt": "谁因以下成就最出名：the foundations of geometry (Elements)？",
@@ -4803,14 +4803,14 @@
    "explanation": "The model of the atom with electron shells是正确答案。"
   },
   "q1mwp3i2": {
-   "prompt": "问题：Which vitamin is abundant in citrus fruit?",
+   "prompt": "柑橘类水果中含量丰富的是哪种维生素？",
    "options": [
-    "Vitamin C",
-    "Vitamin D",
-    "Vitamin K",
-    "Vitamin E"
+    "维生素C",
+    "维生素D",
+    "维生素K",
+    "维生素E"
    ],
-   "explanation": "Vitamin C是正确答案。"
+   "explanation": "橙子和柠檬富含维生素C。"
   },
   "qj5fv": {
    "prompt": "谁因以下成就最出名：evidence that the universe is expanding？",
@@ -4833,14 +4833,14 @@
    "explanation": "Pd是正确答案。"
   },
   "qa1aekl": {
-   "prompt": "问题：Which scientist proposed E = mc²?",
+   "prompt": "哪位科学家提出了 E = mc²？",
    "options": [
     "Albert Einstein",
     "Isaac Newton",
     "Niels Bohr",
     "Galileo Galilei"
    ],
-   "explanation": "Albert Einstein是正确答案。"
+   "explanation": "这是爱因斯坦狭义相对论的一部分。"
   },
   "q1r8nud3": {
    "prompt": "Iodine的化学符号是什么？",
@@ -4863,14 +4863,14 @@
    "explanation": "Cobalt是正确答案。"
   },
   "qzl4mjp": {
-   "prompt": "问题：What is the centre of an atom called?",
+   "prompt": "原子的中心叫什么？",
    "options": [
-    "Nucleus",
-    "Electron",
-    "Proton",
-    "Orbit"
+    "原子核",
+    "电子",
+    "质子",
+    "轨道"
    ],
-   "explanation": "Nucleus是正确答案。"
+   "explanation": "原子核含有质子和中子。"
   },
   "q1mjqiy5": {
    "prompt": "谁因以下成就最出名：x-ray images revealing DNA's structure？",
@@ -4903,14 +4903,14 @@
    "explanation": "Evolution by natural selection是正确答案。"
   },
   "q1xlz4lj": {
-   "prompt": "问题：Which planet is the hottest in our solar system?",
+   "prompt": "太阳系中最热的行星是哪一颗？",
    "options": [
-    "Venus",
-    "Mercury",
-    "Mars",
-    "Jupiter"
+    "金星",
+    "水星",
+    "火星",
+    "木星"
    ],
-   "explanation": "Venus是正确答案。"
+   "explanation": "金星浓密的大气层锁住热量。"
   },
   "q1x7o15y": {
    "prompt": "Manganese的原子序数是多少？",
@@ -5003,14 +5003,14 @@
    "explanation": "Silicon是正确答案。"
   },
   "q1ntco5k": {
-   "prompt": "问题：Which chess piece moves in an L shape?",
+   "prompt": "哪颗国际象棋棋子走“日”字？",
    "options": [
-    "Knight",
-    "Bishop",
-    "Queen",
-    "Pawn"
+    "马",
+    "象",
+    "后",
+    "兵"
    ],
-   "explanation": "Knight是正确答案。"
+   "explanation": "先直走两格再拐一格。"
   },
   "q6po7rz": {
    "prompt": "哪座城市举办了 1988 年夏季奥运会？",
@@ -5093,14 +5093,14 @@
    "explanation": "Polo是正确答案。"
   },
   "q1o7n0mj": {
-   "prompt": "问题：In tennis, what is a score of zero called?",
+   "prompt": "网球比赛中零分叫什么？",
    "options": [
     "Love",
     "Nil",
-    "鸭子",
+    "Duck",
     "Zero"
    ],
-   "explanation": "Love是正确答案。"
+   "explanation": "网球里 love 表示零分。"
   },
   "qn5iwlv": {
    "prompt": "哪座城市举办了 1984 年夏季奥运会？",
@@ -5163,14 +5163,14 @@
    "explanation": "Athletics是正确答案。"
   },
   "qq6hvwz": {
-   "prompt": "问题：What is the perfect score in ten-pin bowling?",
+   "prompt": "十瓶保龄球的满分是多少？",
    "options": [
     "300",
     "200",
     "250",
     "500"
    ],
-   "explanation": "300是正确答案。"
+   "explanation": "连续十二次全中。"
   },
   "q1ck0nq9": {
    "prompt": "哪项运动使用术语“Dohyō (ring)”？",
@@ -5183,14 +5183,14 @@
    "explanation": "Sumo wrestling是正确答案。"
   },
   "qz65gwa": {
-   "prompt": "问题：How many players are on a basketball team on the court?",
+   "prompt": "篮球场上每队有几名球员？",
    "options": [
     "5",
     "6",
     "7",
     "4"
    ],
-   "explanation": "5是正确答案。"
+   "explanation": "每队场上五名球员。"
   },
   "q1d2wv8o": {
    "prompt": "哪项运动使用术语“Leg before wicket”？",
@@ -5203,14 +5203,14 @@
    "explanation": "板球是正确答案。"
   },
   "qdaqbxy": {
-   "prompt": "问题：What was the birth name of the Brazilian footballer Pelé?",
+   "prompt": "巴西球员贝利（Pelé）的本名是什么？",
    "options": [
     "Edson Arantes do Nascimento",
     "Ronaldo Nazário",
     "Ronaldinho Gaúcho",
     "Neymar Jr."
    ],
-   "explanation": "Edson Arantes do Nascimento是正确答案。"
+   "explanation": "贝利三次夺得世界杯。"
   },
   "q1bto8o4": {
    "prompt": "Tiger Woods以哪项运动出名？",
@@ -5223,14 +5223,14 @@
    "explanation": "Golf是正确答案。"
   },
   "q8rrf37": {
-   "prompt": "问题：In which sport do teams compete for the Webb Ellis Cup?",
+   "prompt": "哪项运动以韦伯·埃利斯杯为冠军奖杯？",
    "options": [
-    "Rugby union",
+    "联合式橄榄球",
     "板球",
-    "Football (soccer)",
-    "Rugby league"
+    "足球",
+    "联盟式橄榄球"
    ],
-   "explanation": "Rugby union是正确答案。"
+   "explanation": "橄榄球世界杯奖杯。"
   },
   "qvvyh3u": {
    "prompt": "Yuzuru Hanyu以哪项运动出名？",
@@ -5273,14 +5273,14 @@
    "explanation": "1936是正确答案。"
   },
   "q1rl9nr0": {
-   "prompt": "问题：Which country has won the most FIFA World Cup titles?",
+   "prompt": "哪国赢得的 FIFA 世界杯冠军最多？",
    "options": [
     "巴西",
     "德国",
     "意大利",
     "阿根廷"
    ],
-   "explanation": "巴西是正确答案。"
+   "explanation": "巴西五次夺冠。"
   },
   "q129mrts": {
    "prompt": "Martina Navratilova以哪项运动出名？",
@@ -5403,14 +5403,14 @@
    "explanation": "Darts是正确答案。"
   },
   "q1wzm0qh": {
-   "prompt": "问题：Which martial art originated in Korea?",
+   "prompt": "哪项武术起源于韩国？",
    "options": [
-    "Taekwondo",
-    "Judo",
-    "Karate",
-    "Kung fu"
+    "跆拳道",
+    "柔道",
+    "空手道",
+    "功夫"
    ],
-   "explanation": "Taekwondo是正确答案。"
+   "explanation": "跆拳道是韩国国技。"
   },
   "q1jscaqj": {
    "prompt": "handball场上每队有多少名球员？",
@@ -5433,14 +5433,14 @@
    "explanation": "巴黎是正确答案。"
   },
   "q1qorgzd": {
-   "prompt": "问题：What is the maximum break in snooker (standard)?",
+   "prompt": "标准斯诺克的单杆最高分是多少？",
    "options": [
     "147",
     "155",
     "100",
     "180"
    ],
-   "explanation": "147是正确答案。"
+   "explanation": "15颗红球都打黑球，再清彩球。"
   },
   "q1tus4x3": {
    "prompt": "kabaddi场上每队有多少名球员？",
@@ -5463,24 +5463,24 @@
    "explanation": "北京是正确答案。"
   },
   "qexnm1f": {
-   "prompt": "问题：In cricket, what is a score of zero called?",
+   "prompt": "板球比赛中零分叫什么？",
    "options": [
-    "鸭子",
+    "Duck",
     "Love",
     "Blank",
     "Nil"
    ],
-   "explanation": "鸭子是正确答案。"
+   "explanation": "击球手一分未得出局称为 duck。"
   },
   "q1muuzyf": {
-   "prompt": "问题：Which martial art's name means \"the gentle way\"?",
+   "prompt": "哪项武术的名字意为“柔之道”？",
    "options": [
-    "Judo",
-    "Karate",
-    "Taekwondo",
-    "Kung fu"
+    "柔道",
+    "空手道",
+    "跆拳道",
+    "功夫"
    ],
-   "explanation": "Judo是正确答案。"
+   "explanation": "柔（温和）+ 道（道路）。"
   },
   "q1jgp462": {
    "prompt": "Rafael Nadal以哪项运动出名？",
@@ -5743,14 +5743,14 @@
    "explanation": "the television (first working mechanical system)是正确答案。"
   },
   "q48r92v": {
-   "prompt": "问题：What does \"www\" stand for in a website address?",
+   "prompt": "网址中的 www 代表什么？",
    "options": [
     "World Wide Web",
     "World Web Wide",
     "Wide World Web",
     "Web World Wide"
    ],
-   "explanation": "World Wide Web是正确答案。"
+   "explanation": "万维网发明于1989年。"
   },
   "q1o5q7kl": {
    "prompt": "缩写 VPN 代表什么？",
@@ -5863,14 +5863,14 @@
    "explanation": "Daniel Gabriel Fahrenheit是正确答案。"
   },
   "q1ky0otz": {
-   "prompt": "问题：What is the symbol # commonly called on social media?",
+   "prompt": "社交媒体上符号 # 通常叫什么？",
    "options": [
-    "Hashtag",
-    "At sign",
-    "Slash",
-    "Tilde"
+    "话题标签",
+    "@ 符号",
+    "斜杠",
+    "波浪号"
    ],
-   "explanation": "Hashtag是正确答案。"
+   "explanation": "用来标记话题。"
   },
   "q10mj44n": {
    "prompt": "Louis Braille最出名是因为什么？",
@@ -5923,14 +5923,14 @@
    "explanation": "Samsung是正确答案。"
   },
   "q18olk5n": {
-   "prompt": "问题：What is cloud storage?",
+   "prompt": "什么是云存储？",
    "options": [
-    "Storing files on remote servers online",
-    "Storing files in the sky",
-    "A weather app",
-    "A type of USB stick"
+    "把文件存在远程在线服务器上",
+    "把文件存在天上",
+    "一款天气应用",
+    "一种 U 盘"
    ],
-   "explanation": "Storing files on remote servers online是正确答案。"
+   "explanation": "文件保存在互联网服务器上。"
   },
   "q1ai2rnl": {
    "prompt": "Anders Celsius最出名是因为什么？",

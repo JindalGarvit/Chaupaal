@@ -43,24 +43,24 @@
    "explanation": "ラウイス ブレイルルはセ ブレイルル レアヂング システムで有名です。"
   },
   "q10yd6sb": {
-   "prompt": "次のクイズ：Which language gave English the word \"pyjamas\"?",
+   "prompt": "英語の \"pyjamas\" はどの言語由来ですか？",
    "options": [
-    "ヒンヂ / ウルヅ フロム ペルシアン",
-    "フレンクフ",
-    "スパニスフ",
-    "アラビク"
+    "ヒンディー語／ウルドゥー語（ペルシア語経由）",
+    "フランス語",
+    "スペイン語",
+    "アラビア語"
    ],
-   "explanation": "答え：ヒンヂ / ウルヅ フロム ペルシアン。From \"pāy-jāma\", leg garment."
+   "explanation": "ペルシア語由来のパー・ジャーマ（脚衣）からです。"
   },
   "q10yr0rt": {
-   "prompt": "次のクイズ：Which Mughal emperor built the Taj Mahal?",
+   "prompt": "タージ・マハルを築いたムガル皇帝は誰ですか？",
    "options": [
-    "シャフ ジャハン",
+    "シャー・ジャハーン",
     "アクバル",
-    "バブル",
-    "アウラングゼブ"
+    "バーブル",
+    "オーランゼブ"
    ],
-   "explanation": "答え：シャフ ジャハン。Built in memory of Mumtaz Mahal."
+   "explanation": "ムムターズ・マハルの追悼として建てられました。"
   },
   "q115vrgu": {
    "prompt": "ジムバブエの首都はどこですか？",
@@ -163,34 +163,34 @@
    "explanation": "リソツトはイタリアの料理です。"
   },
   "q13a4k6s": {
-   "prompt": "次のクイズ：Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "prompt": "1キロの羽と1キロの石、どちらが重いですか？",
    "options": [
-    "セイ ウエイグフ セ サメ",
-    "ストネ",
-    "フェアセルス",
-    "イツ デペンヅス オン セ ウエアサア"
+    "同じ重さ",
+    "石",
+    "羽",
+    "天気による"
    ],
-   "explanation": "答え：セイ ウエイグフ セ サメ。A kilogram is a kilogram."
+   "explanation": "1キログラムは1キログラムです。"
   },
   "q13ghszp": {
-   "prompt": "次のクイズ：What is the main ingredient in traditional French fries?",
+   "prompt": "伝統的なフライドポテトの主な材料は何ですか？",
    "options": [
     "じゃがいも",
-    "スイツ ポタト",
-    "カスサバ",
+    "さつまいも",
+    "キャッサバ",
     "にんじん"
    ],
-   "explanation": "答え：じゃがいも。Fried potato strips."
+   "explanation": "じゃがいもを細切りにして揚げます。"
   },
   "q13ipt8p": {
-   "prompt": "次のクイズ：The Golden Lion is the top award of which film festival?",
+   "prompt": "金獅子賞はどの映画祭の最高賞ですか？",
    "options": [
-    "ベニセ",
+    "ヴェネツィア",
     "ベルリン",
-    "カンネス",
+    "カンヌ",
     "トロント"
    ],
-   "explanation": "答え：ベニセ。The Venice Film Festival."
+   "explanation": "ヴェネツィア国際映画祭です。"
   },
   "q13wxzyh": {
    "prompt": "化学記号がSiの元素はどれですか？",
@@ -233,14 +233,14 @@
    "explanation": "「プリデ アンヅ プレジュヂセ」はジャネ アウステンが書きました。"
   },
   "q1449iul": {
-   "prompt": "次のクイズ：Which is the official language of Brazil?",
+   "prompt": "ブラジルの公用語は何ですか？",
    "options": [
-    "ポルツグエセ",
-    "スパニスフ",
-    "ブラジリアン",
-    "フレンクフ"
+    "ポルトガル語",
+    "スペイン語",
+    "ブラジル語",
+    "フランス語"
    ],
-   "explanation": "答え：ポルツグエセ。Brazil was a Portuguese colony."
+   "explanation": "ブラジルはかつてポルトガルの植民地でした。"
   },
   "q145eg6q": {
    "prompt": "ウインストン クフルクヒルルと最も関係が深い現在の国はどれですか？",
@@ -393,14 +393,14 @@
    "explanation": "2021年大会はトキオで開かれました。"
   },
   "q15nxcgw": {
-   "prompt": "次のクイズ：How many lines does a sonnet traditionally have?",
+   "prompt": "ソネットは伝統的に何行ですか？",
    "options": [
     "14",
     "10",
     "12",
     "16"
    ],
-   "explanation": "答え：14。Shakespearean and Petrarchan sonnets have 14 lines."
+   "explanation": "シェイクスピア体もペトラルカ体も14行です。"
   },
   "q15ohih2": {
    "prompt": "フォルレスツ グムプが出てくる映画／シリーズはどれですか？",
@@ -513,14 +513,14 @@
    "explanation": "ベルリンは1936年に開催しました。"
   },
   "q16rl9go": {
-   "prompt": "次のクイズ：What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "prompt": "『ナルニア国物語』に登場するライオンの名前は何ですか？",
    "options": [
     "アスラン",
-    "シムバ",
+    "シンバ",
     "ムファサ",
     "レオ"
    ],
-   "explanation": "答え：アスラン。Aslan is the great lion of Narnia."
+   "explanation": "アスランはナルニアの偉大なライオンです。"
   },
   "q16tob2t": {
    "prompt": "クフロミウムの原子番号は何ですか？",
@@ -583,14 +583,14 @@
    "explanation": "ベルグラデはセルビアの首都です。"
   },
   "q1739k5d": {
-   "prompt": "次のクイズ：What is the layer of gas that protects Earth from UV rays?",
+   "prompt": "地球を紫外線から守るガスの層は何ですか？",
    "options": [
-    "オゾネ レイアア",
-    "ツロポスフェレ",
-    "イオノスフェレ",
-    "マグネトスフェレ"
+    "オゾン層",
+    "対流圏",
+    "電離層",
+    "磁気圏"
    ],
-   "explanation": "答え：オゾネ レイアア。Ozone absorbs ultraviolet light."
+   "explanation": "オゾンが紫外線を吸収します。"
   },
   "q179uqdm": {
    "prompt": "ニカラグアで使われている通貨はどれですか？",
@@ -613,14 +613,14 @@
    "explanation": "セレスタはケイボアルヅです。"
   },
   "q17ajb6e": {
-   "prompt": "次のクイズ：How many sides does a hexagon have?",
+   "prompt": "六角形の辺はいくつですか？",
    "options": [
     "6",
     "5",
     "7",
     "8"
    ],
-   "explanation": "答え：6。\"Hex\" means six."
+   "explanation": "接頭辞の hex は「6」の意味です。"
   },
   "q17eoqg5": {
    "prompt": "アルバツロススはどんな種類の動物ですか？",
@@ -653,14 +653,14 @@
    "explanation": "ロアセは「ハテ」と同じ意味です。"
   },
   "q188jw8w": {
-   "prompt": "次のクイズ：What type of food is Brie?",
+   "prompt": "ブリー（Brie）はどんな種類の食べ物ですか？",
    "options": [
     "チーズ",
     "パン",
-    "サウサゲ",
-    "ウイネ"
+    "ソーセージ",
+    "ワイン"
    ],
-   "explanation": "答え：チーズ。A soft French cheese."
+   "explanation": "フランスの軟質チーズです。"
   },
   "q189mmdd": {
    "prompt": "スヘイクフ ゼイエヅ グランヅ モスクエはどの国にありますか？",
@@ -673,14 +673,14 @@
    "explanation": "スヘイクフ ゼイエヅ グランヅ モスクエはウニテヅ アラブ エミラテスにあります。"
   },
   "q18olk5n": {
-   "prompt": "次のクイズ：What is cloud storage?",
+   "prompt": "クラウドストレージとは何ですか？",
    "options": [
-    "ストリング フィレス オン レモテ セルベルス オンリネ",
-    "ストリング フィレス イン セ スキ",
-    "A ウエアサア アププ",
-    "A チペ オフ USB スチク"
+    "ファイルを遠隔のオンラインサーバーに保存すること",
+    "ファイルを空に保存すること",
+    "天気アプリ",
+    "USBメモリの一種"
    ],
-   "explanation": "答え：ストリング フィレス オン レモテ セルベルス オンリネ。Files are kept on internet servers."
+   "explanation": "ファイルはインターネット上のサーバーに置かれます。"
   },
   "q18shp3e": {
    "prompt": "「フォイル リグフツ スルスチング ウエアポン」という言葉を使うスポーツはどれですか？",
@@ -813,34 +813,34 @@
    "explanation": "バルルン ドグはジュエフフ クンスが作りました。"
   },
   "q1aegvn5": {
-   "prompt": "次のクイズ：What is the name of the imaginary line around the middle of the Earth?",
+   "prompt": "地球の中央を取り囲む想像上の線は何と呼ばれますか？",
    "options": [
-    "エクアトル",
-    "プリメ メリヂアン",
-    "ツロピク オフ カンカア",
-    "アルクチク シルクル"
+    "赤道",
+    "本初子午線",
+    "北回帰線",
+    "北極圈"
    ],
-   "explanation": "答え：エクアトル。The equator is at 0° latitude."
+   "explanation": "赤道は緯度0度にあります。"
   },
   "q1aelpzc": {
-   "prompt": "次のクイズ：Which civilisation built Machu Picchu?",
+   "prompt": "マチュピチュを築いた文明はどれですか？",
    "options": [
     "インカ",
-    "メイア",
-    "アズテク",
-    "オルメク"
+    "マヤ",
+    "アステカ",
+    "オルメカ"
    ],
-   "explanation": "答え：インカ。Built in the 15th century in the Andes."
+   "explanation": "15世紀にアンデスで建設されました。"
   },
   "q1afvuna": {
-   "prompt": "次のクイズ：How many zeros are in one million?",
+   "prompt": "100万には0がいくつありますか？",
    "options": [
     "6",
     "5",
     "7",
     "9"
    ],
-   "explanation": "答え：6。1,000,000 has six zeros."
+   "explanation": "1,000,000 には0が6つあります。"
   },
   "q1ai2rnl": {
    "prompt": "アンデルス セルシウスが最もよく知られているのはどれですか？",
@@ -873,14 +873,14 @@
    "explanation": "セルゲイ ラクフマニノフフはロシア出身です。"
   },
   "q1bboydj": {
-   "prompt": "次のクイズ：What carries oxygen in red blood cells?",
+   "prompt": "赤血球で酸素を運ぶのは何ですか？",
    "options": [
-    "ハエモグロビン",
+    "ヘモグロビン",
     "インスリン",
     "ケラチン",
-    "コルラゲン"
+    "コラーゲン"
    ],
-   "explanation": "答え：ハエモグロビン。Haemoglobin binds oxygen."
+   "explanation": "ヘモグロビンが酸素と結合します。"
   },
   "q1bkhe1h": {
    "prompt": "カスマンヅはどの国の首都ですか？",
@@ -903,14 +903,14 @@
    "explanation": "シムン ボルバルはベネズエラと関係が深いです。"
   },
   "q1bt5oss": {
-   "prompt": "次のクイズ：Which musical instrument has pedals and pipes and is often found in churches?",
+   "prompt": "ペダルとパイプがあり、教会によくある楽器はどれですか？",
    "options": [
-    "ピペ オルガン",
-    "ハルプシクホルヅ",
+    "パイプオルガン",
+    "チェンバロ",
     "ピアノ",
-    "ハルモニウム"
+    "ハーモニウム"
    ],
-   "explanation": "答え：ピペ オルガン。The pipe organ."
+   "explanation": "パイプオルガンのことです。"
   },
   "q1bto8o4": {
    "prompt": "チガア ウウヅスが有名なスポーツはどれですか？",
@@ -963,14 +963,14 @@
    "explanation": "イロンの記号はFeです。"
   },
   "q1bxuynp": {
-   "prompt": "次のクイズ：What is the main ingredient of guacamole?",
+   "prompt": "ワカモレの主な材料は何ですか？",
    "options": [
     "アボカド",
-    "ペア",
-    "ククムバア",
-    "リメ"
+    "エンドウ豆",
+    "きゅうり",
+    "ライム"
    ],
-   "explanation": "答え：アボカド。Mashed avocado."
+   "explanation": "潰したアボカドです。"
   },
   "q1c3cylb": {
    "prompt": "「ツス」の複数形は何ですか？",
@@ -1023,24 +1023,24 @@
    "explanation": "「ドヒ リング」はスモ ウレスツリングで使われます。"
   },
   "q1ckyv81": {
-   "prompt": "次のクイズ：Who was the first woman to win a Nobel Prize?",
+   "prompt": "ノーベル賞を受賞した最初の女性は誰ですか？",
    "options": [
-    "マリエ クリエ",
-    "モサア テレサ",
-    "ロサリンヅ フランクリン",
-    "フロレンセ ニグフチンガル"
+    "マリー・キュリー",
+    "マザー・テレサ",
+    "ロザリンド・フランクリン",
+    "フローレンス・ナイチンゲール"
    ],
-   "explanation": "答え：マリエ クリエ。She won in Physics in 1903."
+   "explanation": "1903年に物理学賞を受賞しました。"
   },
   "q1cqwxs7": {
-   "prompt": "次のクイズ：Which vegetable is used to make pickles most commonly?",
+   "prompt": "ピクルスに最もよく使われる野菜はどれですか？",
    "options": [
-    "ククムバア",
+    "きゅうり",
     "にんじん",
-    "オニオン",
-    "ペプパア"
+    "たまねぎ",
+    "ピーマン"
    ],
-   "explanation": "答え：ククムバア。Pickled cucumbers are the classic pickle."
+   "explanation": "きゅうりのピクルスが定番です。"
   },
   "q1czrd5v": {
    "prompt": "「クアルテルバク」という言葉を使うスポーツはどれですか？",
@@ -1203,14 +1203,14 @@
    "explanation": "ジョモ ケニアツタはケニアと関係が深いです。"
   },
   "q1em4wud": {
-   "prompt": "次のクイズ：What is the largest planet in our solar system?",
+   "prompt": "太陽系で最も大きい惑星はどれですか？",
    "options": [
-    "ジュピタア",
-    "サツルン",
-    "ネプツネ",
-    "エアルス"
+    "木星",
+    "土星",
+    "海王星",
+    "地球"
    ],
-   "explanation": "答え：ジュピタア。Jupiter is more than twice as massive as all other planets combined."
+   "explanation": "木星は他の惑星を合わせた質量の2倍以上あります。"
   },
   "q1et7gas": {
    "prompt": "ゲルマニウムの化学記号は何ですか？",
@@ -1293,14 +1293,14 @@
    "explanation": "カスサウアリは鳥です。"
   },
   "q1fhdo4w": {
-   "prompt": "次のクイズ：Which ancient civilisation built the pyramids of Giza?",
+   "prompt": "ギザのピラミッドを築いた古代文明はどれですか？",
    "options": [
-    "アンシエンツ エギプチアンス",
-    "ロマンス",
-    "アズテクス",
-    "グリクス"
+    "古代エジプト人",
+    "ローマ人",
+    "アステカ人",
+    "ギリシャ人"
    ],
-   "explanation": "答え：アンシエンツ エギプチアンス。They were built around 2500 BCE."
+   "explanation": "紀元前2500年頃に建てられました。"
   },
   "q1fro95b": {
    "prompt": "ヒプポクラテスが最もよく知られているのは何ですか？",
@@ -1373,14 +1373,14 @@
    "explanation": "シャカ ズルは南アフリカと関係が深いです。"
   },
   "q1h63r1r": {
-   "prompt": "次のクイズ：Which art movement is Pablo Picasso associated with founding?",
+   "prompt": "パブロ・ピカソが創始と関わる美術運動はどれですか？",
    "options": [
-    "クビスム",
-    "イムプレスズホニスム",
-    "スルレアリスム",
-    "ポプ アルツ"
+    "キュビズム",
+    "印象派",
+    "シュルレアリスム",
+    "ポップアート"
    ],
-   "explanation": "答え：クビスム。Picasso and Braque developed Cubism."
+   "explanation": "ピカソとブラックがキュビズムを発展させました。"
   },
   "q1h8r6ir": {
    "prompt": "ギプシ キングスはどの国の出身ですか？",
@@ -1393,14 +1393,14 @@
    "explanation": "ギプシ キングスはフランス出身です。"
   },
   "q1h9b3lm": {
-   "prompt": "次のクイズ：Which Korean group performed \"Dynamite\" in 2020?",
+   "prompt": "2020年に「Dynamite」を発表した韓国グループはどれですか？",
    "options": [
     "BTS",
-    "ブラクピンク",
+    "BLACKPINK",
     "EXO",
-    "スツレイ キヅス"
+    "Stray Kids"
    ],
-   "explanation": "答え：BTS。BTS's first all-English single."
+   "explanation": "BTS初の全編英語曲シングルです。"
   },
   "q1h9dv6k": {
    "prompt": "サルモンの赤ちゃんは何と呼ばれますか？",
@@ -1493,14 +1493,14 @@
    "explanation": "マリエ クリエはラヂオアクチビチ レセアルクフ アンヅ ポロニウムで有名です。"
   },
   "q1i5d6ja": {
-   "prompt": "次のクイズ：Which famous music festival was held in 1969 on a farm in New York State?",
+   "prompt": "1969年にニューヨーク州の農場で開かれた有名な音楽フェスはどれですか？",
    "options": [
-    "ウウヅストク",
-    "グラストンブリ",
-    "コアクヘルラ",
-    "リベ エイヅ"
+    "ウッドストック",
+    "グラストンベリー",
+    "コーチェラ",
+    "ライヴ・エイド"
    ],
-   "explanation": "答え：ウウヅストク。Woodstock drew around 400,000 people."
+   "explanation": "ウッドストックには約40万人が集まりました。"
   },
   "q1iapo4n": {
    "prompt": "ジャメイカ発祥の料理はどれですか？",
@@ -1513,14 +1513,14 @@
    "explanation": "ジュエルク クヒケンはジャメイカの料理です。"
   },
   "q1iehkf7": {
-   "prompt": "次のクイズ：What is the process of liquid turning into gas called?",
+   "prompt": "液体が気体になる過程は何と呼ばれますか？",
    "options": [
-    "エバポラション",
-    "コンデンサション",
-    "フリジング",
-    "メルチング"
+    "蒸発",
+    "凝結",
+    "凝固",
+    "融解"
    ],
-   "explanation": "答え：エバポラション。Evaporation turns liquid to vapour."
+   "explanation": "蒸発は液体を蒸気に変えます。"
   },
   "q1ihfnga": {
    "prompt": "ゲオフフレイ クハウカアが書いた作品はどれですか？",
@@ -1593,24 +1593,24 @@
    "explanation": "「アルリベ」の反対はデパルツです。"
   },
   "q1j17ujf": {
-   "prompt": "次のクイズ：What is the only continent without native snakes?",
+   "prompt": "固有のヘビがいない唯一の大陸はどこですか？",
    "options": [
-    "南極",
+    "南極大陸",
     "オーストラリア",
     "ヨーロッパ",
     "南アメリカ"
    ],
-   "explanation": "答え：南極。Too cold for reptiles."
+   "explanation": "爬虫類には寒すぎます。"
   },
   "q1j7sdd6": {
-   "prompt": "次のクイズ：Which Disney film features the song \"Let It Go\"?",
+   "prompt": "曲「Let It Go」が登場するディズニー映画はどれですか？",
    "options": [
-    "フロゼン",
+    "アナと雪の女王",
     "モアナ",
-    "タングレヅ",
-    "エンカント"
+    "塔の上のラプンツェル",
+    "ミラベルと魔法だらけの家"
    ],
-   "explanation": "答え：フロゼン。Sung by Elsa in 2013."
+   "explanation": "2013年、エルサが歌います。"
   },
   "q1j9nayf": {
    "prompt": "「セ カウンツ オフ モンテ クリスト」を書いたのは誰ですか？",
@@ -1793,14 +1793,14 @@
    "explanation": "ARはアウグメンテヅ レアリチの略です。"
   },
   "q1krwapz": {
-   "prompt": "次のクイズ：What colour is a polar bear's skin?",
+   "prompt": "シロクマの皮膚は何色ですか？",
    "options": [
-    "ブラク",
-    "ウヒテ",
+    "黒",
+    "白",
     "ピンク",
-    "グレイ"
+    "灰色"
    ],
-   "explanation": "答え：ブラク。Black skin under translucent fur."
+   "explanation": "半透明の毛の下は黒い皮膚です。"
   },
   "q1kszvwv": {
    "prompt": "これは何年のできごとですか：クフリストファア コルムブス フィルスツ レアクヘヅ セ アメリカス？",
@@ -1813,14 +1813,14 @@
    "explanation": "1492年のできごとです。"
   },
   "q1ky0otz": {
-   "prompt": "次のクイズ：What is the symbol # commonly called on social media?",
+   "prompt": "SNSで記号 # は一般に何と呼ばれますか？",
    "options": [
-    "ハスフタグ",
-    "アツ シグン",
-    "スラスフ",
-    "チルデ"
+    "ハッシュタグ",
+    "アットマーク",
+    "スラッシュ",
+    "チルダ"
    ],
-   "explanation": "答え：ハスフタグ。Used to tag topics."
+   "explanation": "話題をタグ付けするのに使います。"
   },
   "q1l0yu9b": {
    "prompt": "50をローマ数字で書くと？",
@@ -1833,24 +1833,24 @@
    "explanation": "50はローマ数字でLです。"
   },
   "q1l8acks": {
-   "prompt": "次のクイズ：What is the main ingredient of hummus?",
+   "prompt": "フムスの主な材料は何ですか？",
    "options": [
-    "クヒクペアス",
-    "レンチルス",
-    "ベアンス",
-    "ペアス"
+    "ヒヨコ豆",
+    "レンズ豆",
+    "豆",
+    "エンドウ豆"
    ],
-   "explanation": "答え：クヒクペアス。Blended chickpeas with tahini."
+   "explanation": "ヒヨコ豆をタヒニと混ぜたものです。"
   },
   "q1leuq9s": {
-   "prompt": "次のクイズ：Which big cat has spots called rosettes and climbs trees with its prey?",
+   "prompt": "ロゼット状の斑点があり、獲物を木に上げる大型ネコはどれですか？",
    "options": [
-    "レオパルヅ",
-    "クヒタフ",
+    "ヒョウ",
+    "チーター",
     "ライオン",
-    "リンクス"
+    "オオヤマネコ"
    ],
-   "explanation": "答え：レオパルヅ。Leopards cache prey in trees."
+   "explanation": "ヒョウは獲物を木の上に隠します。"
   },
   "q1lh70g3": {
    "prompt": "コンドルはどんな種類の動物ですか？",
@@ -1863,14 +1863,14 @@
    "explanation": "コンドルは鳥です。"
   },
   "q1lj16e9": {
-   "prompt": "次のクイズ：What is a picture made from small pieces of coloured glass or stone called?",
+   "prompt": "色ガラスや石の小片で作った絵は何と呼ばれますか？",
    "options": [
-    "モセイク",
+    "モザイク",
     "フレスコ",
-    "コルラゲ",
+    "コラージュ",
     "ステンシル"
    ],
-   "explanation": "答え：モセイク。Common in Roman and Byzantine art."
+   "explanation": "ローマやビザンツ美術でよく見られます。"
   },
   "q1lj3vba": {
    "prompt": "「A ファレウエルル ト アルムス」を書いたのは誰ですか？",
@@ -1933,24 +1933,24 @@
    "explanation": "グレゴル メンデルはセ ラウス オフ インヘリタンセ ペア プランツ エクスペリメンツスで有名です。"
   },
   "q1m69oqx": {
-   "prompt": "次のクイズ：Which popular Italian dessert means \"pick me up\"?",
+   "prompt": "名前が「私を元気づけて」を意味するイタリアのデザートはどれですか？",
    "options": [
-    "チラミス",
-    "パンナ コツタ",
-    "カンノリ",
-    "ゲラト"
+    "ティラミス",
+    "パンナコッタ",
+    "カンノーロ",
+    "ジェラート"
    ],
-   "explanation": "答え：チラミス。Made with coffee-soaked ladyfingers."
+   "explanation": "コーヒーに浸したスポンジ状の生地を使います。"
   },
   "q1m6zot1": {
-   "prompt": "次のクイズ：Which nut is used to make marzipan?",
+   "prompt": "マジパンに使われるナッツはどれですか？",
    "options": [
-    "アルモンヅ",
-    "ハゼルヌツ",
-    "ウアルヌツ",
-    "カスヘウ"
+    "アーモンド",
+    "ヘーゼルナッツ",
+    "クルミ",
+    "カシューナッツ"
    ],
-   "explanation": "答え：アルモンヅ。Marzipan is almond paste and sugar."
+   "explanation": "アーモンドと砂糖のペーストです。"
   },
   "q1m81x6h": {
    "prompt": "ウアタア リリエスを作ったのは誰ですか？",
@@ -2033,24 +2033,24 @@
    "explanation": "アレクサンダア グラハム ベルルがセ テレフォネで知られています。"
   },
   "q1muuzyf": {
-   "prompt": "次のクイズ：Which martial art's name means \"the gentle way\"?",
+   "prompt": "名前が「柔の道」を意味する武道はどれですか？",
    "options": [
-    "ジュド",
-    "カラテ",
-    "タエクオンド",
-    "クング フ"
+    "柔道",
+    "空手",
+    "テコンドー",
+    "カンフー"
    ],
-   "explanation": "答え：ジュド。Jū (gentle) + dō (way)."
+   "explanation": "柔（やわらかい）＋道（みち）です。"
   },
   "q1mwp3i2": {
-   "prompt": "次のクイズ：Which vitamin is abundant in citrus fruit?",
+   "prompt": "柑橘類に豊富なビタミンはどれですか？",
    "options": [
-    "ビタミン C",
-    "ビタミン D",
-    "ビタミン K",
-    "ビタミン E"
+    "ビタミンC",
+    "ビタミンD",
+    "ビタミンK",
+    "ビタミンE"
    ],
-   "explanation": "答え：ビタミン C。Oranges and lemons are rich in vitamin C."
+   "explanation": "オレンジやレモンはビタミンCが豊富です。"
   },
   "q1my016n": {
    "prompt": "モザムビクエの主な公用語は何ですか？",
@@ -2103,14 +2103,14 @@
    "explanation": "カルル フレヅリクセンはUpに登場します。"
   },
   "q1njbwxo": {
-   "prompt": "次のクイズ：Which studio made \"Spirited Away\"?",
+   "prompt": "「千と千尋の神隠し」を制作したスタジオはどこですか？",
    "options": [
-    "スツヂオ グヒブリ",
-    "ピクサル",
-    "トエイ アニマション",
-    "レイカ"
+    "スタジオジブリ",
+    "Pixar",
+    "東映アニメーション",
+    "ライカ"
    ],
-   "explanation": "答え：スツヂオ グヒブリ。Directed by Hayao Miyazaki."
+   "explanation": "宮崎駿が監督しました。"
   },
   "q1nnq6xc": {
    "prompt": "化学記号がIの元素はどれですか？",
@@ -2123,14 +2123,14 @@
    "explanation": "イオヂネの記号はIです。"
   },
   "q1ntco5k": {
-   "prompt": "次のクイズ：Which chess piece moves in an L shape?",
+   "prompt": "L字型に動くチェスの駒はどれですか？",
    "options": [
-    "クニグフツ",
-    "ビショプ",
-    "クイン",
-    "パウン"
+    "ナイト",
+    "ビショップ",
+    "クイーン",
+    "ポーン"
    ],
-   "explanation": "答え：クニグフツ。Two squares one way, then one at a right angle."
+   "explanation": "直進2マス＋直角1マスです。"
   },
   "q1nw4l57": {
    "prompt": "これは何年のできごとですか：ナポレオン ウアス デフェアテヅ アツ セ バツツル オフ ウアテルル？",
@@ -2183,14 +2183,14 @@
    "explanation": "アルゲリアン ヂナルはアルゲリアの通貨です。"
   },
   "q1o7n0mj": {
-   "prompt": "次のクイズ：In tennis, what is a score of zero called?",
+   "prompt": "テニスでゼロ点は何と呼ばれますか？",
    "options": [
-    "ロベ",
+    "ラブ",
     "ニル",
-    "アヒル",
+    "ダック",
     "ゼロ"
    ],
-   "explanation": "答え：ロベ。\"Love\" means zero in tennis."
+   "explanation": "テニスではラブがゼロを意味します。"
   },
   "q1od5upq": {
    "prompt": "ブジュルン ボルグが有名なスポーツはどれですか？",
@@ -2203,14 +2203,14 @@
    "explanation": "ブジュルン ボルグはテニスで有名です。"
   },
   "q1ojk6lk": {
-   "prompt": "次のクイズ：Which part of the plant absorbs water from the soil?",
+   "prompt": "植物のどの部分が土から水を吸収しますか？",
    "options": [
-    "ルツス",
-    "レアベス",
-    "フラウエルス",
-    "ステム"
+    "根",
+    "葉",
+    "花",
+    "茎"
    ],
-   "explanation": "答え：ルツス。Roots take up water and minerals."
+   "explanation": "根が水とミネラルを取り込みます。"
   },
   "q1opadjg": {
    "prompt": "150をローマ数字で書くと？",
@@ -2233,14 +2233,14 @@
    "explanation": "カラカスはベネズエラの首都です。"
   },
   "q1p2arku": {
-   "prompt": "次のクイズ：Which fruit is used to make guava jelly?",
+   "prompt": "グアバジャムに使われる果物はどれですか？",
    "options": [
     "グアバ",
     "りんご",
-    "グラペ",
-    "クインセ"
+    "ぶどう",
+    "マルメロ"
    ],
-   "explanation": "答え：グアバ。It's in the name!"
+   "explanation": "名前の通りです！"
   },
   "q1p9isyj": {
    "prompt": "ニツロゲンの化学記号は何ですか？",
@@ -2273,14 +2273,14 @@
    "explanation": "アサドはアルゼンチンの料理です。"
   },
   "q1pomhap": {
-   "prompt": "次のクイズ：How many hearts does an octopus have?",
+   "prompt": "タコの心臓はいくつありますか？",
    "options": [
     "3",
     "1",
     "2",
     "8"
    ],
-   "explanation": "答え：3。Two pump blood to the gills, one to the body."
+   "explanation": "2つがエラ用、1つが全身用です。"
   },
   "q1q57l5t": {
    "prompt": "カルシウムの化学記号は何ですか？",
@@ -2313,24 +2313,24 @@
    "explanation": "チム ベルネルス-リはインベンチング セ ウオルルヅ ウイデ ウエブで有名です。"
   },
   "q1qhpn1n": {
-   "prompt": "次のクイズ：What does the idiom \"piece of cake\" mean?",
+   "prompt": "イディオム「piece of cake」は何を意味しますか？",
    "options": [
-    "ソメシング ベリ エアシ",
-    "A レウアルヅ",
-    "A スマルル ポルション",
-    "A セレブラション"
+    "とても簡単なこと",
+    "ごほうび",
+    "少量",
+    "お祝い"
    ],
-   "explanation": "答え：ソメシング ベリ エアシ。An easy task."
+   "explanation": "簡単なことです。"
   },
   "q1qorgzd": {
-   "prompt": "次のクイズ：What is the maximum break in snooker (standard)?",
+   "prompt": "スヌーカー（標準）の最高ブレイクはいくつですか？",
    "options": [
     "147",
     "155",
     "100",
     "180"
    ],
-   "explanation": "答え：147。15 reds with blacks, then all colours."
+   "explanation": "赤15球をすべて黒で取り、カラーボールを全部入れます。"
   },
   "q1qsieuo": {
    "prompt": "ダニスフ クロネはどの国の通貨ですか？",
@@ -2423,24 +2423,24 @@
    "explanation": "カツフィスフは魚です。"
   },
   "q1rgubkz": {
-   "prompt": "次のクイズ：What is the Mexican drink \"agua de jamaica\" made from?",
+   "prompt": "メキシコの飲み物「アグア・デ・ハマイカ」は何から作られますか？",
    "options": [
-    "ヒビスクス フラウエルス",
-    "マンゴ",
-    "タマリンヅ",
-    "ピネアププル"
+    "ハイビスカスの花",
+    "マンゴー",
+    "タマリンド",
+    "パイナップル"
    ],
-   "explanation": "答え：ヒビスクス フラウエルス。Agua de jamaica is a chilled hibiscus drink."
+   "explanation": "冷たいハイビスカス飲料です。"
   },
   "q1rl9nr0": {
-   "prompt": "次のクイズ：Which country has won the most FIFA World Cup titles?",
+   "prompt": "FIFAワールドカップで最も優勝回数が多い国はどこですか？",
    "options": [
     "ブラジル",
     "ドイツ",
     "イタリア",
     "アルゼンチン"
    ],
-   "explanation": "答え：ブラジル。Brazil has won five."
+   "explanation": "ブラジルは5回優勝しています。"
   },
   "q1roaavi": {
    "prompt": "ミクハエル ファラデイが最もよく知られているのは何ですか？",
@@ -2483,14 +2483,14 @@
    "explanation": "「リベロ」はボルレイバルルで使われます。"
   },
   "q1s4p5ee": {
-   "prompt": "次のクイズ：How many sides does a pentagon have?",
+   "prompt": "五角形の辺はいくつですか？",
    "options": [
     "5",
     "6",
     "4",
     "7"
    ],
-   "explanation": "答え：5。\"Penta\" means five."
+   "explanation": "接頭辞の penta は「5」の意味です。"
   },
   "q1s8px92": {
    "prompt": "作曲家ゲオルゲ フリデリク ハンデルはどの国の出身ですか？",
@@ -2513,14 +2513,14 @@
    "explanation": "1455年のできごとです。"
   },
   "q1sczdwc": {
-   "prompt": "次のクイズ：What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "prompt": "新年に龍舞・獅子舞がある中国の祭りは何ですか？",
    "options": [
-    "ルナル ネウ イエアル スプリング フェスチバル",
-    "ミヅ-アウツムン フェスチバル",
-    "イングミング",
-    "ヅラゴン ボアツ フェスチバル"
+    "春節（旧正月）",
+    "中秋節",
+    "清明節",
+    "端午の節句"
    ],
-   "explanation": "答え：ルナル ネウ イエアル スプリング フェスチバル。Marks the start of the lunar year."
+   "explanation": "旧暦の年の始まりを祝います。"
   },
   "q1sexerp": {
    "prompt": "イアングツゼ リバアはどの大陸を流れますか？",
@@ -2673,14 +2673,14 @@
    "explanation": "カバヅヂでは各チーム7人です。"
   },
   "q1tviq1l": {
-   "prompt": "次のクイズ：What does \"hit the sack\" mean?",
+   "prompt": "「hit the sack」は何を意味しますか？",
    "options": [
-    "ゴ ト ベヅ",
-    "スタルツ ア フィグフツ",
-    "ゴ ショプピング",
-    "ウオルク ハルヅ"
+    "寝る",
+    "けんかを始める",
+    "買い物に行く",
+    "一生懸命働く"
    ],
-   "explanation": "答え：ゴ ト ベヅ。To go to sleep."
+   "explanation": "寝ることです。"
   },
   "q1uc6jcl": {
    "prompt": "セ ウオルルヅ ウイデ ウエブの功績は誰に帰せられますか？",
@@ -2833,14 +2833,14 @@
    "explanation": "トルトイセはレプチルです。"
   },
   "q1wzm0qh": {
-   "prompt": "次のクイズ：Which martial art originated in Korea?",
+   "prompt": "韓国発祥の武道はどれですか？",
    "options": [
-    "タエクオンド",
-    "ジュド",
-    "カラテ",
-    "クング フ"
+    "テコンドー",
+    "柔道",
+    "空手",
+    "カンフー"
    ],
-   "explanation": "答え：タエクオンド。Taekwondo is Korea's national martial art."
+   "explanation": "テコンドーは韓国の国技です。"
   },
   "q1x02hit": {
    "prompt": "作曲家エヅアルヅ エルガルはどの国の出身ですか？",
@@ -2893,14 +2893,14 @@
    "explanation": "ソルは「メチクラウス」と同じ意味です。"
   },
   "q1xbk8o9": {
-   "prompt": "次のクイズ：Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "prompt": "架空の町ホーキンス（インディアナ州）が舞台のTVシリーズはどれですか？",
    "options": [
-    "スツランガア シングス",
-    "ツイン ペアクス",
-    "リベルダル",
-    "ウエヅネスデイ"
+    "ストレンジャー・シングス",
+    "ツイン・ピークス",
+    "リバーデイル",
+    "ウェンズデー"
    ],
-   "explanation": "答え：スツランガア シングス。Netflix, 2016 onwards."
+   "explanation": "Netflix、2016年から。"
   },
   "q1xbw02y": {
    "prompt": "コスタ リカで使われている通貨はどれですか？",
@@ -2933,14 +2933,14 @@
    "explanation": "「Sawasdee」はセイでのあいさつです。"
   },
   "q1xlz4lj": {
-   "prompt": "次のクイズ：Which planet is the hottest in our solar system?",
+   "prompt": "太陽系で最も高温の惑星はどれですか？",
    "options": [
-    "ベヌス",
-    "メルクリ",
-    "マルス",
-    "ジュピタア"
+    "金星",
+    "水星",
+    "火星",
+    "木星"
    ],
-   "explanation": "答え：ベヌス。Venus's thick atmosphere traps heat."
+   "explanation": "金星の厚い大気が熱を閉じ込めます。"
   },
   "q1xp845v": {
    "prompt": "USBは何の略ですか？",
@@ -3183,14 +3183,14 @@
    "explanation": "ハルルグルムスキルクジャ クフルクフはイセランヅにあります。"
   },
   "q3trwdw": {
-   "prompt": "次のクイズ：Which wall was built to protect Chinese states from northern invasions?",
+   "prompt": "北からの侵攻から中国の諸国を守るために築かれたのはどの壁ですか？",
    "options": [
-    "グレアツ ウアルル",
-    "ハヅリアンス ウアルル",
-    "ベルリン ウアルル",
-    "ウアルル オフ バビロン"
+    "万里の長城",
+    "ハドリアヌスの長城",
+    "ベルリンの壁",
+    "バビロンの壁"
    ],
-   "explanation": "答え：グレアツ ウアルル。Built and rebuilt over many dynasties."
+   "explanation": "多くの王朝で築かれ、再建されました。"
   },
   "q3xe4oe": {
    "prompt": "ロシアの首都はどこですか？",
@@ -3213,14 +3213,14 @@
    "explanation": "タタ グラウプはインド発祥です。"
   },
   "q46ify4": {
-   "prompt": "次のクイズ：Which bird has the largest wingspan?",
+   "prompt": "翼幅が最も大きい鳥はどれですか？",
    "options": [
-    "ウアンデリング アルバツロスス",
-    "アンデアン コンドル",
-    "ゴルデン エアグル",
+    "ワンダリングアラバトロス",
+    "アンデスコンドル",
+    "ゴールデンイーグル",
     "ペリカン"
    ],
-   "explanation": "答え：ウアンデリング アルバツロスス。Up to about 3.5 m."
+   "explanation": "約3.5メートルになります。"
   },
   "q46j3jc": {
    "prompt": "フロレンセ ニグフチンガルと最も関係が深い現在の国はどれですか？",
@@ -3233,14 +3233,14 @@
    "explanation": "フロレンセ ニグフチンガルはイギリスと関係が深いです。"
   },
   "q48r92v": {
-   "prompt": "次のクイズ：What does \"www\" stand for in a website address?",
+   "prompt": "ウェブアドレスの「www」は何の略ですか？",
    "options": [
-    "ウオルルヅ ウイデ ウエブ",
-    "ウオルルヅ ウエブ ウイデ",
-    "ウイデ ウオルルヅ ウエブ",
-    "ウエブ ウオルルヅ ウイデ"
+    "World Wide Web",
+    "World Web Wide",
+    "Wide World Web",
+    "Web World Wide"
    ],
-   "explanation": "答え：ウオルルヅ ウイデ ウエブ。The web was invented in 1989."
+   "explanation": "1989年に発明されました。"
   },
   "q4dc759": {
    "prompt": "スピリテヅ アウエイに登場するキャラクターはどれですか？",
@@ -3263,14 +3263,14 @@
    "explanation": "ヘイネケンはオランダで設立されました。"
   },
   "q4pfat8": {
-   "prompt": "次のクイズ：Extreme exaggeration for effect is called what?",
+   "prompt": "効果のために極端に誇張することを何といいますか？",
    "options": [
-    "ヒペルボル",
-    "イロニ",
-    "アルリテラション",
-    "オノマトポエイア"
+    "誇張法",
+    "皮肉",
+    "頭韻",
+    "擬音"
    ],
-   "explanation": "答え：ヒペルボル。\"I've told you a million times\" is hyperbole."
+   "explanation": "「何百万回も言ったよ」は誇張法の例です。"
   },
   "q4wj65v": {
    "prompt": "「Olá」はどの言語でこんにちはですか？",
@@ -3293,14 +3293,14 @@
    "explanation": "プリツビセ ラケスはクロアチアにあります。"
   },
   "q53aq6y": {
-   "prompt": "次のクイズ：What is the main ingredient in a traditional pesto?",
+   "prompt": "伝統的なペストの主な材料は何ですか？",
    "options": [
-    "バシル",
-    "パルスレイ",
-    "スピナクフ",
-    "ミンツ"
+    "バジル",
+    "パセリ",
+    "ほうれんそう",
+    "ミント"
    ],
-   "explanation": "答え：バシル。Basil, pine nuts, garlic, cheese and oil."
+   "explanation": "バジル、松の実、にんにく、チーズ、オリーブ油です。"
   },
   "q53yfq5": {
    "prompt": "「コンスツルクツ」の反対語は何ですか？",
@@ -3343,14 +3343,14 @@
    "explanation": "マレイシアン リングギツはマレーシアの通貨です。"
   },
   "q5cwxqz": {
-   "prompt": "次のクイズ：Who invented the first practical printing press in Europe?",
+   "prompt": "ヨーロッパで最初の実用的な印刷機を発明したのは誰ですか？",
    "options": [
-    "ジョハンネス グテンベルグ",
-    "ウイルリアム カクストン",
-    "レオナルド ダ ビンシ",
-    "ベンジャミン フランクリン"
+    "ヨハネス・グーテンベルク",
+    "ウィリアム・キャクストン",
+    "レオナルド・ダ・ヴィンチ",
+    "ベンジャミン・フランクリン"
    ],
-   "explanation": "答え：ジョハンネス グテンベルグ。Around 1440 in Mainz."
+   "explanation": "1440年頃、マインツで。"
   },
   "q5d6qt9": {
    "prompt": "作曲家アントンン ヅボクはどの国の出身ですか？",
@@ -3393,14 +3393,14 @@
    "explanation": "アブラハム リンコルンはアメリカと関係が深いです。"
   },
   "q66agmw": {
-   "prompt": "次のクイズ：What does \"piano\" mean as a musical instruction?",
+   "prompt": "音楽記号としての「piano」は何を意味しますか？",
    "options": [
-    "ソフツ",
-    "ラウヅ",
-    "ファスツ",
-    "スムスリ"
+    "弱く",
+    "強く",
+    "速く",
+    "なめらかに"
    ],
-   "explanation": "答え：ソフツ。Piano (p) means soft."
+   "explanation": "piano (p) は弱く演奏することを示します。"
   },
   "q67d7ot": {
    "prompt": "ゲオルギア発祥の料理はどれですか？",
@@ -3423,14 +3423,14 @@
    "explanation": "ウイルヘルム ルンツゲンがセ ヂスコベリ オフ X-レイスで知られています。"
   },
   "q6e15nd": {
-   "prompt": "次のクイズ：Which blood component helps clotting?",
+   "prompt": "血液のどの成分が凝固を助けますか？",
    "options": [
-    "プラテレツス",
-    "レヅ ブルヅ セルルス",
-    "プラスマ",
-    "ウヒテ ブルヅ セルルス"
+    "血小板",
+    "赤血球",
+    "血漿",
+    "白血球"
    ],
-   "explanation": "答え：プラテレツス。Platelets clump together to stop bleeding."
+   "explanation": "血小板が集まって出血を止めます。"
   },
   "q6e1c4h": {
    "prompt": "作曲家エヅバルヅ グリエグはどの国の出身ですか？",
@@ -3583,14 +3583,14 @@
    "explanation": "エウロはギリシャの通貨です。"
   },
   "q7l7ap2": {
-   "prompt": "次のクイズ：Which famous ship sank on its maiden voyage in 1912?",
+   "prompt": "1912年に初航海で沈没した有名な船はどれですか？",
    "options": [
-    "チタニク",
-    "ルシタニア",
-    "クイン マリ",
-    "メイフラウアア"
+    "Titanic",
+    "Lusitania",
+    "Queen Mary",
+    "Mayflower"
    ],
-   "explanation": "答え：チタニク。RMS Titanic struck an iceberg in the North Atlantic."
+   "explanation": "RMS Titanic は北大西洋で氷山に衝突しました。"
   },
   "q7orf8r": {
    "prompt": "「Ciao」はどの言語でこんにちはですか？",
@@ -3643,14 +3643,14 @@
    "explanation": "レオナルド ダ ビンシはイタリアと関係が深いです。"
   },
   "q8rrf37": {
-   "prompt": "次のクイズ：In which sport do teams compete for the Webb Ellis Cup?",
+   "prompt": "ウェッブ・エリス杯を争う競技はどれですか？",
    "options": [
-    "ルグビ ウニオン",
+    "ラグビーユニオン",
     "クリケット",
-    "フツバルル ソクカア",
-    "ルグビ レアグエ"
+    "サッカー",
+    "ラグビーリーグ"
    ],
-   "explanation": "答え：ルグビ ウニオン。The Rugby World Cup trophy."
+   "explanation": "ラグビーワールドカップのトロフィーです。"
   },
   "q96y4v1": {
    "prompt": "現在のグハナと最も関係が深い歴史上の人物は誰ですか？",
@@ -3673,14 +3673,14 @@
    "explanation": "ブルガリアンはブルガリアの主な公用語です。"
   },
   "q98zwm2": {
-   "prompt": "次のクイズ：Which tree's leaf appears on Canada's flag?",
+   "prompt": "カナダの国旗に描かれているのはどの木の葉ですか？",
    "options": [
-    "マプル",
-    "オアク",
-    "ビルクフ",
-    "ピネ"
+    "カエデ",
+    "オーク",
+    "シラカバ",
+    "マツ"
    ],
-   "explanation": "答え：マプル。The red maple leaf."
+   "explanation": "赤いカエデの葉です。"
   },
   "q99cmgk": {
    "prompt": "セ ガルデン オフ エアルスリ デリグフツスを作ったのは誰ですか？",
@@ -3713,14 +3713,14 @@
    "explanation": "ガンゲス リバアはアジアを流れます。"
   },
   "q9r4m8u": {
-   "prompt": "次のクイズ：What was the name of the first artificial satellite, launched in 1957?",
+   "prompt": "1957年に打ち上げられた最初の人工衛星の名前は何ですか？",
    "options": [
-    "スプツニク 1",
-    "エクスプロラア 1",
-    "ボストク 1",
-    "アポルロ 1"
+    "スプートニク1号",
+    "エクスプローラー1号",
+    "ボストーク1号",
+    "アポロ1号"
    ],
-   "explanation": "答え：スプツニク 1。Launched by the Soviet Union."
+   "explanation": "ソ連が打ち上げました。"
   },
   "q9znh1p": {
    "prompt": "エアスタア イスランヅ モエイはどの国にありますか？",
@@ -3733,14 +3733,14 @@
    "explanation": "エアスタア イスランヅ モエイはチリにあります。"
   },
   "qa1aekl": {
-   "prompt": "次のクイズ：Which scientist proposed E = mc²?",
+   "prompt": "E = mc² を提唱した科学者は誰ですか？",
    "options": [
-    "アルベルツ エインステイン",
-    "イサアク ネウトン",
-    "ニエルス ボフル",
-    "ガリレオ ガリレイ"
+    "Albert Einstein",
+    "Isaac Newton",
+    "Niels Bohr",
+    "Galileo Galilei"
    ],
-   "explanation": "答え：アルベルツ エインステイン。Part of Einstein's special relativity."
+   "explanation": "アインシュタインの特殊相対性理論の一部です。"
   },
   "qa98ct0": {
    "prompt": "化学記号がNaの元素はどれですか？",
@@ -3853,14 +3853,14 @@
    "explanation": "「セ クフロニクレス オフ ナルニア」はク ス レウイスが書きました。"
   },
   "qb3pl7v": {
-   "prompt": "次のクイズ：Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "prompt": "発酵した茶葉から作られ、酢のような味がする飲み物はどれですか？",
    "options": [
-    "コムブクハ",
-    "ケフィル",
-    "クヘイ",
-    "マツクハ"
+    "コンブチャ",
+    "ケフィア",
+    "チャイ",
+    "抹茶"
    ],
-   "explanation": "答え：コムブクハ。Kombucha is fermented sweet tea."
+   "explanation": "甘いお茶を発酵させたものです。"
   },
   "qb5mekh": {
    "prompt": "「セ グレアツ ガツスビ」を書いたのは誰ですか？",
@@ -3893,14 +3893,14 @@
    "explanation": "ピゲオンの赤ちゃんはスクアブです。"
   },
   "qbaqc9r": {
-   "prompt": "次のクイズ：How many pieces are on a chessboard at the start of a game?",
+   "prompt": "対局開始時、チェス盤には駒がいくつありますか？",
    "options": [
     "32",
     "16",
     "24",
     "36"
    ],
-   "explanation": "答え：32。Each side starts with 16 pieces."
+   "explanation": "各プレイヤーは16個の駒で始めます。"
   },
   "qbhhaq3": {
    "prompt": "「セシス」の複数形は何ですか？",
@@ -4033,14 +4033,14 @@
    "explanation": "エウクリヅはセ ファウンダションス オフ ゲオメツリ エレメンツスで有名です。"
   },
   "qdaqbxy": {
-   "prompt": "次のクイズ：What was the birth name of the Brazilian footballer Pelé?",
+   "prompt": "ブラジルのサッカー選手ペレの本名は何ですか？",
    "options": [
-    "エヅソン アランテス ド ナスシメント",
-    "ロナルド ナズリオ",
-    "ロナルヂンホ ガクホ",
-    "ネイマル ジュル"
+    "エウドソン・アランテス・ド・ナシメント",
+    "ロナウジーニョ",
+    "ロナウジーニョ・ガウショ",
+    "ネイマール・ジュニオール"
    ],
-   "explanation": "答え：エヅソン アランテス ド ナスシメント。Pelé won three World Cups."
+   "explanation": "ペレはワールドカップで3度優勝しました。"
   },
   "qdelc65": {
    "prompt": "12をローマ数字で書くと？",
@@ -4153,14 +4153,14 @@
    "explanation": "「スツリケ アルル テン ピンス」はバウリングで使われます。"
   },
   "qe9vwez": {
-   "prompt": "次のクイズ：Which Russian doll nests inside copies of itself?",
+   "prompt": "自分の小さなコピーを入れ子にするロシアの人形はどれですか？",
    "options": [
-    "マツリオスフカ",
-    "バブスフカ ハツ",
-    "コケシ",
+    "マトリョーシカ",
+    "バブーシカ帽",
+    "こけし",
     "ピサンカ"
    ],
-   "explanation": "答え：マツリオスフカ。Nesting dolls."
+   "explanation": "入れ子の人形です。"
   },
   "qemdqbf": {
    "prompt": "「ロマ」の監督は誰ですか？",
@@ -4173,24 +4173,24 @@
    "explanation": "「ロマ」の監督はアルフォンソ クアルンです。"
   },
   "qes5s1b": {
-   "prompt": "次のクイズ：Which lake is the largest by area in Africa?",
+   "prompt": "アフリカで面積が最大の湖はどれですか？",
    "options": [
-    "ラケ ビクトリア",
-    "ラケ タンガニイカ",
-    "ラケ マラウイ",
-    "ラケ クハヅ"
+    "ヴィクトリア湖",
+    "タンガニーカ湖",
+    "マラウィ湖",
+    "チャド湖"
    ],
-   "explanation": "答え：ラケ ビクトリア。Lake Victoria borders Uganda, Kenya and Tanzania."
+   "explanation": "ヴィクトリア湖はウガンダ、ケニア、タンザニアにまたがります。"
   },
   "qexnm1f": {
-   "prompt": "次のクイズ：In cricket, what is a score of zero called?",
+   "prompt": "クリケットでゼロ点は何と呼ばれますか？",
    "options": [
-    "アヒル",
-    "ロベ",
+    "ダック",
+    "ラブ",
     "ブランク",
     "ニル"
    ],
-   "explanation": "答え：アヒル。A batter out for zero scores a duck."
+   "explanation": "無得点でアウトになるとダックです。"
   },
   "qf0ks9m": {
    "prompt": "アメリカはどの大陸にありますか？",
@@ -4263,24 +4263,24 @@
    "explanation": "1914年のできごとです。"
   },
   "qg7v83h": {
-   "prompt": "次のクイズ：Which river flows through Baghdad?",
+   "prompt": "バグダードを流れる川はどれですか？",
    "options": [
-    "チグリス",
-    "エウフラテス",
-    "ジョルダン",
-    "ニル"
+    "チグリス川",
+    "ユーフラテス川",
+    "ヨルダン川",
+    "ナイル川"
    ],
-   "explanation": "答え：チグリス。Baghdad sits on the Tigris."
+   "explanation": "バグダードはチグリス川のほとりにあります。"
   },
   "qgcmr3t": {
-   "prompt": "次のクイズ：Who was the British prime minister for most of World War II?",
+   "prompt": "第二次世界大戦の大部分の期間、イギリスの首相だったのは誰ですか？",
    "options": [
-    "ウインストン クフルクヒルル",
-    "ネビルル クハムベルレイン",
-    "クレメンツ アツツリ",
-    "アンソニ エデン"
+    "ウィンストン・チャーチル",
+    "ネヴィル・チェンバレン",
+    "クレメント・アトリー",
+    "アンソニー・エデン"
    ],
-   "explanation": "答え：ウインストン クフルクヒルル。Churchill led from 1940 to 1945."
+   "explanation": "チャーチルは1940年から1945年まで率いました。"
   },
   "qgft4xx": {
    "prompt": "ロアルヅ ダフルが書いた作品はどれですか？",
@@ -4383,14 +4383,14 @@
    "explanation": "「シャルラウ」の反対はヂプです。"
   },
   "qhfuqu2": {
-   "prompt": "次のクイズ：Which language gave English the word \"chocolate\"?",
+   "prompt": "英語の \"chocolate\" はどの言語由来ですか？",
    "options": [
-    "ナフアツル アズテク",
-    "スパニスフ",
-    "フレンクフ",
-    "クエクフア"
+    "ナワトル語（アステカ）",
+    "スペイン語",
+    "フランス語",
+    "ケチュア語"
    ],
-   "explanation": "答え：ナフアツル アズテク。From Nahuatl via Spanish."
+   "explanation": "スペイン語を経てナワトル語から来ました。"
   },
   "qhgemx1": {
    "prompt": "エギプチアン パウンヅはどの国の通貨ですか？",
@@ -4463,34 +4463,34 @@
    "explanation": "1929年のできごとです。"
   },
   "qicyhai": {
-   "prompt": "次のクイズ：Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "prompt": "西元79年にヴェスヴィオ火山が破壊した都市はどれですか？",
    "options": [
-    "ポムペイイ",
-    "ロメ",
-    "アセンス",
-    "カルサゲ"
+    "ポンペイ",
+    "ローマ",
+    "アテネ",
+    "カルタゴ"
    ],
-   "explanation": "答え：ポムペイイ。Ash preserved the Roman town of Pompeii."
+   "explanation": "火山灰がローマの町ポンペイを保存しました。"
   },
   "qie80ev": {
-   "prompt": "次のクイズ：Which city is known as the Big Apple?",
+   "prompt": "「ビッグ・アップル」として知られる都市はどこですか？",
    "options": [
-    "ネウ イオルク シチ",
-    "ロス アンゲレス",
-    "クヒカゴ",
+    "ニューヨーク",
+    "ロサンゼルス",
+    "シカゴ",
     "ボストン"
    ],
-   "explanation": "答え：ネウ イオルク シチ。A nickname popularised in the 1920s."
+   "explanation": "1920年代に広まった通称です。"
   },
   "qiiiwog": {
-   "prompt": "次のクイズ：How many continents are there on Earth (the common seven-continent model)?",
+   "prompt": "地球上には大陸はいくつありますか（一般的な7大陸モデル）？",
    "options": [
     "7",
     "5",
     "6",
     "8"
    ],
-   "explanation": "答え：7。Africa, Antarctica, Asia, Europe, North America, Oceania and South America."
+   "explanation": "アフリカ、南極、アジア、ヨーロッパ、北アメリカ、オセアニア、南アメリカです。"
   },
   "qilpeku": {
    "prompt": "ネウツはどんな種類の動物ですか？",
@@ -4543,14 +4543,14 @@
    "explanation": "エヅイン フブブルはエビデンセ サツ セ ウニベルセ イス エクスパンヂングで有名です。"
   },
   "qj6guvz": {
-   "prompt": "次のクイズ：What does \"a cappella\" mean?",
+   "prompt": "「a cappella」とは何を意味しますか？",
    "options": [
-    "シンギング ウイサウツ インスツルメンツス",
-    "シンギング ベリ ラウヅリ",
-    "シンギング イン ア クフルクフ",
-    "シンギング イン イタリアン"
+    "伴奏なしで歌うこと",
+    "とても大きな声で歌うこと",
+    "教会で歌うこと",
+    "イタリア語で歌うこと"
    ],
-   "explanation": "答え：シンギング ウイサウツ インスツルメンツス。Voices only, no instruments."
+   "explanation": "楽器なし、声だけです。"
   },
   "qj9httu": {
    "prompt": "セ オフフィセ ウスに登場するキャラクターはどれですか？",
@@ -4573,14 +4573,14 @@
    "explanation": "ジョナフ ロムはルグビ ウニオンで有名です。"
   },
   "qjbmhnv": {
-   "prompt": "次のクイズ：Which film features a boy and a tiger stranded on a lifeboat?",
+   "prompt": "少年とトラが救命ボートに漂う映画はどれですか？",
    "options": [
-    "リフェ オフ ピ",
-    "カスツ アウエイ",
-    "セ ジュングル ブク",
-    "カスタウエイ オン セ ムン"
+    "ライフ・オブ・パイ",
+    "キャスト・アウェイ",
+    "ジャングル・ブック",
+    "ムーンに迷子"
    ],
-   "explanation": "答え：リフェ オフ ピ。Based on Yann Martel's novel."
+   "explanation": "ヤン・マーテルの小説に基づきます。"
   },
   "qjhxysm": {
    "prompt": "2012年夏季オリンピックの開催都市はどこですか？",
@@ -4633,14 +4633,14 @@
    "explanation": "クカブルラは鳥です。"
   },
   "qjurzyl": {
-   "prompt": "次のクイズ：How many lines are on a standard musical staff?",
+   "prompt": "標準的な五線譜には線がいくつありますか？",
    "options": [
     "5",
     "4",
     "6",
     "7"
    ],
-   "explanation": "答え：5。The staff has five lines and four spaces."
+   "explanation": "五線は5本の線と4つの間があります。"
   },
   "qjvb8jf": {
    "prompt": "ドミニカン レプブリクの首都はどこですか？",
@@ -4823,14 +4823,14 @@
    "explanation": "ラツビアンはラツビアの主な公用語です。"
   },
   "qlgd5w8": {
-   "prompt": "次のクイズ：Which grain is used to make sushi rice?",
+   "prompt": "寿司飯に使われる米はどれですか？",
    "options": [
-    "ショルツ-グレイン リセ",
-    "バスマチ リセ",
-    "ウイルヅ リセ",
-    "クイノア"
+    "短粒米",
+    "バスマティ米",
+    "ワイルドライス",
+    "キヌア"
    ],
-   "explanation": "答え：ショルツ-グレイン リセ。Sticky short-grain rice."
+   "explanation": "粘りのある短粒米です。"
   },
   "qm1e2jz": {
    "prompt": "アングレルフィスフはどんな種類の動物ですか？",
@@ -4923,14 +4923,14 @@
    "explanation": "グイタルはスツリングです。"
   },
   "qnjiajr": {
-   "prompt": "次のクイズ：Which language is written in Hangul?",
+   "prompt": "ハングルで書かれる言語はどれですか？",
    "options": [
-    "コレアン",
-    "ジャパネセ",
-    "クヒネセ",
-    "セイ"
+    "韓国語",
+    "日本語",
+    "中国語",
+    "タイ語"
    ],
-   "explanation": "答え：コレアン。Hangul was created in the 15th century."
+   "explanation": "ハングルは15世紀に作られました。"
   },
   "qnrqc7l": {
    "prompt": "セ フィグフチング テメレイレを作ったのは誰ですか？",
@@ -5013,14 +5013,14 @@
    "explanation": "アトミウムはベルギーにあります。"
   },
   "qouzw34": {
-   "prompt": "次のクイズ：What do koalas mainly eat?",
+   "prompt": "コアラは主に何を食べますか？",
    "options": [
-    "エウカリプツス レアベス",
-    "バムブ",
-    "インセクツス",
+    "ユーカリの葉",
+    "竹",
+    "昆虫",
     "草"
    ],
-   "explanation": "答え：エウカリプツス レアベス。Eucalyptus is toxic to most animals."
+   "explanation": "ユーカリは多くの動物には有毒です。"
   },
   "qp2fsyp": {
    "prompt": "「カスツリング」という言葉を使うスポーツはどれですか？",
@@ -5053,14 +5053,14 @@
    "explanation": "ポタスシウムの記号はKです。"
   },
   "qpa2ey1": {
-   "prompt": "次のクイズ：Which pasta shape's name means \"little tongues\"?",
+   "prompt": "名前が「小さな舌」を意味するパスタはどれですか？",
    "options": [
     "リングイネ",
     "ペンネ",
-    "フシルリ",
-    "ファルファルル"
+    "フジッリ",
+    "ファルファッレ"
    ],
-   "explanation": "答え：リングイネ。From the Italian lingua."
+   "explanation": "イタリア語の lingua（舌）に由来します。"
   },
   "qpa8rl6": {
    "prompt": "セ シレンセ オフ セ ラムブスに登場するキャラクターはどれですか？",
@@ -5163,24 +5163,24 @@
    "explanation": "ロベルツ セ ブルセはイギリスと関係が深いです。"
   },
   "qq4g53v": {
-   "prompt": "次のクイズ：Which composer wrote \"The Four Seasons\"?",
+   "prompt": "「四季」を作曲したのは誰ですか？",
    "options": [
-    "アントニオ ビバルヂ",
-    "ジョハンン セバスチアン バクフ",
-    "ウオルフガング アマデウス モザルツ",
-    "ゲオルゲ フリデリク ハンデル"
+    "アントニオ・ヴィヴァルディ",
+    "ヨハン・セバスティアン・バッハ",
+    "ヴォルフガング・アマデウス・モーツァルト",
+    "ゲオルク・フリードリヒ・ヘンデル"
    ],
-   "explanation": "答え：アントニオ ビバルヂ。Four violin concertos from 1720s."
+   "explanation": "1720年代のヴァイオリン協奏曲4曲です。"
   },
   "qq6hvwz": {
-   "prompt": "次のクイズ：What is the perfect score in ten-pin bowling?",
+   "prompt": "テンピンボウリングのパーフェクトスコアはいくつですか？",
    "options": [
     "300",
     "200",
     "250",
     "500"
    ],
-   "explanation": "答え：300。Twelve strikes in a row."
+   "explanation": "12ストライク連続です。"
   },
   "qqajkxl": {
    "prompt": "ダンニ ボイルが監督した映画はどれですか？",
@@ -5213,14 +5213,14 @@
    "explanation": "ダカルはセネガルの首都です。"
   },
   "qqm4gce": {
-   "prompt": "次のクイズ：What do we call animals that eat only plants?",
+   "prompt": "植物だけを食べる動物を何といいますか？",
    "options": [
-    "ヘルビボレス",
-    "カルニボレス",
-    "オムニボレス",
-    "インセクチボレス"
+    "草食動物",
+    "肉食動物",
+    "雑食動物",
+    "虫食動物"
    ],
-   "explanation": "答え：ヘルビボレス。Herbivores feed on plants."
+   "explanation": "草食動物は植物を食べます。"
   },
   "qqo5nb1": {
    "prompt": "「ブルルセイエ」という言葉を使うスポーツはどれですか？",
@@ -5283,14 +5283,14 @@
    "explanation": "フィレフリはインセクツです。"
   },
   "qqznide": {
-   "prompt": "次のクイズ：How many strings does a standard guitar have?",
+   "prompt": "標準的なギターには弦がいくつありますか？",
    "options": [
     "6",
     "4",
     "5",
     "7"
    ],
-   "explanation": "答え：6。Standard guitars have six strings."
+   "explanation": "通常のギターは6本弦です。"
   },
   "qqzpdcp": {
    "prompt": "ボエイングが設立された国はどこですか？",
@@ -5323,14 +5323,14 @@
    "explanation": "スチングレイは魚です。"
   },
   "qr6pnl7": {
-   "prompt": "次のクイズ：Which explorer first reached India by sea from Europe around Africa?",
+   "prompt": "ヨーロッパからアフリカを回ってインドに海路で最初に到達した探検家は誰ですか？",
    "options": [
-    "バスコ ダ ガマ",
-    "マルコ ポロ",
-    "フェルヂナンヅ マゲルラン",
-    "アメリゴ ベスプクシ"
+    "ヴァスコ・ダ・ガマ",
+    "マルコ・ポーロ",
+    "フェルディナンド・マゼラン",
+    "アメリゴ・ヴェスプッチ"
    ],
-   "explanation": "答え：バスコ ダ ガマ。He reached Calicut in 1498."
+   "explanation": "1498年にカリカットに到達しました。"
   },
   "qri006e": {
    "prompt": "クラム クハウダアはどの国の料理ですか？",
@@ -5433,14 +5433,14 @@
    "explanation": "INXSはオーストラリア出身です。"
   },
   "qt1s5b8": {
-   "prompt": "次のクイズ：Venice is famous for canals. In which country is it?",
+   "prompt": "運河で有名なヴェネツィアはどの国にありますか？",
    "options": [
     "イタリア",
     "オランダ",
     "ベルギー",
     "クロアチア"
    ],
-   "explanation": "答え：イタリア。Venice is in north-east Italy."
+   "explanation": "ヴェネツィアはイタリア北東部にあります。"
   },
   "qt2azjc": {
    "prompt": "ローマ数字XLIVは何番ですか？",
@@ -5473,14 +5473,14 @@
    "explanation": "「ラウレンセ オフ アラビア」の監督はダビヅ レアンです。"
   },
   "qt6it79": {
-   "prompt": "次のクイズ：Which colour results from mixing red and yellow?",
+   "prompt": "赤と黄を混ぜると何色になりますか？",
    "options": [
     "オレンジ",
-    "グリン",
+    "緑",
     "ピンク",
-    "プルプル"
+    "紫"
    ],
-   "explanation": "答え：オレンジ。A secondary colour."
+   "explanation": "二次色です。"
   },
   "qt7nx5x": {
    "prompt": "ローマ数字CDXLIVは何番ですか？",
@@ -5493,14 +5493,14 @@
    "explanation": "CDXLIVは444です。"
   },
   "qtfc3xc": {
-   "prompt": "次のクイズ：Which colour do you get by mixing blue and yellow paint?",
+   "prompt": "青と黄の絵の具を混ぜると何色になりますか？",
    "options": [
-    "グリン",
-    "プルプル",
+    "緑",
+    "紫",
     "オレンジ",
-    "ブラウン"
+    "茶色"
    ],
-   "explanation": "答え：グリン。Blue and yellow are primaries that make green."
+   "explanation": "青と黄は原色で、混ぜると緑になります。"
   },
   "qtkz7h9": {
    "prompt": "セ シンカア スクルプツレを作ったのは誰ですか？",
@@ -5533,14 +5533,14 @@
    "explanation": "「バルビエ 2023」はグレタ ゲルイグが監督しました。"
   },
   "qttt2kc": {
-   "prompt": "次のクイズ：Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "prompt": "ユリウス・カエサルとマルクス・アントニウスと同盟したエジプトの女王は誰ですか？",
    "options": [
-    "クレオパツラ",
-    "ネフェルチチ",
-    "ハツスヘプスツ",
+    "クレオパトラ",
+    "ネフェルティティ",
+    "ハトシェプスト",
     "ネフェルタリ"
    ],
-   "explanation": "答え：クレオパツラ。Cleopatra VII was the last active Ptolemaic ruler."
+   "explanation": "クレオパトラ7世はプトレマイオス朝最後の統治者でした。"
   },
   "qtutf9c": {
    "prompt": "ダビヅ レアンが監督した映画はどれですか？",
@@ -5613,14 +5613,14 @@
    "explanation": "DVDはヂギタル ベルサチル ヂスクの略です。"
   },
   "qvisjfy": {
-   "prompt": "次のクイズ：Who painted the ceiling of the Sistine Chapel?",
+   "prompt": "システィーナ礼拝堂の天井画を描いたのは誰ですか？",
    "options": [
-    "ミクヘランゲロ",
-    "レオナルド ダ ビンシ",
-    "ラファエル",
-    "ドナテルロ"
+    "ミケランジェロ",
+    "レオナルド・ダ・ヴィンチ",
+    "ラファエロ",
+    "ドナテッロ"
    ],
-   "explanation": "答え：ミクヘランゲロ。He painted it between 1508 and 1512."
+   "explanation": "1508年から1512年にかけて描きました。"
   },
   "qvl0xy0": {
    "prompt": "マルコ ポロと最も関係が深い現在の国はどれですか？",
@@ -5663,14 +5663,14 @@
    "explanation": "エルビス プレスレイはアメリカ出身です。"
   },
   "qwepzlr": {
-   "prompt": "次のクイズ：Which British band was known as the \"Fab Four\"?",
+   "prompt": "「Fab Four（ファブ・フォー）」として知られるイギリスのバンドはどれですか？",
    "options": [
-    "セ ベアツレス",
-    "セ ロルリング ストネス",
-    "クイン",
-    "セ キンクス"
+    "ビートルズ",
+    "ローリング・ストーンズ",
+    "クイーン",
+    "キンクス"
    ],
-   "explanation": "答え：セ ベアツレス。John, Paul, George and Ringo."
+   "explanation": "ジョン、ポール、ジョージ、リンゴです。"
   },
   "qweutef": {
    "prompt": "デンマークの首都はどこですか？",
@@ -5903,14 +5903,14 @@
    "explanation": "「パラヂセ ロスツ」はジョフン ミルトンが書きました。"
   },
   "qz65gwa": {
-   "prompt": "次のクイズ：How many players are on a basketball team on the court?",
+   "prompt": "バスケットボールでコートにいる1チームの選手は何人ですか？",
    "options": [
     "5",
     "6",
     "7",
     "4"
    ],
-   "explanation": "答え：5。Each team has five players on court."
+   "explanation": "各チーム5人です。"
   },
   "qz6ayy8": {
    "prompt": "マサル イブカ アンヅ アキオ モリタが創業した会社はどれですか？",
@@ -5933,14 +5933,14 @@
    "explanation": "ウアタア ポロでは各チーム7人です。"
   },
   "qzdbzjw": {
-   "prompt": "次のクイズ：Which is the largest lake in the world by area?",
+   "prompt": "世界で面積が最大の湖はどれですか？",
    "options": [
-    "カスピアン セア",
-    "ラケ スペリオル",
-    "ラケ ビクトリア",
-    "ラケ ベイカル"
+    "カスピ海",
+    "スペリオール湖",
+    "ヴィクトリア湖",
+    "バイカル湖"
    ],
-   "explanation": "答え：カスピアン セア。Despite its name, the Caspian is a lake."
+   "explanation": "名前は海ですが、カスピ海は湖です。"
   },
   "qzhcpw6": {
    "prompt": "フムミングビルヅはどんな種類の動物ですか？",
@@ -5963,14 +5963,14 @@
    "explanation": "カプテイン ジャク アウブレイはマスタア アンヅ コムマンダアに登場します。"
   },
   "qzl4mjp": {
-   "prompt": "次のクイズ：What is the centre of an atom called?",
+   "prompt": "原子の中心部分は何と呼ばれますか？",
    "options": [
-    "ヌクレウス",
-    "エレクツロン",
-    "プロトン",
-    "オルビツ"
+    "原子核",
+    "電子",
+    "陽子",
+    "軌道"
    ],
-   "explanation": "答え：ヌクレウス。The nucleus contains protons and neutrons."
+   "explanation": "原子核には陽子と中性子があります。"
   },
   "qzu5j18": {
    "prompt": "セ シムプソンスに登場するキャラクターはどれですか？",

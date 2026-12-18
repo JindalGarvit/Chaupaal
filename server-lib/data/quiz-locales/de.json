@@ -43,24 +43,24 @@
    "explanation": "Louis Braille ist bekannt für the Braille reading system."
   },
   "q10yd6sb": {
-   "prompt": "Quizfrage: Which language gave English the word \"pyjamas\"?",
+   "prompt": "Welche Sprache gab dem Englischen das Wort „pyjamas“?",
    "options": [
-    "Hindi / Urdu (from Persian)",
+    "Hindi / Urdu (aus dem Persischen)",
     "Französisch",
     "Spanisch",
     "Arabisch"
    ],
-   "explanation": "Antwort: Hindi / Urdu (from Persian). From \"pāy-jāma\", leg garment."
+   "explanation": "Von „pāy-jāma“, Beinkleidung."
   },
   "q10yr0rt": {
-   "prompt": "Quizfrage: Which Mughal emperor built the Taj Mahal?",
+   "prompt": "Welcher Großmogul ließ das Taj Mahal bauen?",
    "options": [
     "Shah Jahan",
     "Akbar",
     "Babur",
     "Aurangzeb"
    ],
-   "explanation": "Antwort: Shah Jahan. Built in memory of Mumtaz Mahal."
+   "explanation": "Erbaut zum Gedenken an Mumtaz Mahal."
   },
   "q115vrgu": {
    "prompt": "Was ist die Hauptstadt von Zimbabwe?",
@@ -163,34 +163,34 @@
    "explanation": "Risotto kommt aus Italien."
   },
   "q13a4k6s": {
-   "prompt": "Quizfrage: Which is heavier: a kilogram of feathers or a kilogram of stone?",
+   "prompt": "Was ist schwerer: ein Kilo Federn oder ein Kilo Stein?",
    "options": [
-    "They weigh the same",
-    "Stone",
-    "Feathers",
-    "It depends on the weather"
+    "Sie wiegen gleich viel",
+    "Stein",
+    "Federn",
+    "Kommt auf das Wetter an"
    ],
-   "explanation": "Antwort: They weigh the same. A kilogram is a kilogram."
+   "explanation": "Ein Kilo ist ein Kilo."
   },
   "q13ghszp": {
-   "prompt": "Quizfrage: What is the main ingredient in traditional French fries?",
+   "prompt": "Was ist die Hauptzutat von klassischen Pommes frites?",
    "options": [
     "Kartoffel",
-    "Sweet potato",
-    "Cassava",
+    "Süßkartoffel",
+    "Maniok",
     "Karotte"
    ],
-   "explanation": "Antwort: Kartoffel. Fried potato strips."
+   "explanation": "Frittierte Kartoffelstreifen."
   },
   "q13ipt8p": {
-   "prompt": "Quizfrage: The Golden Lion is the top award of which film festival?",
+   "prompt": "Der Goldene Löwe ist der Hauptpreis welches Filmfestivals?",
    "options": [
-    "Venice",
+    "Venedig",
     "Berlin",
     "Cannes",
     "Toronto"
    ],
-   "explanation": "Antwort: Venice. The Venice Film Festival."
+   "explanation": "Die Internationalen Filmfestspiele von Venedig."
   },
   "q13wxzyh": {
    "prompt": "Welches Element hat das chemische Symbol Si?",
@@ -233,14 +233,14 @@
    "explanation": "„Pride and Prejudice“ wurde von Jane Austen geschrieben."
   },
   "q1449iul": {
-   "prompt": "Quizfrage: Which is the official language of Brazil?",
+   "prompt": "Welche Sprache ist Amtssprache in Brasilien?",
    "options": [
     "Portugiesisch",
     "Spanisch",
-    "Brazilian",
+    "Brasilianisch",
     "Französisch"
    ],
-   "explanation": "Antwort: Portugiesisch. Brazil was a Portuguese colony."
+   "explanation": "Brasilien war eine portugiesische Kolonie."
   },
   "q145eg6q": {
    "prompt": "Mit welchem heutigen Land wird Winston Churchill am ehesten verbunden?",
@@ -393,14 +393,14 @@
    "explanation": "Die Spiele 2021 fanden in Tokio statt."
   },
   "q15nxcgw": {
-   "prompt": "Quizfrage: How many lines does a sonnet traditionally have?",
+   "prompt": "Wie viele Zeilen hat traditionell ein Sonett?",
    "options": [
     "14",
     "10",
     "12",
     "16"
    ],
-   "explanation": "Antwort: 14. Shakespearean and Petrarchan sonnets have 14 lines."
+   "explanation": "Shakespeare- und Petrarca-Sonette haben 14 Zeilen."
   },
   "q15ohih2": {
    "prompt": "In welchem Film oder welcher Serie kommt Forrest Gump vor?",
@@ -513,14 +513,14 @@
    "explanation": "Berlin hat 1936 ausgerichtet."
   },
   "q16rl9go": {
-   "prompt": "Quizfrage: What is the name of the lion in \"The Chronicles of Narnia\"?",
+   "prompt": "Wie heißt der Löwe in „Die Chroniken von Narnia“?",
    "options": [
     "Aslan",
     "Simba",
     "Mufasa",
     "Leo"
    ],
-   "explanation": "Antwort: Aslan. Aslan is the great lion of Narnia."
+   "explanation": "Aslan ist der große Löwe von Narnia."
   },
   "q16tob2t": {
    "prompt": "Was ist die Ordnungszahl von Chromium?",
@@ -583,14 +583,14 @@
    "explanation": "Belgrade ist die Hauptstadt von Serbia."
   },
   "q1739k5d": {
-   "prompt": "Quizfrage: What is the layer of gas that protects Earth from UV rays?",
+   "prompt": "Wie heißt die Gasschicht, die die Erde vor UV-Strahlung schützt?",
    "options": [
     "Ozonschicht",
-    "Troposphere",
-    "Ionosphere",
-    "Magnetosphere"
+    "Troposphäre",
+    "Ionosphäre",
+    "Magnetosphäre"
    ],
-   "explanation": "Antwort: Ozonschicht. Ozone absorbs ultraviolet light."
+   "explanation": "Ozon absorbiert Ultraviolettlicht."
   },
   "q179uqdm": {
    "prompt": "Welche Währung wird in Nicaragua verwendet?",
@@ -613,14 +613,14 @@
    "explanation": "celesta gehört zu Tastatur."
   },
   "q17ajb6e": {
-   "prompt": "Quizfrage: How many sides does a hexagon have?",
+   "prompt": "Wie viele Seiten hat ein Sechseck?",
    "options": [
     "6",
     "5",
     "7",
     "8"
    ],
-   "explanation": "Antwort: 6. \"Hex\" means six."
+   "explanation": "„Hex“ bedeutet sechs."
   },
   "q17eoqg5": {
    "prompt": "Was für ein Tier ist albatross?",
@@ -653,14 +653,14 @@
    "explanation": "Loathe bedeutet dasselbe wie „hate“."
   },
   "q188jw8w": {
-   "prompt": "Quizfrage: What type of food is Brie?",
+   "prompt": "Was für ein Lebensmittel ist Brie?",
    "options": [
     "Käse",
     "Brot",
     "Wurst",
-    "Wine"
+    "Wein"
    ],
-   "explanation": "Antwort: Käse. A soft French cheese."
+   "explanation": "Ein weicher französischer Käse."
   },
   "q189mmdd": {
    "prompt": "In welchem Land findest du Sheikh Zayed Grand Mosque?",
@@ -673,14 +673,14 @@
    "explanation": "Sheikh Zayed Grand Mosque liegt in United Arab Emirates."
   },
   "q18olk5n": {
-   "prompt": "Quizfrage: What is cloud storage?",
+   "prompt": "Was ist Cloud-Speicher?",
    "options": [
-    "Storing files on remote servers online",
-    "Storing files in the sky",
-    "A weather app",
-    "A type of USB stick"
+    "Dateien online auf entfernten Servern speichern",
+    "Dateien am Himmel speichern",
+    "Eine Wetter-App",
+    "Ein USB-Stick-Typ"
    ],
-   "explanation": "Antwort: Storing files on remote servers online. Files are kept on internet servers."
+   "explanation": "Dateien liegen auf Internetservern."
   },
   "q18shp3e": {
    "prompt": "In welcher Sportart gibt es den Begriff „Foil (light thrusting weapon)“?",
@@ -813,34 +813,34 @@
    "explanation": "\"Balloon Dog\" wurde von Jeff Koons geschaffen."
   },
   "q1aegvn5": {
-   "prompt": "Quizfrage: What is the name of the imaginary line around the middle of the Earth?",
+   "prompt": "Wie heißt die gedachte Linie um die Erdmitte?",
    "options": [
-    "Equator",
-    "Prime meridian",
-    "Tropic of Cancer",
-    "Arctic Circle"
+    "Äquator",
+    "Nullmeridian",
+    "Wendekreis des Krebses",
+    "Polarkreis"
    ],
-   "explanation": "Antwort: Equator. The equator is at 0° latitude."
+   "explanation": "Der Äquator liegt bei 0° Breite."
   },
   "q1aelpzc": {
-   "prompt": "Quizfrage: Which civilisation built Machu Picchu?",
+   "prompt": "Welche Zivilisation baute Machu Picchu?",
    "options": [
-    "Inca",
+    "Inka",
     "Maya",
-    "Aztec",
-    "Olmec"
+    "Azteken",
+    "Olmeken"
    ],
-   "explanation": "Antwort: Inca. Built in the 15th century in the Andes."
+   "explanation": "Im 15. Jahrhundert in den Anden erbaut."
   },
   "q1afvuna": {
-   "prompt": "Quizfrage: How many zeros are in one million?",
+   "prompt": "Wie viele Nullen hat eine Million?",
    "options": [
     "6",
     "5",
     "7",
     "9"
    ],
-   "explanation": "Antwort: 6. 1,000,000 has six zeros."
+   "explanation": "1.000.000 hat sechs Nullen."
   },
   "q1ai2rnl": {
    "prompt": "Wofür ist Anders Celsius am bekanntesten?",
@@ -873,14 +873,14 @@
    "explanation": "Sergei Rachmaninoff stammte aus Russland."
   },
   "q1bboydj": {
-   "prompt": "Quizfrage: What carries oxygen in red blood cells?",
+   "prompt": "Was transportiert Sauerstoff in roten Blutkörperchen?",
    "options": [
-    "Haemoglobin",
+    "Hämoglobin",
     "Insulin",
     "Keratin",
-    "Collagen"
+    "Kollagen"
    ],
-   "explanation": "Antwort: Haemoglobin. Haemoglobin binds oxygen."
+   "explanation": "Hämoglobin bindet Sauerstoff."
   },
   "q1bkhe1h": {
    "prompt": "Kathmandu ist die Hauptstadt welches Landes?",
@@ -903,14 +903,14 @@
    "explanation": "Simón Bolívar wird mit Venezuela verbunden."
   },
   "q1bt5oss": {
-   "prompt": "Quizfrage: Which musical instrument has pedals and pipes and is often found in churches?",
+   "prompt": "Welches Instrument hat Pedale und Pfeifen und steht oft in Kirchen?",
    "options": [
-    "Pipe organ",
-    "Harpsichord",
-    "Piano",
+    "Orgel",
+    "Cembalo",
+    "Klavier",
     "Harmonium"
    ],
-   "explanation": "Antwort: Pipe organ. The pipe organ."
+   "explanation": "Die Rohrorgel."
   },
   "q1bto8o4": {
    "prompt": "Für welchen Sport ist Tiger Woods bekannt?",
@@ -963,14 +963,14 @@
    "explanation": "Das Symbol für Bügeleisen ist Fe."
   },
   "q1bxuynp": {
-   "prompt": "Quizfrage: What is the main ingredient of guacamole?",
+   "prompt": "Was ist die Hauptzutat von Guacamole?",
    "options": [
     "Avocado",
     "Erbse",
     "Gurke",
     "Limette"
    ],
-   "explanation": "Antwort: Avocado. Mashed avocado."
+   "explanation": "Zerdrückte Avocado."
   },
   "q1c3cylb": {
    "prompt": "Was ist der Plural von „tooth“?",
@@ -1023,24 +1023,24 @@
    "explanation": "„Dohyō (ring)“ gehört zu Sumo wrestling."
   },
   "q1ckyv81": {
-   "prompt": "Quizfrage: Who was the first woman to win a Nobel Prize?",
+   "prompt": "Wer war die erste Frau mit einem Nobelpreis?",
    "options": [
     "Marie Curie",
-    "Mother Teresa",
+    "Mutter Teresa",
     "Rosalind Franklin",
     "Florence Nightingale"
    ],
-   "explanation": "Antwort: Marie Curie. She won in Physics in 1903."
+   "explanation": "Sie gewann 1903 in Physik."
   },
   "q1cqwxs7": {
-   "prompt": "Quizfrage: Which vegetable is used to make pickles most commonly?",
+   "prompt": "Welches Gemüse wird am häufigsten für Essiggurken verwendet?",
    "options": [
     "Gurke",
     "Karotte",
     "Zwiebel",
     "Paprika"
    ],
-   "explanation": "Antwort: Gurke. Pickled cucumbers are the classic pickle."
+   "explanation": "Eingelegte Gurke ist der klassische Pickle."
   },
   "q1czrd5v": {
    "prompt": "In welcher Sportart gibt es den Begriff „Quarterback“?",
@@ -1203,14 +1203,14 @@
    "explanation": "Jomo Kenyatta wird mit Kenia verbunden."
   },
   "q1em4wud": {
-   "prompt": "Quizfrage: What is the largest planet in our solar system?",
+   "prompt": "Welcher Planet ist der größte in unserem Sonnensystem?",
    "options": [
     "Jupiter",
     "Saturn",
-    "Neptune",
-    "Earth"
+    "Neptun",
+    "Erde"
    ],
-   "explanation": "Antwort: Jupiter. Jupiter is more than twice as massive as all other planets combined."
+   "explanation": "Jupiter ist mehr als doppelt so massereich wie alle anderen Planeten zusammen."
   },
   "q1et7gas": {
    "prompt": "Was ist das chemische Symbol für Germanium?",
@@ -1293,14 +1293,14 @@
    "explanation": "cassowary ist Vogel."
   },
   "q1fhdo4w": {
-   "prompt": "Quizfrage: Which ancient civilisation built the pyramids of Giza?",
+   "prompt": "Welche antike Kultur baute die Pyramiden von Gizeh?",
    "options": [
-    "Ancient Egyptians",
-    "Romans",
-    "Aztecs",
-    "Greeks"
+    "Alte Ägypter",
+    "Römer",
+    "Azteken",
+    "Griechen"
    ],
-   "explanation": "Antwort: Ancient Egyptians. They were built around 2500 BCE."
+   "explanation": "Sie wurden um 2500 v. Chr. errichtet."
   },
   "q1fro95b": {
    "prompt": "Wofür ist Hippocrates am bekanntesten?",
@@ -1373,14 +1373,14 @@
    "explanation": "Shaka Zulu wird mit Südafrika verbunden."
   },
   "q1h63r1r": {
-   "prompt": "Quizfrage: Which art movement is Pablo Picasso associated with founding?",
+   "prompt": "Mit welcher Kunstrichtung wird Pablo Picasso als Mitbegründer verbunden?",
    "options": [
-    "Cubism",
-    "Impressionism",
-    "Surrealism",
+    "Kubismus",
+    "Impressionismus",
+    "Surrealismus",
     "Pop Art"
    ],
-   "explanation": "Antwort: Cubism. Picasso and Braque developed Cubism."
+   "explanation": "Picasso und Braque entwickelten den Kubismus."
   },
   "q1h8r6ir": {
    "prompt": "Aus welchem Land kommt Gipsy Kings?",
@@ -1393,14 +1393,14 @@
    "explanation": "Gipsy Kings kommt aus Frankreich."
   },
   "q1h9b3lm": {
-   "prompt": "Quizfrage: Which Korean group performed \"Dynamite\" in 2020?",
+   "prompt": "Welche koreanische Gruppe veröffentlichte 2020 „Dynamite“?",
    "options": [
     "BTS",
     "Blackpink",
     "EXO",
     "Stray Kids"
    ],
-   "explanation": "Antwort: BTS. BTS's first all-English single."
+   "explanation": "BTS’ erste rein englischsprachige Single."
   },
   "q1h9dv6k": {
    "prompt": "Wie heißt das Junge von salmon?",
@@ -1493,14 +1493,14 @@
    "explanation": "Marie Curie ist bekannt für radioactivity research and polonium."
   },
   "q1i5d6ja": {
-   "prompt": "Quizfrage: Which famous music festival was held in 1969 on a farm in New York State?",
+   "prompt": "Welches berühmte Musikfestival fand 1969 auf einer Farm im US-Bundesstaat New York statt?",
    "options": [
     "Woodstock",
     "Glastonbury",
     "Coachella",
     "Live Aid"
    ],
-   "explanation": "Antwort: Woodstock. Woodstock drew around 400,000 people."
+   "explanation": "Woodstock zog rund 400.000 Besucher an."
   },
   "q1iapo4n": {
    "prompt": "Welches dieser Gerichte kommt aus Jamaica?",
@@ -1513,14 +1513,14 @@
    "explanation": "Jerk chicken kommt aus Jamaica."
   },
   "q1iehkf7": {
-   "prompt": "Quizfrage: What is the process of liquid turning into gas called?",
+   "prompt": "Wie heißt der Vorgang, wenn Flüssigkeit zu Gas wird?",
    "options": [
-    "Evaporation",
-    "Condensation",
-    "Freezing",
-    "Melting"
+    "Verdunstung",
+    "Kondensation",
+    "Gefrieren",
+    "Schmelzen"
    ],
-   "explanation": "Antwort: Evaporation. Evaporation turns liquid to vapour."
+   "explanation": "Verdunstung macht aus Flüssigkeit Dampf."
   },
   "q1ihfnga": {
    "prompt": "Welches dieser Werke wurde von Geoffrey Chaucer geschrieben?",
@@ -1593,24 +1593,24 @@
    "explanation": "Das Gegenteil von „arrive“ ist Depart."
   },
   "q1j17ujf": {
-   "prompt": "Quizfrage: What is the only continent without native snakes?",
+   "prompt": "Welcher Kontinent hat keine einheimischen Schlangen?",
    "options": [
-    "Antarktis",
+    "Antarktika",
     "Australien",
     "Europa",
     "Südamerika"
    ],
-   "explanation": "Antwort: Antarktis. Too cold for reptiles."
+   "explanation": "Zu kalt für Reptilien."
   },
   "q1j7sdd6": {
-   "prompt": "Quizfrage: Which Disney film features the song \"Let It Go\"?",
+   "prompt": "In welchem Disney-Film kommt das Lied „Let It Go“ vor?",
    "options": [
-    "Frozen",
-    "Moana",
-    "Tangled",
+    "Die Eiskönigin",
+    "Vaiana",
+    "Rapunzel – Neu verföhnt",
     "Encanto"
    ],
-   "explanation": "Antwort: Frozen. Sung by Elsa in 2013."
+   "explanation": "Gesungen von Elsa, 2013."
   },
   "q1j9nayf": {
    "prompt": "Wer hat „The Count of Monte Cristo“ geschrieben?",
@@ -1793,14 +1793,14 @@
    "explanation": "AR steht für Erweiterte Realität."
   },
   "q1krwapz": {
-   "prompt": "Quizfrage: What colour is a polar bear's skin?",
+   "prompt": "Welche Farbe hat die Haut eines Eisbären?",
    "options": [
     "Schwarz",
     "Weiß",
     "Rosa",
     "Grau"
    ],
-   "explanation": "Antwort: Schwarz. Black skin under translucent fur."
+   "explanation": "Schwarze Haut unter durchsichtigem Fell."
   },
   "q1kszvwv": {
    "prompt": "In welchem Jahr: Christopher Columbus first reached the Americas?",
@@ -1813,14 +1813,14 @@
    "explanation": "Das war im Jahr 1492."
   },
   "q1ky0otz": {
-   "prompt": "Quizfrage: What is the symbol # commonly called on social media?",
+   "prompt": "Wie nennt man das Symbol # in sozialen Medien häufig?",
    "options": [
     "Hashtag",
-    "At sign",
-    "Slash",
+    "At-Zeichen",
+    "Schrägstrich",
     "Tilde"
    ],
-   "explanation": "Antwort: Hashtag. Used to tag topics."
+   "explanation": "Wird zum Markieren von Themen genutzt."
   },
   "q1l0yu9b": {
    "prompt": "Wie schreibt man 50 in römischen Zahlen?",
@@ -1833,24 +1833,24 @@
    "explanation": "50 ist L in römischen Zahlen."
   },
   "q1l8acks": {
-   "prompt": "Quizfrage: What is the main ingredient of hummus?",
+   "prompt": "Was ist die Hauptzutat von Hummus?",
    "options": [
-    "Chickpeas",
-    "Lentils",
-    "Beans",
-    "Peas"
+    "Kichererbsen",
+    "Linsen",
+    "Bohnen",
+    "Erbsen"
    ],
-   "explanation": "Antwort: Chickpeas. Blended chickpeas with tahini."
+   "explanation": "Pürierte Kichererbsen mit Tahini."
   },
   "q1leuq9s": {
-   "prompt": "Quizfrage: Which big cat has spots called rosettes and climbs trees with its prey?",
+   "prompt": "Welche Großkatze hat rosettenförmige Flecken und schleppt Beute auf Bäume?",
    "options": [
     "Leopard",
     "Gepard",
     "Löwe",
     "Luchs"
    ],
-   "explanation": "Antwort: Leopard. Leopards cache prey in trees."
+   "explanation": "Leoparden verstecken Beute in Bäumen."
   },
   "q1lh70g3": {
    "prompt": "Was für ein Tier ist condor?",
@@ -1863,14 +1863,14 @@
    "explanation": "condor ist Vogel."
   },
   "q1lj16e9": {
-   "prompt": "Quizfrage: What is a picture made from small pieces of coloured glass or stone called?",
+   "prompt": "Wie heißt ein Bild aus kleinen Stücken farbigen Glases oder Steins?",
    "options": [
-    "Mosaic",
-    "Fresco",
+    "Mosaik",
+    "Fresko",
     "Collage",
-    "Stencil"
+    "Schablone"
    ],
-   "explanation": "Antwort: Mosaic. Common in Roman and Byzantine art."
+   "explanation": "Typisch in römischer und byzantinischer Kunst."
   },
   "q1lj3vba": {
    "prompt": "Wer hat „A Farewell to Arms“ geschrieben?",
@@ -1933,24 +1933,24 @@
    "explanation": "Gregor Mendel ist bekannt für the laws of inheritance (pea plant experiments)."
   },
   "q1m69oqx": {
-   "prompt": "Quizfrage: Which popular Italian dessert means \"pick me up\"?",
+   "prompt": "Welches beliebte italienische Dessert bedeutet „reiß mich hoch“?",
    "options": [
     "Tiramisu",
     "Panna cotta",
     "Cannoli",
     "Gelato"
    ],
-   "explanation": "Antwort: Tiramisu. Made with coffee-soaked ladyfingers."
+   "explanation": "Mit in Kaffee getränkten Löffelbiskuits."
   },
   "q1m6zot1": {
-   "prompt": "Quizfrage: Which nut is used to make marzipan?",
+   "prompt": "Welche Nuss wird für Marzipan verwendet?",
    "options": [
-    "Almond",
-    "Hazelnut",
-    "Walnut",
+    "Mandel",
+    "Haselnuss",
+    "Walnuss",
     "Cashew"
    ],
-   "explanation": "Antwort: Almond. Marzipan is almond paste and sugar."
+   "explanation": "Marzipan ist Mandelpaste mit Zucker."
   },
   "q1m81x6h": {
    "prompt": "Wer hat \"Water Lilies\" geschaffen?",
@@ -2033,24 +2033,24 @@
    "explanation": "Alexander Graham Bell ist bekannt für the telephone."
   },
   "q1muuzyf": {
-   "prompt": "Quizfrage: Which martial art's name means \"the gentle way\"?",
+   "prompt": "Welche Kampfkunst hat einen Namen, der „der sanfte Weg“ bedeutet?",
    "options": [
     "Judo",
     "Karate",
     "Taekwondo",
-    "Kung fu"
+    "Kung-Fu"
    ],
-   "explanation": "Antwort: Judo. Jū (gentle) + dō (way)."
+   "explanation": "Jū (sanft) + dō (Weg)."
   },
   "q1mwp3i2": {
-   "prompt": "Quizfrage: Which vitamin is abundant in citrus fruit?",
+   "prompt": "Welches Vitamin ist in Zitrusfrüchten reichlich?",
    "options": [
     "Vitamin C",
     "Vitamin D",
     "Vitamin K",
     "Vitamin E"
    ],
-   "explanation": "Antwort: Vitamin C. Oranges and lemons are rich in vitamin C."
+   "explanation": "Orangen und Zitronen sind reich an Vitamin C."
   },
   "q1my016n": {
    "prompt": "Was ist die wichtigste Amtssprache von Mozambique?",
@@ -2103,14 +2103,14 @@
    "explanation": "Carl Fredricksen kommt in Up vor."
   },
   "q1njbwxo": {
-   "prompt": "Quizfrage: Which studio made \"Spirited Away\"?",
+   "prompt": "Welches Studio produzierte „Chihiros Reise ins Zauberland“ (Spirited Away)?",
    "options": [
     "Studio Ghibli",
     "Pixar",
     "Toei Animation",
     "Laika"
    ],
-   "explanation": "Antwort: Studio Ghibli. Directed by Hayao Miyazaki."
+   "explanation": "Regie: Hayao Miyazaki."
   },
   "q1nnq6xc": {
    "prompt": "Welches Element hat das chemische Symbol I?",
@@ -2123,14 +2123,14 @@
    "explanation": "Iodine hat das Symbol I."
   },
   "q1ntco5k": {
-   "prompt": "Quizfrage: Which chess piece moves in an L shape?",
+   "prompt": "Welche Schachfigur zieht in L-Form?",
    "options": [
-    "Ritter",
-    "Bishop",
-    "Königin",
-    "Pawn"
+    "Springer",
+    "Läufer",
+    "Dame",
+    "Bauer"
    ],
-   "explanation": "Antwort: Ritter. Two squares one way, then one at a right angle."
+   "explanation": "Zwei Felder in eine Richtung, dann eines im rechten Winkel."
   },
   "q1nw4l57": {
    "prompt": "In welchem Jahr: Napoleon was defeated at the Battle of Waterloo?",
@@ -2183,14 +2183,14 @@
    "explanation": "Algerian dinar ist die Währung von Algeria."
   },
   "q1o7n0mj": {
-   "prompt": "Quizfrage: In tennis, what is a score of zero called?",
+   "prompt": "Wie heißt im Tennis ein Stand von null?",
    "options": [
     "Love",
     "Nil",
-    "Ente",
+    "Duck",
     "Zero"
    ],
-   "explanation": "Antwort: Love. \"Love\" means zero in tennis."
+   "explanation": "„Love“ bedeutet null im Tennis."
   },
   "q1od5upq": {
    "prompt": "Für welchen Sport ist Björn Borg bekannt?",
@@ -2203,14 +2203,14 @@
    "explanation": "Björn Borg ist bekannt für Tennis."
   },
   "q1ojk6lk": {
-   "prompt": "Quizfrage: Which part of the plant absorbs water from the soil?",
+   "prompt": "Welcher Pflanzenteil nimmt Wasser aus dem Boden auf?",
    "options": [
-    "Roots",
-    "Leaves",
-    "Flowers",
-    "Stem"
+    "Wurzeln",
+    "Blätter",
+    "Blüten",
+    "Stängel"
    ],
-   "explanation": "Antwort: Roots. Roots take up water and minerals."
+   "explanation": "Wurzeln nehmen Wasser und Mineralien auf."
   },
   "q1opadjg": {
    "prompt": "Wie schreibt man 150 in römischen Zahlen?",
@@ -2233,14 +2233,14 @@
    "explanation": "Caracas ist die Hauptstadt von Venezuela."
   },
   "q1p2arku": {
-   "prompt": "Quizfrage: Which fruit is used to make guava jelly?",
+   "prompt": "Welche Frucht wird für Guavengelee verwendet?",
    "options": [
-    "Guava",
+    "Guave",
     "Apfel",
-    "Grape",
-    "Quince"
+    "Traube",
+    "Quitte"
    ],
-   "explanation": "Antwort: Guava. It's in the name!"
+   "explanation": "Steht im Namen!"
   },
   "q1p9isyj": {
    "prompt": "Was ist das chemische Symbol für Nitrogen?",
@@ -2273,14 +2273,14 @@
    "explanation": "Asado kommt aus Argentinien."
   },
   "q1pomhap": {
-   "prompt": "Quizfrage: How many hearts does an octopus have?",
+   "prompt": "Wie viele Herzen hat ein Oktopus?",
    "options": [
     "3",
     "1",
     "2",
     "8"
    ],
-   "explanation": "Antwort: 3. Two pump blood to the gills, one to the body."
+   "explanation": "Zwei pumpen zu den Kiemen, eines zum Körper."
   },
   "q1q57l5t": {
    "prompt": "Was ist das chemische Symbol für Calcium?",
@@ -2313,24 +2313,24 @@
    "explanation": "Tim Berners-Lee ist bekannt für Inventing the World Wide Web."
   },
   "q1qhpn1n": {
-   "prompt": "Quizfrage: What does the idiom \"piece of cake\" mean?",
+   "prompt": "Was bedeutet das englische Idiom „piece of cake“?",
    "options": [
-    "Something very easy",
-    "A reward",
-    "A small portion",
-    "A celebration"
+    "Etwas sehr Leichtes",
+    "Eine Belohnung",
+    "Eine kleine Portion",
+    "Eine Feier"
    ],
-   "explanation": "Antwort: Something very easy. An easy task."
+   "explanation": "Eine leichte Aufgabe."
   },
   "q1qorgzd": {
-   "prompt": "Quizfrage: What is the maximum break in snooker (standard)?",
+   "prompt": "Was ist der Maximalbreak im Snooker (Standard)?",
    "options": [
     "147",
     "155",
     "100",
     "180"
    ],
-   "explanation": "Antwort: 147. 15 reds with blacks, then all colours."
+   "explanation": "15 Rote mit Schwarz, dann alle Farben."
   },
   "q1qsieuo": {
    "prompt": "Der/Die/Das Danish krone ist die Währung welches Landes?",
@@ -2423,24 +2423,24 @@
    "explanation": "catfish ist Fisch."
   },
   "q1rgubkz": {
-   "prompt": "Quizfrage: What is the Mexican drink \"agua de jamaica\" made from?",
+   "prompt": "Woraus besteht das mexikanische Getränk „agua de jamaica“?",
    "options": [
-    "Hibiscus flowers",
+    "Hibiskusblüten",
     "Mango",
-    "Tamarind",
+    "Tamarinde",
     "Ananas"
    ],
-   "explanation": "Antwort: Hibiscus flowers. Agua de jamaica is a chilled hibiscus drink."
+   "explanation": "Ein kaltes Hibiskusgetränk."
   },
   "q1rl9nr0": {
-   "prompt": "Quizfrage: Which country has won the most FIFA World Cup titles?",
+   "prompt": "Welches Land hat die meisten FIFA-Weltmeistertitel?",
    "options": [
     "Brasilien",
     "Deutschland",
     "Italien",
     "Argentinien"
    ],
-   "explanation": "Antwort: Brasilien. Brazil has won five."
+   "explanation": "Brasilien hat fünf Titel."
   },
   "q1roaavi": {
    "prompt": "Wofür ist Michael Faraday am bekanntesten?",
@@ -2483,14 +2483,14 @@
    "explanation": "„Libero“ gehört zu Volleyball."
   },
   "q1s4p5ee": {
-   "prompt": "Quizfrage: How many sides does a pentagon have?",
+   "prompt": "Wie viele Seiten hat ein Fünfeck?",
    "options": [
     "5",
     "6",
     "4",
     "7"
    ],
-   "explanation": "Antwort: 5. \"Penta\" means five."
+   "explanation": "„Penta“ bedeutet fünf."
   },
   "q1s8px92": {
    "prompt": "Aus welchem Land stammte der Komponist George Frideric Handel?",
@@ -2513,14 +2513,14 @@
    "explanation": "Das war im Jahr 1455."
   },
   "q1sczdwc": {
-   "prompt": "Quizfrage: What is the name of the Chinese festival featuring dragon and lion dances at New Year?",
+   "prompt": "Wie heißt das chinesische Neujahrsfest mit Drachen- und Löwentänzen?",
    "options": [
-    "Lunar New Year (Spring Festival)",
-    "Mid-Autumn Festival",
+    "Mondneujahr (Frühlingsfest)",
+    "Mittherbstfest",
     "Qingming",
-    "Dragon Boat Festival"
+    "Drachenbootfest"
    ],
-   "explanation": "Antwort: Lunar New Year (Spring Festival). Marks the start of the lunar year."
+   "explanation": "Markiert den Beginn des Mondjahres."
   },
   "q1sexerp": {
    "prompt": "Auf welchem Kontinent fließt Yangtze river?",
@@ -2673,14 +2673,14 @@
    "explanation": "Beim kabaddi sind es 7 Spieler pro Team."
   },
   "q1tviq1l": {
-   "prompt": "Quizfrage: What does \"hit the sack\" mean?",
+   "prompt": "Was bedeutet „hit the sack“?",
    "options": [
-    "Go to bed",
-    "Start a fight",
-    "Go shopping",
-    "Work hard"
+    "Schlafen gehen",
+    "Einen Streit anfangen",
+    "Einkaufen gehen",
+    "Hart arbeiten"
    ],
-   "explanation": "Antwort: Go to bed. To go to sleep."
+   "explanation": "Ins Bett gehen."
   },
   "q1uc6jcl": {
    "prompt": "Wem wird the World Wide Web zugeschrieben?",
@@ -2833,14 +2833,14 @@
    "explanation": "Landschildkröte ist Reptil."
   },
   "q1wzm0qh": {
-   "prompt": "Quizfrage: Which martial art originated in Korea?",
+   "prompt": "Welche Kampfkunst stammt aus Korea?",
    "options": [
     "Taekwondo",
     "Judo",
     "Karate",
-    "Kung fu"
+    "Kung-Fu"
    ],
-   "explanation": "Antwort: Taekwondo. Taekwondo is Korea's national martial art."
+   "explanation": "Taekwondo ist Koreas nationale Kampfkunst."
   },
   "q1x02hit": {
    "prompt": "Aus welchem Land stammte der Komponist Edward Elgar?",
@@ -2893,14 +2893,14 @@
    "explanation": "Thorough bedeutet dasselbe wie „meticulous“."
   },
   "q1xbk8o9": {
-   "prompt": "Quizfrage: Which TV series is set in the fictional town of Hawkins, Indiana?",
+   "prompt": "Welche Serie spielt in der fiktiven Stadt Hawkins, Indiana?",
    "options": [
     "Stranger Things",
     "Twin Peaks",
     "Riverdale",
     "Wednesday"
    ],
-   "explanation": "Antwort: Stranger Things. Netflix, 2016 onwards."
+   "explanation": "Netflix, seit 2016."
   },
   "q1xbw02y": {
    "prompt": "Welche Währung wird in Costa Rica verwendet?",
@@ -2933,14 +2933,14 @@
    "explanation": "„Sawasdee“ ist eine Begrüßung auf Thai."
   },
   "q1xlz4lj": {
-   "prompt": "Quizfrage: Which planet is the hottest in our solar system?",
+   "prompt": "Welcher Planet ist der heißeste im Sonnensystem?",
    "options": [
     "Venus",
-    "Mercury",
+    "Merkur",
     "Mars",
     "Jupiter"
    ],
-   "explanation": "Antwort: Venus. Venus's thick atmosphere traps heat."
+   "explanation": "Die dichte Atmosphäre der Venus hält die Hitze."
   },
   "q1xp845v": {
    "prompt": "Wofür steht USB?",
@@ -3183,14 +3183,14 @@
    "explanation": "Hallgrímskirkja church liegt in Island."
   },
   "q3trwdw": {
-   "prompt": "Quizfrage: Which wall was built to protect Chinese states from northern invasions?",
+   "prompt": "Welche Mauer wurde zum Schutz Chinas vor Invasionen aus dem Norden gebaut?",
    "options": [
-    "Great Wall",
-    "Hadrian's Wall",
-    "Berlin Wall",
-    "Wall of Babylon"
+    "Große Mauer",
+    "Hadrianswall",
+    "Berliner Mauer",
+    "Mauer von Babylon"
    ],
-   "explanation": "Antwort: Great Wall. Built and rebuilt over many dynasties."
+   "explanation": "Über viele Dynastien hinweg gebaut und erneuert."
   },
   "q3xe4oe": {
    "prompt": "Was ist die Hauptstadt von Russland?",
@@ -3213,14 +3213,14 @@
    "explanation": "Tata Group stammt aus Indien."
   },
   "q46ify4": {
-   "prompt": "Quizfrage: Which bird has the largest wingspan?",
+   "prompt": "Welcher Vogel hat die größte Flügelspannweite?",
    "options": [
-    "Wandering albatross",
-    "Andean condor",
-    "Golden eagle",
+    "Wanderalbatros",
+    "Andenkondor",
+    "Steinadler",
     "Pelikan"
    ],
-   "explanation": "Antwort: Wandering albatross. Up to about 3.5 m."
+   "explanation": "Bis zu etwa 3,5 m."
   },
   "q46j3jc": {
    "prompt": "Mit welchem heutigen Land wird Florence Nightingale am ehesten verbunden?",
@@ -3233,14 +3233,14 @@
    "explanation": "Florence Nightingale wird mit Vereinigtes Königreich verbunden."
   },
   "q48r92v": {
-   "prompt": "Quizfrage: What does \"www\" stand for in a website address?",
+   "prompt": "Wofür steht „www“ in einer Webadresse?",
    "options": [
     "World Wide Web",
     "World Web Wide",
     "Wide World Web",
     "Web World Wide"
    ],
-   "explanation": "Antwort: World Wide Web. The web was invented in 1989."
+   "explanation": "Das Web wurde 1989 erfunden."
   },
   "q4dc759": {
    "prompt": "Welche Figur kommt in Spirited Away vor?",
@@ -3263,14 +3263,14 @@
    "explanation": "Heineken wurde in Niederlande gegründet."
   },
   "q4pfat8": {
-   "prompt": "Quizfrage: Extreme exaggeration for effect is called what?",
+   "prompt": "Wie heißt extreme Übertreibung zur Wirkung?",
    "options": [
-    "Hyperbole",
-    "Irony",
+    "Hyperbel",
+    "Ironie",
     "Alliteration",
-    "Onomatopoeia"
+    "Onomatopöie"
    ],
-   "explanation": "Antwort: Hyperbole. \"I've told you a million times\" is hyperbole."
+   "explanation": "„Ich hab’s dir schon millionenmal gesagt“ ist eine Hyperbel."
   },
   "q4wj65v": {
    "prompt": "„Olá“ heißt Hallo in welcher Sprache?",
@@ -3293,14 +3293,14 @@
    "explanation": "Plitvice Lakes liegt in Croatia."
   },
   "q53aq6y": {
-   "prompt": "Quizfrage: What is the main ingredient in a traditional pesto?",
+   "prompt": "Was ist die Hauptzutat von traditionellem Pesto?",
    "options": [
-    "Basil",
-    "Parsley",
-    "Spinach",
-    "Mint"
+    "Basilikum",
+    "Petersilie",
+    "Spinat",
+    "Minze"
    ],
-   "explanation": "Antwort: Basil. Basil, pine nuts, garlic, cheese and oil."
+   "explanation": "Basilikum, Pinienkerne, Knoblauch, Käse und Öl."
   },
   "q53yfq5": {
    "prompt": "Was ist das Gegenteil von „construct“?",
@@ -3343,14 +3343,14 @@
    "explanation": "Malaysian ringgit ist die Währung von Malaysia."
   },
   "q5cwxqz": {
-   "prompt": "Quizfrage: Who invented the first practical printing press in Europe?",
+   "prompt": "Wer erfand die erste praktische Druckerpresse in Europa?",
    "options": [
     "Johannes Gutenberg",
     "William Caxton",
     "Leonardo da Vinci",
     "Benjamin Franklin"
    ],
-   "explanation": "Antwort: Johannes Gutenberg. Around 1440 in Mainz."
+   "explanation": "Um 1440 in Mainz."
   },
   "q5d6qt9": {
    "prompt": "Aus welchem Land stammte der Komponist Antonín Dvořák?",
@@ -3393,14 +3393,14 @@
    "explanation": "Abraham Lincoln wird mit Vereinigte Staaten verbunden."
   },
   "q66agmw": {
-   "prompt": "Quizfrage: What does \"piano\" mean as a musical instruction?",
+   "prompt": "Was bedeutet „piano“ als musikalische Angabe?",
    "options": [
-    "Soft",
-    "Loud",
-    "Fast",
-    "Smoothly"
+    "Leise",
+    "Laut",
+    "Schnell",
+    "Gebunden"
    ],
-   "explanation": "Antwort: Soft. Piano (p) means soft."
+   "explanation": "Piano (p) bedeutet leise."
   },
   "q67d7ot": {
    "prompt": "Welches dieser Gerichte kommt aus Georgia?",
@@ -3423,14 +3423,14 @@
    "explanation": "Wilhelm Röntgen ist bekannt für the discovery of X-rays."
   },
   "q6e15nd": {
-   "prompt": "Quizfrage: Which blood component helps clotting?",
+   "prompt": "Welche Blutkomponente hilft bei der Gerinnung?",
    "options": [
-    "Platelets",
-    "Red blood cells",
-    "Plasma",
-    "White blood cells"
+    "Blutplättchen",
+    "Rote Blutkörperchen",
+    "Blutplasma",
+    "Weiße Blutkörperchen"
    ],
-   "explanation": "Antwort: Platelets. Platelets clump together to stop bleeding."
+   "explanation": "Blutplättchen klumpen zusammen und stoppen Blutungen."
   },
   "q6e1c4h": {
    "prompt": "Aus welchem Land stammte der Komponist Edvard Grieg?",
@@ -3583,14 +3583,14 @@
    "explanation": "Euro ist die Währung von Griechenland."
   },
   "q7l7ap2": {
-   "prompt": "Quizfrage: Which famous ship sank on its maiden voyage in 1912?",
+   "prompt": "Welches berühmte Schiff sank 1912 auf seiner Jungfernfahrt?",
    "options": [
     "Titanic",
     "Lusitania",
     "Queen Mary",
     "Mayflower"
    ],
-   "explanation": "Antwort: Titanic. RMS Titanic struck an iceberg in the North Atlantic."
+   "explanation": "Die RMS Titanic kollidierte mit einem Eisberg im Nordatlantik."
   },
   "q7orf8r": {
    "prompt": "„Ciao“ heißt Hallo in welcher Sprache?",
@@ -3643,14 +3643,14 @@
    "explanation": "Leonardo da Vinci wird mit Italien verbunden."
   },
   "q8rrf37": {
-   "prompt": "Quizfrage: In which sport do teams compete for the Webb Ellis Cup?",
+   "prompt": "In welcher Sportart kämpfen Teams um den Webb-Ellis-Pokal?",
    "options": [
-    "Rugby union",
+    "Rugby Union",
     "Cricket",
-    "Football (soccer)",
-    "Rugby league"
+    "Fußball",
+    "Rugby League"
    ],
-   "explanation": "Antwort: Rugby union. The Rugby World Cup trophy."
+   "explanation": "Der Pokal der Rugby-Weltmeisterschaft."
   },
   "q96y4v1": {
    "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Ghana verbunden?",
@@ -3673,14 +3673,14 @@
    "explanation": "Bulgarian ist die wichtigste Amtssprache von Bulgaria."
   },
   "q98zwm2": {
-   "prompt": "Quizfrage: Which tree's leaf appears on Canada's flag?",
+   "prompt": "Welcher Baum hat das Blatt auf Kanadas Flagge?",
    "options": [
-    "Maple",
-    "Oak",
-    "Birch",
-    "Pine"
+    "Ahorn",
+    "Eiche",
+    "Birke",
+    "Kiefer"
    ],
-   "explanation": "Antwort: Maple. The red maple leaf."
+   "explanation": "Das rote Ahornblatt."
   },
   "q99cmgk": {
    "prompt": "Wer hat \"The Garden of Earthly Delights\" geschaffen?",
@@ -3713,14 +3713,14 @@
    "explanation": "Ganges river fließt in Asien."
   },
   "q9r4m8u": {
-   "prompt": "Quizfrage: What was the name of the first artificial satellite, launched in 1957?",
+   "prompt": "Wie hieß der erste künstliche Satellit, gestartet 1957?",
    "options": [
     "Sputnik 1",
     "Explorer 1",
-    "Vostok 1",
+    "Wostok 1",
     "Apollo 1"
    ],
-   "explanation": "Antwort: Sputnik 1. Launched by the Soviet Union."
+   "explanation": "Von der Sowjetunion gestartet."
   },
   "q9znh1p": {
    "prompt": "In welchem Land findest du Easter Island moai?",
@@ -3733,14 +3733,14 @@
    "explanation": "Easter Island moai liegt in Chile."
   },
   "qa1aekl": {
-   "prompt": "Quizfrage: Which scientist proposed E = mc²?",
+   "prompt": "Welcher Wissenschaftler schlug E = mc² vor?",
    "options": [
     "Albert Einstein",
     "Isaac Newton",
     "Niels Bohr",
     "Galileo Galilei"
    ],
-   "explanation": "Antwort: Albert Einstein. Part of Einstein's special relativity."
+   "explanation": "Teil von Einsteins spezieller Relativitätstheorie."
   },
   "qa98ct0": {
    "prompt": "Welches Element hat das chemische Symbol Na?",
@@ -3853,14 +3853,14 @@
    "explanation": "„The Chronicles of Narnia“ wurde von C. S. Lewis geschrieben."
   },
   "qb3pl7v": {
-   "prompt": "Quizfrage: Which drink is made from fermented tea leaves and has a vinegar-like taste?",
+   "prompt": "Welches Getränk wird aus fermentiertem Tee hergestellt und schmeckt säuerlich?",
    "options": [
     "Kombucha",
     "Kefir",
     "Chai",
     "Matcha"
    ],
-   "explanation": "Antwort: Kombucha. Kombucha is fermented sweet tea."
+   "explanation": "Kombucha ist fermentierter süßer Tee."
   },
   "qb5mekh": {
    "prompt": "Wer hat „The Great Gatsby“ geschrieben?",
@@ -3893,14 +3893,14 @@
    "explanation": "Das Junge von Taube heißt Squab."
   },
   "qbaqc9r": {
-   "prompt": "Quizfrage: How many pieces are on a chessboard at the start of a game?",
+   "prompt": "Wie viele Figuren stehen zu Spielbeginn auf dem Schachbrett?",
    "options": [
     "32",
     "16",
     "24",
     "36"
    ],
-   "explanation": "Antwort: 32. Each side starts with 16 pieces."
+   "explanation": "Jede Seite beginnt mit 16 Figuren."
   },
   "qbhhaq3": {
    "prompt": "Was ist der Plural von „thesis“?",
@@ -4033,14 +4033,14 @@
    "explanation": "Euclid ist bekannt für the foundations of geometry (Elements)."
   },
   "qdaqbxy": {
-   "prompt": "Quizfrage: What was the birth name of the Brazilian footballer Pelé?",
+   "prompt": "Wie lautete der Geburtsname des brasilianischen Fußballers Pelé?",
    "options": [
     "Edson Arantes do Nascimento",
     "Ronaldo Nazário",
     "Ronaldinho Gaúcho",
     "Neymar Jr."
    ],
-   "explanation": "Antwort: Edson Arantes do Nascimento. Pelé won three World Cups."
+   "explanation": "Pelé gewann drei Weltmeisterschaften."
   },
   "qdelc65": {
    "prompt": "Wie schreibt man 12 in römischen Zahlen?",
@@ -4153,14 +4153,14 @@
    "explanation": "„Strike (all ten pins)“ gehört zu Bowling."
   },
   "qe9vwez": {
-   "prompt": "Quizfrage: Which Russian doll nests inside copies of itself?",
+   "prompt": "Welche russische Puppe steckt in Kopien von sich selbst?",
    "options": [
-    "Matryoshka",
-    "Babushka hat",
+    "Matroschka",
+    "Babuschka-Tuch",
     "Kokeshi",
     "Pysanka"
    ],
-   "explanation": "Antwort: Matryoshka. Nesting dolls."
+   "explanation": "Steckpuppen."
   },
   "qemdqbf": {
    "prompt": "Wer hat „Roma“ inszeniert?",
@@ -4173,24 +4173,24 @@
    "explanation": "Die Regie von „Roma“ führte Alfonso Cuarón."
   },
   "qes5s1b": {
-   "prompt": "Quizfrage: Which lake is the largest by area in Africa?",
+   "prompt": "Welcher See ist in Afrika flächenmäßig der größte?",
    "options": [
-    "Lake Victoria",
-    "Lake Tanganyika",
-    "Lake Malawi",
-    "Lake Chad"
+    "Victoriasee",
+    "Tanganjikasee",
+    "Malawisee",
+    "Tschadsee"
    ],
-   "explanation": "Antwort: Lake Victoria. Lake Victoria borders Uganda, Kenya and Tanzania."
+   "explanation": "Der Victoriasee grenzt an Uganda, Kenia und Tansania."
   },
   "qexnm1f": {
-   "prompt": "Quizfrage: In cricket, what is a score of zero called?",
+   "prompt": "Wie heißt im Cricket ein Stand von null?",
    "options": [
-    "Ente",
+    "Duck",
     "Love",
     "Blank",
     "Nil"
    ],
-   "explanation": "Antwort: Ente. A batter out for zero scores a duck."
+   "explanation": "Ein Schlagmann ohne Punkt macht ein „Duck“."
   },
   "qf0ks9m": {
    "prompt": "Auf welchem Kontinent liegt Vereinigte Staaten?",
@@ -4263,24 +4263,24 @@
    "explanation": "Das war im Jahr 1914."
   },
   "qg7v83h": {
-   "prompt": "Quizfrage: Which river flows through Baghdad?",
+   "prompt": "Welcher Fluss fließt durch Bagdad?",
    "options": [
     "Tigris",
-    "Euphrates",
+    "Euphrat",
     "Jordan",
-    "Nile"
+    "Nil"
    ],
-   "explanation": "Antwort: Tigris. Baghdad sits on the Tigris."
+   "explanation": "Bagdad liegt am Tigris."
   },
   "qgcmr3t": {
-   "prompt": "Quizfrage: Who was the British prime minister for most of World War II?",
+   "prompt": "Wer war während des Großteils des Zweiten Weltkriegs britischer Premierminister?",
    "options": [
     "Winston Churchill",
     "Neville Chamberlain",
     "Clement Attlee",
     "Anthony Eden"
    ],
-   "explanation": "Antwort: Winston Churchill. Churchill led from 1940 to 1945."
+   "explanation": "Churchill führte von 1940 bis 1945 die Regierung."
   },
   "qgft4xx": {
    "prompt": "Welches dieser Werke wurde von Roald Dahl geschrieben?",
@@ -4383,14 +4383,14 @@
    "explanation": "Das Gegenteil von „shallow“ ist Deep."
   },
   "qhfuqu2": {
-   "prompt": "Quizfrage: Which language gave English the word \"chocolate\"?",
+   "prompt": "Welche Sprache gab dem Englischen das Wort „chocolate“?",
    "options": [
-    "Nahuatl (Aztec)",
+    "Nahuatl (aztekisch)",
     "Spanisch",
     "Französisch",
     "Quechua"
    ],
-   "explanation": "Antwort: Nahuatl (Aztec). From Nahuatl via Spanish."
+   "explanation": "Aus dem Nahuatl über Spanisch."
   },
   "qhgemx1": {
    "prompt": "Der/Die/Das Egyptian pound ist die Währung welches Landes?",
@@ -4463,34 +4463,34 @@
    "explanation": "Das war im Jahr 1929."
   },
   "qicyhai": {
-   "prompt": "Quizfrage: Which city was destroyed by Mount Vesuvius in 79 CE?",
+   "prompt": "Welche Stadt wurde 79 n. Chr. vom Vesuv zerstört?",
    "options": [
-    "Pompeii",
+    "Pompeji",
     "Rom",
     "Athen",
-    "Carthage"
+    "Karthago"
    ],
-   "explanation": "Antwort: Pompeii. Ash preserved the Roman town of Pompeii."
+   "explanation": "Die Asche bewahrte das römische Pompeji."
   },
   "qie80ev": {
-   "prompt": "Quizfrage: Which city is known as the Big Apple?",
+   "prompt": "Welche Stadt ist als Big Apple bekannt?",
    "options": [
-    "New York",
+    "New York City",
     "Los Angeles",
     "Chicago",
     "Boston"
    ],
-   "explanation": "Antwort: New York. A nickname popularised in the 1920s."
+   "explanation": "Ein Spitzname, der in den 1920ern bekannt wurde."
   },
   "qiiiwog": {
-   "prompt": "Quizfrage: How many continents are there on Earth (the common seven-continent model)?",
+   "prompt": "Wie viele Kontinente gibt es auf der Erde (das übliche Sieben-Kontinente-Modell)?",
    "options": [
     "7",
     "5",
     "6",
     "8"
    ],
-   "explanation": "Antwort: 7. Africa, Antarctica, Asia, Europe, North America, Oceania and South America."
+   "explanation": "Afrika, Antarktika, Asien, Europa, Nordamerika, Ozeanien und Südamerika."
   },
   "qilpeku": {
    "prompt": "Was für ein Tier ist Molch?",
@@ -4543,14 +4543,14 @@
    "explanation": "Edwin Hubble ist bekannt für evidence that the universe is expanding."
   },
   "qj6guvz": {
-   "prompt": "Quizfrage: What does \"a cappella\" mean?",
+   "prompt": "Was bedeutet „a cappella“?",
    "options": [
-    "Singing without instruments",
-    "Singing very loudly",
-    "Singing in a church",
-    "Singing in Italian"
+    "Singen ohne Instrumente",
+    "Sehr laut singen",
+    "In einer Kirche singen",
+    "Auf Italienisch singen"
    ],
-   "explanation": "Antwort: Singing without instruments. Voices only, no instruments."
+   "explanation": "Nur Stimmen, keine Instrumente."
   },
   "qj9httu": {
    "prompt": "Welche Figur kommt in The Office (US) vor?",
@@ -4573,14 +4573,14 @@
    "explanation": "Jonah Lomu ist bekannt für Rugby union."
   },
   "qjbmhnv": {
-   "prompt": "Quizfrage: Which film features a boy and a tiger stranded on a lifeboat?",
+   "prompt": "In welchem Film treiben ein Junge und ein Tiger auf einem Rettungsboot?",
    "options": [
     "Life of Pi",
-    "Cast Away",
-    "The Jungle Book",
+    "Cast Away – Verschollen",
+    "Das Dschungelbuch",
     "Castaway on the Moon"
    ],
-   "explanation": "Antwort: Life of Pi. Based on Yann Martel's novel."
+   "explanation": "Nach dem Roman von Yann Martel."
   },
   "qjhxysm": {
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2012 ausgerichtet?",
@@ -4633,14 +4633,14 @@
    "explanation": "kookaburra ist Vogel."
   },
   "qjurzyl": {
-   "prompt": "Quizfrage: How many lines are on a standard musical staff?",
+   "prompt": "Wie viele Linien hat ein Standard-Notensystem?",
    "options": [
     "5",
     "4",
     "6",
     "7"
    ],
-   "explanation": "Antwort: 5. The staff has five lines and four spaces."
+   "explanation": "Fünf Linien und vier Zwischenräume."
   },
   "qjvb8jf": {
    "prompt": "Was ist die Hauptstadt von Dominican Republic?",
@@ -4823,14 +4823,14 @@
    "explanation": "Latvian ist die wichtigste Amtssprache von Latvia."
   },
   "qlgd5w8": {
-   "prompt": "Quizfrage: Which grain is used to make sushi rice?",
+   "prompt": "Welches Getreide wird für Sushi-Reis verwendet?",
    "options": [
-    "Short-grain rice",
-    "Basmati rice",
-    "Wild rice",
+    "Kurzkornreis",
+    "Basmatireis",
+    "Wildreis",
     "Quinoa"
    ],
-   "explanation": "Antwort: Short-grain rice. Sticky short-grain rice."
+   "explanation": "Klebriger Kurzkornreis."
   },
   "qm1e2jz": {
    "prompt": "Was für ein Tier ist Anglerfisch?",
@@ -4923,14 +4923,14 @@
    "explanation": "guitar gehört zu String."
   },
   "qnjiajr": {
-   "prompt": "Quizfrage: Which language is written in Hangul?",
+   "prompt": "Welche Sprache wird in Hangul geschrieben?",
    "options": [
     "Koreanisch",
     "Japanisch",
     "Chinesisch",
-    "Thai"
+    "Thailändisch"
    ],
-   "explanation": "Antwort: Koreanisch. Hangul was created in the 15th century."
+   "explanation": "Hangul wurde im 15. Jahrhundert geschaffen."
   },
   "qnrqc7l": {
    "prompt": "Wer hat \"The Fighting Temeraire\" geschaffen?",
@@ -5013,14 +5013,14 @@
    "explanation": "Atomium liegt in Belgien."
   },
   "qouzw34": {
-   "prompt": "Quizfrage: What do koalas mainly eat?",
+   "prompt": "Was fressen Koalas hauptsächlich?",
    "options": [
-    "Eucalyptus leaves",
+    "Eukalyptusblätter",
     "Bambus",
-    "Insects",
+    "Insekten",
     "Gras"
    ],
-   "explanation": "Antwort: Eucalyptus leaves. Eucalyptus is toxic to most animals."
+   "explanation": "Eukalyptus ist für die meisten Tiere giftig."
   },
   "qp2fsyp": {
    "prompt": "In welcher Sportart gibt es den Begriff „Castling“?",
@@ -5053,14 +5053,14 @@
    "explanation": "Das Symbol für Potassium ist K."
   },
   "qpa2ey1": {
-   "prompt": "Quizfrage: Which pasta shape's name means \"little tongues\"?",
+   "prompt": "Welche Nudelform bedeutet „kleine Zungen“?",
    "options": [
     "Linguine",
     "Penne",
     "Fusilli",
     "Farfalle"
    ],
-   "explanation": "Antwort: Linguine. From the Italian lingua."
+   "explanation": "Vom italienischen „lingua“."
   },
   "qpa8rl6": {
    "prompt": "Welche Figur kommt in The Silence of the Lambs vor?",
@@ -5163,24 +5163,24 @@
    "explanation": "Robert the Bruce wird mit Vereinigtes Königreich verbunden."
   },
   "qq4g53v": {
-   "prompt": "Quizfrage: Which composer wrote \"The Four Seasons\"?",
+   "prompt": "Welcher Komponist schrieb „Die vier Jahreszeiten“?",
    "options": [
     "Antonio Vivaldi",
     "Johann Sebastian Bach",
     "Wolfgang Amadeus Mozart",
-    "George Frideric Handel"
+    "Georg Friedrich Händel"
    ],
-   "explanation": "Antwort: Antonio Vivaldi. Four violin concertos from 1720s."
+   "explanation": "Vier Violinkonzerte aus den 1720ern."
   },
   "qq6hvwz": {
-   "prompt": "Quizfrage: What is the perfect score in ten-pin bowling?",
+   "prompt": "Was ist die perfekte Punktzahl beim Kegeln (Tenpin)?",
    "options": [
     "300",
     "200",
     "250",
     "500"
    ],
-   "explanation": "Antwort: 300. Twelve strikes in a row."
+   "explanation": "Zwölf Strikes hintereinander."
   },
   "qqajkxl": {
    "prompt": "Welcher dieser Filme wurde von Danny Boyle inszeniert?",
@@ -5213,14 +5213,14 @@
    "explanation": "Dakar ist die Hauptstadt von Senegal."
   },
   "qqm4gce": {
-   "prompt": "Quizfrage: What do we call animals that eat only plants?",
+   "prompt": "Wie nennt man Tiere, die nur Pflanzen fressen?",
    "options": [
-    "Herbivores",
-    "Carnivores",
-    "Omnivores",
-    "Insectivores"
+    "Pflanzenfresser",
+    "Fleischfresser",
+    "Allesfresser",
+    "Insektenfresser"
    ],
-   "explanation": "Antwort: Herbivores. Herbivores feed on plants."
+   "explanation": "Pflanzenfresser ernähren sich von Pflanzen."
   },
   "qqo5nb1": {
    "prompt": "In welcher Sportart gibt es den Begriff „Bullseye“?",
@@ -5283,14 +5283,14 @@
    "explanation": "Glühwürmchen ist Insekt."
   },
   "qqznide": {
-   "prompt": "Quizfrage: How many strings does a standard guitar have?",
+   "prompt": "Wie viele Saiten hat eine Standardgitarre?",
    "options": [
     "6",
     "4",
     "5",
     "7"
    ],
-   "explanation": "Antwort: 6. Standard guitars have six strings."
+   "explanation": "Standardgitarren haben sechs Saiten."
   },
   "qqzpdcp": {
    "prompt": "In welchem Land wurde Boeing gegründet?",
@@ -5323,14 +5323,14 @@
    "explanation": "Stachelrochen ist Fisch."
   },
   "qr6pnl7": {
-   "prompt": "Quizfrage: Which explorer first reached India by sea from Europe around Africa?",
+   "prompt": "Welcher Entdecker erreichte als Erster Indien auf dem Seeweg von Europa um Afrika?",
    "options": [
     "Vasco da Gama",
     "Marco Polo",
     "Ferdinand Magellan",
     "Amerigo Vespucci"
    ],
-   "explanation": "Antwort: Vasco da Gama. He reached Calicut in 1498."
+   "explanation": "Er erreichte 1498 Kalikat."
   },
   "qri006e": {
    "prompt": "Aus welchem Land kommt Clam chowder?",
@@ -5433,14 +5433,14 @@
    "explanation": "INXS kommt aus Australien."
   },
   "qt1s5b8": {
-   "prompt": "Quizfrage: Venice is famous for canals. In which country is it?",
+   "prompt": "Venedig ist berühmt für Kanäle. In welchem Land liegt es?",
    "options": [
     "Italien",
     "Niederlande",
     "Belgien",
-    "Croatia"
+    "Kroatien"
    ],
-   "explanation": "Antwort: Italien. Venice is in north-east Italy."
+   "explanation": "Venedig liegt im Nordosten Italiens."
   },
   "qt2azjc": {
    "prompt": "Welche Zahl ist XLIV in römischen Zahlen?",
@@ -5473,14 +5473,14 @@
    "explanation": "Die Regie von „Lawrence of Arabia“ führte David Lean."
   },
   "qt6it79": {
-   "prompt": "Quizfrage: Which colour results from mixing red and yellow?",
+   "prompt": "Welche Farbe entsteht aus Rot und Gelb?",
    "options": [
     "Orange",
     "Grün",
     "Rosa",
     "Lila"
    ],
-   "explanation": "Antwort: Orange. A secondary colour."
+   "explanation": "Eine Sekundärfarbe."
   },
   "qt7nx5x": {
    "prompt": "Welche Zahl ist CDXLIV in römischen Zahlen?",
@@ -5493,14 +5493,14 @@
    "explanation": "CDXLIV ist 444."
   },
   "qtfc3xc": {
-   "prompt": "Quizfrage: Which colour do you get by mixing blue and yellow paint?",
+   "prompt": "Welche Farbe entsteht, wenn du Blau und Gelb mischst?",
    "options": [
     "Grün",
     "Lila",
     "Orange",
     "Braun"
    ],
-   "explanation": "Antwort: Grün. Blue and yellow are primaries that make green."
+   "explanation": "Blau und Gelb sind Primärfarben und ergeben Grün."
   },
   "qtkz7h9": {
    "prompt": "Wer hat The Thinker (sculpture) geschaffen?",
@@ -5533,14 +5533,14 @@
    "explanation": "„Barbie (2023)“ wurde von Greta Gerwig inszeniert."
   },
   "qttt2kc": {
-   "prompt": "Quizfrage: Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+   "prompt": "Welche ägyptische Königin verbündete sich mit Julius Caesar und Marcus Antonius?",
    "options": [
-    "Cleopatra",
-    "Nefertiti",
-    "Hatshepsut",
+    "Kleopatra",
+    "Nofretete",
+    "Hatschepsut",
     "Nefertari"
    ],
-   "explanation": "Antwort: Cleopatra. Cleopatra VII was the last active Ptolemaic ruler."
+   "explanation": "Kleopatra VII. war die letzte aktive ptolemäische Herrscherin."
   },
   "qtutf9c": {
    "prompt": "Welcher dieser Filme wurde von David Lean inszeniert?",
@@ -5613,14 +5613,14 @@
    "explanation": "DVD steht für Digital Versatile Disc."
   },
   "qvisjfy": {
-   "prompt": "Quizfrage: Who painted the ceiling of the Sistine Chapel?",
+   "prompt": "Wer malte die Decke der Sixtinischen Kapelle?",
    "options": [
     "Michelangelo",
     "Leonardo da Vinci",
-    "Raphael",
+    "Raffael",
     "Donatello"
    ],
-   "explanation": "Antwort: Michelangelo. He painted it between 1508 and 1512."
+   "explanation": "Er malte sie zwischen 1508 und 1512."
   },
   "qvl0xy0": {
    "prompt": "Mit welchem heutigen Land wird Marco Polo am ehesten verbunden?",
@@ -5663,14 +5663,14 @@
    "explanation": "Elvis Presley kommt aus Vereinigte Staaten."
   },
   "qwepzlr": {
-   "prompt": "Quizfrage: Which British band was known as the \"Fab Four\"?",
+   "prompt": "Welche britische Band war als „Fab Four“ bekannt?",
    "options": [
     "The Beatles",
     "The Rolling Stones",
-    "Königin",
+    "Queen",
     "The Kinks"
    ],
-   "explanation": "Antwort: The Beatles. John, Paul, George and Ringo."
+   "explanation": "John, Paul, George und Ringo."
   },
   "qweutef": {
    "prompt": "Was ist die Hauptstadt von Dänemark?",
@@ -5903,14 +5903,14 @@
    "explanation": "„Paradise Lost“ wurde von John Milton geschrieben."
   },
   "qz65gwa": {
-   "prompt": "Quizfrage: How many players are on a basketball team on the court?",
+   "prompt": "Wie viele Spieler pro Team sind beim Basketball auf dem Feld?",
    "options": [
     "5",
     "6",
     "7",
     "4"
    ],
-   "explanation": "Antwort: 5. Each team has five players on court."
+   "explanation": "Jedes Team hat fünf Spieler auf dem Parkett."
   },
   "qz6ayy8": {
    "prompt": "Welches Unternehmen wurde von Masaru Ibuka and Akio Morita gegründet?",
@@ -5933,14 +5933,14 @@
    "explanation": "Beim Wasserball sind es 7 Spieler pro Team."
   },
   "qzdbzjw": {
-   "prompt": "Quizfrage: Which is the largest lake in the world by area?",
+   "prompt": "Welcher See ist weltweit flächenmäßig der größte?",
    "options": [
-    "Caspian Sea",
-    "Lake Superior",
-    "Lake Victoria",
-    "Lake Baikal"
+    "Kaspisches Meer",
+    "Oberer See",
+    "Victoriasee",
+    "Baikalsee"
    ],
-   "explanation": "Antwort: Caspian Sea. Despite its name, the Caspian is a lake."
+   "explanation": "Trotz des Namens ist das Kaspische Meer ein See."
   },
   "qzhcpw6": {
    "prompt": "Was für ein Tier ist Kolibri?",
@@ -5963,14 +5963,14 @@
    "explanation": "Captain Jack Aubrey kommt in Master and Commander vor."
   },
   "qzl4mjp": {
-   "prompt": "Quizfrage: What is the centre of an atom called?",
+   "prompt": "Wie heißt das Zentrum eines Atoms?",
    "options": [
-    "Nucleus",
-    "Electron",
+    "Kern",
+    "Elektron",
     "Proton",
-    "Orbit"
+    "Bahn"
    ],
-   "explanation": "Antwort: Nucleus. The nucleus contains protons and neutrons."
+   "explanation": "Der Kern enthält Protonen und Neutronen."
   },
   "qzu5j18": {
    "prompt": "Welche Figur kommt in The Simpsons vor?",
