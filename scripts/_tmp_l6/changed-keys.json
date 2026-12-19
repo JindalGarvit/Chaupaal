@@ -1,0 +1,1658 @@
+{
+  "akhbaar.a_taaza_khabar_just_dropped": {
+    "old": "🔴 A Taaza Khabar just dropped!",
+    "new": "🔴 Breaking news just dropped!"
+  },
+  "akhbaar.aaj_ke_akhbaar_mein_maine_score": {
+    "old": "Aaj ke {{@akhbaar}} mein maine {{score}}/{{total}} sahi jawab diye! {{@chaupaal}} pe milte hain.",
+    "new": "I got {{score}}/{{total}} right in today’s {{@akhbaar}}! See you on {{@chaupaal}}."
+  },
+  "akhbaar.aur_khabar": {
+    "old": "Aur Khabar",
+    "new": "More news"
+  },
+  "akhbaar.aur_khabar_sample": {
+    "old": "Aur Khabar · Sample",
+    "new": "More news · Sample"
+  },
+  "akhbaar.bonus_questions_streak_par_asar_nahi": {
+    "old": "Bonus questions — streak par asar nahi padega",
+    "new": "Bonus questions — they won’t affect your streak"
+  },
+  "auth.a_photo_helps_people_recognise_you": {
+    "old": "A photo helps people recognise you — skip anytime.",
+    "new": "A photo helps people recognize you — skip anytime."
+  },
+  "auth.a_photo_helps_people_recognise_you_2": {
+    "old": "A photo helps people recognise you — add anytime.",
+    "new": "A photo helps people recognize you — add anytime."
+  },
+  "auth.account_already_exists_log_in_instead": {
+    "old": "Account already exists — log in instead",
+    "new": "Account already exists — sign in instead"
+  },
+  "auth.add_account_log_in": {
+    "old": "Add account — Log in",
+    "new": "Add account — Sign in"
+  },
+  "auth.add_an_email_in_your_profile": {
+    "old": " Add an email in your profile to enable password login with your phone number.",
+    "new": " Add an email in your profile to enable password sign-in with your phone number."
+  },
+  "auth.country_code": {
+    "old": null,
+    "new": "Country code"
+  },
+  "auth.country_code_change": {
+    "old": null,
+    "new": "Country code: {{country}} {{code}}. Tap to change."
+  },
+  "auth.country_code_search": {
+    "old": null,
+    "new": "Search countries or codes"
+  },
+  "auth.google_sign_in_cancelled": {
+    "old": "Google sign-in cancelled",
+    "new": "Google sign-in canceled"
+  },
+  "auth.logging_in": {
+    "old": "Logging in",
+    "new": "Signing in"
+  },
+  "auth.logging_in_2": {
+    "old": "Logging in...",
+    "new": "Signing in..."
+  },
+  "auth.photo_optional_people_recognise_you_faster": {
+    "old": "Photo optional — people recognise you faster",
+    "new": "Photo optional — people recognize you faster"
+  },
+  "auth.recommended_after_phone_verify_set_email": {
+    "old": "Recommended after phone verify — set email + password to log in without OTP next time.",
+    "new": "Recommended after phone verification — set an email and password so you can sign in without a code next time."
+  },
+  "baithak.happy_birthday_name_hope_today_feels": {
+    "old": "Happy birthday, {{name}}! 🎂 Hope today feels as warm as your chai.",
+    "new": "Happy birthday, {{name}}! 🎂 Hope today feels as good as your favorite song."
+  },
+  "baithak.sambhav_sub": {
+    "old": "New connections",
+    "new": "Meet new people"
+  },
+  "baithak.sample_g.crush_it": {
+    "old": null,
+    "new": "Absolutely! I’ll crush it on Sports ⚽"
+  },
+  "baithak.sample_g.mountains": {
+    "old": null,
+    "new": "The mountains are absolutely beautiful right now ❄️"
+  },
+  "baithak.sample_g.tech_news": {
+    "old": null,
+    "new": "A new chip factory just got announced! 🚀"
+  },
+  "baithak.sample_g.tech_news_preview": {
+    "old": null,
+    "new": "Someone: Did you read the chip factory news?"
+  },
+  "baithak.sample_g.tech_news_q": {
+    "old": null,
+    "new": "Did you read the chip factory news?"
+  },
+  "chat.jai_hind_kiska_nara_tha": {
+    "old": "'Jai Hind' kiska nara tha?",
+    "new": "Who popularized the slogan “Jai Hind”?"
+  },
+  "chat.ritual.continents": {
+    "old": null,
+    "new": "How many continents are there?"
+  },
+  "chat.ritual.giza": {
+    "old": null,
+    "new": "In which country are the Pyramids of Giza?"
+  },
+  "chat.ritual.largest_ocean": {
+    "old": null,
+    "new": "Which is the largest ocean on Earth?"
+  },
+  "chat.ritual.legs_spider": {
+    "old": null,
+    "new": "How many legs does a spider have?"
+  },
+  "chat.ritual.olympic_rings": {
+    "old": null,
+    "new": "How many rings are on the Olympic flag?"
+  },
+  "common.a_photo_helps_people_recognise_you": {
+    "old": "A photo helps people recognise you — optional, skip anytime.",
+    "new": "A photo helps people recognize you — optional, skip anytime."
+  },
+  "common.e_g_mumbai_delhi_bengaluru": {
+    "old": "e.g. Mumbai, Delhi, Bengaluru",
+    "new": "e.g. Toronto, Lagos, Mumbai"
+  },
+  "common.log_in": {
+    "old": "Log in",
+    "new": "Sign in"
+  },
+  "common.log_in_2": {
+    "old": "Log in →",
+    "new": "Sign in →"
+  },
+  "common.logout": {
+    "old": "Log out",
+    "new": "Sign out"
+  },
+  "common.personal_by_default_want_professional_too": {
+    "old": "Personal by default. Want Professional too? Add another account from the switcher later — not another profile under this login.",
+    "new": "Personal by default. Want Professional too? Add another account from the switcher later — not another profile under this sign-in."
+  },
+  "common.set_a_password_so_you_can": {
+    "old": "Set a password so you can log in with your phone number (or email) without waiting for an OTP.",
+    "new": "Set a password so you can sign in with your phone number (or email) without waiting for a code."
+  },
+  "common.taaza_khabar_alerts": {
+    "old": "Taaza Khabar alerts",
+    "new": "Breaking news alerts"
+  },
+  "common.verify_log_in": {
+    "old": "Verify & log in",
+    "new": "Verify & sign in"
+  },
+  "dangal.analysing_your_description": {
+    "old": "Analysing your description...",
+    "new": "Analyzing your description..."
+  },
+  "dangal.are_synthesised_on_your_device_web": {
+    "old": "are synthesised on your device (Web Audio) — no recorded sound files.",
+    "new": "are synthesized on your device (Web Audio) — no recorded sound files."
+  },
+  "dangal.baithak_mein_baat_karein": {
+    "old": "{{@baithak}} mein baat karein",
+    "new": "Chat in {{@baithak}}"
+  },
+  "dangal.classics.colour": {
+    "old": "Colour",
+    "new": "Color"
+  },
+  "dangal.classics.your_colour": {
+    "old": "Your colour",
+    "new": "Your color"
+  },
+  "dangal.content.daily_not_yet": {
+    "old": "The daily puzzle isn’t ready in {{lang}} yet — practise with English words.",
+    "new": "The daily puzzle isn’t ready in {{lang}} yet — practice with English words."
+  },
+  "dangal.e_g_someone_my_age_from": {
+    "old": "e.g. someone my age from Chennai who loves cricket...",
+    "new": "e.g. someone my age nearby who loves chess..."
+  },
+  "dangal.licences": {
+    "old": "Licences",
+    "new": "Licenses"
+  },
+  "dangal.match_colour_number_or_symbol_to": {
+    "old": "Match colour, number or symbol to play",
+    "new": "Match color, number or symbol to play"
+  },
+  "dangal.muqabala_search_cancelled": {
+    "old": "Search cancelled — no {{@muqabala}} used 👍",
+    "new": "Search canceled — no {{@muqabala}} used 👍"
+  },
+  "dangal.practice_against_a_labelled_bot": {
+    "old": "Practice against a labelled bot",
+    "new": "Practice against a labeled bot"
+  },
+  "dangal.search_cancelled_daily_match_not_used": {
+    "old": "Search cancelled — daily match not used",
+    "new": "Search canceled — daily match not used"
+  },
+  "dangal.solo.add_a_shape_to_every_colour": {
+    "old": "Add a shape to every colour",
+    "new": "Add a shape to every color"
+  },
+  "dangal.solo.colour_blind_shapes": {
+    "old": "Colour-blind shapes",
+    "new": "Color-blind shapes"
+  },
+  "dangal.steel_can_t_break_bombs_clear": {
+    "old": "Steel can’t break · Bombs clear neighbours · moving bricks slide side to side",
+    "new": "Steel can’t break · Bombs clear neighbors · moving bricks slide side to side"
+  },
+  "discovery.describe_who_should_see_this_e": {
+    "old": "Describe who should see this (e.g. Bangalore designers into startups)",
+    "new": "Describe who should see this (e.g. designers in my city into startups)"
+  },
+  "discovery.foodie_connections": {
+    "old": "Foodie connections",
+    "new": "Fellow foodies"
+  },
+  "discovery.sample_g.alex_bio": {
+    "old": null,
+    "new": "Football on weekends, startups on weekdays"
+  },
+  "discovery.sample_g.alex_ib": {
+    "old": null,
+    "new": "Flat white with oat milk — worth the wait every time."
+  },
+  "discovery.sample_g.ana_ib": {
+    "old": null,
+    "new": "Sunset in the park, then whichever food stall smells best."
+  },
+  "discovery.sample_g.lee_bio": {
+    "old": null,
+    "new": "Gamer, coder, coffee addict"
+  },
+  "discovery.sample_g.lee_ib": {
+    "old": null,
+    "new": "Late-night noodles after a long day — non-negotiable."
+  },
+  "discovery.sample_g.maya_bio": {
+    "old": null,
+    "new": "Film nights, good playlists, better food"
+  },
+  "discovery.sample_g.maya_ib": {
+    "old": null,
+    "new": "Live music downtown, then street food on the walk home."
+  },
+  "discovery.sample_g.noor_ib": {
+    "old": null,
+    "new": "Coffee, always. Tea is lovely; coffee is a personality."
+  },
+  "discovery.sample_g.sam_ib": {
+    "old": null,
+    "new": "Road trip — windows down, roadside snacks, no timetable."
+  },
+  "discovery.try_bollywood_music_lover_who_also": {
+    "old": "Try \"Bollywood music lover who also likes jazz\"",
+    "new": "Try \"film music lover who also likes jazz\""
+  },
+  "discovery.try_cricket_fan_from_delhi_who": {
+    "old": "Try \"cricket fan from Delhi who likes startups\"",
+    "new": "Try \"football fan in my city who likes startups\""
+  },
+  "discovery.try_morning_runner_or_gym_person": {
+    "old": "Try \"morning runner or gym person in Bangalore\"",
+    "new": "Try \"morning runner or gym person in my city\""
+  },
+  "discovery.try_thriller_movie_buff_who_watches": {
+    "old": "Try \"thriller movie buff who watches OTT\"",
+    "new": "Try \"thriller fan who binges streaming series\""
+  },
+  "discovery.try_travel_buddy_for_ladakh_in": {
+    "old": "Try \"travel buddy for Ladakh in December\"",
+    "new": "Try \"travel buddy for a mountain trip in December\""
+  },
+  "discovery.why.bit_shared_connections": {
+    "old": "shared connections",
+    "new": "mutual friends"
+  },
+  "duniya.cricket_football_kabaddi_settle_it_here": {
+    "old": "Cricket, football, kabaddi — settle it here",
+    "new": "Football, cricket, basketball — settle it here"
+  },
+  "duniya.nudge_movie_blockbuster": {
+    "old": "Bollywood blockbuster",
+    "new": "Big blockbuster"
+  },
+  "duniya.sample_g.art": {
+    "old": null,
+    "new": "My latest artwork, inspired by the rainy season 🌧️ What do you think? @ArtLovers #Art"
+  },
+  "duniya.sample_g.news": {
+    "old": null,
+    "new": "Breaking: world leaders agree on a new climate plan. What do you think? #News #Climate"
+  },
+  "duniya.sample_g.recipe": {
+    "old": null,
+    "new": "The noodle recipe that took me 10 years to perfect. Recipe in the comments! 🍜 #Food #Recipe"
+  },
+  "duniya.sample_g.startups": {
+    "old": null,
+    "new": "5 startups that are changing the world 🌏 Watch till the end! #Startup"
+  },
+  "duniya.sample_g.travel": {
+    "old": null,
+    "new": "The mountains are calling 🏔️ Nothing compares to this. @Sam_travels #Travel"
+  },
+  "errors.auth_popup_closed": {
+    "old": "Google sign-in cancelled",
+    "new": "Google sign-in canceled"
+  },
+  "games.ankjod.already_placed_filled_sets_without_them": {
+    "old": "Already placed: {{filled}} — sets without them are greyed out",
+    "new": "Already placed: {{filled}} — sets without them are grayed out"
+  },
+  "games.badminton.rules.botsBody": {
+    "old": "Beginner, Club, County and Pro, each as an All-rounder, Attacker, Retriever or Net player. Bots are always labelled as bots.",
+    "new": "Beginner, Club, County and Pro, each as an All-rounder, Attacker, Retriever or Net player. Bots are always labeled as bots."
+  },
+  "games.badminton.rules.playBody": {
+    "old": "Release as the bar crosses the green band — the centre is your best contact. Swipe up to choose the shot: a longer swipe goes deeper, a quick swipe attacks (smash, drive, kill), sideways aims. Hold still for a moment before swiping to disguise it. A plain tap plays the natural shot. You run to the shuttle yourself; drag your marker to change where you recover to.",
+    "new": "Release as the bar crosses the green band — the center is your best contact. Swipe up to choose the shot: a longer swipe goes deeper, a quick swipe attacks (smash, drive, kill), sideways aims. Hold still for a moment before swiping to disguise it. A plain tap plays the natural shot. You run to the shuttle yourself; drag your marker to change where you recover to."
+  },
+  "games.badminton.rules.rules.3.body": {
+    "old": "Bots come in four levels (Beginner, Club, County, Pro) and four styles: All-rounder, Attacker (smashes whenever it can), Retriever (gets everything back) and Net player (tight at the net). Drills — serve practice, smash defence and net play — are solo and unrated, with a score and your personal best.",
+    "new": "Bots come in four levels (Beginner, Club, County, Pro) and four styles: All-rounder, Attacker (smashes whenever it can), Retriever (gets everything back) and Net player (tight at the net). Drills — serve practice, smash defense and net play — are solo and unrated, with a score and your personal best."
+  },
+  "games.badminton.smash_defence": {
+    "old": "Smash defence",
+    "new": "Smash defense"
+  },
+  "games.badminton.tip.bd_centre": {
+    "old": "Drag your marker back to the centre between shots to cover the court.",
+    "new": "Drag your marker back to the center between shots to cover the court."
+  },
+  "games.badminton.tip.bd_drills": {
+    "old": "Drills like smash defence and net play help you practise one skill at a time.",
+    "new": "Drills like smash defense and net play help you practice one skill at a time."
+  },
+  "games.badminton.tip.bd_winners": {
+    "old": "Your opponent hit {{oppWinners}} winners to your {{winners}} — wait in the centre of your court to reach more shots.",
+    "new": "Your opponent hit {{oppWinners}} winners to your {{winners}} — wait in the center of your court to reach more shots."
+  },
+  "games.badminton.void": {
+    "old": "Match cancelled",
+    "new": "Match canceled"
+  },
+  "games.bluff.botNote": {
+    "old": "Bots are labelled. With bots at the table there’s no stake.",
+    "new": "Bots are labeled. With bots at the table there’s no stake."
+  },
+  "games.brickbreaker.faq.1.a": {
+    "old": "Where the ball lands on the paddle sets its angle: the centre sends it almost straight up, the edges send it out at up to 60°.",
+    "new": "Where the ball lands on the paddle sets its angle: the center sends it almost straight up, the edges send it out at up to 60°."
+  },
+  "games.brickbreaker.faq.2.a": {
+    "old": "No — steel bricks (grey, no number) can’t be broken.",
+    "new": "No — steel bricks (gray, no number) can’t be broken."
+  },
+  "games.brickbreaker.faq.2.q": {
+    "old": "Can I break the grey bricks?",
+    "new": "Can I break the gray bricks?"
+  },
+  "games.brickbreaker.rules.rules.1.body": {
+    "old": "Where the ball lands on the paddle sets its angle: the centre sends it almost straight up, the edges send it out at up to 60°. The ball never travels flatter than 15° so it can’t loop sideways forever.",
+    "new": "Where the ball lands on the paddle sets its angle: the center sends it almost straight up, the edges send it out at up to 60°. The ball never travels flatter than 15° so it can’t loop sideways forever."
+  },
+  "games.brickbreaker.rules.rules.3.body": {
+    "old": "Numbered bricks take that many hits. Steel (grey, no number) can’t be broken. Gold scores extra. Bombs break the bricks around them. Moving bricks slide from side to side.",
+    "new": "Numbered bricks take that many hits. Steel (gray, no number) can’t be broken. Gold scores extra. Bombs break the bricks around them. Moving bricks slide from side to side."
+  },
+  "games.brickbreaker.tip.bb_edge": {
+    "old": "Hitting with the paddle edge sends the ball out wide; the centre sends it almost straight up.",
+    "new": "Hitting with the paddle edge sends the ball out wide; the center sends it almost straight up."
+  },
+  "games.brickbreaker.tip.bb_lives": {
+    "old": "You lost {{livesLost}} lives — staying under the ball and using the paddle’s centre gives you safer, steeper returns.",
+    "new": "You lost {{livesLost}} lives — staying under the ball and using the paddle’s center gives you safer, steeper returns."
+  },
+  "games.carrom.badSpot": {
+    "old": "Inside the outer circle, off the centre, touching nothing",
+    "new": "Inside the outer circle, off the center, touching nothing"
+  },
+  "games.carrom.men_back_centre": {
+    "old": "{count, plural, one {# man goes back to the centre} other {# men go back to the centre}}",
+    "new": "{count, plural, one {# man goes back to the center} other {# men go back to the center}}"
+  },
+  "games.carrom.queen_not_covered_back_to_the": {
+    "old": "Queen not covered — back to the centre.",
+    "new": "Queen not covered — back to the center."
+  },
+  "games.carrom.rules.rules.1.body": {
+    "old": "Men start in the centre with the Queen on the red spot. A toss decides who breaks; the breaker plays white. The break must touch a man — three tries, then the turn passes. No due is taken on the break.",
+    "new": "Men start in the center with the Queen on the red spot. A toss decides who breaks; the breaker plays white. The break must touch a man — three tries, then the turn passes. No due is taken on the break."
+  },
+  "games.carrom.rules.rules.10.body": {
+    "old": "Partners sit opposite and play the same colour. Turns go to the right, so partners alternate with opponents. The break moves to the right each board. Dues are placed by the player on the shooter’s right.",
+    "new": "Partners sit opposite and play the same color. Turns go to the right, so partners alternate with opponents. The break moves to the right each board. Dues are placed by the player on the shooter’s right."
+  },
+  "games.carrom.rules.rules.4.body": {
+    "old": "You may only pocket the Queen after you have pocketed one of your own men and while you owe no due. Cover it by pocketing one of yours on the same stroke or the very next one; otherwise it goes back to the centre.",
+    "new": "You may only pocket the Queen after you have pocketed one of your own men and while you owe no due. Cover it by pocketing one of yours on the same stroke or the very next one; otherwise it goes back to the center."
+  },
+  "games.carrom.rules.rules.5.body": {
+    "old": "Pocketing the striker is a foul: one of your pocketed men comes back as a due (plus any man pocketed on that stroke), and the turn passes unless you also pocketed one of yours. The opponent places dues inside the outer circle, off the centre spot, touching no other man. If you have none pocketed, the due waits until you do. A pending Queen goes back.",
+    "new": "Pocketing the striker is a foul: one of your pocketed men comes back as a due (plus any man pocketed on that stroke), and the turn passes unless you also pocketed one of yours. The opponent places dues inside the outer circle, off the center spot, touching no other man. If you have none pocketed, the due waits until you do. A pending Queen goes back."
+  },
+  "games.carrom.teamsNote": {
+    "old": "Partners sit opposite. Colours are decided by the toss. Empty seats are filled by bots (then no chips move).",
+    "new": "Partners sit opposite. Colors are decided by the toss. Empty seats are filled by bots (then no chips move)."
+  },
+  "games.chess.analysing": {
+    "old": "Analysing…",
+    "new": "Analyzing…"
+  },
+  "games.chess.challenge_cancelled": {
+    "old": "Challenge cancelled",
+    "new": "Challenge canceled"
+  },
+  "games.chess.licences": {
+    "old": "Licences",
+    "new": "Licenses"
+  },
+  "games.chess.opening.alekhine_s_defence": {
+    "old": "Alekhine's Defence",
+    "new": "Alekhine's Defense"
+  },
+  "games.chess.opening.alekhine_s_defence_four_pawns_attack": {
+    "old": "Alekhine's Defence: Four Pawns Attack",
+    "new": "Alekhine's Defense: Four Pawns Attack"
+  },
+  "games.chess.opening.benoni_defence": {
+    "old": "Benoni Defence",
+    "new": "Benoni Defense"
+  },
+  "games.chess.opening.bogo_indian_defence": {
+    "old": "Bogo-Indian Defence",
+    "new": "Bogo-Indian Defense"
+  },
+  "games.chess.opening.caro_kann_defence": {
+    "old": "Caro-Kann Defence",
+    "new": "Caro-Kann Defense"
+  },
+  "games.chess.opening.caro_kann_defence_advance_variation": {
+    "old": "Caro-Kann Defence: Advance Variation",
+    "new": "Caro-Kann Defense: Advance Variation"
+  },
+  "games.chess.opening.caro_kann_defence_classical_variation": {
+    "old": "Caro-Kann Defence: Classical Variation",
+    "new": "Caro-Kann Defense: Classical Variation"
+  },
+  "games.chess.opening.caro_kann_defence_exchange_variation": {
+    "old": "Caro-Kann Defence: Exchange Variation",
+    "new": "Caro-Kann Defense: Exchange Variation"
+  },
+  "games.chess.opening.caro_kann_defence_main_line": {
+    "old": "Caro-Kann Defence: Main Line",
+    "new": "Caro-Kann Defense: Main Line"
+  },
+  "games.chess.opening.dutch_defence": {
+    "old": "Dutch Defence",
+    "new": "Dutch Defense"
+  },
+  "games.chess.opening.dutch_defence_staunton_gambit": {
+    "old": "Dutch Defence: Staunton Gambit",
+    "new": "Dutch Defense: Staunton Gambit"
+  },
+  "games.chess.opening.english_opening_agincourt_defence": {
+    "old": "English Opening: Agincourt Defence",
+    "new": "English Opening: Agincourt Defense"
+  },
+  "games.chess.opening.english_opening_anglo_indian_defence": {
+    "old": "English Opening: Anglo-Indian Defence",
+    "new": "English Opening: Anglo-Indian Defense"
+  },
+  "games.chess.opening.french_defence": {
+    "old": "French Defence",
+    "new": "French Defense"
+  },
+  "games.chess.opening.french_defence_advance_variation": {
+    "old": "French Defence: Advance Variation",
+    "new": "French Defense: Advance Variation"
+  },
+  "games.chess.opening.french_defence_classical_variation": {
+    "old": "French Defence: Classical Variation",
+    "new": "French Defense: Classical Variation"
+  },
+  "games.chess.opening.french_defence_exchange_variation": {
+    "old": "French Defence: Exchange Variation",
+    "new": "French Defense: Exchange Variation"
+  },
+  "games.chess.opening.french_defence_paulsen_variation": {
+    "old": "French Defence: Paulsen Variation",
+    "new": "French Defense: Paulsen Variation"
+  },
+  "games.chess.opening.french_defence_tarrasch_variation": {
+    "old": "French Defence: Tarrasch Variation",
+    "new": "French Defense: Tarrasch Variation"
+  },
+  "games.chess.opening.french_defence_winawer_variation": {
+    "old": "French Defence: Winawer Variation",
+    "new": "French Defense: Winawer Variation"
+  },
+  "games.chess.opening.gr_nfeld_defence": {
+    "old": "Grünfeld Defence",
+    "new": "Grünfeld Defense"
+  },
+  "games.chess.opening.gr_nfeld_defence_exchange_variation": {
+    "old": "Grünfeld Defence: Exchange Variation",
+    "new": "Grünfeld Defense: Exchange Variation"
+  },
+  "games.chess.opening.indian_defence": {
+    "old": "Indian Defence",
+    "new": "Indian Defense"
+  },
+  "games.chess.opening.indian_defence_anti_nimzo_indian": {
+    "old": "Indian Defence: Anti-Nimzo-Indian",
+    "new": "Indian Defense: Anti-Nimzo-Indian"
+  },
+  "games.chess.opening.indian_defence_east_indian": {
+    "old": "Indian Defence: East Indian",
+    "new": "Indian Defense: East Indian"
+  },
+  "games.chess.opening.indian_defence_knight_s_variation": {
+    "old": "Indian Defence: Knight's Variation",
+    "new": "Indian Defense: Knight's Variation"
+  },
+  "games.chess.opening.indian_defence_normal_variation": {
+    "old": "Indian Defence: Normal Variation",
+    "new": "Indian Defense: Normal Variation"
+  },
+  "games.chess.opening.italian_game_two_knights_defence": {
+    "old": "Italian Game: Two Knights Defence",
+    "new": "Italian Game: Two Knights Defense"
+  },
+  "games.chess.opening.king_s_indian_defence": {
+    "old": "King's Indian Defence",
+    "new": "King's Indian Defense"
+  },
+  "games.chess.opening.king_s_indian_defence_classical_variation": {
+    "old": "King's Indian Defence: Classical Variation",
+    "new": "King's Indian Defense: Classical Variation"
+  },
+  "games.chess.opening.king_s_indian_defence_four_pawns_attack": {
+    "old": "King's Indian Defence: Four Pawns Attack",
+    "new": "King's Indian Defense: Four Pawns Attack"
+  },
+  "games.chess.opening.king_s_indian_defence_normal_variation": {
+    "old": "King's Indian Defence: Normal Variation",
+    "new": "King's Indian Defense: Normal Variation"
+  },
+  "games.chess.opening.king_s_indian_defence_orthodox_variation": {
+    "old": "King's Indian Defence: Orthodox Variation",
+    "new": "King's Indian Defense: Orthodox Variation"
+  },
+  "games.chess.opening.king_s_indian_defence_s_misch_variation": {
+    "old": "King's Indian Defence: Sämisch Variation",
+    "new": "King's Indian Defense: Sämisch Variation"
+  },
+  "games.chess.opening.modern_defence": {
+    "old": "Modern Defence",
+    "new": "Modern Defense"
+  },
+  "games.chess.opening.nimzo_indian_defence": {
+    "old": "Nimzo-Indian Defence",
+    "new": "Nimzo-Indian Defense"
+  },
+  "games.chess.opening.nimzo_indian_defence_classical_variation": {
+    "old": "Nimzo-Indian Defence: Classical Variation",
+    "new": "Nimzo-Indian Defense: Classical Variation"
+  },
+  "games.chess.opening.nimzo_indian_defence_rubinstein": {
+    "old": "Nimzo-Indian Defence: Rubinstein",
+    "new": "Nimzo-Indian Defense: Rubinstein"
+  },
+  "games.chess.opening.nimzowitsch_defence": {
+    "old": "Nimzowitsch Defence",
+    "new": "Nimzowitsch Defense"
+  },
+  "games.chess.opening.old_benoni_defence": {
+    "old": "Old Benoni Defence",
+    "new": "Old Benoni Defense"
+  },
+  "games.chess.opening.owen_s_defence": {
+    "old": "Owen's Defence",
+    "new": "Owen's Defense"
+  },
+  "games.chess.opening.petrov_s_defence": {
+    "old": "Petrov’s Defence",
+    "new": "Petrov’s Defense"
+  },
+  "games.chess.opening.philidor_defence": {
+    "old": "Philidor Defence",
+    "new": "Philidor Defense"
+  },
+  "games.chess.opening.pirc_defence": {
+    "old": "Pirc Defence",
+    "new": "Pirc Defense"
+  },
+  "games.chess.opening.queen_s_gambit_declined_chigorin_defence": {
+    "old": "Queen's Gambit Declined: Chigorin Defence",
+    "new": "Queen's Gambit Declined: Chigorin Defense"
+  },
+  "games.chess.opening.queen_s_indian_defence": {
+    "old": "Queen's Indian Defence",
+    "new": "Queen's Indian Defense"
+  },
+  "games.chess.opening.queen_s_pawn_game_wade_defence": {
+    "old": "Queen's Pawn Game: Wade Defence",
+    "new": "Queen's Pawn Game: Wade Defense"
+  },
+  "games.chess.opening.ruy_l_pez_berlin_defence": {
+    "old": "Ruy López: Berlin Defence",
+    "new": "Ruy López: Berlin Defense"
+  },
+  "games.chess.opening.ruy_l_pez_morphy_defence": {
+    "old": "Ruy López: Morphy Defence",
+    "new": "Ruy López: Morphy Defense"
+  },
+  "games.chess.opening.ruy_l_pez_morphy_defence_normal": {
+    "old": "Ruy López: Morphy Defence, Normal",
+    "new": "Ruy López: Morphy Defense, Normal"
+  },
+  "games.chess.opening.ruy_l_pez_steinitz_defence": {
+    "old": "Ruy López: Steinitz Defence",
+    "new": "Ruy López: Steinitz Defense"
+  },
+  "games.chess.opening.scandinavian_defence": {
+    "old": "Scandinavian Defence",
+    "new": "Scandinavian Defense"
+  },
+  "games.chess.opening.scandinavian_defence_main_line": {
+    "old": "Scandinavian Defence: Main Line",
+    "new": "Scandinavian Defense: Main Line"
+  },
+  "games.chess.opening.scandinavian_defence_modern_variation": {
+    "old": "Scandinavian Defence: Modern Variation",
+    "new": "Scandinavian Defense: Modern Variation"
+  },
+  "games.chess.opening.semi_slav_defence": {
+    "old": "Semi-Slav Defence",
+    "new": "Semi-Slav Defense"
+  },
+  "games.chess.opening.sicilian_defence": {
+    "old": "Sicilian Defence",
+    "new": "Sicilian Defense"
+  },
+  "games.chess.opening.sicilian_defence_accelerated_dragon": {
+    "old": "Sicilian Defence: Accelerated Dragon",
+    "new": "Sicilian Defense: Accelerated Dragon"
+  },
+  "games.chess.opening.sicilian_defence_alapin_variation": {
+    "old": "Sicilian Defence: Alapin Variation",
+    "new": "Sicilian Defense: Alapin Variation"
+  },
+  "games.chess.opening.sicilian_defence_classical": {
+    "old": "Sicilian Defence: Classical",
+    "new": "Sicilian Defense: Classical"
+  },
+  "games.chess.opening.sicilian_defence_closed": {
+    "old": "Sicilian Defence: Closed",
+    "new": "Sicilian Defense: Closed"
+  },
+  "games.chess.opening.sicilian_defence_dragon_variation": {
+    "old": "Sicilian Defence: Dragon Variation",
+    "new": "Sicilian Defense: Dragon Variation"
+  },
+  "games.chess.opening.sicilian_defence_french_variation": {
+    "old": "Sicilian Defence: French Variation",
+    "new": "Sicilian Defense: French Variation"
+  },
+  "games.chess.opening.sicilian_defence_kan_variation": {
+    "old": "Sicilian Defence: Kan Variation",
+    "new": "Sicilian Defense: Kan Variation"
+  },
+  "games.chess.opening.sicilian_defence_modern_variations": {
+    "old": "Sicilian Defence: Modern Variations",
+    "new": "Sicilian Defense: Modern Variations"
+  },
+  "games.chess.opening.sicilian_defence_moscow_variation": {
+    "old": "Sicilian Defence: Moscow Variation",
+    "new": "Sicilian Defense: Moscow Variation"
+  },
+  "games.chess.opening.sicilian_defence_najdorf_variation": {
+    "old": "Sicilian Defence: Najdorf Variation",
+    "new": "Sicilian Defense: Najdorf Variation"
+  },
+  "games.chess.opening.sicilian_defence_old_sicilian": {
+    "old": "Sicilian Defence: Old Sicilian",
+    "new": "Sicilian Defense: Old Sicilian"
+  },
+  "games.chess.opening.sicilian_defence_open": {
+    "old": "Sicilian Defence: Open",
+    "new": "Sicilian Defense: Open"
+  },
+  "games.chess.opening.sicilian_defence_rossolimo_variation": {
+    "old": "Sicilian Defence: Rossolimo Variation",
+    "new": "Sicilian Defense: Rossolimo Variation"
+  },
+  "games.chess.opening.sicilian_defence_scheveningen_variation": {
+    "old": "Sicilian Defence: Scheveningen Variation",
+    "new": "Sicilian Defense: Scheveningen Variation"
+  },
+  "games.chess.opening.sicilian_defence_smith_morra_gambit": {
+    "old": "Sicilian Defence: Smith-Morra Gambit",
+    "new": "Sicilian Defense: Smith-Morra Gambit"
+  },
+  "games.chess.opening.sicilian_defence_sveshnikov_variation": {
+    "old": "Sicilian Defence: Sveshnikov Variation",
+    "new": "Sicilian Defense: Sveshnikov Variation"
+  },
+  "games.chess.opening.sicilian_defence_taimanov_variation": {
+    "old": "Sicilian Defence: Taimanov Variation",
+    "new": "Sicilian Defense: Taimanov Variation"
+  },
+  "games.chess.opening.slav_defence": {
+    "old": "Slav Defence",
+    "new": "Slav Defense"
+  },
+  "games.chess.opening.tarrasch_defence": {
+    "old": "Tarrasch Defence",
+    "new": "Tarrasch Defense"
+  },
+  "games.chess.opening.two_knights_defence_fried_liver_attack": {
+    "old": "Two Knights Defence: Fried Liver Attack",
+    "new": "Two Knights Defense: Fried Liver Attack"
+  },
+  "games.chess.opening.two_knights_defence_knight_attack": {
+    "old": "Two Knights Defence: Knight Attack",
+    "new": "Two Knights Defense: Knight Attack"
+  },
+  "games.chess.rematch_requested_colours_swap": {
+    "old": "Rematch requested — colours swap",
+    "new": "Rematch requested — colors swap"
+  },
+  "games.chess.used_only_in_development_tests_to": {
+    "old": "Used only in development tests to cross-check our move generator. © Jeff Hlywa — BSD 2-Clause licence. Not shipped to your device.",
+    "new": "Used only in development tests to cross-check our move generator. © Jeff Hlywa — BSD 2-Clause license. Not shipped to your device."
+  },
+  "games.imposter.give_them_a_defence": {
+    "old": "Give them a defence",
+    "new": "Give them a defense"
+  },
+  "games.imposter.tied_defence": {
+    "old": "{{names}} — each gets a quick defence, then revote. Another tie and the Imposter survives.",
+    "new": "{{names}} — each gets a quick defense, then revote. Another tie and the Imposter survives."
+  },
+  "games.imposter.tied_defence_short": {
+    "old": "{{names}} — quick defence, then a revote. Another tie and the Imposter survives.",
+    "new": "{{names}} — quick defense, then a revote. Another tie and the Imposter survives."
+  },
+  "games.mostlikely.nhie.nhie_food.n10": {
+    "old": "ordered the same dish every single time at my favourite place",
+    "new": "ordered the same dish every single time at my favorite place"
+  },
+  "games.mostlikely.nhie.nhie_life.n14": {
+    "old": "dyed my hair a bright colour",
+    "new": "dyed my hair a bright color"
+  },
+  "games.mostlikely.nhie.nhie_life.n9": {
+    "old": "run a five-kilometre race",
+    "new": "run a five-kilometer race"
+  },
+  "games.mostlikely.nhie.nhie_school.n28": {
+    "old": "kept in touch with a favourite teacher",
+    "new": "kept in touch with a favorite teacher"
+  },
+  "games.mostlikely.nhie.nhie_school.n29": {
+    "old": "used a calculator for really easy maths",
+    "new": "used a calculator for really easy math"
+  },
+  "games.mostlikely.nhie.nhie_school.n3": {
+    "old": "called a teacher “Mum” or “Dad” by accident",
+    "new": "called a teacher “Mom” or “Dad” by accident"
+  },
+  "games.mostlikely.nhie.nhie_travel.n16": {
+    "old": "tried to speak a language I barely know while travelling",
+    "new": "tried to speak a language I barely know while traveling"
+  },
+  "games.mostlikely.nhie.nhie_travel.n2": {
+    "old": "travelled to another country",
+    "new": "traveled to another country"
+  },
+  "games.mostlikely.nhie.nhie_travel.n35": {
+    "old": "travelled somewhere completely on my own",
+    "new": "traveled somewhere completely on my own"
+  },
+  "games.penalty.live.cancelled": {
+    "old": "Challenge cancelled",
+    "new": "Challenge canceled"
+  },
+  "games.poker.end.body": {
+    "old": "The hand in play is cancelled and everyone leaves.",
+    "new": "The hand in play is canceled and everyone leaves."
+  },
+  "games.rummy.botNote": {
+    "old": "Bots are labelled and keep the table friendly — no chips move.",
+    "new": "Bots are labeled and keep the table friendly — no chips move."
+  },
+  "games.scribble.colour_c": {
+    "old": "Colour {{c}}",
+    "new": "Color {{c}}"
+  },
+  "games.scribble.customColour": {
+    "old": "Custom colour",
+    "new": "Custom color"
+  },
+  "games.scribble.doodleNote": {
+    "old": "Practise your drawing — nothing is shared.",
+    "new": "Practice your drawing — nothing is shared."
+  },
+  "games.streetcricket.comm.fan.reviewUmpiresCall.3": {
+    "old": "Agonising — umpire’s call!",
+    "new": "Agonizing — umpire’s call!"
+  },
+  "games.streetcricket.comm.fan.reviewUmpiresCall.4": {
+    "old": "Millimetres! Umpire’s call!",
+    "new": "Millimeters! Umpire’s call!"
+  },
+  "games.streetcricket.live.cancelled": {
+    "old": "Challenge cancelled",
+    "new": "Challenge canceled"
+  },
+  "games.tambola.a_full_row_column_or_diagonal": {
+    "old": "A full row, column or diagonal (the free centre counts)",
+    "new": "A full row, column or diagonal (the free center counts)"
+  },
+  "games.tambola.botLiveNote": {
+    "old": "Bots fill seats, are labelled, and only claim valid prizes. They never take chips — a bot’s prize goes back to the buyers.",
+    "new": "Bots fill seats, are labeled, and only claim valid prizes. They never take chips — a bot’s prize goes back to the buyers."
+  },
+  "games.tambola.faq.5.a": {
+    "old": "A 5×5 card with a free centre and patterns such as lines, four corners, X or blackout.",
+    "new": "A 5×5 card with a free center and patterns such as lines, four corners, X or blackout."
+  },
+  "games.tambola.four_corners_plus_the_centre_number": {
+    "old": "Four corners plus the centre number of the middle row",
+    "new": "Four corners plus the center number of the middle row"
+  },
+  "games.tambola.rules.rules.6.body": {
+    "old": "A 5×5 card: B 1–15, I 16–30, N 31–45, G 46–60, O 61–75 with a free centre. Patterns: any line (row, column or diagonal), four corners, X, blackout (the whole card) or the host’s own pattern. Calls include the letter (\"B 12\").",
+    "new": "A 5×5 card: B 1–15, I 16–30, N 31–45, G 46–60, O 61–75 with a free center. Patterns: any line (row, column or diagonal), four corners, X, blackout (the whole card) or the host’s own pattern. Calls include the letter (\"B 12\")."
+  },
+  "games.teenpatti.botNote": {
+    "old": "Bots are labelled; with bots at the table everyone plays with play chips.",
+    "new": "Bots are labeled; with bots at the table everyone plays with play chips."
+  },
+  "games.teenpatti.colour_value_high": {
+    "old": "Colour, {{value}} high",
+    "new": "Color, {{value}} high"
+  },
+  "games.teenpatti.n.classic": {
+    "old": "Trail > Pure sequence > Sequence > Colour > Pair > High card.",
+    "new": "Trail > Pure sequence > Sequence > Color > Pair > High card."
+  },
+  "games.teenpatti.r.colour": {
+    "old": "Colour",
+    "new": "Color"
+  },
+  "games.teenpatti.rules.rules.8.body": {
+    "old": "Trail (three of a kind) > Pure sequence (straight flush) > Sequence > Colour (flush) > Pair > High card. A-K-Q is the top sequence, A-2-3 the second, then K-Q-J down to 4-3-2. No wrap-around (K-A-2). Suits never rank.",
+    "new": "Trail (three of a kind) > Pure sequence (straight flush) > Sequence > Color (flush) > Pair > High card. A-K-Q is the top sequence, A-2-3 the second, then K-Q-J down to 4-3-2. No wrap-around (K-A-2). Suits never rank."
+  },
+  "games.teenpatti.tip.tp_ranks": {
+    "old": "Remember the order: Trail, Pure sequence, Sequence, Colour, Pair, High card.",
+    "new": "Remember the order: Trail, Pure sequence, Sequence, Color, Pair, High card."
+  },
+  "games.tiptap.rules.glance.1": {
+    "old": "Swap two neighbours to line up 3 or more of a colour",
+    "new": "Swap two neighbors to line up 3 or more of a color"
+  },
+  "games.tiptap.rules.rules.2.body": {
+    "old": "Match 4 in a row for a Line (clears its row or column, in the direction of the match). Match an L or T shape for a Bomb (clears a 3×3 square). Match 5 in a row for a Prism (clears every tile of one colour).",
+    "new": "Match 4 in a row for a Line (clears its row or column, in the direction of the match). Match an L or T shape for a Bomb (clears a 3×3 square). Match 5 in a row for a Prism (clears every tile of one color)."
+  },
+  "games.tiptap.rules.rules.3.body": {
+    "old": "Swap two specials together: Line + Line clears a row and a column · Line + Bomb clears three rows and three columns · Bomb + Bomb clears a 5×5 square · Prism + Line or Bomb turns every tile of that colour into that special and fires them · Prism + Prism clears the whole board · Prism + a plain tile clears that colour.",
+    "new": "Swap two specials together: Line + Line clears a row and a column · Line + Bomb clears three rows and three columns · Bomb + Bomb clears a 5×5 square · Prism + Line or Bomb turns every tile of that color into that special and fires them · Prism + Prism clears the whole board · Prism + a plain tile clears that color."
+  },
+  "games.tiptap.rules.rules.5.body": {
+    "old": "Levels ask for a score, a number of tiles of one colour, clearing jelly tiles, breaking chains (chained tiles can’t move until a match next to or through them breaks the chain) or bringing fruit down to the bottom row. Some levels have a clock instead of a move limit.",
+    "new": "Levels ask for a score, a number of tiles of one color, clearing jelly tiles, breaking chains (chained tiles can’t move until a match next to or through them breaks the chain) or bringing fruit down to the bottom row. Some levels have a clock instead of a move limit."
+  },
+  "games.ttt.tip.ttt_alt": {
+    "old": "First move alternates each game, so practise playing second too.",
+    "new": "First move alternates each game, so practice playing second too."
+  },
+  "games.ttt.tip.ttt_centre": {
+    "old": "If your opponent takes a corner, take the centre.",
+    "new": "If your opponent takes a corner, take the center."
+  },
+  "games.uno.faq.1.a": {
+    "old": "Only when you hold no card of the current colour — and the next player may challenge.",
+    "new": "Only when you hold no card of the current color — and the next player may challenge."
+  },
+  "games.uno.name_is_picking_a_colour": {
+    "old": "{{name}} is picking a colour",
+    "new": "{{name}} is picking a color"
+  },
+  "games.uno.pickColour": {
+    "old": "Pick the starting colour",
+    "new": "Pick the starting color"
+  },
+  "games.uno.pickColourTitle": {
+    "old": "Pick a colour",
+    "new": "Pick a color"
+  },
+  "games.uno.rules.glance.1": {
+    "old": "Match the top card by colour, number or symbol",
+    "new": "Match the top card by color, number or symbol"
+  },
+  "games.uno.rules.rules.1.body": {
+    "old": "108 cards: four colours of 0–9 (one 0, two of 1–9), two Skip, Reverse and Draw Two per colour, plus 4 Wilds and 4 Wild Draw Fours. Deal 7 each; 2–10 players.",
+    "new": "108 cards: four colors of 0–9 (one 0, two of 1–9), two Skip, Reverse and Draw Two per color, plus 4 Wilds and 4 Wild Draw Fours. Deal 7 each; 2–10 players."
+  },
+  "games.uno.rules.rules.10.body": {
+    "old": "20 seconds per turn. Miss it and you auto-draw, then pass; after 3 misses — or if you leave — a labelled bot finishes your seat and you place last.",
+    "new": "20 seconds per turn. Miss it and you auto-draw, then pass; after 3 misses — or if you leave — a labeled bot finishes your seat and you place last."
+  },
+  "games.uno.rules.rules.2.body": {
+    "old": "Play a card matching the colour, number or symbol, or a Wild. You may draw instead, even if you could play; a playable drawn card may be played right away, otherwise play passes.",
+    "new": "Play a card matching the color, number or symbol, or a Wild. You may draw instead, even if you could play; a playable drawn card may be played right away, otherwise play passes."
+  },
+  "games.uno.rules.rules.3.body": {
+    "old": "Wild Draw Four: reshuffle and flip again. Wild: the first player picks the colour. Draw Two: the first player draws 2 and is skipped. Reverse: play starts with the dealer, going the other way. Skip: the first player is skipped.",
+    "new": "Wild Draw Four: reshuffle and flip again. Wild: the first player picks the color. Draw Two: the first player draws 2 and is skipped. Reverse: play starts with the dealer, going the other way. Skip: the first player is skipped."
+  },
+  "games.uno.rules.rules.4.body": {
+    "old": "Skip: next player misses a turn. Reverse: direction flips (with 2 players it acts as a Skip). Draw Two: next player draws 2 and is skipped. Wild: pick the colour.",
+    "new": "Skip: next player misses a turn. Reverse: direction flips (with 2 players it acts as a Skip). Draw Two: next player draws 2 and is skipped. Wild: pick the color."
+  },
+  "games.uno.rules.rules.5.body": {
+    "old": "Only legal when you hold no card of the current colour. The next player may challenge: if you bluffed you draw 4; if you were honest they draw 6. The challenger privately sees your hand. Unchallenged: they draw 4 and are skipped.",
+    "new": "Only legal when you hold no card of the current color. The next player may challenge: if you bluffed you draw 4; if you were honest they draw 6. The challenger privately sees your hand. Unchallenged: they draw 4 and are skipped."
+  },
+  "games.uno.symbols": {
+    "old": "Colour-blind symbols",
+    "new": "Color-blind symbols"
+  },
+  "games.uno.tag": {
+    "old": "Match colours and numbers, empty your hand, shout “{{@ohno}}” at one card.",
+    "new": "Match colors and numbers, empty your hand, shout “{{@ohno}}” at one card."
+  },
+  "games.uno.tip.un_colour": {
+    "old": "Change the colour to the one you hold most of.",
+    "new": "Change the color to the one you hold most of."
+  },
+  "games.uno.tip.un_draw4": {
+    "old": "You can only play Wild Draw Four with no card of the current colour — bluffing risks a challenge.",
+    "new": "You can only play Wild Draw Four with no card of the current color — bluffing risks a challenge."
+  },
+  "games.wordguess.contrast": {
+    "old": "High contrast colours",
+    "new": "High contrast colors"
+  },
+  "games.wordguess.contrastDesc": {
+    "old": "Orange and blue, for colour-blind players",
+    "new": "Orange and blue, for color-blind players"
+  },
+  "games.wordguess.faq.2.q": {
+    "old": "What do the colours mean?",
+    "new": "What do the colors mean?"
+  },
+  "games.wordguess.tip.wg_keyboard": {
+    "old": "Glance at the keyboard colours before each guess so you never reuse a grey letter.",
+    "new": "Glance at the keyboard colors before each guess so you never reuse a gray letter."
+  },
+  "games.wordguess.tip.wg_reused": {
+    "old": "{greyReused, plural, one {You reused {{greyReused}} grey letter — those can’t be in the word, so swap them for fresh letters.} other {You reused {{greyReused}} grey letters — those can’t be in the word, so swap them for fresh letters.}}",
+    "new": "{greyReused, plural, one {You reused {{greyReused}} gray letter — those can’t be in the word, so swap them for fresh letters.} other {You reused {{greyReused}} gray letters — those can’t be in the word, so swap them for fresh letters.}}"
+  },
+  "legal.privacy_ai_3": {
+    "old": "Private text — chats, private posts and profiles, room text — needs a one-time confirmation before the first translation, is never stored by {{@chaupaal}}, and its translations stay on your device until you log out.",
+    "new": "Private text — chats, private posts and profiles, room text — needs a one-time confirmation before the first translation, is never stored by {{@chaupaal}}, and its translations stay on your device until you sign out."
+  },
+  "legal.privacy_regional_1": {
+    "old": "<strong>California (CCPA / CPRA):</strong> you can know, delete and correct your personal information, and opt out of sale or sharing — we don’t sell or share, and we honour Global Privacy Control. Categories collected are those in section 2, for the purposes in section 3.",
+    "new": "<strong>California (CCPA / CPRA):</strong> you can know, delete and correct your personal information, and opt out of sale or sharing — we don’t sell or share, and we honor Global Privacy Control. Categories collected are those in section 2, for the purposes in section 3."
+  },
+  "legal.privacy_retention_8": {
+    "old": "A record that a deletion happened (dates and counts, no personal data), to show we honoured it.",
+    "new": "A record that a deletion happened (dates and counts, no personal data), to show we honored it."
+  },
+  "legal.privacy_rights_4": {
+    "old": "<strong>Object or restrict</strong> — switch off Personalised recommendations or Use AI features; <strong>withdraw consent</strong> anytime in Tracking choices.",
+    "new": "<strong>Object or restrict</strong> — switch off Personalized recommendations or Use AI features; <strong>withdraw consent</strong> anytime in Tracking choices."
+  },
+  "legal.privacy_security_2": {
+    "old": "[Security programme details to be completed.]",
+    "new": "[Security program details to be completed.]"
+  },
+  "legal.privacy_share_4": {
+    "old": "We don’t sell your personal information and don’t share it for cross-context behavioural advertising (CCPA / CPRA).",
+    "new": "We don’t sell your personal information and don’t share it for cross-context behavioral advertising (CCPA / CPRA)."
+  },
+  "legal.privacy_use_3": {
+    "old": "<strong>Personalised recommendations</strong> — ordering feeds, games and people from your activity: legitimate interests; you can object anytime with the Personalised recommendations switch.",
+    "new": "<strong>Personalized recommendations</strong> — ordering feeds, games and people from your activity: legitimate interests; you can object anytime with the Personalized recommendations switch."
+  },
+  "legal.privacy_use_7": {
+    "old": "We don’t use your data for personalised advertising, and we don’t make decisions with legal or similarly significant effects about you by automated means alone.",
+    "new": "We don’t use your data for personalized advertising, and we don’t make decisions with legal or similarly significant effects about you by automated means alone."
+  },
+  "legal.recommendations_control_1": {
+    "old": "Switch off <strong>Personalised recommendations</strong> in Settings → Privacy & data to get the same non-personalised order as everyone (DSA Art. 38 option).",
+    "new": "Switch off <strong>Personalized recommendations</strong> in Settings → Privacy & data to get the same non-personalized order as everyone (DSA Art. 38 option)."
+  },
+  "legal.recommendations_control_3": {
+    "old": "Turn off “Personalisation & activity” to stop collecting activity signals.",
+    "new": "Turn off “Personalization & activity” to stop collecting activity signals."
+  },
+  "legal.recommendations_signals_2": {
+    "old": "<strong>Your activity</strong> (if Personalised recommendations is on): what you open, like or skip, kept as short-lived signals.",
+    "new": "<strong>Your activity</strong> (if Personalized recommendations is on): what you open, like or skip, kept as short-lived signals."
+  },
+  "legal.teens_consent_2": {
+    "old": "Until a parent approves, the teen can use {{@chaupaal}} in Teen mode with personalised recommendations, AI features, analytics and marketing notifications off.",
+    "new": "Until a parent approves, the teen can use {{@chaupaal}} in Teen mode with personalized recommendations, AI features, analytics and marketing notifications off."
+  },
+  "legal.teens_teen_1": {
+    "old": "Teens get extra protections: {{@peepal}} stays open with stricter content filters (dating and networking hidden, stranger matching is 18+); 18+ games are hidden; messages only from friends (other teens only if the teen allows it); stricter discovery filters. Profile details, location sharing, AI features and personalised recommendations follow the teen’s own settings, as for everyone.",
+    "new": "Teens get extra protections: {{@peepal}} stays open with stricter content filters (dating and networking hidden, stranger matching is 18+); 18+ games are hidden; messages only from friends (other teens only if the teen allows it); stricter discovery filters. Profile details, location sharing, AI features and personalized recommendations follow the teen’s own settings, as for everyone."
+  },
+  "legal.terms_ai_1": {
+    "old": "Some features use AI or machine translation. Their output can be wrong or incomplete — don’t rely on it for medical, legal, financial or safety decisions. AI-generated content is labelled.",
+    "new": "Some features use AI or machine translation. Their output can be wrong or incomplete — don’t rely on it for medical, legal, financial or safety decisions. AI-generated content is labeled."
+  },
+  "legal.terms_content_1": {
+    "old": "You own what you post. You give us a worldwide, non-exclusive, royalty-free licence to host, store, display, translate (when someone asks for a translation), adapt for different screens and deliver it, only to run and improve {{@chaupaal}} and only for the audience you chose.",
+    "new": "You own what you post. You give us a worldwide, non-exclusive, royalty-free license to host, store, display, translate (when someone asks for a translation), adapt for different screens and deliver it, only to run and improve {{@chaupaal}} and only for the audience you chose."
+  },
+  "legal.terms_content_2": {
+    "old": "This licence ends when you delete the content or your account, except where others have re-shared it in ways you allowed or where we must keep it by law.",
+    "new": "This license ends when you delete the content or your account, except where others have re-shared it in ways you allowed or where we must keep it by law."
+  },
+  "media.chai": {
+    "old": "Chai",
+    "new": "Tea"
+  },
+  "mehfil.share_cancel": {
+    "old": "Screen share cancelled",
+    "new": "Screen share canceled"
+  },
+  "moderation.why_personal_off": {
+    "old": "Personalised recommendations are off — you see the same order as everyone.",
+    "new": "Personalized recommendations are off — you see the same order as everyone."
+  },
+  "moderation.why_personal_on": {
+    "old": "Personalised recommendations are on — they use your activity on {{@chaupaal}}.",
+    "new": "Personalized recommendations are on — they use your activity on {{@chaupaal}}."
+  },
+  "moderation.why_turn_off": {
+    "old": "See non-personalised feeds",
+    "new": "See non-personalized feeds"
+  },
+  "notifications.breaking_label": {
+    "old": "Taaza Khabar alerts",
+    "new": "Breaking news alerts"
+  },
+  "notifications.card.akh_label": {
+    "old": "{{@chaupaal}} personalisation",
+    "new": "{{@chaupaal}} personalization"
+  },
+  "notifications.card.akh_subtitle": {
+    "old": "Personalised for you",
+    "new": "Personalized for you"
+  },
+  "notifications.card.digest_hobby_text": {
+    "old": "You’re into {{hobby}} — what’s a recent favourite?",
+    "new": "You’re into {{hobby}} — what’s a recent favorite?"
+  },
+  "notifications.card.festival_bd_independence_name": {
+    "old": null,
+    "new": "Independence Day"
+  },
+  "notifications.card.festival_bd_independence_wish": {
+    "old": null,
+    "new": "Happy Independence Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_bd_victory_day_name": {
+    "old": null,
+    "new": "Victory Day"
+  },
+  "notifications.card.festival_bd_victory_day_wish": {
+    "old": null,
+    "new": "Remembering Victory Day — a quiet note from {{@chaupaal}}."
+  },
+  "notifications.card.festival_br_independence_name": {
+    "old": null,
+    "new": "Independence Day"
+  },
+  "notifications.card.festival_br_independence_wish": {
+    "old": null,
+    "new": "Happy Independence Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_carnival_name": {
+    "old": null,
+    "new": "Carnival"
+  },
+  "notifications.card.festival_carnival_wish": {
+    "old": null,
+    "new": "Happy Carnival — enjoy the music, the color and the crowds (or a quiet break from them)."
+  },
+  "notifications.card.festival_chuseok_name": {
+    "old": null,
+    "new": "Chuseok"
+  },
+  "notifications.card.festival_chuseok_wish": {
+    "old": null,
+    "new": "Happy Chuseok — wishing you a full table and a restful holiday."
+  },
+  "notifications.card.festival_easter_name": {
+    "old": null,
+    "new": "Easter"
+  },
+  "notifications.card.festival_easter_wish": {
+    "old": null,
+    "new": "Happy Easter from {{@chaupaal}} — hope it’s a bright, easy day."
+  },
+  "notifications.card.festival_eid_al_adha_name": {
+    "old": null,
+    "new": "Eid al-Adha"
+  },
+  "notifications.card.festival_eid_al_adha_wish": {
+    "old": null,
+    "new": "Eid al-Adha Mubarak — wishing you a peaceful, generous day."
+  },
+  "notifications.card.festival_eid_al_fitr_name": {
+    "old": null,
+    "new": "Eid al-Fitr"
+  },
+  "notifications.card.festival_eid_al_fitr_wish": {
+    "old": null,
+    "new": "Eid Mubarak — wishing you and your family a joyful Eid."
+  },
+  "notifications.card.festival_german_unity_name": {
+    "old": null,
+    "new": "German Unity Day"
+  },
+  "notifications.card.festival_german_unity_wish": {
+    "old": null,
+    "new": "Happy German Unity Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_golden_week_name": {
+    "old": null,
+    "new": "Golden Week"
+  },
+  "notifications.card.festival_golden_week_wish": {
+    "old": null,
+    "new": "Enjoy Golden Week — hope you get some real time off."
+  },
+  "notifications.card.festival_halloween_name": {
+    "old": null,
+    "new": "Halloween"
+  },
+  "notifications.card.festival_halloween_wish": {
+    "old": null,
+    "new": "Happy Halloween — treats welcome, tricks optional."
+  },
+  "notifications.card.festival_holi_wish": {
+    "old": "Wishing you a colourful Holi — may something small today make you smile.",
+    "new": "Wishing you a colorful Holi — may something small today make you smile."
+  },
+  "notifications.card.festival_id_independence_name": {
+    "old": null,
+    "new": "Independence Day"
+  },
+  "notifications.card.festival_id_independence_wish": {
+    "old": null,
+    "new": "Happy Independence Day from {{@chaupaal}} — dirgahayu Indonesia."
+  },
+  "notifications.card.festival_lunar_new_year_name": {
+    "old": null,
+    "new": "Lunar New Year"
+  },
+  "notifications.card.festival_lunar_new_year_wish": {
+    "old": null,
+    "new": "Happy Lunar New Year — wishing you luck, good food and good company."
+  },
+  "notifications.card.festival_pk_independence_name": {
+    "old": null,
+    "new": "Independence Day"
+  },
+  "notifications.card.festival_pk_independence_wish": {
+    "old": null,
+    "new": "Happy Independence Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_pohela_boishakh_name": {
+    "old": null,
+    "new": "Pohela Boishakh"
+  },
+  "notifications.card.festival_pohela_boishakh_wish": {
+    "old": null,
+    "new": "Shubho Noboborsho — happy Bengali New Year from {{@chaupaal}}."
+  },
+  "notifications.card.festival_sa_national_day_name": {
+    "old": null,
+    "new": "National Day"
+  },
+  "notifications.card.festival_sa_national_day_wish": {
+    "old": null,
+    "new": "Happy National Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_thanksgiving_name": {
+    "old": null,
+    "new": "Thanksgiving"
+  },
+  "notifications.card.festival_thanksgiving_wish": {
+    "old": null,
+    "new": "Happy Thanksgiving — grateful you’re part of {{@chaupaal}}."
+  },
+  "notifications.card.festival_uae_national_day_name": {
+    "old": null,
+    "new": "National Day"
+  },
+  "notifications.card.festival_uae_national_day_wish": {
+    "old": null,
+    "new": "Happy National Day from {{@chaupaal}}."
+  },
+  "notifications.card.festival_us_independence_name": {
+    "old": null,
+    "new": "Independence Day"
+  },
+  "notifications.card.festival_us_independence_wish": {
+    "old": null,
+    "new": "Happy Fourth of July from {{@chaupaal}}."
+  },
+  "notifications.card.seasonal_city_rains_text": {
+    "old": "The rains are here — share a favourite rainy-day memory?",
+    "new": "The rains are here — share a favorite rainy-day memory?"
+  },
+  "notifications.card.seasonal_monsoon_text": {
+    "old": "First rains or a grey sky — anyone up for a warm drink?",
+    "new": "First rains or a gray sky — anyone up for a warm drink?"
+  },
+  "onboarding.ask_me_anything_search_explain_summarise": {
+    "old": "Ask me anything — search, explain, summarise news, draft replies, or just chat.",
+    "new": "Ask me anything — search, explain, summarize news, draft replies, or just chat."
+  },
+  "onboarding.e_g_b_tech_from_iit": {
+    "old": "e.g. B.Tech from IIT Delhi",
+    "new": "e.g. BSc in Computer Science"
+  },
+  "onboarding.e_g_mumbai_maharashtra": {
+    "old": "e.g. Mumbai, Maharashtra",
+    "new": "e.g. Toronto, Canada"
+  },
+  "onboarding.into_sub": {
+    "old": "Pick 2 or more topics — we’ll personalise your {{@akhbaar}} from day one.",
+    "new": "Pick 2 or more topics — we’ll personalize your {{@akhbaar}} from day one."
+  },
+  "onboarding.new_connections": {
+    "old": "New connections",
+    "new": "Meet new people"
+  },
+  "onboarding.taaza_khabar": {
+    "old": "Taaza Khabar:",
+    "new": "Breaking news:"
+  },
+  "peepal.aapka_chaupaal_profile": {
+    "old": "🧠 Aapka {{@chaupaal}} Profile",
+    "new": "🧠 Your {{@chaupaal}} profile"
+  },
+  "peepal.aapka_profile": {
+    "old": "🧠 Aapka Profile",
+    "new": "🧠 Your profile"
+  },
+  "peepal.according_to_recent_reporting_activity_in": {
+    "old": "According to recent reporting, activity in {{name}} continues to draw attention in India and globally.",
+    "new": "According to recent reporting, activity in {{name}} continues to draw attention around the world."
+  },
+  "peepal.completely_agree_especially_with_a_good": {
+    "old": "Completely agree — especially with a good cup of chai.",
+    "new": "Completely agree — especially with a good cup of coffee."
+  },
+  "peepal.content_load_nahi_ho_saka_dobara": {
+    "old": "Content load nahi ho saka. Dobara try karo 🔄",
+    "new": "Couldn’t load this. Try again 🔄"
+  },
+  "peepal.friend_q_weekend": {
+    "old": "What’s {{name}}’s favourite weekend activity?",
+    "new": "What’s {{name}}’s favorite weekend activity?"
+  },
+  "peepal.india_continues_to_strengthen_its_position": {
+    "old": "India continues to strengthen its position in {{name}}. Specific article links require a live grounded AI fetch.",
+    "new": "{{name}} keeps developing. Specific article links need a live news fetch."
+  },
+  "peepal.india_has_been_expanding_its_footprint": {
+    "old": "India has been expanding its footprint in {{name}}.",
+    "new": "{{name}} has been growing steadily."
+  },
+  "peepal.india_s_role_in_global_name": {
+    "old": "India's role in global {{name}} is best described as?",
+    "new": "How would you describe {{name}} right now?"
+  },
+  "peepal.name_aage_ki_raah": {
+    "old": "{{name}}: Aage ki raah",
+    "new": "{{name}}: what’s next"
+  },
+  "peepal.name_category_add_karein_aapke_interest": {
+    "old": "💡 \"{{name}}\" category add karein? Aapke interest ke hisaab se! Tab + mein milega.",
+    "new": "💡 Add the “{{name}}” category? It fits your interests — tap + on the tab bar."
+  },
+  "peepal.name_india_news": {
+    "old": "{{name}} India news",
+    "new": "{{name}} news"
+  },
+  "peepal.name_ke_baare_mein_naye_developments": {
+    "old": "{{name}} ke baare mein naye developments saamne aaye hain jo India ke liye mahatvpurn hain.",
+    "new": "There are new developments in {{name}} worth knowing about."
+  },
+  "peepal.notif_morning": {
+    "old": "☕ Chai ready? Today’s {{@akhbaar}} is waiting for you!",
+    "new": "☕ Good morning! Today’s {{@akhbaar}} is waiting for you."
+  },
+  "peepal.notif_taaza": {
+    "old": "🔴 A Taaza Khabar just dropped — do you know?",
+    "new": "🔴 Breaking news just dropped — test yourself."
+  },
+  "peepal.same_here_morning_chai_akhbaar_is": {
+    "old": "Same here — morning chai + {{@akhbaar}} is the ritual.",
+    "new": "Same here — morning coffee + {{@akhbaar}} is the ritual."
+  },
+  "privacy.delete_scheduled": {
+    "old": "Your account will be deleted on {{date}}. Log in before then to cancel.",
+    "new": "Your account will be deleted on {{date}}. Sign in before then to cancel."
+  },
+  "privacy.delete_step_grace": {
+    "old": "You’re signed out everywhere and your profile is hidden at once. Log in within 30 days to cancel.",
+    "new": "You’re signed out everywhere and your profile is hidden at once. Sign in within 30 days to cancel."
+  },
+  "privacy.deletion_cancelled": {
+    "old": "Deletion cancelled — welcome back.",
+    "new": "Deletion canceled — welcome back."
+  },
+  "privacy.dns_desc": {
+    "old": "{{@chaupaal}} doesn’t sell personal information or share it for cross-context behavioural advertising. Turning this on records your choice and keeps it that way.",
+    "new": "{{@chaupaal}} doesn’t sell personal information or share it for cross-context behavioral advertising. Turning this on records your choice and keeps it that way."
+  },
+  "privacy.edit_activity": {
+    "old": "Kept for 14 days. Turn off “Personalisation & activity” to stop collecting it.",
+    "new": "Kept for 14 days. Turn off “Personalization & activity” to stop collecting it."
+  },
+  "privacy.edit_model": {
+    "old": "Computed from your activity. Turn off Personalised recommendations to stop using it; included in Download my data.",
+    "new": "Computed from your activity. Turn off Personalized recommendations to stop using it; included in Download my data."
+  },
+  "privacy.parent_screen_note": {
+    "old": "Until they approve, you can use {{@chaupaal}} in Teen mode — personalised recommendations, AI features and analytics stay off.",
+    "new": "Until they approve, you can use {{@chaupaal}} in Teen mode — personalized recommendations, AI features and analytics stay off."
+  },
+  "privacy.recs_label": {
+    "old": "Personalised recommendations",
+    "new": "Personalized recommendations"
+  },
+  "profile.a_photo_helps_people_recognise_you": {
+    "old": "A photo helps people recognise you — totally optional.",
+    "new": "A photo helps people recognize you — totally optional."
+  },
+  "profile.add_an_email_to_enable_password": {
+    "old": "Add an email to enable password login with your phone number.",
+    "new": "Add an email to enable password sign-in with your phone number."
+  },
+  "profile.bazaars_here_sell_colour_by_the": {
+    "old": "Bazaars here sell colour by the kilo.",
+    "new": "Bazaars here sell color by the kilo."
+  },
+  "profile.cai_bio_default": {
+    "old": "I'm {{@chaupaal}} — your chai-stall companion. I grow with how you use the app.",
+    "new": "I’m {{@chaupaal}} — your companion here. I grow with how you use the app."
+  },
+  "profile.cancer_season_is_soft_armour_protective": {
+    "old": "Cancer season is soft armour — protective and sentimental.",
+    "new": "Cancer season is soft armor — protective and sentimental."
+  },
+  "profile.cap_energy_long_games_dry_humour": {
+    "old": "Cap energy: long games, dry humour, reliable texts.",
+    "new": "Cap energy: long games, dry humor, reliable texts."
+  },
+  "profile.company_organisation": {
+    "old": "Company / Organisation",
+    "new": "Company / Organization"
+  },
+  "profile.crab_symbolism_tough_shell_tender_centre": {
+    "old": "Crab symbolism: tough shell, tender centre.",
+    "new": "Crab symbolism: tough shell, tender center."
+  },
+  "profile.diet_preference_saved_small_detail_big": {
+    "old": "Diet preference saved. Small detail, big for chai meets and dinner invites.",
+    "new": "Diet preference saved. Small detail, big for coffee meetups and dinner invites."
+  },
+  "profile.enfps_are_the_campaigners_spark_plugs": {
+    "old": "ENFPs are the \"Campaigners\" — spark plugs with a soft centre.",
+    "new": "ENFPs are the \"Campaigners\" — spark plugs with a soft center."
+  },
+  "profile.entps_are_the_debaters_they_ll": {
+    "old": "ENTPs are the \"Debaters\" — they'll argue a point for sport, then buy you chai.",
+    "new": "ENTPs are the \"Debaters\" — they’ll argue a point for sport, then buy you a coffee."
+  },
+  "profile.fun_patna_fact_the_ganga_here": {
+    "old": "Fun Patna fact: the Ganga here feels like the city's oldest neighbour.",
+    "new": "Fun Patna fact: the Ganga here feels like the city's oldest neighbor."
+  },
+  "profile.ib.bd_adda": {
+    "old": null,
+    "new": "Where’s your favorite adda spot — and what do people usually argue about there?"
+  },
+  "profile.ib.bd_boishakh": {
+    "old": null,
+    "new": "How do you spend Pohela Boishakh — and what’s on the plate?"
+  },
+  "profile.ib.br_festa": {
+    "old": null,
+    "new": "Festa junina or Carnival — which one is more you, and why?"
+  },
+  "profile.ib.br_padaria": {
+    "old": null,
+    "new": "What’s your go-to order at the padaria?"
+  },
+  "profile.ib.de_bakery": {
+    "old": null,
+    "new": "Which bakery item is worth the early-morning trip?"
+  },
+  "profile.ib.de_market": {
+    "old": null,
+    "new": "Christmas market: which stall do you head to first?"
+  },
+  "profile.ib.festival": {
+    "old": null,
+    "new": "Which festival or holiday means the most to you, and what’s the one tradition you love?"
+  },
+  "profile.ib.gb_chippy": {
+    "old": null,
+    "new": "What’s your chip shop order, and where do you get it?"
+  },
+  "profile.ib.gb_tea": {
+    "old": null,
+    "new": "How do you take your tea — and which biscuit is worth dunking?"
+  },
+  "profile.ib.go_to_order": {
+    "old": null,
+    "new": "What’s your go-to order at your favorite café or food stall — and why is it the right one?"
+  },
+  "profile.ib.gulf_karak": {
+    "old": null,
+    "new": "Karak from the corner cafeteria or specialty coffee — where do you stand?"
+  },
+  "profile.ib.gulf_weekend": {
+    "old": null,
+    "new": "What does a perfect winter weekend look like for you — desert, beach or city?"
+  },
+  "profile.ib.id_lebaran": {
+    "old": null,
+    "new": "What’s the best part of going home for Lebaran?"
+  },
+  "profile.ib.id_street_food": {
+    "old": null,
+    "new": "Which street food would you happily wait in line for — and where?"
+  },
+  "profile.ib.jp_konbini": {
+    "old": null,
+    "new": "What’s your go-to convenience store (konbini) order?"
+  },
+  "profile.ib.jp_season": {
+    "old": null,
+    "new": "Cherry blossoms, summer fireworks, autumn leaves or New Year — which season’s ritual is yours?"
+  },
+  "profile.ib.pk_chai": {
+    "old": null,
+    "new": "Dhaba chai or homemade doodh patti — which wins, and why?"
+  },
+  "profile.ib.pk_eid": {
+    "old": null,
+    "new": "What’s your favorite Eid tradition — and who makes the best sheer khurma you know?"
+  },
+  "profile.ib.us_holiday_dish": {
+    "old": null,
+    "new": "Which dish has to be on the table at your family’s big holiday meal?"
+  },
+  "profile.ib.us_road_trip": {
+    "old": null,
+    "new": "What’s your perfect road-trip snack — and where do you stop for it?"
+  },
+  "profile.india_local": {
+    "old": "India & local",
+    "new": "Local & community"
+  },
+  "profile.marathi_theatre_natak_has_been_packing": {
+    "old": "Marathi theatre (natak) has been packing halls for generations.",
+    "new": "Marathi theater (natak) has been packing halls for generations."
+  },
+  "profile.mercury_ruled_lore_words_are_their": {
+    "old": "Mercury-ruled lore: words are their favourite toy.",
+    "new": "Mercury-ruled lore: words are their favorite toy."
+  },
+  "profile.nagpur_sits_near_india_s_geographic": {
+    "old": "Nagpur sits near India's geographic centre — and takes oranges seriously.",
+    "new": "Nagpur sits near India's geographic center — and takes oranges seriously."
+  },
+  "profile.night_shifts_forge_a_special_kind": {
+    "old": "Night shifts forge a special kind of humour.",
+    "new": "Night shifts forge a special kind of humor."
+  },
+  "profile.opt.annualIncome.higher_income": {
+    "old": null,
+    "new": "Higher income"
+  },
+  "profile.opt.annualIncome.lower_income": {
+    "old": null,
+    "new": "Lower income"
+  },
+  "profile.opt.annualIncome.lower_middle_income": {
+    "old": null,
+    "new": "Lower-middle income"
+  },
+  "profile.opt.annualIncome.middle_income": {
+    "old": null,
+    "new": "Middle income"
+  },
+  "profile.opt.annualIncome.upper_middle_income": {
+    "old": null,
+    "new": "Upper-middle income"
+  },
+  "profile.opt.coreValues.humour": {
+    "old": "Humour",
+    "new": "Humor"
+  },
+  "profile.profiles_with_a_photo_and_a": {
+    "old": "Profiles with a photo and a bio get recognised faster in a crowded room — same energy here.",
+    "new": "Profiles with a photo and a bio get recognized faster in a crowded room — same energy here."
+  },
+  "profile.rel_request_cancelled": {
+    "old": "Friend request cancelled",
+    "new": "Friend request canceled"
+  },
+  "profile.student_life_deadlines_chai_and_sudden": {
+    "old": "Student life: deadlines, chai, and sudden wisdom at 2am.",
+    "new": "Student life: deadlines, coffee, and sudden wisdom at 2am."
+  },
+  "profile.they_notice_colour_temperature_the_way": {
+    "old": "They notice colour temperature the way others notice gossip.",
+    "new": "They notice color temperature the way others notice gossip."
+  },
+  "profile.which_indian_festival_hits_different_for": {
+    "old": "Which Indian festival hits different for you, and what's the one ritual you love most?",
+    "new": "Which Indian festival means the most to you, and what’s the one ritual you love?"
+  },
+  "profile.you_both_answered_an_india_local": {
+    "old": "You both answered an India / local prompt",
+    "new": "You both answered a local prompt"
+  },
+  "settings.deletion_cancelled": {
+    "old": "Deletion cancelled",
+    "new": "Deletion canceled"
+  },
+  "settings.lang_region": {
+    "old": null,
+    "new": "Language & region"
+  },
+  "settings.log_out_all": {
+    "old": "Log out all",
+    "new": "Sign out all"
+  },
+  "settings.log_out_device": {
+    "old": "Log out device",
+    "new": "Sign out device"
+  },
+  "settings.log_out_everywhere": {
+    "old": "Log out everywhere?",
+    "new": "Sign out everywhere?"
+  },
+  "settings.log_out_here": {
+    "old": "Log out here",
+    "new": "Sign out here"
+  },
+  "settings.log_out_of_all_devices": {
+    "old": "Log out of all devices",
+    "new": "Sign out of all devices"
+  },
+  "settings.logged_out": {
+    "old": "Logged out",
+    "new": "Signed out"
+  },
+  "settings.logged_out_of_all_devices": {
+    "old": "Logged out of all devices",
+    "new": "Signed out of all devices"
+  },
+  "settings.region_auto": {
+    "old": null,
+    "new": "Automatic ({{value}})"
+  },
+  "settings.region_currency": {
+    "old": null,
+    "new": "Currency"
+  },
+  "settings.region_desc": {
+    "old": "Sets currency, phone code, dates and units. Detected from your device.",
+    "new": "Defaults come from your region — change any of them here."
+  },
+  "settings.region_first_day": {
+    "old": null,
+    "new": "First day of the week"
+  },
+  "settings.region_more": {
+    "old": null,
+    "new": "More"
+  },
+  "settings.region_time_format": {
+    "old": null,
+    "new": "Time format"
+  },
+  "settings.region_units": {
+    "old": null,
+    "new": "Units"
+  },
+  "settings.request_account_deletion_you_will_be": {
+    "old": "Request account deletion?\n\nYou will be signed out. Access is revoked now. Full data purge (posts, media, login) completes within about 30 days. This cannot be undone from the app after you confirm.",
+    "new": "Request account deletion?\n\nYou will be signed out. Access is revoked now. Full data purge (posts, media, sign-in details) completes within about 30 days. This cannot be undone from the app after you confirm."
+  },
+  "settings.time_12h": {
+    "old": null,
+    "new": "12-hour ({{example}})"
+  },
+  "settings.time_24h": {
+    "old": null,
+    "new": "24-hour ({{example}})"
+  },
+  "settings.units_imperial": {
+    "old": null,
+    "new": "US (mi, lb)"
+  },
+  "settings.units_metric": {
+    "old": null,
+    "new": "Metric (km, kg)"
+  },
+  "settings.units_uk": {
+    "old": null,
+    "new": "UK (mi, kg)"
+  },
+  "translate.auto_public": {
+    "old": "Auto-translate public posts",
+    "new": "Auto-translate public content"
+  },
+  "translate.auto_public_desc": {
+    "old": "Public posts in languages you don’t read show translated as you scroll. Off by default.",
+    "new": "News and public posts show in your language as you scroll. Each piece is translated once and reused. Turn this off to keep the original."
+  }
+}

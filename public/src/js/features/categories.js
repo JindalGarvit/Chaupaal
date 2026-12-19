@@ -299,15 +299,41 @@ async function loadCatNews(cat, body){
   renderCatNewsItems(items, body);
 }
 
+function catNewsUgc(surface, text, v){
+  const safe=escPeepalText(text||'');
+  if(!safe) return '';
+  return typeof ugcHtml==='function'?ugcHtml(surface, safe, { scope:'public', v:v||'' }):safe;
+}
+
+function peepalStamp(v){
+  if(v==null||v==='') return '';
+  if(typeof v==='object'&&typeof v.toMillis==='function') return String(v.toMillis());
+  if(typeof v==='object'&&typeof v.seconds==='number') return String(v.seconds*1000);
+  return String(v);
+}
+/** Shared cache only when the post is visible to everyone. Narrower audiences stay on-device. */
+function peepalPostScope(q){
+  if(q&&(q.archived||q.saveOnly)) return 'private';
+  const a=q&&q.audience;
+  return !a||a==='everyone'||a==='public'||a==='ai'?'public':'private';
+}
+function peepalUgc(surface, text, q){
+  const safe=escPeepalText(text||'');
+  if(!safe) return '';
+  const v=peepalStamp(q&&(q.editedAt||q.updatedAt));
+  return typeof ugcHtml==='function'?ugcHtml(surface, safe, { scope:peepalPostScope(q), v }):safe;
+}
+
 function renderCatNewsItems(items, body){
   items.forEach(item=>{
     const card=document.createElement('div');card.className='cat-news-card';
     const linkHtml=item.link
       ? `<a class="cat-news-link" href="${item.link}" target="_blank" rel="noopener">${tHtml('peepal.read_full_article')}</a>`
       : '';
+    const ver=item.link||item.date||'';
     card.innerHTML=`
-      <div class="cat-news-headline">${item.headline||''}</div>
-      <div class="cat-news-body">${item.body||''}</div>
+      <div class="cat-news-headline">${catNewsUgc('cat_news_headline', item.headline, ver)}</div>
+      <div class="cat-news-body">${catNewsUgc('cat_news_body', item.body, ver)}</div>
       <div class="cat-news-footer">
         ${linkHtml}
         <span class="cat-news-badge">${item.source||''}</span>
@@ -353,17 +379,18 @@ async function loadCatMCQ(cat, body){
 function renderCatMCQItems(items, body){
   items.forEach((item,idx)=>{
     const card=document.createElement('div');card.className='cat-mcq-card';
+    const ver=item.link||item.source||'';
     card.innerHTML=`
-      <div class="cat-mcq-q">${tHtml('peepal.q_number', { n: idx+1 })} ${item.q}</div>
+      <div class="cat-mcq-q">${tHtml('peepal.q_number', { n: idx+1 })} ${catNewsUgc('cat_mcq_question', item.q, ver)}</div>
       <div class="cat-mcq-opts">
-        ${item.options.map((o,i)=>`<button class="cat-mcq-opt" data-i="${i}" data-correct="${item.correct}"><span>${o}</span><span></span></button>`).join('')}
+        ${item.options.map((o,i)=>`<button class="cat-mcq-opt" data-i="${i}" data-correct="${item.correct}"><span>${catNewsUgc('cat_mcq_option', o, ver)}</span><span></span></button>`).join('')}
       </div>
       <div class="cat-mcq-result hidden" id="catRes${idx}">
-        ${item.explain?`<div style="margin-bottom:10px;">💡 ${item.explain}</div>`:''}
+        ${item.explain?`<div style="margin-bottom:10px;">💡 ${catNewsUgc('cat_mcq_explain', item.explain, ver)}</div>`:''}
         ${item.synopsis?`
           <div style="background:var(--cream);border-radius:10px;padding:12px;margin-bottom:8px;">
             <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">${tHtml('peepal.source_news', { source: item.source||'' })}</div>
-            <div style="font-size:13px;line-height:1.6;color:var(--ink);">${item.synopsis}</div>
+            <div style="font-size:13px;line-height:1.6;color:var(--ink);">${catNewsUgc('cat_mcq_synopsis', item.synopsis, ver)}</div>
             ${item.link?`<a href="${item.link}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:12px;font-weight:700;color:var(--red);text-decoration:none;">${tHtml('peepal.read_full_article')}</a>`:''}
           </div>
         `:''}
@@ -885,6 +912,8 @@ function mapPeepalDoc(raw){
     attachment: raw.attachment||null,
     isSeedContent: raw.isSeedContent===true,
     audience: raw.audience||'everyone',
+    updatedAt: raw.updatedAt?.toMillis?.()||raw.updatedAt||null,
+    editedAt: raw.editedAt?.toMillis?.()||raw.editedAt||null,
     responseLimitMode: raw.responseLimitMode||'algorithm',
     responseCap: raw.responseCap??null,
     audienceSegments: Array.isArray(raw.audienceSegments)?raw.audienceSegments:[],
@@ -1239,13 +1268,14 @@ function renderPeepalFeedCommentsBlock(q){
   const total=Math.max(Number(q.comments)||0,(q._comments||[]).filter(c=>!c.deleted).length);
   if(typeof renderFeedCommentsPreviewHtml!=='function') return '';
   if(!total){
-    return renderFeedCommentsPreviewHtml([],[],{prefix:'peepal',showEmpty:true,postId:q.firestoreId||q.id});
+    return renderFeedCommentsPreviewHtml([],[],{prefix:'peepal',showEmpty:true,postId:q.firestoreId||q.id,scope:peepalPostScope(q)});
   }
   refreshPeepalPreviewComments(q);
   return renderFeedCommentsPreviewHtml(q._comments||[],q._previewComments||[],{
     prefix:'peepal',
     totalCount:total,
     postId:q.firestoreId||q.id,
+    scope:peepalPostScope(q),
   });
 }
 
@@ -1422,7 +1452,7 @@ function renderPeepalFeed(){
               <button class="pc-icon-btn peepal-speak-btn" data-text="${escPeepalText(peepalSpeakPayload(q))}" title="${tHtml('peepal.listen')}">${typeof iconHtml==='function'?iconHtml('volume',{size:15}):'🔊'}</button>
             </div>
           </div>
-          <div class="pc-question">${escPeepalText(q.question)}</div>
+          <div class="pc-question">${peepalUgc('peepal_question', q.question, q)}</div>
           ${mediaHtml}
           ${renderPeepalOptions(q)}
           <div class="pc-reaction-row">
@@ -1639,10 +1669,10 @@ function renderPeepalFormHtml(q){
   }
   const fields=questions.map((qq)=>{
     const id=`f_${q.id}_${qq.id}`;
-    if(qq.type==='long') return `<label class="peepal-form-field">${escPeepalText(qq.prompt)}${qq.required?' *':''}<textarea data-fid="${escPeepalText(qq.id)}" rows="3" ${qq.required?'required':''}></textarea></label>`;
-    if(qq.type==='choice') return `<fieldset class="peepal-form-field"><legend>${escPeepalText(qq.prompt)}${qq.required?' *':''}</legend>${(qq.options||[]).map((o,i)=>`<label><input type="radio" name="${id}" data-fid="${escPeepalText(qq.id)}" value="${escPeepalText(o)}"> ${escPeepalText(o)}</label>`).join('')}</fieldset>`;
-    if(qq.type==='checks') return `<fieldset class="peepal-form-field"><legend>${escPeepalText(qq.prompt)}${qq.required?' *':''}</legend>${(qq.options||[]).map((o)=>`<label><input type="checkbox" data-fid="${escPeepalText(qq.id)}" value="${escPeepalText(o)}"> ${escPeepalText(o)}</label>`).join('')}</fieldset>`;
-    return `<label class="peepal-form-field">${escPeepalText(qq.prompt)}${qq.required?' *':''}<input type="text" data-fid="${escPeepalText(qq.id)}" ${qq.required?'required':''}></label>`;
+    if(qq.type==='long') return `<label class="peepal-form-field">${peepalUgc('peepal_form_prompt', qq.prompt, q)}${qq.required?' *':''}<textarea data-fid="${escPeepalText(qq.id)}" rows="3" ${qq.required?'required':''}></textarea></label>`;
+    if(qq.type==='choice') return `<fieldset class="peepal-form-field"><legend>${peepalUgc('peepal_form_prompt', qq.prompt, q)}${qq.required?' *':''}</legend>${(qq.options||[]).map((o)=>`<label><input type="radio" name="${id}" data-fid="${escPeepalText(qq.id)}" value="${escPeepalText(o)}"> ${peepalUgc('peepal_form_option', o, q)}</label>`).join('')}</fieldset>`;
+    if(qq.type==='checks') return `<fieldset class="peepal-form-field"><legend>${peepalUgc('peepal_form_prompt', qq.prompt, q)}${qq.required?' *':''}</legend>${(qq.options||[]).map((o)=>`<label><input type="checkbox" data-fid="${escPeepalText(qq.id)}" value="${escPeepalText(o)}"> ${peepalUgc('peepal_form_option', o, q)}</label>`).join('')}</fieldset>`;
+    return `<label class="peepal-form-field">${peepalUgc('peepal_form_prompt', qq.prompt, q)}${qq.required?' *':''}<input type="text" data-fid="${escPeepalText(qq.id)}" ${qq.required?'required':''}></label>`;
   }).join('');
   return `<form class="peepal-form-respond" data-form-post="${escPeepalText(q.id)}">${fields}<button type="submit" class="peepal-submit-btn">${tHtml('peepal.submit')}</button></form>`;
 }
@@ -1686,7 +1716,7 @@ function renderPeepalOptions(q){
       const pct=Math.round((responses[i]/total)*100);
       const isTop=responses[i]===maxResp && maxResp>0;
       const isAnswered=q.answered===i;
-      const label=escPeepalText(o);
+      const label=peepalUgc('peepal_option', o, q);
       return`<button type="button" class="peepal-opt ${isAnswered?'answered':''} ${isTop&&q.answered!==false?'top':''}" data-peepal-opt="${i}">
         <span>${label}</span>
         ${q.answered!==false?`<span class="peepal-pct">${pct}%</span>`:''}
@@ -1928,7 +1958,7 @@ function openPeepalCommentsSheet(q,{focusCommentId=null,focusComposer=false}={})
     <div class="social-comments-body">
       <div class="social-comments-context">
         <strong>${typeof formatDisplayNameHtml==='function'?formatDisplayNameHtml(q.user?.name||t('peepal.post'),q.user):(q.user?.name||tHtml('peepal.post'))}</strong>
-        <span>${escPeepalText(q.question||'')}</span>
+        <span>${peepalUgc('peepal_question', q.question||'', q)}</span>
       </div>
       <div id="peepalSheetCommentsList" class="comments-list"></div>
     </div>
@@ -2155,7 +2185,7 @@ function openPeepalDetail(q,{focusCommentId=null,focusComposer=false}={}){
           <div class="peepal-user-meta">${escPeepalText(q.user.city||'')} · ${escPeepalText(typeof formatRelativeTime==='function'?formatRelativeTime(q.timeAgo||q.ts):q.timeAgo)}</div>
         </div>
       </div>
-      <div class="peepal-question-text">${typeof ugcHtml==='function'?ugcHtml('peepal_question',escPeepalText(q.question),{ scope:'public', v:q.editedAt||'' }):escPeepalText(q.question)}</div>
+      <div class="peepal-question-text">${peepalUgc('peepal_question', q.question, q)}</div>
       ${q.attachment?.type==='image'?`<div class="peepal-media"${attachmentWrapAttrs}><img src="${typeof mediaUrlFor==='function'?mediaUrlFor({media:q.attachment.data,thumb:q.attachment.thumb},'detail'):(q.attachment.data||q.attachment.thumb)}" alt="${tHtml('peepal.image_for_post', { name: q.user?.name||'Peepal' })}" decoding="async"${attachmentSizeAttrs}></div>`:''}
       ${renderPeepalOptions(q)}
       ${renderPeepalReactionBar(q)}
