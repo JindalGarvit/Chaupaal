@@ -799,6 +799,11 @@
       ['zh', () => require('./locales/zh/imposter-packs.zh.js')],
       ['fr', () => require('./locales/fr/imposter-packs.fr.js')],
       ['ko', () => require('./locales/ko/imposter-packs.ko.js')],
+      ['kn', () => require('./locales/kn/imposter-packs.kn.js')],
+      ['ar', () => require('./locales/ar/imposter-packs.ar.js')],
+      ['pt', () => require('./locales/pt/imposter-packs.pt.js')],
+      ['de', () => require('./locales/de/imposter-packs.de.js')],
+      ['id', () => require('./locales/id/imposter-packs.id.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

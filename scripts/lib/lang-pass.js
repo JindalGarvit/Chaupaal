@@ -118,6 +118,30 @@ async function runLangPass(cfg) {
     assert(SC.isCorrect(w.split('|')[0], w) && (!roman || SC.isCorrect(roman, w)), 'Scribble: native-script and romanised guesses both count');
     const QL = require('../../server-lib/quiz-locales.js');
     assert(QL.coverage(LANG) >= QL.CORE_MIN && QL.available(LANG), `Quiz: ${QL.coverage(LANG)} core questions in ${cfg.name} (≥${QL.CORE_MIN})`);
+    const quiz = require('../../server-lib/data/quiz-locales/' + LANG + '.json');
+    const qItem = quiz.items && (quiz.items.qe9vwez || Object.values(quiz.items)[0]);
+    assert(qItem && qItem.prompt && !/^(Question:|Pregunta:|Frage:|質問：|ചോദ്യം:)/.test(qItem.prompt), `Quiz: ${cfg.name} prompts are native, not wrapped English`);
+    const ML = require('../../public/src/js/data/mostlikely-packs.js');
+    const friends = (ML.PACKS || []).find((p) => p.id === 'friends');
+    const wyr = friends && friends.rather && friends.rather[0];
+    const likely = friends && friends.likely && friends.likely[0];
+    assert(wyr && wyr.a && wyr.a.loc && wyr.a.loc[LANG] && wyr.a.loc[LANG] !== wyr.a.en, `Most Likely Node loader applies ${LANG} Would You Rather`);
+    assert(likely && likely.loc && likely.loc[LANG] && !String(likely.loc[LANG]).includes(likely.en), `Most Likely ${LANG} prompts do not wrap the English fragment`);
+    const IMP = require('../../public/src/js/data/imposter-packs.js');
+    const food = (IMP.PACKS || []).find((p) => p.id === 'worldfood');
+    const spaghetti = food && food.wordLoc && food.wordLoc[LANG] && food.wordLoc[LANG].Spaghetti;
+    assert(!!spaghetti, `Imposter Node loader applies ${LANG} words`);
+    const CHA = require('../../public/src/js/data/charades-packs.js');
+    const movies = (CHA.PACKS || []).find((p) => p.id === 'hollywood');
+    const titanic = movies && movies.titles && movies.titles.find((t) => t.en === 'Titanic');
+    assert(titanic && titanic.loc && titanic.loc[LANG], `Charades Node loader applies ${LANG} titles`);
+    if (['hi', 'ur', 'bn', 'ta', 'te', 'mr', 'pa', 'kn', 'ml', 'ar', 'ja', 'ko', 'zh'].includes(LANG)) {
+      assert(cfg.script.test(spaghetti) && spaghetti !== 'Spaghetti', `${cfg.name} Imposter “Spaghetti” is native`);
+      assert(cfg.script.test(titanic.loc[LANG]) && titanic.loc[LANG] !== 'Titanic', `${cfg.name} Charades “Titanic” is native`);
+    }
+    const RM = require('../../public/src/js/games/rajamantri-core.js');
+    const raja = RM.ROLES && RM.ROLES.raja;
+    assert(raja && raja.loc && raja.loc[LANG], `Raja Mantri Node loader applies ${LANG} roles`);
   }
 
   console.log('\nStore + web');

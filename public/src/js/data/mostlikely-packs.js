@@ -874,10 +874,11 @@
       p.likely.forEach((it) => setLocal(it, l, d.likely && d.likely[it.en]));
       p.rather.forEach((it) => {
         const pair = d.rather && d.rather[it.a.en + '|' + it.b.en];
-        if (pair) {
-          setLocal(it.a, l, pair[0]);
-          setLocal(it.b, l, pair[1]);
-        }
+        if (!pair) return;
+        const a = Array.isArray(pair) ? pair[0] : pair.a;
+        const b = Array.isArray(pair) ? pair[1] : pair.b;
+        setLocal(it.a, l, a);
+        setLocal(it.b, l, b);
       });
     });
     if (LANGS.indexOf(l) < 0) LANGS.push(l);
@@ -898,6 +899,11 @@
       ['zh', () => require('./locales/zh/mostlikely-packs.zh.js')],
       ['fr', () => require('./locales/fr/mostlikely-packs.fr.js')],
       ['ko', () => require('./locales/ko/mostlikely-packs.ko.js')],
+      ['kn', () => require('./locales/kn/mostlikely-packs.kn.js')],
+      ['ar', () => require('./locales/ar/mostlikely-packs.ar.js')],
+      ['pt', () => require('./locales/pt/mostlikely-packs.pt.js')],
+      ['de', () => require('./locales/de/mostlikely-packs.de.js')],
+      ['id', () => require('./locales/id/mostlikely-packs.id.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

@@ -3,14 +3,14 @@
  "lang": "id",
  "items": {
   "q1wrk265": {
-   "prompt": "Manakah dari landmark ini yang ada di kalkun?",
+   "prompt": "Manakah dari tempat bersejarah ini yang ada di Turki?",
    "options": [
     "Hagia Sophia",
-    "Plitvice Lakes",
-    "Great Sphinx",
+    "Danau Plitvice",
+    "Sphinx Agung",
     "Manneken Pis"
    ],
-   "explanation": "Hagia Sophia adalah jawaban yang benar."
+   "explanation": "Hagia Sophia berada di Turki."
   },
   "q3908v8": {
    "prompt": "Di negara mana kamu menemukan Kuil-kuil Abu Simbel?",
@@ -20,7 +20,7 @@
     "Islandia",
     "Australia"
    ],
-   "explanation": "Mesir adalah jawaban yang benar."
+   "explanation": "Kuil-kuil Abu Simbel berada di Mesir."
   },
   "q1xyee61": {
    "prompt": "Manakah yang ditulis oleh Umberto Eco?",
@@ -30,7 +30,7 @@
     "The Hobbit",
     "Petualangan Huckleberry Finn"
    ],
-   "explanation": "The Name of the Rose adalah jawaban yang benar."
+   "explanation": "\"The Name of the Rose\" ditulis oleh Umberto Eco."
   },
   "qgft4xx": {
    "prompt": "Manakah yang ditulis oleh Roald Dahl?",
@@ -40,7 +40,7 @@
     "The Hunchback of Notre-Dame",
     "Kisah Dua Kota"
    ],
-   "explanation": "Charlie and the Chocolate Factory adalah jawaban yang benar."
+   "explanation": "\"Charlie and the Chocolate Factory\" ditulis oleh Roald Dahl."
   },
   "qixywt4": {
    "prompt": "Manakah yang ditulis oleh Rabindranath Tagore?",
@@ -50,7 +50,7 @@
     "Kisah Dua Kota",
     "Dracula"
    ],
-   "explanation": "Gitanjali adalah jawaban yang benar."
+   "explanation": "\"Gitanjali\" ditulis oleh Rabindranath Tagore."
   },
   "q1a7jskv": {
    "prompt": "Siapa yang menciptakan Balloon Dog?",
@@ -60,7 +60,7 @@
     "Grant Wood",
     "Leonardo da Vinci"
    ],
-   "explanation": "Jeff Koons adalah jawaban yang benar."
+   "explanation": "Balloon Dog adalah karya Jeff Koons."
   },
   "qe9vwez": {
    "prompt": "Boneka Rusia mana yang bersarang di dalam salinan dirinya?",
@@ -80,7 +80,7 @@
     "The Lord of the Rings",
     "Petualangan Huckleberry Finn"
    ],
-   "explanation": "War and Peace adalah jawaban yang benar."
+   "explanation": "\"War and Peace\" ditulis oleh Leo Tolstoy."
   },
   "q1lj3vba": {
    "prompt": "Siapa yang menulis \"A Farewell to Arms\"?",
@@ -90,7 +90,7 @@
     "Virginia Woolf",
     "C. S. Lewis"
    ],
-   "explanation": "Ernest Hemingway adalah jawaban yang benar."
+   "explanation": "\"A Farewell to Arms\" ditulis oleh Ernest Hemingway."
   },
   "qt6it79": {
    "prompt": "Warna apa hasil mencampur merah dan kuning?",
@@ -105,12 +105,12 @@
   "qt3k5l": {
    "prompt": "Di negara mana kamu menemukan Galápagos Islands?",
    "options": [
-    "Ecuador",
+    "Ekuador",
     "Britania Raya",
     "Vietnam",
     "Kanada"
    ],
-   "explanation": "Ecuador adalah jawaban yang benar."
+   "explanation": "Galápagos Islands berada di Ekuador."
   },
   "q1ihfnga": {
    "prompt": "Manakah yang ditulis oleh Geoffrey Chaucer?",
@@ -118,9 +118,9 @@
     "The Canterbury Tales",
     "Winnie-the-Pooh",
     "Emma",
-    "Harry Potter and the Philosopher's Stone"
+    "Harry Potter dan Batu Bertuah"
    ],
-   "explanation": "The Canterbury Tales adalah jawaban yang benar."
+   "explanation": "\"The Canterbury Tales\" ditulis oleh Geoffrey Chaucer."
   },
   "q1e5umle": {
    "prompt": "Siapa yang menciptakan Mona Lisa?",
@@ -130,7 +130,7 @@
     "James McNeill Whistler",
     "Hieronymus Bosch"
    ],
-   "explanation": "Leonardo da Vinci adalah jawaban yang benar."
+   "explanation": "Mona Lisa adalah karya Leonardo da Vinci."
   },
   "q1h63r1r": {
    "prompt": "Gerakan seni apa yang dikaitkan dengan Pablo Picasso sebagai pelopornya?",
@@ -150,7 +150,7 @@
     "Jepang",
     "Prancis"
    ],
-   "explanation": "Kanada adalah jawaban yang benar."
+   "explanation": "Banff National Park berada di Kanada."
   },
   "q1lj16e9": {
    "prompt": "Apa nama gambar yang terbuat dari potongan kecil kaca atau batu berwarna?",
@@ -170,7 +170,7 @@
     "A. A. Milne",
     "Rudyard Kipling"
    ],
-   "explanation": "Charlotte Brontë adalah jawaban yang benar."
+   "explanation": "\"Jane Eyre\" ditulis oleh Charlotte Brontë."
   },
   "qjxdp94": {
    "prompt": "Siapa yang menciptakan The Hay Wain?",
@@ -180,7 +180,7 @@
     "Jan van Eyck",
     "Edvard Munch"
    ],
-   "explanation": "John Constable adalah jawaban yang benar."
+   "explanation": "Lukisan itu karya John Constable."
   },
   "qe0imsi": {
    "prompt": "Di negara mana kamu menemukan Petronas Towers?",
@@ -190,27 +190,27 @@
     "Denmark",
     "Tiongkok"
    ],
-   "explanation": "Malaysia adalah jawaban yang benar."
+   "explanation": "Petronas Towers berada di Malaysia."
   },
   "qpo5w9z": {
-   "prompt": "Manakah dari landmark ini yang ada di Vietnam?",
+   "prompt": "Manakah dari tempat bersejarah ini yang ada di Vietnam?",
    "options": [
-    "Ha Long Bay",
-    "Brandenburg Gate",
-    "Little Mermaid statue",
-    "Wieliczka Salt Mine"
+    "Teluk Ha Long",
+    "Gerbang Brandenburg",
+    "Patung Little Mermaid",
+    "Tambang Garam Wieliczka"
    ],
-   "explanation": "Ha Long Bay adalah jawaban yang benar."
+   "explanation": "Teluk Ha Long berada di Vietnam."
   },
   "q189mmdd": {
    "prompt": "Di negara mana kamu menemukan Sheikh Zayed Grand Mosque?",
    "options": [
-    "United Arab Emirates",
+    "Uni Emirat Arab",
     "India",
-    "Ecuador",
+    "Ekuador",
     "Mesir"
    ],
-   "explanation": "United Arab Emirates adalah jawaban yang benar."
+   "explanation": "Sheikh Zayed Grand Mosque berada di Uni Emirat Arab."
   },
   "q1sczdwc": {
    "prompt": "Apa nama festival Tiongkok dengan tarian naga dan singa pada Tahun Baru?",
@@ -230,7 +230,7 @@
     "The Persistence of Memory",
     "The Hay Wain"
    ],
-   "explanation": "The Two Fridas adalah jawaban yang benar."
+   "explanation": "The Two Fridas adalah karya Frida Kahlo."
   },
   "q6gyo5v": {
    "prompt": "Di negara mana kamu menemukan Meteora monasteries?",
@@ -240,7 +240,7 @@
     "Polandia",
     "Tanzania"
    ],
-   "explanation": "Yunani adalah jawaban yang benar."
+   "explanation": "Meteora monasteries berada di Yunani."
   },
   "qb5mekh": {
    "prompt": "Siapa yang menulis \"The Great Gatsby\"?",
@@ -250,7 +250,7 @@
     "Gustave Flaubert",
     "William Shakespeare"
    ],
-   "explanation": "F. Scott Fitzgerald adalah jawaban yang benar."
+   "explanation": "Novel itu ditulis oleh F. Scott Fitzgerald."
   },
   "q1vllur6": {
    "prompt": "Siapa yang menulis \"Norwegian Wood\"?",
@@ -260,7 +260,7 @@
     "Jonathan Swift",
     "Daniel Defoe"
    ],
-   "explanation": "Haruki Murakami adalah jawaban yang benar."
+   "explanation": "\"Norwegian Wood\" ditulis oleh Haruki Murakami."
   },
   "qz4iimi": {
    "prompt": "Siapa yang menulis \"Paradise Lost\"?",
@@ -270,7 +270,7 @@
     "Khaled Hosseini",
     "Mark Twain"
    ],
-   "explanation": "John Milton adalah jawaban yang benar."
+   "explanation": "\"Paradise Lost\" ditulis oleh John Milton."
   },
   "qkxpbb6": {
    "prompt": "Di negara mana kamu menemukan Forbidden City?",
@@ -280,7 +280,7 @@
     "Myanmar",
     "Kamboja"
    ],
-   "explanation": "Tiongkok adalah jawaban yang benar."
+   "explanation": "Forbidden City berada di Tiongkok."
   },
   "qkujod2": {
    "prompt": "Siapa yang menciptakan The Two Fridas?",
@@ -290,7 +290,7 @@
     "J. M. W. Turner",
     "James McNeill Whistler"
    ],
-   "explanation": "Frida Kahlo adalah jawaban yang benar."
+   "explanation": "Lukisan itu karya Frida Kahlo."
   },
   "q3gzw6x": {
    "prompt": "Di negara mana kamu menemukan Hallgrímskirkja church?",
@@ -300,7 +300,7 @@
     "Italia",
     "Mesir"
    ],
-   "explanation": "Islandia adalah jawaban yang benar."
+   "explanation": "Hallgrímskirkja church berada di Islandia."
   },
   "q1m81x6h": {
    "prompt": "Siapa yang menciptakan Water Lilies?",
@@ -310,7 +310,7 @@
     "Andy Warhol",
     "Raphael"
    ],
-   "explanation": "Claude Monet adalah jawaban yang benar."
+   "explanation": "Water Lilies adalah karya Claude Monet."
   },
   "qos7z4u": {
    "prompt": "Di negara mana kamu menemukan Atomium?",
@@ -320,7 +320,7 @@
     "Jerman",
     "Amerika Serikat"
    ],
-   "explanation": "Belgia adalah jawaban yang benar."
+   "explanation": "Atomium berada di Belgia."
   },
   "q99cmgk": {
    "prompt": "Siapa yang menciptakan The Garden of Earthly Delights?",
@@ -330,7 +330,7 @@
     "Jeff Koons",
     "Jan van Eyck"
    ],
-   "explanation": "Hieronymus Bosch adalah jawaban yang benar."
+   "explanation": "Lukisan itu karya Hieronymus Bosch."
   },
   "qv8jiww": {
    "prompt": "Di negara mana kamu menemukan Big Ben?",
@@ -338,9 +338,9 @@
     "Britania Raya",
     "Peru",
     "India",
-    "Ecuador"
+    "Ekuador"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Big Ben berada di Britania Raya."
   },
   "qpcb98g": {
    "prompt": "Manakah yang ditulis oleh Kenneth Grahame?",
@@ -350,7 +350,7 @@
     "The Hound of the Baskervilles",
     "The Name of the Rose"
    ],
-   "explanation": "The Wind in the Willows adalah jawaban yang benar."
+   "explanation": "\"The Wind in the Willows\" ditulis oleh Kenneth Grahame."
   },
   "qnrqc7l": {
    "prompt": "Siapa yang menciptakan The Fighting Temeraire?",
@@ -360,7 +360,7 @@
     "Paul Cézanne",
     "Grant Wood"
    ],
-   "explanation": "J. M. W. Turner adalah jawaban yang benar."
+   "explanation": "Lukisan itu karya J. M. W. Turner."
   },
   "qb2l59u": {
    "prompt": "Manakah yang ditulis oleh C. S. Lewis?",
@@ -370,17 +370,17 @@
     "Dune",
     "The Old Man and the Sea"
    ],
-   "explanation": "The Chronicles of Narnia adalah jawaban yang benar."
+   "explanation": "\"The Chronicles of Narnia\" ditulis oleh C. S. Lewis."
   },
   "qtkz7h9": {
-   "prompt": "Siapa yang menciptakan The Thinker (sculpture)?",
+   "prompt": "Siapa yang menciptakan patung The Thinker?",
    "options": [
     "Auguste Rodin",
     "Sandro Botticelli",
     "Pierre-Auguste Renoir",
     "Jeff Koons"
    ],
-   "explanation": "Auguste Rodin adalah jawaban yang benar."
+   "explanation": "Patung itu karya Auguste Rodin."
   },
   "q19wbemz": {
    "prompt": "Karya terkenal mana yang dibuat Édouard Manet?",
@@ -390,27 +390,27 @@
     "The Night Watch",
     "The Last Supper"
    ],
-   "explanation": "Olympia adalah jawaban yang benar."
+   "explanation": "Olympia adalah karya Édouard Manet."
   },
   "q1ao1s5k": {
-   "prompt": "Manakah dari landmark ini yang ada di India?",
+   "prompt": "Manakah dari tempat bersejarah ini yang ada di India?",
    "options": [
     "Taj Mahal",
     "Borobudur",
     "Stonehenge",
-    "Sydney Opera House"
+    "Gedung Opera Sydney"
    ],
-   "explanation": "Taj Mahal adalah jawaban yang benar."
+   "explanation": "Taj Mahal berada di India."
   },
   "q9znh1p": {
    "prompt": "Di negara mana kamu menemukan Easter Island moai?",
    "options": [
     "Chili",
     "Bolivia",
-    "Ecuador",
-    "United Arab Emirates"
+    "Ekuador",
+    "Uni Emirat Arab"
    ],
-   "explanation": "Chili adalah jawaban yang benar."
+   "explanation": "Easter Island moai berada di Chili."
   },
   "qqjnnwu": {
    "prompt": "Di negara mana kamu menemukan Moraine Lake?",
@@ -420,17 +420,17 @@
     "Irlandia",
     "Mesir"
    ],
-   "explanation": "Kanada adalah jawaban yang benar."
+   "explanation": "Moraine Lake berada di Kanada."
   },
   "qwyzk1p": {
-   "prompt": "Manakah dari landmark ini yang ada di Tanzania?",
+   "prompt": "Manakah dari tempat bersejarah ini yang ada di Tanzania?",
    "options": [
     "Kilimanjaro",
-    "Fushimi Inari Shrine",
-    "Golden Gate Bridge",
+    "Kuil Fushimi Inari",
+    "Jembatan Golden Gate",
     "Kuil-kuil Abu Simbel"
    ],
-   "explanation": "Kilimanjaro adalah jawaban yang benar."
+   "explanation": "Kilimanjaro berada di Tanzania."
   },
   "qhther6": {
    "prompt": "Manakah yang ditulis oleh Chinua Achebe?",
@@ -440,7 +440,7 @@
     "The Hitchhiker's Guide to the Galaxy",
     "Hamlet"
    ],
-   "explanation": "Things Fall Apart adalah jawaban yang benar."
+   "explanation": "\"Things Fall Apart\" ditulis oleh Chinua Achebe."
   },
   "qf1vxti": {
    "prompt": "Di negara mana kamu menemukan Wieliczka Salt Mine?",
@@ -450,7 +450,7 @@
     "Tiongkok",
     "Spanyol"
    ],
-   "explanation": "Polandia adalah jawaban yang benar."
+   "explanation": "Tambang Garam Wieliczka berada di Polandia."
   },
   "qsahw8g": {
    "prompt": "Manakah yang ditulis oleh Suzanne Collins?",
@@ -460,7 +460,7 @@
     "The Hobbit",
     "Love in the Time of Cholera"
    ],
-   "explanation": "The Hunger Games adalah jawaban yang benar."
+   "explanation": "\"The Hunger Games\" ditulis oleh Suzanne Collins."
   },
   "q1j9nayf": {
    "prompt": "Siapa yang menulis \"The Count of Monte Cristo\"?",
@@ -470,27 +470,27 @@
     "Jules Verne",
     "Gustave Flaubert"
    ],
-   "explanation": "Alexandre Dumas adalah jawaban yang benar."
+   "explanation": "Novel itu ditulis oleh Alexandre Dumas."
   },
   "q4zdspa": {
    "prompt": "Di negara mana kamu menemukan Plitvice Lakes?",
    "options": [
-    "Croatia",
+    "Kroasia",
     "Belgia",
     "Spanyol",
     "Bolivia"
    ],
-   "explanation": "Croatia adalah jawaban yang benar."
+   "explanation": "Danau Plitvice berada di Kroasia."
   },
   "q142hkag": {
    "prompt": "Manakah yang ditulis oleh Jane Austen?",
    "options": [
     "Pride and Prejudice",
     "The Kite Runner",
-    "The Little Prince",
+    "Pangeran Cilik",
     "Twenty Thousand Leagues Under the Seas"
    ],
-   "explanation": "Pride and Prejudice adalah jawaban yang benar."
+   "explanation": "\"Pride and Prejudice\" ditulis oleh Jane Austen."
   },
   "q1gvd1bn": {
    "prompt": "Karya terkenal mana yang dibuat Edward Hopper?",
@@ -500,7 +500,7 @@
     "Mona Lisa",
     "Water Lilies"
    ],
-   "explanation": "Nighthawks adalah jawaban yang benar."
+   "explanation": "Nighthawks adalah karya Edward Hopper."
   },
   "q16w0766": {
    "prompt": "Hidangan mana yang berasal dari Thailand?",
@@ -510,7 +510,7 @@
     "Kung Pao chicken",
     "Goulash"
    ],
-   "explanation": "Pad Thai adalah jawaban yang benar."
+   "explanation": "Pad Thai berasal dari Thailand."
   },
   "qb3pl7v": {
    "prompt": "Minuman apa yang dibuat dari daun teh fermentasi dengan rasa seperti cuka?",
@@ -530,17 +530,17 @@
     "Indonesia",
     "Brasil"
    ],
-   "explanation": "Mesir adalah jawaban yang benar."
+   "explanation": "Falafel berasal dari Mesir."
   },
   "q127b5hd": {
    "prompt": "Enchiladas berasal dari negara mana?",
    "options": [
     "Meksiko",
-    "Hungary",
+    "Hungaria",
     "Nigeria",
     "Venezuela"
    ],
-   "explanation": "Meksiko adalah jawaban yang benar."
+   "explanation": "Enchiladas berasal dari Meksiko."
   },
   "q1m6zot1": {
    "prompt": "Kacang apa yang dipakai untuk marzipan?",
@@ -566,11 +566,11 @@
    "prompt": "Crème brûlée berasal dari negara mana?",
    "options": [
     "Prancis",
-    "Hungary",
+    "Hungaria",
     "Venezuela",
     "Belgia"
    ],
-   "explanation": "Prancis adalah jawaban yang benar."
+   "explanation": "Crème brûlée berasal dari Prancis."
   },
   "q1mnxkqh": {
    "prompt": "Couscous berasal dari negara mana?",
@@ -580,7 +580,7 @@
     "Jerman",
     "Prancis"
    ],
-   "explanation": "Maroko adalah jawaban yang benar."
+   "explanation": "Couscous berasal dari Maroko."
   },
   "qfaqrs7": {
    "prompt": "Hidangan mana yang berasal dari Australia?",
@@ -590,17 +590,17 @@
     "Tom yum",
     "Tzatziki"
    ],
-   "explanation": "Lamington adalah jawaban yang benar."
+   "explanation": "Lamington berasal dari Australia."
   },
   "q1t1w9g5": {
    "prompt": "Bratwurst berasal dari negara mana?",
    "options": [
     "Jerman",
     "Argentina",
-    "kalkun",
+    "Turki",
     "Thailand"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "Bratwurst berasal dari Jerman."
   },
   "q1dcfkv8": {
    "prompt": "Pierogi berasal dari negara mana?",
@@ -610,7 +610,7 @@
     "Selandia Baru",
     "Peru"
    ],
-   "explanation": "Polandia adalah jawaban yang benar."
+   "explanation": "Pierogi berasal dari Polandia."
   },
   "qgtkth0": {
    "prompt": "Hidangan mana yang berasal dari Venezuela?",
@@ -620,7 +620,7 @@
     "Moussaka",
     "Jollof rice"
    ],
-   "explanation": "Arepa adalah jawaban yang benar."
+   "explanation": "Arepa berasal dari Venezuela."
   },
   "q53aq6y": {
    "prompt": "Apa bahan utama pesto tradisional?",
@@ -640,17 +640,17 @@
     "croissant",
     "Risotto"
    ],
-   "explanation": "Jerk chicken adalah jawaban yang benar."
+   "explanation": "Jerk chicken berasal dari Jamaika."
   },
   "qp6dmlv": {
    "prompt": "Laksa berasal dari negara mana?",
    "options": [
     "Malaysia",
-    "kalkun",
-    "Hungary",
+    "Turki",
+    "Hungaria",
     "Belanda"
    ],
-   "explanation": "Malaysia adalah jawaban yang benar."
+   "explanation": "Laksa berasal dari Malaysia."
   },
   "q1cqwxs7": {
    "prompt": "Sayuran apa yang paling sering dipakai untuk acar?",
@@ -670,7 +670,7 @@
     "Belgia",
     "Brasil"
    ],
-   "explanation": "Australia adalah jawaban yang benar."
+   "explanation": "Vegemite on toast berasal dari Australia."
   },
   "q1hb2jvs": {
    "prompt": "Hidangan mana yang berasal dari Selandia Baru?",
@@ -680,7 +680,7 @@
     "Crème brûlée",
     "Pierogi"
    ],
-   "explanation": "Pavlova adalah jawaban yang benar."
+   "explanation": "Pavlova berasal dari Selandia Baru."
   },
   "q188jw8w": {
    "prompt": "Brie adalah jenis makanan apa?",
@@ -710,7 +710,7 @@
     "Ceviche",
     "Couscous"
    ],
-   "explanation": "Khachapuri adalah jawaban yang benar."
+   "explanation": "Khachapuri berasal dari Georgia."
   },
   "q1bxuynp": {
    "prompt": "Apa bahan utama guacamole?",
@@ -726,11 +726,11 @@
    "prompt": "Bánh mì berasal dari negara mana?",
    "options": [
     "Vietnam",
-    "kalkun",
+    "Turki",
     "Ethiopia",
     "Amerika Serikat"
    ],
-   "explanation": "Vietnam adalah jawaban yang benar."
+   "explanation": "Bánh mì berasal dari Vietnam."
   },
   "q1f18sga": {
    "prompt": "Hidangan mana yang berasal dari Malaysia?",
@@ -740,17 +740,17 @@
     "Fondue",
     "Enchiladas"
    ],
-   "explanation": "Laksa adalah jawaban yang benar."
+   "explanation": "Laksa berasal dari Malaysia."
   },
   "q1dldho8": {
    "prompt": "Hidangan mana yang berasal dari Tiongkok?",
    "options": [
-    "Peking duck",
+    "bebek Peking",
     "Hummus",
-    "Waffles (Brussels)",
+    "Wafel (Brussel)",
     "Crème brûlée"
    ],
-   "explanation": "Peking duck adalah jawaban yang benar."
+   "explanation": "bebek Peking berasal dari Tiongkok."
   },
   "q1pnzyr1": {
    "prompt": "Asado berasal dari negara mana?",
@@ -760,7 +760,7 @@
     "Jepang",
     "Selandia Baru"
    ],
-   "explanation": "Argentina adalah jawaban yang benar."
+   "explanation": "Asado berasal dari Argentina."
   },
   "q1yhb81y": {
    "prompt": "Plov berasal dari negara mana?",
@@ -770,7 +770,7 @@
     "Swedia",
     "Jerman"
    ],
-   "explanation": "Uzbekistan adalah jawaban yang benar."
+   "explanation": "Plov berasal dari Uzbekistan."
   },
   "q1p2arku": {
    "prompt": "Buah apa yang dipakai untuk membuat selai jambu?",
@@ -790,7 +790,7 @@
     "Smørrebrød",
     "Gazpacho"
    ],
-   "explanation": "Nasi goreng adalah jawaban yang benar."
+   "explanation": "Nasi goreng berasal dari Indonesia."
   },
   "q1rgubkz": {
    "prompt": "Dari apa minuman Meksiko `agua de jamaica` dibuat?",
@@ -810,7 +810,7 @@
     "Argentina",
     "Spanyol"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Risotto berasal dari Italia."
   },
   "qlgd5w8": {
    "prompt": "Biji apa yang dipakai untuk nasi sushi?",
@@ -826,11 +826,11 @@
    "prompt": "Hidangan mana yang berasal dari Denmark?",
    "options": [
     "Smørrebrød",
-    "Swedish meatballs",
+    "Bakso Swedia",
     "Ramen",
     "Tzatziki"
    ],
-   "explanation": "Smørrebrød adalah jawaban yang benar."
+   "explanation": "Smørrebrød berasal dari Denmark."
   },
   "qat4af4": {
    "prompt": "Lasagne berasal dari negara mana?",
@@ -838,9 +838,9 @@
     "Italia",
     "Prancis",
     "Ethiopia",
-    "Hungary"
+    "Hungaria"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Lasagne berasal dari Italia."
   },
   "q1thxfm6": {
    "prompt": "Jollof rice berasal dari negara mana?",
@@ -850,7 +850,7 @@
     "Kanada",
     "Britania Raya"
    ],
-   "explanation": "Nigeria adalah jawaban yang benar."
+   "explanation": "Jollof rice berasal dari Nigeria."
   },
   "q11azqvk": {
    "prompt": "Hidangan mana yang berasal dari Afrika Selatan?",
@@ -860,7 +860,7 @@
     "Coq au vin",
     "Pho"
    ],
-   "explanation": "Bobotie adalah jawaban yang benar."
+   "explanation": "Bobotie berasal dari Afrika Selatan."
   },
   "q1l8acks": {
    "prompt": "Apa bahan utama hummus?",
@@ -880,7 +880,7 @@
     "Meksiko",
     "Maroko"
    ],
-   "explanation": "Brasil adalah jawaban yang benar."
+   "explanation": "Feijoada berasal dari Brasil."
   },
   "qx8114o": {
    "prompt": "Smørrebrød berasal dari negara mana?",
@@ -890,7 +890,7 @@
     "Thailand",
     "Austria"
    ],
-   "explanation": "Denmark adalah jawaban yang benar."
+   "explanation": "Smørrebrød berasal dari Denmark."
   },
   "q13ghszp": {
    "prompt": "Apa bahan utama kentang goreng tradisional?",
@@ -910,7 +910,7 @@
     "Peru",
     "Austria"
    ],
-   "explanation": "Filipina adalah jawaban yang benar."
+   "explanation": "Adobo berasal dari Filipina."
   },
   "q1rcmgp5": {
    "prompt": "Pão de queijo berasal dari negara mana?",
@@ -920,7 +920,7 @@
     "Tiongkok",
     "Belanda"
    ],
-   "explanation": "Brasil adalah jawaban yang benar."
+   "explanation": "Pão de queijo berasal dari Brasil."
   },
   "q1ykgmme": {
    "prompt": "Paella berasal dari negara mana?",
@@ -930,7 +930,7 @@
     "Austria",
     "Jamaika"
    ],
-   "explanation": "Spanyol adalah jawaban yang benar."
+   "explanation": "Paella berasal dari Spanyol."
   },
   "q1e7wqda": {
    "prompt": "Sauerkraut berasal dari negara mana?",
@@ -940,7 +940,7 @@
     "Uzbekistan",
     "Thailand"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "Sauerkraut berasal dari Jerman."
   },
   "q1xs0zyj": {
    "prompt": "Khachapuri berasal dari negara mana?",
@@ -948,9 +948,9 @@
     "Georgia",
     "Prancis",
     "Yunani",
-    "kalkun"
+    "Turki"
    ],
-   "explanation": "Georgia adalah jawaban yang benar."
+   "explanation": "Khachapuri berasal dari Georgia."
   },
   "q1tkmv0f": {
    "prompt": "Pizza Margherita berasal dari negara mana?",
@@ -960,17 +960,17 @@
     "India",
     "Spanyol"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Pizza Margherita berasal dari Italia."
   },
   "qvtliaj": {
    "prompt": "Baklava berasal dari negara mana?",
    "options": [
-    "kalkun",
+    "Turki",
     "Swedia",
     "Brasil",
     "Swiss"
    ],
-   "explanation": "kalkun adalah jawaban yang benar."
+   "explanation": "Baklava berasal dari Turki."
   },
   "q1jla9u3": {
    "prompt": "Mole poblano berasal dari negara mana?",
@@ -980,7 +980,7 @@
     "Korea Selatan",
     "Filipina"
    ],
-   "explanation": "Meksiko adalah jawaban yang benar."
+   "explanation": "Mole poblano berasal dari Meksiko."
   },
   "q19ioikx": {
    "prompt": "Tiramisu berasal dari negara mana?",
@@ -990,7 +990,7 @@
     "Swedia",
     "Jamaika"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Tiramisu berasal dari Italia."
   },
   "qri006e": {
    "prompt": "Clam chowder berasal dari negara mana?",
@@ -1000,7 +1000,7 @@
     "Ethiopia",
     "Uzbekistan"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Clam chowder berasal dari Amerika Serikat."
   },
   "q9p9ncg": {
    "prompt": "Ganges river mengalir di benua mana?",
@@ -1010,7 +1010,7 @@
     "Eropa",
     "Oseania"
    ],
-   "explanation": "Asia adalah jawaban yang benar."
+   "explanation": "The Ganges berada di Asia."
   },
   "q1d29rf8": {
    "prompt": "Mekong river mengalir di benua mana?",
@@ -1020,7 +1020,7 @@
     "Amerika Selatan",
     "Eropa"
    ],
-   "explanation": "Asia adalah jawaban yang benar."
+   "explanation": "The Mekong berada di Asia."
   },
   "q152hzar": {
    "prompt": "Somalia berada di benua mana?",
@@ -1030,7 +1030,7 @@
     "Oseania",
     "Asia"
    ],
-   "explanation": "Afrika adalah jawaban yang benar."
+   "explanation": "Somalia berada di Afrika."
   },
   "qie80ev": {
    "prompt": "Kota mana yang dikenal sebagai `Big Apple`?",
@@ -1047,10 +1047,10 @@
    "options": [
     "Dakar",
     "Kigali",
-    "Algiers",
+    "Aljir",
     "Abuja"
    ],
-   "explanation": "Dakar adalah jawaban yang benar."
+   "explanation": "Dakar adalah ibu kota Senegal."
   },
   "q15ub51q": {
    "prompt": "Samoa berada di benua mana?",
@@ -1060,37 +1060,37 @@
     "Asia",
     "Eropa"
    ],
-   "explanation": "Oseania adalah jawaban yang benar."
+   "explanation": "Samoa berada di Oseania."
   },
   "qweutef": {
    "prompt": "Apa ibu kota Denmark?",
    "options": [
-    "Copenhagen",
+    "Kopenhagen",
     "Riga",
     "Stockholm",
     "Sarajevo"
    ],
-   "explanation": "Copenhagen adalah jawaban yang benar."
+   "explanation": "Kopenhagen adalah ibu kota Denmark."
   },
   "q1sy6efv": {
    "prompt": "Apa ibu kota Maroko?",
    "options": [
     "Rabat",
     "Maputo",
-    "Algiers",
+    "Aljir",
     "Nairobi"
    ],
-   "explanation": "Rabat adalah jawaban yang benar."
+   "explanation": "Rabat adalah ibu kota Maroko."
   },
   "q1yhcov1": {
    "prompt": "Apa ibu kota Syria?",
    "options": [
-    "Damascus",
+    "Damaskus",
     "Islamabad",
     "New Delhi",
     "Seoul"
    ],
-   "explanation": "Damascus adalah jawaban yang benar."
+   "explanation": "Damaskus adalah ibu kota Syria."
   },
   "q6uefgp": {
    "prompt": "Kenya berada di benua mana?",
@@ -1100,7 +1100,7 @@
     "Eropa",
     "Asia"
    ],
-   "explanation": "Afrika adalah jawaban yang benar."
+   "explanation": "Kenya berada di Afrika."
   },
   "q1hqcxis": {
    "prompt": "Korea Utara berada di benua mana?",
@@ -1110,17 +1110,17 @@
     "Amerika Utara",
     "Eropa"
    ],
-   "explanation": "Asia adalah jawaban yang benar."
+   "explanation": "North Korea berada di Asia."
   },
   "q1rv74h5": {
    "prompt": "Malé adalah ibu kota negara mana?",
    "options": [
-    "Maldives",
+    "Maladewa",
     "Jepang",
     "Lebanon",
     "Afganistan"
    ],
-   "explanation": "Maldives adalah jawaban yang benar."
+   "explanation": "Malé adalah ibu kota Maladewa."
   },
   "q15t8vik": {
    "prompt": "Apa ibu kota Yunani?",
@@ -1130,7 +1130,7 @@
     "Roma",
     "Budapest"
    ],
-   "explanation": "Athena adalah jawaban yang benar."
+   "explanation": "Athena adalah ibu kota Yunani."
   },
   "q1cfxp2g": {
    "prompt": "Loire river mengalir di benua mana?",
@@ -1140,7 +1140,7 @@
     "Asia",
     "Amerika Selatan"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "The Loire berada di Eropa."
   },
   "qjvb8jf": {
    "prompt": "Apa ibu kota Dominican Republic?",
@@ -1150,7 +1150,7 @@
     "Kingston",
     "Nassau"
    ],
-   "explanation": "Santo Domingo adalah jawaban yang benar."
+   "explanation": "Santo Domingo adalah ibu kota Republik Dominika."
   },
   "qkgtyvw": {
    "prompt": "Copenhagen adalah ibu kota negara mana?",
@@ -1160,27 +1160,27 @@
     "Spanyol",
     "Italia"
    ],
-   "explanation": "Denmark adalah jawaban yang benar."
+   "explanation": "Kopenhagen adalah ibu kota Denmark."
   },
   "qpky4u1": {
    "prompt": "Baghdad adalah ibu kota negara mana?",
    "options": [
     "Irak",
-    "United Arab Emirates",
+    "Uni Emirat Arab",
     "Arab Saudi",
     "Laos"
    ],
-   "explanation": "Irak adalah jawaban yang benar."
+   "explanation": "Baghdad adalah ibu kota Irak."
   },
   "q172lfhd": {
    "prompt": "Apa ibu kota Serbia?",
    "options": [
-    "Belgrade",
+    "Beograd",
     "Dublin",
     "Berlin",
     "Tallinn"
    ],
-   "explanation": "Belgrade adalah jawaban yang benar."
+   "explanation": "Beograd adalah ibu kota Serbia."
   },
   "q1sexerp": {
    "prompt": "Yangtze river mengalir di benua mana?",
@@ -1190,17 +1190,17 @@
     "Amerika Selatan",
     "Afrika"
    ],
-   "explanation": "Asia adalah jawaban yang benar."
+   "explanation": "The Yangtze berada di Asia."
   },
   "q1oqkcqe": {
    "prompt": "Apa ibu kota Venezuela?",
    "options": [
-    "Caracas",
+    "Karakas",
     "Lima",
-    "Bogotá",
+    "Bogota",
     "Paramaribo"
    ],
-   "explanation": "Caracas adalah jawaban yang benar."
+   "explanation": "Karakas adalah ibu kota Venezuela."
   },
   "qplzfou": {
    "prompt": "Apa ibu kota Bulgaria?",
@@ -1210,7 +1210,7 @@
     "Ljubljana",
     "Paris"
    ],
-   "explanation": "Sofia adalah jawaban yang benar."
+   "explanation": "Sofia adalah ibu kota Bulgaria."
   },
   "qf0ks9m": {
    "prompt": "Amerika Serikat berada di benua mana?",
@@ -1220,17 +1220,17 @@
     "Eropa",
     "Amerika Selatan"
    ],
-   "explanation": "Amerika Utara adalah jawaban yang benar."
+   "explanation": "Amerika Serikat berada di Amerika Utara."
   },
   "q14o3kzz": {
    "prompt": "Apa ibu kota Iran?",
    "options": [
-    "Tehran",
+    "Teheran",
     "Beirut",
     "Phnom Penh",
     "Dhaka"
    ],
-   "explanation": "Tehran adalah jawaban yang benar."
+   "explanation": "Teheran adalah ibu kota Iran."
   },
   "qmm01jv": {
    "prompt": "Kigali adalah ibu kota negara mana?",
@@ -1238,9 +1238,9 @@
     "Rwanda",
     "Ethiopia",
     "Zambia",
-    "Cameroon"
+    "Kamerun"
    ],
-   "explanation": "Rwanda adalah jawaban yang benar."
+   "explanation": "Kigali adalah ibu kota Rwanda."
   },
   "qn4fvsg": {
    "prompt": "Tokyo adalah ibu kota negara mana?",
@@ -1250,7 +1250,7 @@
     "Mongolia",
     "Afganistan"
    ],
-   "explanation": "Jepang adalah jawaban yang benar."
+   "explanation": "Tokyo adalah ibu kota Jepang."
   },
   "qi72tak": {
    "prompt": "Croatia berada di benua mana?",
@@ -1260,7 +1260,7 @@
     "Amerika Selatan",
     "Afrika"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "Kroasia berada di Eropa."
   },
   "q168owdw": {
    "prompt": "Namibia berada di benua mana?",
@@ -1270,7 +1270,7 @@
     "Eropa",
     "Amerika Selatan"
    ],
-   "explanation": "Afrika adalah jawaban yang benar."
+   "explanation": "Namibia berada di Afrika."
   },
   "q1ffpjbt": {
    "prompt": "Britania Raya berada di benua mana?",
@@ -1280,7 +1280,7 @@
     "Amerika Utara",
     "Asia"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "Britania Raya berada di Eropa."
   },
   "q19xp36b": {
    "prompt": "Kyiv adalah ibu kota negara mana?",
@@ -1288,9 +1288,9 @@
     "Ukraina",
     "Serbia",
     "Albania",
-    "Bosnia and Herzegovina"
+    "Bosnia dan Herzegovina"
    ],
-   "explanation": "Ukraina adalah jawaban yang benar."
+   "explanation": "Kyiv adalah ibu kota Ukraina."
   },
   "q1w10t80": {
    "prompt": "Apa ibu kota Malta?",
@@ -1298,9 +1298,9 @@
     "Valletta",
     "Bratislava",
     "Bern",
-    "Bucharest"
+    "Bukares"
    ],
-   "explanation": "Valletta adalah jawaban yang benar."
+   "explanation": "Valletta adalah ibu kota Malta."
   },
   "qe4jeah": {
    "prompt": "Seine river mengalir di benua mana?",
@@ -1310,7 +1310,7 @@
     "Oseania",
     "Afrika"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "The Seine berada di Eropa."
   },
   "qzdbzjw": {
    "prompt": "Danau mana yang terbesar di dunia menurut luas?",
@@ -1338,9 +1338,9 @@
     "Washington, D.C.",
     "Kingston",
     "Havana",
-    "Mexico City"
+    "Kota Meksiko"
    ],
-   "explanation": "Washington, D.C. adalah jawaban yang benar."
+   "explanation": "Washington, D.C. adalah ibu kota Amerika Serikat."
   },
   "qv4jwud": {
    "prompt": "Apa ibu kota Peru?",
@@ -1350,7 +1350,7 @@
     "Georgetown",
     "Quito"
    ],
-   "explanation": "Lima adalah jawaban yang benar."
+   "explanation": "Lima adalah ibu kota Peru."
   },
   "q1o69iqa": {
    "prompt": "Algeria berada di benua mana?",
@@ -1360,7 +1360,7 @@
     "Oseania",
     "Amerika Selatan"
    ],
-   "explanation": "Afrika adalah jawaban yang benar."
+   "explanation": "Aljazair berada di Afrika."
   },
   "q1jvm5ni": {
    "prompt": "Korea Selatan berada di benua mana?",
@@ -1370,7 +1370,7 @@
     "Eropa",
     "Amerika Utara"
    ],
-   "explanation": "Asia adalah jawaban yang benar."
+   "explanation": "Korea Selatan berada di Asia."
   },
   "q115vrgu": {
    "prompt": "Apa ibu kota Zimbabwe?",
@@ -1380,17 +1380,17 @@
     "Tripoli",
     "Abuja"
    ],
-   "explanation": "Harare adalah jawaban yang benar."
+   "explanation": "Harare adalah ibu kota Zimbabwe."
   },
   "q1ccys1l": {
    "prompt": "Apa ibu kota Belarus?",
    "options": [
     "Minsk",
-    "Prague",
+    "Praha",
     "Stockholm",
-    "Bucharest"
+    "Bukares"
    ],
-   "explanation": "Minsk adalah jawaban yang benar."
+   "explanation": "Minsk adalah ibu kota Belarus."
   },
   "qt1s5b8": {
    "prompt": "Venesia terkenal dengan kanal-kanalnya. Di negara mana ia berada?",
@@ -1410,7 +1410,7 @@
     "Dodoma",
     "Dakar"
    ],
-   "explanation": "Abuja adalah jawaban yang benar."
+   "explanation": "Abuja adalah ibu kota Nigeria."
   },
   "q1ywxkyy": {
    "prompt": "Apa ibu kota Myanmar?",
@@ -1420,7 +1420,7 @@
     "Hanoi",
     "Seoul"
    ],
-   "explanation": "Naypyidaw adalah jawaban yang benar."
+   "explanation": "Naypyidaw adalah ibu kota Myanmar."
   },
   "q3xe4oe": {
    "prompt": "Apa ibu kota Rusia?",
@@ -1430,7 +1430,7 @@
     "Yerevan",
     "Tbilisi"
    ],
-   "explanation": "Moskwa adalah jawaban yang benar."
+   "explanation": "Moskwa adalah ibu kota Rusia."
   },
   "q1bkhe1h": {
    "prompt": "Kathmandu adalah ibu kota negara mana?",
@@ -1440,7 +1440,7 @@
     "Kamboja",
     "Pakistan"
    ],
-   "explanation": "Nepal adalah jawaban yang benar."
+   "explanation": "Kathmandu adalah ibu kota Nepal."
   },
   "q1f593pp": {
    "prompt": "Apa ibu kota Uzbekistan?",
@@ -1450,7 +1450,7 @@
     "Hanoi",
     "Phnom Penh"
    ],
-   "explanation": "Tashkent adalah jawaban yang benar."
+   "explanation": "Tashkent adalah ibu kota Uzbekistan."
   },
   "qyr27ek": {
    "prompt": "Jerman berada di benua mana?",
@@ -1460,17 +1460,17 @@
     "Amerika Selatan",
     "Afrika"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "Jerman berada di Eropa."
   },
   "qbrr6v7": {
    "prompt": "Harare adalah ibu kota negara mana?",
    "options": [
     "Zimbabwe",
-    "Cameroon",
-    "Algeria",
+    "Kamerun",
+    "Aljazair",
     "Tanzania"
    ],
-   "explanation": "Zimbabwe adalah jawaban yang benar."
+   "explanation": "Harare adalah ibu kota Zimbabwe."
   },
   "qgyna9z": {
    "prompt": "Slovakia berada di benua mana?",
@@ -1480,7 +1480,7 @@
     "Afrika",
     "Asia"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "Slovakia berada di Eropa."
   },
   "q1szaiv4": {
    "prompt": "Yunani berada di benua mana?",
@@ -1490,7 +1490,7 @@
     "Amerika Selatan",
     "Oseania"
    ],
-   "explanation": "Eropa adalah jawaban yang benar."
+   "explanation": "Yunani berada di Eropa."
   },
   "qes5s1b": {
    "prompt": "Danau mana yang terbesar di Afrika menurut luas?",
@@ -1515,22 +1515,22 @@
   "q1mjgey7": {
    "prompt": "Mata uang apa yang dipakai di Uruguay?",
    "options": [
-    "Uruguayan peso",
-    "Paraguayan guaraní",
-    "Surinamese dollar",
-    "Argentine peso"
+    "Peso Uruguay",
+    "Guarani Paraguai",
+    "Dolar Suriname",
+    "Peso Argentina"
    ],
-   "explanation": "Uruguayan peso adalah jawaban yang benar."
+   "explanation": "Uruguay menggunakan Peso Uruguay."
   },
   "q1xbw02y": {
    "prompt": "Mata uang apa yang dipakai di Costa Rica?",
    "options": [
-    "Costa Rican colón",
-    "Canadian dollar",
-    "Cuban peso",
-    "Mexican peso"
+    "Colón Kosta Rika",
+    "Dolar Kanada",
+    "Peso Kuba",
+    "Peso Meksiko"
    ],
-   "explanation": "Costa Rican colón adalah jawaban yang benar."
+   "explanation": "Costa Rica menggunakan Colón Kosta Rika."
   },
   "q17ajb6e": {
    "prompt": "Berapa sisi yang dimiliki segi enam?",
@@ -1550,17 +1550,17 @@
     "XCVIII",
     "XLIX"
    ],
-   "explanation": "XCIX adalah jawaban yang benar."
+   "explanation": "99 ditulis XCIX."
   },
   "q1imeaj1": {
    "prompt": "Mata uang apa yang dipakai di Slovakia?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Ukrainian hryvnia",
-    "Swedish krona"
+    "Denar Makedonia",
+    "Hryvnia Ukraina",
+    "Krona Swedia"
    ],
-   "explanation": "Euro adalah jawaban yang benar."
+   "explanation": "Slovakia memakai Euro."
   },
   "qnyxc66": {
    "prompt": "Angka Romawi IX adalah berapa?",
@@ -1580,7 +1580,7 @@
     "India",
     "Vietnam"
    ],
-   "explanation": "Irak adalah jawaban yang benar."
+   "explanation": "Irak memakai Iraqi dinar."
   },
   "qbrfcwj": {
    "prompt": "Bagaimana menulis 500 dalam angka Romawi?",
@@ -1590,7 +1590,7 @@
     "DC",
     "CD"
    ],
-   "explanation": "D adalah jawaban yang benar."
+   "explanation": "500 ditulis D."
   },
   "q1qsieuo": {
    "prompt": "Danish krone adalah mata uang negara mana?",
@@ -1600,27 +1600,27 @@
     "Irlandia",
     "Malta"
    ],
-   "explanation": "Denmark adalah jawaban yang benar."
+   "explanation": "Denmark memakai Krone Denmark."
   },
   "qsra3nc": {
    "prompt": "Mata uang apa yang dipakai di Swiss?",
    "options": [
-    "Swiss franc",
-    "Convertible mark",
-    "Belarusian ruble",
-    "Pound sterling"
+    "Franc Swiss",
+    "Mark konvertibel",
+    "Rubel Belarus",
+    "pound sterling"
    ],
-   "explanation": "Swiss franc adalah jawaban yang benar."
+   "explanation": "Swiss memakai Franc Swiss."
   },
   "q14yghkj": {
    "prompt": "Mata uang apa yang dipakai di Uzbekistan?",
    "options": [
-    "Uzbekistani som",
-    "Burmese kyat",
-    "South Korean won",
+    "Som Uzbekistan",
+    "Kyat Myanmar",
+    "won Korea Selatan",
     "Renminbi (yuan)"
    ],
-   "explanation": "Uzbekistani som adalah jawaban yang benar."
+   "explanation": "Uzbekistan menggunakan Som Uzbekistan."
   },
   "q1em4wud": {
    "prompt": "Planet apa yang terbesar di tata surya kita?",
@@ -1640,57 +1640,57 @@
     "XXXIX",
     "XXXIV"
    ],
-   "explanation": "XXIX adalah jawaban yang benar."
+   "explanation": "29 ditulis XXIX."
   },
   "qdhd688": {
    "prompt": "Maldivian rufiyaa adalah mata uang negara mana?",
    "options": [
-    "Maldives",
+    "Maladewa",
     "Thailand",
     "Laos",
     "Malaysia"
    ],
-   "explanation": "Maldives adalah jawaban yang benar."
+   "explanation": "Maladewa memakai Maldivian rufiyaa."
   },
   "qke83o3": {
    "prompt": "Mata uang apa yang dipakai di Jepang?",
    "options": [
-    "Japanese yen",
-    "Burmese kyat",
-    "Lebanese pound",
-    "South Korean won"
+    "Yen Jepang",
+    "Kyat Myanmar",
+    "Pound Lebanon",
+    "won Korea Selatan"
    ],
-   "explanation": "Japanese yen adalah jawaban yang benar."
+   "explanation": "Jepang memakai Yen Jepang."
   },
   "q1rrjnxk": {
    "prompt": "Nigerian naira adalah mata uang negara mana?",
    "options": [
     "Nigeria",
-    "Mozambique",
+    "Mozambik",
     "Libya",
     "Tunisia"
    ],
-   "explanation": "Nigeria adalah jawaban yang benar."
+   "explanation": "Nigeria memakai Nigerian naira."
   },
   "q179uqdm": {
    "prompt": "Mata uang apa yang dipakai di Nicaragua?",
    "options": [
-    "Nicaraguan córdoba",
-    "Trinidad and Tobago dollar",
-    "Cuban peso",
-    "Bahamian dollar"
+    "Córdoba Nikaragua",
+    "dolar Trinidad dan Tobago",
+    "Peso Kuba",
+    "Dolar Bahama"
    ],
-   "explanation": "Nicaraguan córdoba adalah jawaban yang benar."
+   "explanation": "Nikaragua menggunakan Córdoba Nikaragua."
   },
   "q7gq9mg": {
    "prompt": "Mata uang apa yang dipakai di Yunani?",
    "options": [
     "Euro",
-    "Ukrainian hryvnia",
-    "Belarusian ruble",
-    "Danish krone"
+    "Hryvnia Ukraina",
+    "Rubel Belarus",
+    "Krone Denmark"
    ],
-   "explanation": "Euro adalah jawaban yang benar."
+   "explanation": "Yunani memakai Euro."
   },
   "qbaqc9r": {
    "prompt": "Berapa buah bidak di papan catur saat permainan dimulai?",
@@ -1726,21 +1726,21 @@
    "prompt": "Mata uang apa yang dipakai di Belanda?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Czech koruna",
-    "Moldovan leu"
+    "Denar Makedonia",
+    "Koruna Ceko",
+    "Leu Moldova"
    ],
-   "explanation": "Euro adalah jawaban yang benar."
+   "explanation": "Belanda memakai Euro."
   },
   "q1lu42a2": {
    "prompt": "Mata uang apa yang dipakai di Bosnia and Herzegovina?",
    "options": [
-    "Convertible mark",
-    "Hungarian forint",
-    "Icelandic króna",
-    "Moldovan leu"
+    "Mark konvertibel",
+    "Forint Hungaria",
+    "Krona Islandia",
+    "Leu Moldova"
    ],
-   "explanation": "Convertible mark adalah jawaban yang benar."
+   "explanation": "Bosnia dan Herzegovina menggunakan Mark konvertibel."
   },
   "q13a4k6s": {
    "prompt": "Mana yang lebih berat: satu kilogram bulu atau satu kilogram batu?",
@@ -1765,12 +1765,12 @@
   "q1o7ir4u": {
    "prompt": "Mata uang apa yang dipakai di Algeria?",
    "options": [
-    "Algerian dinar",
-    "Ethiopian birr",
-    "Botswana pula",
-    "Namibian dollar"
+    "Dinar Aljazair",
+    "Birr Ethiopia",
+    "Pula Botswana",
+    "Dolar Namibia"
    ],
-   "explanation": "Algerian dinar adalah jawaban yang benar."
+   "explanation": "Aljazair menggunakan Dinar Aljazair."
   },
   "q1w2gxzo": {
    "prompt": "Mexican peso adalah mata uang negara mana?",
@@ -1778,9 +1778,9 @@
     "Meksiko",
     "Kuba",
     "Honduras",
-    "Nicaragua"
+    "Nikaragua"
    ],
-   "explanation": "Meksiko adalah jawaban yang benar."
+   "explanation": "Meksiko memakai Peso Meksiko."
   },
   "qt2azjc": {
    "prompt": "Angka Romawi XLIV adalah berapa?",
@@ -1795,12 +1795,12 @@
   "qdzjws1": {
    "prompt": "Mata uang apa yang dipakai di Madagascar?",
    "options": [
-    "Malagasy ariary",
-    "Mozambican metical",
-    "Ugandan shilling",
-    "Zambian kwacha"
+    "Ariary Madagaskar",
+    "Metical Mozambik",
+    "shilling Uganda",
+    "Kwacha Zambia"
    ],
-   "explanation": "Malagasy ariary adalah jawaban yang benar."
+   "explanation": "Madagaskar menggunakan Ariary Madagaskar."
   },
   "q1afvuna": {
    "prompt": "Berapa angka nol dalam satu juta?",
@@ -1815,12 +1815,12 @@
   "q58ji40": {
    "prompt": "Mata uang apa yang dipakai di Malaysia?",
    "options": [
-    "Malaysian ringgit",
-    "Cambodian riel",
-    "Sri Lankan rupee",
-    "Burmese kyat"
+    "Ringgit Malaysia",
+    "Riel Kamboja",
+    "rupee Sri Lanka",
+    "Kyat Myanmar"
    ],
-   "explanation": "Malaysian ringgit adalah jawaban yang benar."
+   "explanation": "Malaysia menggunakan Ringgit Malaysia."
   },
   "q1gn0ixn": {
    "prompt": "Libyan dinar adalah mata uang negara mana?",
@@ -1828,9 +1828,9 @@
     "Libya",
     "Tanzania",
     "Mesir",
-    "Madagascar"
+    "Madagaskar"
    ],
-   "explanation": "Libya adalah jawaban yang benar."
+   "explanation": "Libya memakai Libyan dinar."
   },
   "q1aegvn5": {
    "prompt": "Apa nama garis imajiner di tengah Bumi?",
@@ -1856,11 +1856,11 @@
    "prompt": "Mata uang apa yang dipakai di Albania?",
    "options": [
     "Lek Albania",
-    "Czech koruna",
-    "Danish krone",
-    "Convertible mark"
+    "Koruna Ceko",
+    "Krone Denmark",
+    "Mark konvertibel"
    ],
-   "explanation": "Lek Albania adalah jawaban yang benar."
+   "explanation": "Albania memakai Lek Albania."
   },
   "q1s4p5ee": {
    "prompt": "Berapa sisi yang dimiliki segi lima?",
@@ -1875,12 +1875,12 @@
   "qi9dpa1": {
    "prompt": "Mata uang apa yang dipakai di Uganda?",
    "options": [
-    "Ugandan shilling",
-    "Moroccan dirham",
-    "Botswana pula",
-    "Tunisian dinar"
+    "shilling Uganda",
+    "Dirham Maroko",
+    "Pula Botswana",
+    "Dinar Tunisia"
    ],
-   "explanation": "Ugandan shilling adalah jawaban yang benar."
+   "explanation": "Uganda memakai shilling Uganda."
   },
   "q1opadjg": {
    "prompt": "Bagaimana menulis 150 dalam angka Romawi?",
@@ -1890,7 +1890,7 @@
     "CLX",
     "CXL"
    ],
-   "explanation": "CL adalah jawaban yang benar."
+   "explanation": "150 ditulis CL."
   },
   "q22nbc6": {
    "prompt": "Bagaimana menulis 19 dalam angka Romawi?",
@@ -1900,7 +1900,7 @@
     "IX",
     "XVIII"
    ],
-   "explanation": "XIX adalah jawaban yang benar."
+   "explanation": "19 ditulis XIX."
   },
   "qgy1hp4": {
    "prompt": "Bagaimana menulis 40 dalam angka Romawi?",
@@ -1910,7 +1910,7 @@
     "XXXIX",
     "XXX"
    ],
-   "explanation": "XL adalah jawaban yang benar."
+   "explanation": "40 ditulis XL."
   },
   "q1eeez8p": {
    "prompt": "Angka Romawi D adalah berapa?",
@@ -1930,7 +1930,7 @@
     "Kenya",
     "Zambia"
    ],
-   "explanation": "Mesir adalah jawaban yang benar."
+   "explanation": "Mesir memakai Egyptian pound."
   },
   "q1l0yu9b": {
    "prompt": "Bagaimana menulis 50 dalam angka Romawi?",
@@ -1940,7 +1940,7 @@
     "C",
     "XL"
    ],
-   "explanation": "L adalah jawaban yang benar."
+   "explanation": "50 ditulis L."
   },
   "q1jpa1fd": {
    "prompt": "Zambian kwacha adalah mata uang negara mana?",
@@ -1950,7 +1950,7 @@
     "Rwanda",
     "Afrika Selatan"
    ],
-   "explanation": "Zambia adalah jawaban yang benar."
+   "explanation": "Zambia memakai Kwacha Zambia."
   },
   "qdelc65": {
    "prompt": "Bagaimana menulis 12 dalam angka Romawi?",
@@ -1960,7 +1960,7 @@
     "XXII",
     "XIII"
    ],
-   "explanation": "XII adalah jawaban yang benar."
+   "explanation": "12 ditulis XII."
   },
   "q1jj2rx7": {
    "prompt": "Berapa 25 × 25?",
@@ -1970,7 +1970,7 @@
     "674",
     "624"
    ],
-   "explanation": "625 adalah jawaban yang benar."
+   "explanation": "25 kuadrat adalah 625."
   },
   "q1bv9jsb": {
    "prompt": "Angka Romawi MM adalah berapa?",
@@ -2000,7 +2000,7 @@
     "Pakistan",
     "Myanmar"
    ],
-   "explanation": "Afganistan adalah jawaban yang benar."
+   "explanation": "Afganistan memakai Afghan afghani."
   },
   "q14lcerf": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Queen Victoria?",
@@ -2010,27 +2010,27 @@
     "Venezuela",
     "Amerika Serikat"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Queen Victoria adalah tokoh penting dalam sejarah Britania Raya."
   },
   "qys2la1": {
-   "prompt": "Pada tahun berapa: The first successful Mount Everest summit (Hillary and Norgay)?",
+   "prompt": "Pada tahun berapa pendakian sukses pertama Gunung Everest oleh Hillary dan Norgay terjadi?",
    "options": [
     "1953",
     "1943",
     "1952",
     "1948"
    ],
-   "explanation": "1953 adalah jawaban yang benar."
+   "explanation": "Pendakian sukses pertama terjadi pada 1953."
   },
   "qg2285z": {
-   "prompt": "Pada tahun berapa: The Panama Canal opened?",
+   "prompt": "Pada tahun berapa Terusan Panama dibuka?",
    "options": [
     "1914",
     "1917",
     "1904",
     "1919"
    ],
-   "explanation": "1914 adalah jawaban yang benar."
+   "explanation": "Terusan Panama dibuka pada 1914."
   },
   "q1ckyv81": {
    "prompt": "Siapa wanita pertama yang memenangkan Hadiah Nobel?",
@@ -2050,7 +2050,7 @@
     "Jepang",
     "Meksiko"
    ],
-   "explanation": "Portugal adalah jawaban yang benar."
+   "explanation": "Vasco da Gama adalah tokoh penting dalam sejarah Portugal."
   },
   "qpy7qum": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Robert the Bruce?",
@@ -2060,17 +2060,17 @@
     "Spanyol",
     "Ethiopia"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Robert the Bruce adalah tokoh penting dalam sejarah Britania Raya."
   },
   "q1kszvwv": {
-   "prompt": "Pada tahun berapa: Christopher Columbus first reached the Americas?",
+   "prompt": "Pada tahun berapa Christopher Columbus pertama kali mencapai Amerika?",
    "options": [
     "1492",
     "1491",
     "1512",
     "1495"
    ],
-   "explanation": "1492 adalah jawaban yang benar."
+   "explanation": "Christopher Columbus mencapai Amerika pada 1492."
   },
   "qixy5eb": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Ramesses II?",
@@ -2080,17 +2080,17 @@
     "Jepang",
     "Irlandia"
    ],
-   "explanation": "Mesir adalah jawaban yang benar."
+   "explanation": "Ramesses II adalah tokoh penting dalam sejarah Mesir."
   },
   "qntzumi": {
-   "prompt": "Pada tahun berapa: The Great Fire of London broke out?",
+   "prompt": "Pada tahun berapa Kebakaran Besar London terjadi?",
    "options": [
     "1666",
     "1669",
     "1676",
     "1646"
    ],
-   "explanation": "1666 adalah jawaban yang benar."
+   "explanation": "Kebakaran Besar London terjadi pada 1666."
   },
   "q145eg6q": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Winston Churchill?",
@@ -2098,9 +2098,9 @@
     "Britania Raya",
     "Peru",
     "Meksiko",
-    "kalkun"
+    "Turki"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Winston Churchill adalah tokoh penting dalam sejarah Britania Raya."
   },
   "q46j3jc": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Florence Nightingale?",
@@ -2110,7 +2110,7 @@
     "Irlandia",
     "Spanyol"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Florence Nightingale adalah tokoh penting dalam sejarah Britania Raya."
   },
   "q96y4v1": {
    "prompt": "Tokoh sejarah mana yang paling terkait dengan Ghana masa kini?",
@@ -2120,7 +2120,7 @@
     "Genghis Khan",
     "Nelson Mandela"
    ],
-   "explanation": "Kwame Nkrumah adalah jawaban yang benar."
+   "explanation": "Kwame Nkrumah adalah tokoh terkenal dalam sejarah Ghana."
   },
   "q5cwxqz": {
    "prompt": "Siapa yang menciptakan mesin cetak praktis pertama di Eropa?",
@@ -2140,17 +2140,17 @@
     "1818",
     "1812"
    ],
-   "explanation": "1815 adalah jawaban yang benar."
+   "explanation": "Peristiwa itu terjadi pada 1815."
   },
   "q1xfbvq3": {
-   "prompt": "Pada tahun berapa: The Black Death reached Europe (c.)?",
+   "prompt": "Pada tahun berapa Maut Hitam kira-kira sampai ke Eropa?",
    "options": [
     "1347",
     "1367",
     "1337",
     "1357"
    ],
-   "explanation": "1347 adalah jawaban yang benar."
+   "explanation": "Maut Hitam sampai ke Eropa sekitar 1347."
   },
   "qqoq2rn": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Confucius?",
@@ -2160,7 +2160,7 @@
     "Ethiopia",
     "Argentina"
    ],
-   "explanation": "Tiongkok adalah jawaban yang benar."
+   "explanation": "Confucius adalah tokoh penting dalam sejarah Tiongkok."
   },
   "q1jz67iu": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Amelia Earhart?",
@@ -2170,7 +2170,7 @@
     "Rusia",
     "Irlandia"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Amelia Earhart adalah tokoh penting dalam sejarah Amerika Serikat."
   },
   "q1sawtzw": {
    "prompt": "Pada tahun berapa: Gutenberg's printing press began printing the Bible (c.)?",
@@ -2180,7 +2180,7 @@
     "1458",
     "1475"
    ],
-   "explanation": "1455 adalah jawaban yang benar."
+   "explanation": "Peristiwa itu terjadi pada 1455."
   },
   "q64brxl": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Abraham Lincoln?",
@@ -2190,27 +2190,27 @@
     "Argentina",
     "Peru"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Abraham Lincoln adalah tokoh penting dalam sejarah Amerika Serikat."
   },
   "qpmlzp9": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Mustafa Kemal Atatürk?",
    "options": [
-    "kalkun",
+    "Turki",
     "Peru",
     "Britania Raya",
     "Amerika Serikat"
    ],
-   "explanation": "kalkun adalah jawaban yang benar."
+   "explanation": "Mustafa Kemal Atatürk adalah tokoh penting dalam sejarah Turki."
   },
   "qz01mwa": {
-   "prompt": "Pada tahun berapa: The Suez Canal opened?",
+   "prompt": "Pada tahun berapa Terusan Suez dibuka?",
    "options": [
     "1869",
     "1889",
     "1866",
     "1864"
    ],
-   "explanation": "1869 adalah jawaban yang benar."
+   "explanation": "Terusan Suez dibuka pada 1869."
   },
   "qvisjfy": {
    "prompt": "Siapa yang melukis langit-langit Kapel Sistina?",
@@ -2240,7 +2240,7 @@
     "Marco Polo",
     "Montezuma II"
    ],
-   "explanation": "Jomo Kenyatta adalah jawaban yang benar."
+   "explanation": "Jomo Kenyatta adalah tokoh terkenal dalam sejarah Kenya."
   },
   "qttt2kc": {
    "prompt": "Ratu Mesir mana yang bersekutu dengan Julius Caesar dan Mark Antony?",
@@ -2253,24 +2253,24 @@
    "explanation": "Cleopatra VII adalah penguasa Ptolemaik terakhir yang aktif."
   },
   "qia72ne": {
-   "prompt": "Pada tahun berapa: The Wall Street Crash began?",
+   "prompt": "Pada tahun berapa kejatuhan Wall Street dimulai?",
    "options": [
     "1929",
     "1939",
     "1928",
     "1934"
    ],
-   "explanation": "1929 adalah jawaban yang benar."
+   "explanation": "Kejatuhan Wall Street dimulai pada 1929."
   },
   "qk5tqnz": {
-   "prompt": "Pada tahun berapa: The telephone was patented by Bell?",
+   "prompt": "Pada tahun berapa Bell mematenkan telepon?",
    "options": [
     "1876",
     "1896",
     "1873",
     "1866"
    ],
-   "explanation": "1876 adalah jawaban yang benar."
+   "explanation": "Bell mematenkan telepon pada 1876."
   },
   "q1fhdo4w": {
    "prompt": "Peradaban kuno mana yang membangun piramida Giza?",
@@ -2300,7 +2300,7 @@
     "34",
     "89"
    ],
-   "explanation": "79 adalah jawaban yang benar."
+   "explanation": "Peristiwa itu terjadi pada 79."
   },
   "qvl0xy0": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Marco Polo?",
@@ -2310,7 +2310,7 @@
     "India",
     "Kenya"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Marco Polo adalah tokoh penting dalam sejarah Italia."
   },
   "q10yr0rt": {
    "prompt": "Kaisar Mughal mana yang membangun Taj Mahal?",
@@ -2323,14 +2323,14 @@
    "explanation": "Dibangun untuk mengenang Mumtaz Mahal."
   },
   "q1ev41dy": {
-   "prompt": "Pada tahun berapa: The Boston Tea Party took place?",
+   "prompt": "Pada tahun berapa Boston Tea Party terjadi?",
    "options": [
     "1773",
     "1776",
     "1753",
     "1778"
    ],
-   "explanation": "1773 adalah jawaban yang benar."
+   "explanation": "Boston Tea Party terjadi pada 1773."
   },
   "qgcmr3t": {
    "prompt": "Siapa perdana menteri Britania untuk sebagian besar Perang Dunia II?",
@@ -2343,14 +2343,14 @@
    "explanation": "Churchill memimpin dari 1940 hingga 1945."
   },
   "q1y2wxu": {
-   "prompt": "Pada tahun berapa: The French Revolution began (storming of the Bastille)?",
+   "prompt": "Pada tahun berapa Revolusi Prancis dimulai dengan penyerbuan Bastille?",
    "options": [
     "1789",
     "1794",
     "1769",
     "1792"
    ],
-   "explanation": "1789 adalah jawaban yang benar."
+   "explanation": "Revolusi Prancis dimulai pada 1789."
   },
   "q1h50bme": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Shaka Zulu?",
@@ -2358,9 +2358,9 @@
     "Afrika Selatan",
     "Portugal",
     "Jerman",
-    "kalkun"
+    "Turki"
    ],
-   "explanation": "Afrika Selatan adalah jawaban yang benar."
+   "explanation": "Shaka Zulu adalah tokoh penting dalam sejarah Afrika Selatan."
   },
   "q89sdm": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Leonardo da Vinci?",
@@ -2370,27 +2370,27 @@
     "Peru",
     "Ghana"
    ],
-   "explanation": "Italia adalah jawaban yang benar."
+   "explanation": "Leonardo da Vinci adalah tokoh penting dalam sejarah Italia."
   },
   "q16j183n": {
    "prompt": "Tokoh sejarah mana yang paling terkait dengan Rusia masa kini?",
    "options": [
-    "Catherine the Great",
+    "Yekaterina yang Agung",
     "Simón Bolívar",
     "Frida Kahlo",
     "Shaka Zulu"
    ],
-   "explanation": "Catherine the Great adalah jawaban yang benar."
+   "explanation": "Yekaterina yang Agung adalah tokoh terkenal dalam sejarah Rusia."
   },
   "q1ha4181": {
-   "prompt": "Pada tahun berapa: The World Wide Web was proposed by Tim Berners-Lee?",
+   "prompt": "Pada tahun berapa Tim Berners-Lee mengusulkan World Wide Web?",
    "options": [
     "1989",
     "2009",
     "1986",
     "1979"
    ],
-   "explanation": "1989 adalah jawaban yang benar."
+   "explanation": "Tim Berners-Lee mengusulkan World Wide Web pada 1989."
   },
   "q1531uin": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Frida Kahlo?",
@@ -2400,7 +2400,7 @@
     "Irlandia",
     "Italia"
    ],
-   "explanation": "Meksiko adalah jawaban yang benar."
+   "explanation": "Frida Kahlo adalah tokoh penting dalam sejarah Meksiko."
   },
   "q1ls36ye": {
    "prompt": "Pada tahun berapa: Martin Luther King Jr. gave his \"I Have a Dream\" speech?",
@@ -2410,7 +2410,7 @@
     "1953",
     "1943"
    ],
-   "explanation": "1963 adalah jawaban yang benar."
+   "explanation": "Peristiwa itu terjadi pada 1963."
   },
   "qjl2bax": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Kwame Nkrumah?",
@@ -2420,7 +2420,7 @@
     "Jepang",
     "Mesir"
    ],
-   "explanation": "Ghana adalah jawaban yang benar."
+   "explanation": "Kwame Nkrumah adalah tokoh penting dalam sejarah Ghana."
   },
   "q3trwdw": {
    "prompt": "Tembok apa yang dibangun untuk melindungi negara-negara Tiongkok dari invasi utara?",
@@ -2440,7 +2440,7 @@
     "Amelia Earhart",
     "Mahatma Gandhi"
    ],
-   "explanation": "Simón Bolívar adalah jawaban yang benar."
+   "explanation": "Simón Bolívar adalah tokoh terkenal dalam sejarah Venezuela."
   },
   "q1t1dhdd": {
    "prompt": "Negara masa kini mana yang paling terkait dengan Tokugawa Ieyasu?",
@@ -2450,7 +2450,7 @@
     "Ghana",
     "Venezuela"
    ],
-   "explanation": "Jepang adalah jawaban yang benar."
+   "explanation": "Tokugawa Ieyasu adalah tokoh penting dalam sejarah Jepang."
   },
   "q1aelpzc": {
    "prompt": "Peradaban mana yang membangun Machu Picchu?",
@@ -2463,24 +2463,24 @@
    "explanation": "Dibangun pada abad ke-15 di Andes."
   },
   "q769pyy": {
-   "prompt": "Pada tahun berapa: The United Nations was founded?",
+   "prompt": "Pada tahun berapa Perserikatan Bangsa-Bangsa didirikan?",
    "options": [
     "1945",
     "1944",
     "1948",
     "1950"
    ],
-   "explanation": "1945 adalah jawaban yang benar."
+   "explanation": "Perserikatan Bangsa-Bangsa didirikan pada 1945."
   },
   "q14u97i6": {
-   "prompt": "Pada tahun berapa: The Human Genome Project was declared complete?",
+   "prompt": "Pada tahun berapa Proyek Genom Manusia dinyatakan selesai?",
    "options": [
     "2003",
     "1983",
     "2000",
     "2023"
    ],
-   "explanation": "2003 adalah jawaban yang benar."
+   "explanation": "Proyek Genom Manusia dinyatakan selesai pada 2003."
   },
   "qicyhai": {
    "prompt": "Kota mana yang dihancurkan oleh Gunung Vesuvius pada 79 M?",
@@ -2493,14 +2493,14 @@
    "explanation": "Abu memelihara kota Romawi Pompeii."
   },
   "q1fd2bxx": {
-   "prompt": "Pada tahun berapa: The Soviet Union dissolved?",
+   "prompt": "Pada tahun berapa Uni Soviet bubar?",
    "options": [
     "1991",
     "1994",
     "1992",
     "1988"
    ],
-   "explanation": "1991 adalah jawaban yang benar."
+   "explanation": "Uni Soviet bubar pada 1991."
   },
   "q1c3cylb": {
    "prompt": "Dalam bahasa Inggris, apa bentuk jamak dari \"tooth\"?",
@@ -2530,7 +2530,7 @@
     "Hawaiian",
     "Swahili"
    ],
-   "explanation": "Polish adalah jawaban yang benar."
+   "explanation": "\"Dzień dobry\" adalah sapaan dalam bahasa Polish."
   },
   "qsrqygv": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"happy\"?",
@@ -2550,7 +2550,7 @@
     "Amharic",
     "Danish"
    ],
-   "explanation": "Bengali adalah jawaban yang benar."
+   "explanation": "Bengali adalah bahasa resmi utama Bangladesh."
   },
   "q1x19s45": {
    "prompt": "\"Sawubona\" berarti halo dalam bahasa apa?",
@@ -2560,7 +2560,7 @@
     "Swahili",
     "bahasa Rusia"
    ],
-   "explanation": "Zulu adalah jawaban yang benar."
+   "explanation": "\"Sawubona\" adalah sapaan dalam bahasa Zulu."
   },
   "qxfg1nt": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"mistake\"?",
@@ -2590,7 +2590,7 @@
     "bahasa Spanyol",
     "Bengali"
    ],
-   "explanation": "Latvian adalah jawaban yang benar."
+   "explanation": "Latvian adalah bahasa resmi utama Latvia."
   },
   "q54kdy2": {
    "prompt": "Apa bahasa resmi utama di Italia?",
@@ -2600,7 +2600,7 @@
     "bahasa Jerman",
     "Ukrainian"
    ],
-   "explanation": "bahasa Italia adalah jawaban yang benar."
+   "explanation": "bahasa Italia adalah bahasa resmi utama Italia."
   },
   "q1vlmclg": {
    "prompt": "Apa bahasa resmi utama di Croatia?",
@@ -2610,7 +2610,7 @@
     "Vietnamese",
     "Serbian"
    ],
-   "explanation": "Croatian adalah jawaban yang benar."
+   "explanation": "Croatian adalah bahasa resmi utama Kroasia."
   },
   "q7qaq26": {
    "prompt": "Apa bahasa resmi utama di Estonia?",
@@ -2620,7 +2620,7 @@
     "Armenian",
     "Bulgarian"
    ],
-   "explanation": "Estonian adalah jawaban yang benar."
+   "explanation": "Estonian adalah bahasa resmi utama Estonia."
   },
   "qr0em9q": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"smart\"?",
@@ -2660,7 +2660,7 @@
     "bahasa Prancis",
     "Māori"
    ],
-   "explanation": "bahasa Portugis adalah jawaban yang benar."
+   "explanation": "\"Olá\" adalah sapaan dalam bahasa bahasa Portugis."
   },
   "q1va5o69": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"generous\"?",
@@ -2720,7 +2720,7 @@
     "Zulu",
     "Swedish"
    ],
-   "explanation": "bahasa Italia adalah jawaban yang benar."
+   "explanation": "\"Ciao\" adalah sapaan dalam bahasa bahasa Italia."
   },
   "q13x2chn": {
    "prompt": "\"i.e.\" adalah singkatan dari apa?",
@@ -2730,12 +2730,12 @@
     "In essence",
     "Et cetera"
    ],
-   "explanation": "That is adalah jawaban yang benar."
+   "explanation": "Berasal dari bahasa Latin id est."
   },
   "q1qzckf0": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"ephemeral\"?",
    "options": [
-    "Fleeting",
+    "sekilas",
     "Candid",
     "Praise",
     "Majority"
@@ -2770,7 +2770,7 @@
     "Malay",
     "bahasa Rusia"
    ],
-   "explanation": "Amharic adalah jawaban yang benar."
+   "explanation": "Amharic adalah bahasa resmi utama Ethiopia."
   },
   "q16xv85v": {
    "prompt": "Dalam bahasa Inggris, kata mana yang sama artinya dengan \"brave\"?",
@@ -2800,7 +2800,7 @@
     "Bahasa Albania",
     "Norwegian"
    ],
-   "explanation": "bahasa Portugis adalah jawaban yang benar."
+   "explanation": "bahasa Portugis adalah bahasa resmi utama Mozambik."
   },
   "q1r1o07f": {
    "prompt": "Dalam bahasa Inggris, apa lawan kata dari \"private\"?",
@@ -2940,7 +2940,7 @@
     "Croatian",
     "Thai"
    ],
-   "explanation": "Bulgarian adalah jawaban yang benar."
+   "explanation": "Bulgarian adalah bahasa resmi utama Bulgaria."
   },
   "q1ddopqy": {
    "prompt": "Apa bahasa resmi utama di Lithuania?",
@@ -2950,7 +2950,7 @@
     "Greek",
     "Armenian"
    ],
-   "explanation": "Lithuanian adalah jawaban yang benar."
+   "explanation": "Lithuanian adalah bahasa resmi utama Lithuania."
   },
   "q1qhpn1n": {
    "prompt": "Apa arti idiom Inggris `piece of cake`?",
@@ -3000,7 +3000,7 @@
     "Zulu",
     "Dutch"
    ],
-   "explanation": "Thai adalah jawaban yang benar."
+   "explanation": "\"Sawasdee\" adalah sapaan dalam bahasa Thai."
   },
   "q1tpd7jv": {
    "prompt": "Di film atau serial mana Gandalf muncul?",
@@ -3010,7 +3010,7 @@
     "Spirited Away",
     "Pirates of the Caribbean"
    ],
-   "explanation": "The Lord of the Rings adalah jawaban yang benar."
+   "explanation": "Gandalf muncul dalam The Lord of the Rings."
   },
   "qtlysk4": {
    "prompt": "Film mana yang disutradarai Greta Gerwig?",
@@ -3020,7 +3020,7 @@
     "Back to the Future",
     "Gladiator"
    ],
-   "explanation": "Barbie (2023) adalah jawaban yang benar."
+   "explanation": "\"Barbie\" disutradarai oleh Greta Gerwig."
   },
   "q1ikn48w": {
    "prompt": "Siapa yang menyutradarai \"Lost in Translation\"?",
@@ -3030,7 +3030,7 @@
     "Wes Anderson",
     "Guillermo del Toro"
    ],
-   "explanation": "Sofia Coppola adalah jawaban yang benar."
+   "explanation": "\"Lost in Translation\" disutradarai oleh Sofia Coppola."
   },
   "q1njbwxo": {
    "prompt": "Studio mana yang membuat `Spirited Away`?",
@@ -3050,7 +3050,7 @@
     "Guillermo del Toro",
     "Michael Curtiz"
    ],
-   "explanation": "David Fincher adalah jawaban yang benar."
+   "explanation": "Film itu disutradarai oleh David Fincher."
   },
   "q1xzkje8": {
    "prompt": "Siapa yang menyutradarai \"Little Women (2019)\"?",
@@ -3060,7 +3060,7 @@
     "Sofia Coppola",
     "Satyajit Ray"
    ],
-   "explanation": "Greta Gerwig adalah jawaban yang benar."
+   "explanation": "\"Little Women\" disutradarai oleh Greta Gerwig."
   },
   "q15h6wzk": {
    "prompt": "Siapa yang menyutradarai \"Titanic\"?",
@@ -3070,7 +3070,7 @@
     "Akira Kurosawa",
     "Charlie Chaplin"
    ],
-   "explanation": "James Cameron adalah jawaban yang benar."
+   "explanation": "\"Titanic\" disutradarai oleh James Cameron."
   },
   "q6hvg63": {
    "prompt": "Siapa yang menyutradarai \"The Shining\"?",
@@ -3080,7 +3080,7 @@
     "Steven Spielberg",
     "Peter Jackson"
    ],
-   "explanation": "Stanley Kubrick adalah jawaban yang benar."
+   "explanation": "Film itu disutradarai oleh Stanley Kubrick."
   },
   "q13ipt8p": {
    "prompt": "Singa Emas adalah penghargaan tertinggi festival film mana?",
@@ -3097,10 +3097,10 @@
    "options": [
     "Mary Poppins",
     "My Neighbor Totoro",
-    "The Office (US)",
+    "The Office (AS)",
     "Up"
    ],
-   "explanation": "Mary Poppins adalah jawaban yang benar."
+   "explanation": "Mary Poppins muncul dalam Mary Poppins."
   },
   "qqajkxl": {
    "prompt": "Film mana yang disutradarai Danny Boyle?",
@@ -3110,7 +3110,7 @@
     "Parasite",
     "Casablanca"
    ],
-   "explanation": "Slumdog Millionaire adalah jawaban yang benar."
+   "explanation": "\"Slumdog Millionaire\" disutradarai oleh Danny Boyle."
   },
   "qk01ljj": {
    "prompt": "Siapa yang menyutradarai \"Casablanca\"?",
@@ -3120,7 +3120,7 @@
     "Martin Scorsese",
     "Danny Boyle"
    ],
-   "explanation": "Michael Curtiz adalah jawaban yang benar."
+   "explanation": "\"Casablanca\" disutradarai oleh Michael Curtiz."
   },
   "q1sle0b5": {
    "prompt": "Karakter mana yang muncul di Forrest Gump?",
@@ -3130,7 +3130,7 @@
     "Mary Poppins",
     "Eleven"
    ],
-   "explanation": "Forrest Gump adalah jawaban yang benar."
+   "explanation": "Forrest Gump muncul dalam Forrest Gump."
   },
   "qaseqmi": {
    "prompt": "Karakter mana yang muncul di alien?",
@@ -3140,7 +3140,7 @@
     "Jon Snow",
     "Moana"
    ],
-   "explanation": "Ellen Ripley adalah jawaban yang benar."
+   "explanation": "Ellen Ripley muncul dalam alien."
   },
   "qtutf9c": {
    "prompt": "Film mana yang disutradarai David Lean?",
@@ -3150,7 +3150,7 @@
     "The Terminator",
     "Rear Window"
    ],
-   "explanation": "Lawrence of Arabia adalah jawaban yang benar."
+   "explanation": "\"Lawrence of Arabia\" disutradarai oleh David Lean."
   },
   "q16c4pp8": {
    "prompt": "Di film atau serial mana Homer Simpson muncul?",
@@ -3160,7 +3160,7 @@
     "Toy Story",
     "Harry Potter"
    ],
-   "explanation": "The Simpsons adalah jawaban yang benar."
+   "explanation": "Homer Simpson muncul dalam The Simpsons."
   },
   "q551z6q": {
    "prompt": "Siapa yang menyutradarai \"The Great Dictator\"?",
@@ -3170,7 +3170,7 @@
     "Alfonso Cuarón",
     "Guillermo del Toro"
    ],
-   "explanation": "Charlie Chaplin adalah jawaban yang benar."
+   "explanation": "Film itu disutradarai oleh Charlie Chaplin."
   },
   "q7fuv1j": {
    "prompt": "Siapa yang menyutradarai \"Amélie\"?",
@@ -3180,7 +3180,7 @@
     "Satyajit Ray",
     "Francis Ford Coppola"
    ],
-   "explanation": "Jean-Pierre Jeunet adalah jawaban yang benar."
+   "explanation": "\"Amélie\" disutradarai oleh Jean-Pierre Jeunet."
   },
   "q1iy7gt3": {
    "prompt": "Di film atau serial mana Rocky Balboa muncul?",
@@ -3190,7 +3190,7 @@
     "Cars",
     "James Bond (007)"
    ],
-   "explanation": "Rocky adalah jawaban yang benar."
+   "explanation": "Rocky Balboa muncul dalam Rocky."
   },
   "q1x3lag4": {
    "prompt": "Siapa yang menyutradarai \"sopir taksi\"?",
@@ -3200,7 +3200,7 @@
     "Stanley Kubrick",
     "The Wachowskis"
    ],
-   "explanation": "Martin Scorsese adalah jawaban yang benar."
+   "explanation": "\"Taxi Driver\" disutradarai oleh Martin Scorsese."
   },
   "qajcvku": {
    "prompt": "Siapa yang menyutradarai \"A Clockwork Orange\"?",
@@ -3210,7 +3210,7 @@
     "The Wachowskis",
     "Ang Lee"
    ],
-   "explanation": "Stanley Kubrick adalah jawaban yang benar."
+   "explanation": "\"A Clockwork Orange\" disutradarai oleh Stanley Kubrick."
   },
   "q15ohih2": {
    "prompt": "Di film atau serial mana Forrest Gump muncul?",
@@ -3220,7 +3220,7 @@
     "Ratatouille",
     "Kung Fu Panda"
    ],
-   "explanation": "Forrest Gump adalah jawaban yang benar."
+   "explanation": "Forrest Gump muncul dalam Forrest Gump."
   },
   "q4dc759": {
    "prompt": "Karakter mana yang muncul di Spirited Away?",
@@ -3230,7 +3230,7 @@
     "Groot",
     "Woody"
    ],
-   "explanation": "Chihiro adalah jawaban yang benar."
+   "explanation": "Chihiro muncul dalam Spirited Away."
   },
   "q1m9jmfx": {
    "prompt": "Film mana yang disutradarai Satyajit Ray?",
@@ -3240,7 +3240,7 @@
     "The Great Dictator",
     "Psycho"
    ],
-   "explanation": "Pather Panchali adalah jawaban yang benar."
+   "explanation": "\"Pather Panchali\" disutradarai oleh Satyajit Ray."
   },
   "qjbmhnv": {
    "prompt": "Film mana yang menampilkan anak laki-laki dan harimau terdampar di sekoci?",
@@ -3253,14 +3253,14 @@
    "explanation": "Berdasarkan novel Yann Martel."
   },
   "qj9httu": {
-   "prompt": "Karakter mana yang muncul di The Office (US)?",
+   "prompt": "Karakter mana yang muncul di The Office (AS)?",
    "options": [
     "Michael Scott",
     "Lightning McQueen",
     "Eleven",
     "Mary Poppins"
    ],
-   "explanation": "Michael Scott adalah jawaban yang benar."
+   "explanation": "Michael Scott muncul dalam The Office (AS)."
   },
   "qt5mcv0": {
    "prompt": "Siapa yang menyutradarai \"Lawrence of Arabia\"?",
@@ -3270,7 +3270,7 @@
     "Alfonso Cuarón",
     "Hayao Miyazaki"
    ],
-   "explanation": "David Lean adalah jawaban yang benar."
+   "explanation": "\"Lawrence of Arabia\" disutradarai oleh David Lean."
   },
   "q7euuyk": {
    "prompt": "Film mana yang disutradarai Steven Spielberg?",
@@ -3280,7 +3280,7 @@
     "Inception",
     "The Wolf of Wall Street"
    ],
-   "explanation": "Jaws adalah jawaban yang benar."
+   "explanation": "\"Jaws\" disutradarai oleh Steven Spielberg."
   },
   "qpa8rl6": {
    "prompt": "Karakter mana yang muncul di The Silence of the Lambs?",
@@ -3290,7 +3290,7 @@
     "Wednesday Addams",
     "Groot"
    ],
-   "explanation": "Hannibal Lecter adalah jawaban yang benar."
+   "explanation": "Hannibal Lecter muncul dalam The Silence of the Lambs."
   },
   "q19i33k5": {
    "prompt": "Di film atau serial mana Captain Jack Aubrey muncul?",
@@ -3300,7 +3300,7 @@
     "Mary Poppins",
     "How to Train Your Dragon"
    ],
-   "explanation": "Master and Commander adalah jawaban yang benar."
+   "explanation": "Captain Jack Aubrey muncul dalam Master and Commander."
   },
   "q1m21mrt": {
    "prompt": "Siapa yang menyutradarai \"Interstellar\"?",
@@ -3310,7 +3310,7 @@
     "Sofia Coppola",
     "Guillermo del Toro"
    ],
-   "explanation": "Christopher Nolan adalah jawaban yang benar."
+   "explanation": "\"Interstellar\" disutradarai oleh Christopher Nolan."
   },
   "qh7276q": {
    "prompt": "Siapa yang menyutradarai \"Life of Pi\"?",
@@ -3320,7 +3320,7 @@
     "David Lean",
     "Quentin Tarantino"
    ],
-   "explanation": "Ang Lee adalah jawaban yang benar."
+   "explanation": "\"Life of Pi\" disutradarai oleh Ang Lee."
   },
   "q1w2efto": {
    "prompt": "Film mana yang disutradarai Jean-Pierre Jeunet?",
@@ -3330,7 +3330,7 @@
     "Titanic",
     "Avatar"
    ],
-   "explanation": "Amélie adalah jawaban yang benar."
+   "explanation": "\"Amélie\" disutradarai oleh Jean-Pierre Jeunet."
   },
   "qcu03ry": {
    "prompt": "Di film atau serial mana Po the panda muncul?",
@@ -3340,7 +3340,7 @@
     "Frozen",
     "Ratatouille"
    ],
-   "explanation": "Kung Fu Panda adalah jawaban yang benar."
+   "explanation": "Po si panda muncul dalam Kung Fu Panda."
   },
   "q3bly0n": {
    "prompt": "Siapa yang menyutradarai \"alien\"?",
@@ -3350,7 +3350,7 @@
     "Ang Lee",
     "Danny Boyle"
    ],
-   "explanation": "Ridley Scott adalah jawaban yang benar."
+   "explanation": "\"alien\" disutradarai oleh Ridley Scott."
   },
   "q1wrxhj4": {
    "prompt": "Film mana yang disutradarai Michael Curtiz?",
@@ -3360,10 +3360,10 @@
     "Vertigo",
     "Crouching Tiger, Hidden Dragon"
    ],
-   "explanation": "Casablanca adalah jawaban yang benar."
+   "explanation": "\"Casablanca\" disutradarai oleh Michael Curtiz."
   },
   "q16rl9go": {
-   "prompt": "Siapa nama singa dalam `The Chronicles of Narnia`?",
+   "prompt": "Siapa nama singa dalam \"The Chronicles of Narnia\"?",
    "options": [
     "Aslan",
     "Simba",
@@ -3380,7 +3380,7 @@
     "Oppenheimer",
     "Seven Samurai"
    ],
-   "explanation": "alien adalah jawaban yang benar."
+   "explanation": "\"alien\" disutradarai oleh Ridley Scott."
   },
   "qemdqbf": {
    "prompt": "Siapa yang menyutradarai \"Roma\"?",
@@ -3390,7 +3390,7 @@
     "George Lucas",
     "Francis Ford Coppola"
    ],
-   "explanation": "Alfonso Cuarón adalah jawaban yang benar."
+   "explanation": "\"Roma\" disutradarai oleh Alfonso Cuarón."
   },
   "q1h0sm2b": {
    "prompt": "Siapa yang menyutradarai \"The Lord of the Rings: The Fellowship of the Ring\"?",
@@ -3400,7 +3400,7 @@
     "Alfred Hitchcock",
     "David Fincher"
    ],
-   "explanation": "Peter Jackson adalah jawaban yang benar."
+   "explanation": "Film itu disutradarai oleh Peter Jackson."
   },
   "qkdwoci": {
    "prompt": "Karakter mana yang muncul di How to Train Your Dragon?",
@@ -3410,7 +3410,7 @@
     "Totoro",
     "Marty McFly"
    ],
-   "explanation": "Hiccup adalah jawaban yang benar."
+   "explanation": "Hiccup muncul dalam How to Train Your Dragon."
   },
   "qdg7kjt": {
    "prompt": "Siapa yang menyutradarai \"Rashomon\"?",
@@ -3420,7 +3420,7 @@
     "Francis Ford Coppola",
     "Peter Jackson"
    ],
-   "explanation": "Akira Kurosawa adalah jawaban yang benar."
+   "explanation": "\"Rashomon\" disutradarai oleh Akira Kurosawa."
   },
   "q1xbk8o9": {
    "prompt": "Serial TV mana yang berlatar di kota fiksi Hawkins, Indiana?",
@@ -3440,7 +3440,7 @@
     "Cars",
     "The Matrix"
    ],
-   "explanation": "Up adalah jawaban yang benar."
+   "explanation": "Carl Fredricksen muncul dalam Up."
   },
   "q171tb7a": {
    "prompt": "Film mana yang disutradarai Sofia Coppola?",
@@ -3450,7 +3450,7 @@
     "Blade Runner",
     "Spirited Away"
    ],
-   "explanation": "Lost in Translation adalah jawaban yang benar."
+   "explanation": "\"Lost in Translation\" disutradarai oleh Sofia Coppola."
   },
   "q1j7sdd6": {
    "prompt": "Film Disney mana yang menampilkan lagu `Let It Go`?",
@@ -3470,7 +3470,7 @@
     "WALL-E",
     "Guardians of the Galaxy"
    ],
-   "explanation": "Breaking Bad adalah jawaban yang benar."
+   "explanation": "Walter White muncul dalam Breaking Bad."
   },
   "qzkt68": {
    "prompt": "Karakter mana yang muncul di Master and Commander?",
@@ -3480,7 +3480,7 @@
     "Luke Skywalker",
     "Jack Sparrow"
    ],
-   "explanation": "Captain Jack Aubrey adalah jawaban yang benar."
+   "explanation": "Captain Jack Aubrey muncul dalam Master and Commander."
   },
   "qzu5j18": {
    "prompt": "Karakter mana yang muncul di The Simpsons?",
@@ -3490,7 +3490,7 @@
     "Hannibal Lecter",
     "Woody"
    ],
-   "explanation": "Homer Simpson adalah jawaban yang benar."
+   "explanation": "Homer Simpson muncul dalam The Simpsons."
   },
   "qgu92fy": {
    "prompt": "Film mana yang disutradarai Ang Lee?",
@@ -3500,7 +3500,7 @@
     "Modern Times",
     "Little Women (2019)"
    ],
-   "explanation": "Life of Pi adalah jawaban yang benar."
+   "explanation": "\"Life of Pi\" disutradarai oleh Ang Lee."
   },
   "qwd376w": {
    "prompt": "Elvis Presley berasal dari negara mana?",
@@ -3510,7 +3510,7 @@
     "Norwegia",
     "Kanada"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Elvis Presley berasal dari Amerika Serikat."
   },
   "q10f01ot": {
    "prompt": "Burna Boy berasal dari negara mana?",
@@ -3520,7 +3520,7 @@
     "Norwegia",
     "Irlandia"
    ],
-   "explanation": "Nigeria adalah jawaban yang benar."
+   "explanation": "Burna Boy berasal dari Nigeria."
   },
   "qqxsfcx": {
    "prompt": "Artis mana yang berasal dari Nigeria?",
@@ -3530,7 +3530,7 @@
     "Coldplay",
     "Bob Marley"
    ],
-   "explanation": "Fela Kuti adalah jawaban yang benar."
+   "explanation": "Fela Kuti berasal dari Nigeria."
   },
   "q1iigwqa": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok five musicians?",
@@ -3540,7 +3540,7 @@
     "Sextet",
     "Octet"
    ],
-   "explanation": "Quintet adalah jawaban yang benar."
+   "explanation": "Lima pemain membentuk kuintet."
   },
   "qkch9mm": {
    "prompt": "tabla termasuk keluarga alat musik mana?",
@@ -3548,9 +3548,9 @@
     "Percussion",
     "Woodwind",
     "keyboard",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "Percussion adalah jawaban yang benar."
+   "explanation": "tabla adalah alat musik perkusi."
   },
   "q159les6": {
    "prompt": "Roxette berasal dari negara mana?",
@@ -3560,17 +3560,17 @@
     "Prancis",
     "Australia"
    ],
-   "explanation": "Swedia adalah jawaban yang benar."
+   "explanation": "Roxette berasal dari Swedia."
   },
   "qnyd9wp": {
    "prompt": "harp termasuk keluarga alat musik mana?",
    "options": [
-    "String",
+    "Alat musik gesek",
     "keyboard",
     "Percussion",
     "Brass"
    ],
-   "explanation": "String adalah jawaban yang benar."
+   "explanation": "harp adalah alat musik dawai."
   },
   "q1o2g4by": {
    "prompt": "Artis mana yang berasal dari Puerto Rico?",
@@ -3580,7 +3580,7 @@
     "Led Zeppelin",
     "Rammstein"
    ],
-   "explanation": "Bad Bunny adalah jawaban yang benar."
+   "explanation": "Bad Bunny berasal dari Puerto Riko."
   },
   "q380t94": {
    "prompt": "Kraftwerk berasal dari negara mana?",
@@ -3590,7 +3590,7 @@
     "Amerika Serikat",
     "Britania Raya"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "Kraftwerk berasal dari Jerman."
   },
   "qwepzlr": {
    "prompt": "Band Britania mana yang dikenal sebagai `Fab Four`?",
@@ -3610,17 +3610,17 @@
     "Australia",
     "Kanada"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "Rammstein berasal dari Jerman."
   },
   "q5d6qt9": {
    "prompt": "Komposer Antonín Dvořák berasal dari negara mana?",
    "options": [
-    "Czech Republic",
+    "Republik Ceko",
     "Britania Raya",
     "Prancis",
     "Rusia"
    ],
-   "explanation": "Czech Republic adalah jawaban yang benar."
+   "explanation": "Antonín Dvořák berasal dari Republik Ceko."
   },
   "q1t0v4t4": {
    "prompt": "AC/DC berasal dari negara mana?",
@@ -3630,17 +3630,17 @@
     "Irlandia",
     "Kanada"
    ],
-   "explanation": "Australia adalah jawaban yang benar."
+   "explanation": "AC/DC berasal dari Australia."
   },
   "q1s8px92": {
    "prompt": "Komposer George Frideric Handel berasal dari negara mana?",
    "options": [
     "Jerman",
     "Britania Raya",
-    "Czech Republic",
+    "Republik Ceko",
     "Prancis"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "George Frideric Handel berasal dari Jerman."
   },
   "q1x02hit": {
    "prompt": "Komposer Edward Elgar berasal dari negara mana?",
@@ -3650,7 +3650,7 @@
     "Jerman",
     "Norwegia"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Edward Elgar berasal dari Britania Raya."
   },
   "qqznide": {
    "prompt": "Berapa senar pada gitar standar?",
@@ -3680,7 +3680,7 @@
     "Britania Raya",
     "Norwegia"
    ],
-   "explanation": "Prancis adalah jawaban yang benar."
+   "explanation": "Maurice Ravel berasal dari Prancis."
   },
   "q7uei02": {
    "prompt": "U2 berasal dari negara mana?",
@@ -3690,7 +3690,7 @@
     "Jamaika",
     "Amerika Serikat"
    ],
-   "explanation": "Irlandia adalah jawaban yang benar."
+   "explanation": "U2 berasal dari Irlandia."
   },
   "q116mc38": {
    "prompt": "Radiohead berasal dari negara mana?",
@@ -3700,7 +3700,7 @@
     "Irlandia",
     "Amerika Serikat"
    ],
-   "explanation": "Britania Raya adalah jawaban yang benar."
+   "explanation": "Radiohead berasal dari Britania Raya."
   },
   "q17a3ubh": {
    "prompt": "celesta termasuk keluarga alat musik mana?",
@@ -3708,9 +3708,9 @@
     "keyboard",
     "Woodwind",
     "Brass",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "keyboard adalah jawaban yang benar."
+   "explanation": "celesta adalah alat musik kibor."
   },
   "q66agmw": {
    "prompt": "Apa arti `piano` sebagai petunjuk musik?",
@@ -3725,12 +3725,12 @@
   "q1jdx1bg": {
    "prompt": "banjo termasuk keluarga alat musik mana?",
    "options": [
-    "String",
+    "Alat musik gesek",
     "Percussion",
     "keyboard",
     "Brass"
    ],
-   "explanation": "String adalah jawaban yang benar."
+   "explanation": "banjo adalah alat musik dawai."
   },
   "q1ew0ffo": {
    "prompt": "Komposer mana yang berasal dari Britania Raya?",
@@ -3740,27 +3740,27 @@
     "Johannes Brahms",
     "Giacomo Puccini"
    ],
-   "explanation": "Edward Elgar adalah jawaban yang benar."
+   "explanation": "Edward Elgar berasal dari Britania Raya."
   },
   "qnbizbe": {
    "prompt": "guitar termasuk keluarga alat musik mana?",
    "options": [
-    "String",
+    "Alat musik gesek",
     "Percussion",
     "Woodwind",
     "Brass"
    ],
-   "explanation": "String adalah jawaban yang benar."
+   "explanation": "guitar adalah alat musik dawai."
   },
   "q6kg2a4": {
    "prompt": "castanets termasuk keluarga alat musik mana?",
    "options": [
     "Percussion",
     "Woodwind",
-    "String",
+    "Alat musik gesek",
     "Brass"
    ],
-   "explanation": "Percussion adalah jawaban yang benar."
+   "explanation": "castanets adalah alat musik perkusi."
   },
   "qmfe1ii": {
    "prompt": "euphonium termasuk keluarga alat musik mana?",
@@ -3768,9 +3768,9 @@
     "Brass",
     "keyboard",
     "Woodwind",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "Brass adalah jawaban yang benar."
+   "explanation": "euphonium adalah alat musik tiup logam."
   },
   "q1bt5oss": {
    "prompt": "Alat musik mana yang punya pedal dan pipa serta sering ada di gereja?",
@@ -3786,21 +3786,21 @@
    "prompt": "french horn termasuk keluarga alat musik mana?",
    "options": [
     "Brass",
-    "String",
+    "Alat musik gesek",
     "Woodwind",
     "Percussion"
    ],
-   "explanation": "Brass adalah jawaban yang benar."
+   "explanation": "french horn adalah alat musik tiup logam."
   },
   "q6e1c4h": {
    "prompt": "Komposer Edvard Grieg berasal dari negara mana?",
    "options": [
     "Norwegia",
     "Britania Raya",
-    "Czech Republic",
+    "Republik Ceko",
     "Austria"
    ],
-   "explanation": "Norwegia adalah jawaban yang benar."
+   "explanation": "Edvard Grieg berasal dari Norwegia."
   },
   "q1yxzr05": {
    "prompt": "Komposer Pyotr Ilyich Tchaikovsky berasal dari negara mana?",
@@ -3808,9 +3808,9 @@
     "Rusia",
     "Italia",
     "Prancis",
-    "Czech Republic"
+    "Republik Ceko"
    ],
-   "explanation": "Rusia adalah jawaban yang benar."
+   "explanation": "Pyotr Ilyich Tchaikovsky berasal dari Rusia."
   },
   "qkrxf3f": {
    "prompt": "harpsichord termasuk keluarga alat musik mana?",
@@ -3818,9 +3818,9 @@
     "keyboard",
     "Percussion",
     "Brass",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "keyboard adalah jawaban yang benar."
+   "explanation": "harpsichord adalah alat musik kibor."
   },
   "qk06mgk": {
    "prompt": "Fela Kuti berasal dari negara mana?",
@@ -3830,7 +3830,7 @@
     "Swedia",
     "Irlandia"
    ],
-   "explanation": "Nigeria adalah jawaban yang benar."
+   "explanation": "Fela Kuti berasal dari Nigeria."
   },
   "qmzehzf": {
    "prompt": "Komposer mana yang berasal dari Rusia?",
@@ -3840,27 +3840,27 @@
     "Antonio Vivaldi",
     "Richard Wagner"
    ],
-   "explanation": "Pyotr Ilyich Tchaikovsky adalah jawaban yang benar."
+   "explanation": "Pyotr Ilyich Tchaikovsky berasal dari Rusia."
   },
   "q1hbo6sn": {
    "prompt": "Metallica berasal dari negara mana?",
    "options": [
     "Amerika Serikat",
-    "Puerto Rico",
+    "Puerto Riko",
     "Swedia",
     "Australia"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Metallica berasal dari Amerika Serikat."
   },
   "q1aufef0": {
    "prompt": "Komposer Sergei Rachmaninoff berasal dari negara mana?",
    "options": [
     "Rusia",
     "Austria",
-    "Czech Republic",
+    "Republik Ceko",
     "Prancis"
    ],
-   "explanation": "Rusia adalah jawaban yang benar."
+   "explanation": "Sergei Rachmaninoff berasal dari Rusia."
   },
   "qjurzyl": {
    "prompt": "Berapa garis pada paranada musik standar?",
@@ -3886,11 +3886,11 @@
    "prompt": "INXS berasal dari negara mana?",
    "options": [
     "Australia",
-    "Puerto Rico",
+    "Puerto Riko",
     "Jamaika",
     "Nigeria"
    ],
-   "explanation": "Australia adalah jawaban yang benar."
+   "explanation": "INXS berasal dari Australia."
   },
   "q1h9b3lm": {
    "prompt": "Grup Korea mana yang merilis `Dynamite` pada 2020?",
@@ -3907,30 +3907,30 @@
    "options": [
     "Prancis",
     "Britania Raya",
-    "Puerto Rico",
+    "Puerto Riko",
     "Amerika Serikat"
    ],
-   "explanation": "Prancis adalah jawaban yang benar."
+   "explanation": "Édith Piaf berasal dari Prancis."
   },
   "qc1su83": {
    "prompt": "Komposer Jean Sibelius berasal dari negara mana?",
    "options": [
     "Finlandia",
     "Norwegia",
-    "Czech Republic",
+    "Republik Ceko",
     "Polandia"
    ],
-   "explanation": "Finlandia adalah jawaban yang benar."
+   "explanation": "Jean Sibelius berasal dari Finlandia."
   },
   "qq4g53v": {
-   "prompt": "Komposer mana yang menulis `The Four Seasons`?",
+   "prompt": "Komposer mana yang menulis \"The Four Seasons\"?",
    "options": [
     "Antonio Vivaldi",
     "Johann Sebastian Bach",
     "Wolfgang Amadeus Mozart",
     "George Frideric Handel"
    ],
-   "explanation": "Empat konserto biola dari tahun 1720-an."
+   "explanation": "Antonio Vivaldi menulis The Four Seasons."
   },
   "qgxbods": {
    "prompt": "Komposer Johannes Brahms berasal dari negara mana?",
@@ -3940,7 +3940,7 @@
     "Rusia",
     "Italia"
    ],
-   "explanation": "Jerman adalah jawaban yang benar."
+   "explanation": "Johannes Brahms berasal dari Jerman."
   },
   "q1jwkgyf": {
    "prompt": "Komposer mana yang berasal dari Czech Republic?",
@@ -3950,7 +3950,7 @@
     "Ludwig van Beethoven",
     "Franz Schubert"
    ],
-   "explanation": "Antonín Dvořák adalah jawaban yang benar."
+   "explanation": "Antonín Dvořák berasal dari Republik Ceko."
   },
   "q1w29com": {
    "prompt": "Artis mana yang berasal dari Britania Raya?",
@@ -3960,7 +3960,7 @@
     "Daft Punk",
     "a ha"
    ],
-   "explanation": "The Beatles adalah jawaban yang benar."
+   "explanation": "The Beatles berasal dari Britania Raya."
   },
   "qaqim2l": {
    "prompt": "piccolo termasuk keluarga alat musik mana?",
@@ -3968,9 +3968,9 @@
     "Woodwind",
     "Percussion",
     "Brass",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "Woodwind adalah jawaban yang benar."
+   "explanation": "piccolo adalah alat musik tiup kayu."
   },
   "q1h8r6ir": {
    "prompt": "Gipsy Kings berasal dari negara mana?",
@@ -3980,17 +3980,17 @@
     "Norwegia",
     "Swedia"
    ],
-   "explanation": "Prancis adalah jawaban yang benar."
+   "explanation": "Gipsy Kings berasal dari Prancis."
   },
   "q1xsceb4": {
    "prompt": "triangle termasuk keluarga alat musik mana?",
    "options": [
     "Percussion",
-    "String",
+    "Alat musik gesek",
     "Woodwind",
     "keyboard"
    ],
-   "explanation": "Percussion adalah jawaban yang benar."
+   "explanation": "triangle adalah alat musik perkusi."
   },
   "q1buz50t": {
    "prompt": "djembe termasuk keluarga alat musik mana?",
@@ -3998,9 +3998,9 @@
     "Percussion",
     "Woodwind",
     "keyboard",
-    "String"
+    "Alat musik gesek"
    ],
-   "explanation": "Percussion adalah jawaban yang benar."
+   "explanation": "djembe adalah alat musik perkusi."
   },
   "q1na3thk": {
    "prompt": "burung hantu termasuk jenis hewan apa?",
@@ -4010,7 +4010,7 @@
     "Insect",
     "ikan"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "owl adalah burung."
   },
   "q1leuq9s": {
    "prompt": "Kucing besar mana yang punya bintik `rosette` dan memanjat pohon dengan mangsanya?",
@@ -4030,7 +4030,7 @@
     "Amphibian",
     "Reptile"
    ],
-   "explanation": "Mammal adalah jawaban yang benar."
+   "explanation": "echidna adalah mamalia."
   },
   "qbzhmtc": {
    "prompt": "pelican termasuk jenis hewan apa?",
@@ -4040,7 +4040,7 @@
     "ikan",
     "Mammal"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "pelican adalah burung."
   },
   "qm1e2jz": {
    "prompt": "anglerfish termasuk jenis hewan apa?",
@@ -4050,7 +4050,7 @@
     "Mammal",
     "Amphibian"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "anglerfish adalah ikan."
   },
   "q1k0ly9u": {
    "prompt": "tuatara termasuk jenis hewan apa?",
@@ -4060,7 +4060,7 @@
     "ikan",
     "Insect"
    ],
-   "explanation": "Reptile adalah jawaban yang benar."
+   "explanation": "tuatara adalah reptil."
   },
   "qcekg3a": {
    "prompt": "python termasuk jenis hewan apa?",
@@ -4070,7 +4070,7 @@
     "Amphibian",
     "Mammal"
    ],
-   "explanation": "Reptile adalah jawaban yang benar."
+   "explanation": "python adalah reptil."
   },
   "qr4egdh": {
    "prompt": "stingray termasuk jenis hewan apa?",
@@ -4080,7 +4080,7 @@
     "Amphibian",
     "Reptile"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "stingray adalah ikan."
   },
   "q1dcl7g0": {
    "prompt": "Apa nama anak hare?",
@@ -4090,7 +4090,7 @@
     "Tadpole",
     "Cygnet"
    ],
-   "explanation": "Leveret adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak hare disebut leveret."
   },
   "q168yd21": {
    "prompt": "beetle termasuk jenis hewan apa?",
@@ -4100,7 +4100,7 @@
     "Amphibian",
     "ikan"
    ],
-   "explanation": "Insect adalah jawaban yang benar."
+   "explanation": "beetle adalah serangga."
   },
   "qqz92wx": {
    "prompt": "firefly termasuk jenis hewan apa?",
@@ -4110,7 +4110,7 @@
     "burung",
     "ikan"
    ],
-   "explanation": "Insect adalah jawaban yang benar."
+   "explanation": "firefly adalah serangga."
   },
   "q1ffzmg4": {
    "prompt": "cassowary termasuk jenis hewan apa?",
@@ -4120,7 +4120,7 @@
     "Insect",
     "Amphibian"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "cassowary adalah burung."
   },
   "q2a9hqo": {
    "prompt": "bunglon termasuk jenis hewan apa?",
@@ -4130,7 +4130,7 @@
     "Insect",
     "burung"
    ],
-   "explanation": "Reptile adalah jawaban yang benar."
+   "explanation": "chameleon adalah reptil."
   },
   "q1skqnwr": {
    "prompt": "Apa nama anak anjing laut?",
@@ -4140,7 +4140,7 @@
     "Squab",
     "Elver"
    ],
-   "explanation": "Pup adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak seal disebut pup."
   },
   "q1jt2e1n": {
    "prompt": "gila monster termasuk jenis hewan apa?",
@@ -4150,7 +4150,7 @@
     "Insect",
     "burung"
    ],
-   "explanation": "Reptile adalah jawaban yang benar."
+   "explanation": "gila monster adalah reptil."
   },
   "q1ojk6lk": {
    "prompt": "Bagian tanaman mana yang menyerap air dari tanah?",
@@ -4180,7 +4180,7 @@
     "Eaglet",
     "Duckling"
    ],
-   "explanation": "Poult adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak turkey disebut poult."
   },
   "qzhcpw6": {
    "prompt": "hummingbird termasuk jenis hewan apa?",
@@ -4190,7 +4190,7 @@
     "Reptile",
     "ikan"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "hummingbird adalah burung."
   },
   "q1pomhap": {
    "prompt": "Berapa jantung yang dimiliki gurita?",
@@ -4210,7 +4210,7 @@
     "Pembunuhan",
     "Sinar menyilaukan"
    ],
-   "explanation": "Kecelakaan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok rhinos disebut crash."
   },
   "qouzw34": {
    "prompt": "Apa makanan utama koala?",
@@ -4240,7 +4240,7 @@
     "Foal",
     "Poult"
    ],
-   "explanation": "Elver adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak eel disebut elver."
   },
   "qd3jxzq": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok cows?",
@@ -4250,7 +4250,7 @@
     "Parlemen",
     "Kecelakaan"
    ],
-   "explanation": "Kawanan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok cows disebut herd."
   },
   "q17eoqg5": {
    "prompt": "albatross termasuk jenis hewan apa?",
@@ -4260,7 +4260,7 @@
     "Reptile",
     "Insect"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "albatross adalah burung."
   },
   "q1xrjav7": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok zebras?",
@@ -4270,7 +4270,7 @@
     "Pembunuhan",
     "Tawa cekikikan"
    ],
-   "explanation": "Sinar menyilaukan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok zebras disebut dazzle."
   },
   "qzyb0ni": {
    "prompt": "lebah termasuk jenis hewan apa?",
@@ -4280,7 +4280,7 @@
     "Amphibian",
     "ikan"
    ],
-   "explanation": "Insect adalah jawaban yang benar."
+   "explanation": "bee adalah serangga."
   },
   "qjrsfxr": {
    "prompt": "kookaburra termasuk jenis hewan apa?",
@@ -4290,7 +4290,7 @@
     "Amphibian",
     "ikan"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "kookaburra adalah burung."
   },
   "qx72t6m": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok hyenas?",
@@ -4300,7 +4300,7 @@
     "Keranjang",
     "Kemegahan"
    ],
-   "explanation": "Tawa cekikikan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok hyenas disebut cackle."
   },
   "q18zgvou": {
    "prompt": "tuna termasuk jenis hewan apa?",
@@ -4310,7 +4310,7 @@
     "Mammal",
     "Reptile"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "tuna adalah ikan."
   },
   "qrxow98": {
    "prompt": "eel termasuk jenis hewan apa?",
@@ -4320,7 +4320,7 @@
     "burung",
     "Reptile"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "eel adalah ikan."
   },
   "qbakvys": {
    "prompt": "Apa nama anak pigeon?",
@@ -4330,7 +4330,7 @@
     "Piglet",
     "Leveret"
    ],
-   "explanation": "Squab adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak pigeon disebut squab."
   },
   "qpqoqqw": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok ikan?",
@@ -4340,7 +4340,7 @@
     "Sekelompok",
     "Pukulan"
    ],
-   "explanation": "Sekolah adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok fish disebut school."
   },
   "q1j17ujf": {
    "prompt": "Benua mana satu-satunya tanpa ular asli?",
@@ -4360,7 +4360,7 @@
     "Sekelompok",
     "Kecelakaan"
    ],
-   "explanation": "Keranjang adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok crocodiles disebut bask."
   },
   "q1wtkulp": {
    "prompt": "tortoise termasuk jenis hewan apa?",
@@ -4370,7 +4370,7 @@
     "Insect",
     "burung"
    ],
-   "explanation": "Reptile adalah jawaban yang benar."
+   "explanation": "tortoise adalah reptil."
   },
   "q1z3thl": {
    "prompt": "cicada termasuk jenis hewan apa?",
@@ -4380,7 +4380,7 @@
     "burung",
     "Amphibian"
    ],
-   "explanation": "Insect adalah jawaban yang benar."
+   "explanation": "cicada adalah serangga."
   },
   "qk9b2a8": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok ubur-ubur?",
@@ -4390,7 +4390,7 @@
     "Sekelompok",
     "Keranjang"
    ],
-   "explanation": "Pukulan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok jellyfish disebut smack."
   },
   "qilpeku": {
    "prompt": "newt termasuk jenis hewan apa?",
@@ -4400,7 +4400,7 @@
     "Insect",
     "Mammal"
    ],
-   "explanation": "Amphibian adalah jawaban yang benar."
+   "explanation": "newt adalah amfibi."
   },
   "q1lh70g3": {
    "prompt": "condor termasuk jenis hewan apa?",
@@ -4410,7 +4410,7 @@
     "Insect",
     "ikan"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "condor adalah burung."
   },
   "q1krwapz": {
    "prompt": "Apa warna kulit beruang kutub?",
@@ -4430,7 +4430,7 @@
     "Mammal",
     "Reptile"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "piranha adalah ikan."
   },
   "q6z5qq0": {
    "prompt": "puffin termasuk jenis hewan apa?",
@@ -4440,7 +4440,7 @@
     "Mammal",
     "ikan"
    ],
-   "explanation": "burung adalah jawaban yang benar."
+   "explanation": "puffin adalah burung."
   },
   "q128h1cl": {
    "prompt": "Dalam bahasa Inggris, apa nama kelompok kangaroos?",
@@ -4450,7 +4450,7 @@
     "Pukulan",
     "Kecelakaan"
    ],
-   "explanation": "Kerumunan adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok kangaroos disebut mob."
   },
   "q1rg6hio": {
    "prompt": "catfish termasuk jenis hewan apa?",
@@ -4460,7 +4460,7 @@
     "burung",
     "Reptile"
    ],
-   "explanation": "ikan adalah jawaban yang benar."
+   "explanation": "catfish adalah ikan."
   },
   "qror98g": {
    "prompt": "pangolin termasuk jenis hewan apa?",
@@ -4470,7 +4470,7 @@
     "burung",
     "Reptile"
    ],
-   "explanation": "Mammal adalah jawaban yang benar."
+   "explanation": "pangolin adalah mamalia."
   },
   "q1h9dv6k": {
    "prompt": "Apa nama anak salmon?",
@@ -4480,7 +4480,7 @@
     "Foal",
     "Elver"
    ],
-   "explanation": "Fry adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, anak salmon disebut fry."
   },
   "q98zwm2": {
    "prompt": "Daun pohon mana yang ada di bendera Kanada?",
@@ -4500,7 +4500,7 @@
     "Kecelakaan",
     "Pembunuhan"
    ],
-   "explanation": "Pod adalah jawaban yang benar."
+   "explanation": "Dalam bahasa Inggris, sekelompok whales disebut pod."
   },
   "qa98ct0": {
    "prompt": "Unsur mana yang punya simbol kimia Na?",
@@ -4510,17 +4510,17 @@
     "Phosphorus",
     "Strontium"
    ],
-   "explanation": "Sodium adalah jawaban yang benar."
+   "explanation": "Na adalah lambang Sodium (nomor atom 11)."
   },
   "q1fro95b": {
    "prompt": "Hippocrates paling dikenal karena apa?",
    "options": [
-    "The father of Western medicine",
-    "Evidence that the universe is expanding",
-    "The theorem about right-angled triangles",
-    "The origin of quantum theory"
+    "Bapak kedokteran Barat",
+    "Bukti bahwa alam semesta mengembang",
+    "Teorema tentang segitiga siku-siku",
+    "Asal-usul teori kuantum"
    ],
-   "explanation": "The father of Western medicine adalah jawaban yang benar."
+   "explanation": "Hippocrates paling dikenal karena the father of Western medicine."
   },
   "q1m0tlds": {
    "prompt": "Siapa yang paling dikenal karena: the system for naming species?",
@@ -4530,7 +4530,7 @@
     "Srinivasa Ramanujan",
     "Stephen Hawking"
    ],
-   "explanation": "Carl Linnaeus adalah jawaban yang benar."
+   "explanation": "Carl Linnaeus paling dikenal karena sistem penamaan spesies."
   },
   "qqm4gce": {
    "prompt": "Apa sebutan untuk hewan yang hanya memakan tumbuhan?",
@@ -4550,7 +4550,7 @@
     "5",
     "3"
    ],
-   "explanation": "2 adalah jawaban yang benar."
+   "explanation": "Helium punya 2 proton, jadi nomor atomnya 2."
   },
   "q1et7gas": {
    "prompt": "Apa simbol kimia untuk Germanium?",
@@ -4560,7 +4560,7 @@
     "H",
     "Fe"
    ],
-   "explanation": "Ge adalah jawaban yang benar."
+   "explanation": "Lambang Germanium adalah Ge."
   },
   "qp7xxvu": {
    "prompt": "Apa simbol kimia untuk Potassium?",
@@ -4570,7 +4570,7 @@
     "Ba",
     "Xe"
    ],
-   "explanation": "K adalah jawaban yang benar."
+   "explanation": "Lambang Potassium adalah K."
   },
   "q1bboydj": {
    "prompt": "Apa yang membawa oksigen dalam sel darah merah?",
@@ -4590,17 +4590,17 @@
     "Selenium",
     "Radium"
    ],
-   "explanation": "Cadmium adalah jawaban yang benar."
+   "explanation": "Cd adalah lambang Cadmium (nomor atom 48)."
   },
   "q1ttz3y3": {
    "prompt": "Pythagoras paling dikenal karena apa?",
    "options": [
-    "The theorem about right-angled triangles",
-    "The foundations of geometry (Elements)",
-    "Long-term study of wild chimpanzees",
-    "The laws of genetic inheritance"
+    "Teorema tentang segitiga siku-siku",
+    "Dasar-dasar geometri (Elemen)",
+    "Studi jangka panjang simpanse liar",
+    "Hukum pewarisan genetik"
    ],
-   "explanation": "The theorem about right-angled triangles adalah jawaban yang benar."
+   "explanation": "Pythagoras paling dikenal karena the theorem about right-angled triangles."
   },
   "q1yrq12e": {
    "prompt": "Apa simbol kimia untuk Aluminium?",
@@ -4610,7 +4610,7 @@
     "Sn",
     "B"
    ],
-   "explanation": "Al adalah jawaban yang benar."
+   "explanation": "Lambang Aluminium adalah Al."
   },
   "qdke1iz": {
    "prompt": "Berapa nomor atom Zinc?",
@@ -4620,7 +4620,7 @@
     "26",
     "31"
    ],
-   "explanation": "30 adalah jawaban yang benar."
+   "explanation": "Zinc punya 30 proton, jadi nomor atomnya 30."
   },
   "qkeyuz2": {
    "prompt": "Apa simbol kimia untuk Sodium?",
@@ -4630,7 +4630,7 @@
     "Sb",
     "Au"
    ],
-   "explanation": "Na adalah jawaban yang benar."
+   "explanation": "Lambang Sodium adalah Na."
   },
   "q1qb1iy6": {
    "prompt": "Apa simbol kimia untuk Argon?",
@@ -4640,7 +4640,7 @@
     "Ne",
     "He"
    ],
-   "explanation": "Ar adalah jawaban yang benar."
+   "explanation": "Lambang Argon adalah Ar."
   },
   "q16tob2t": {
    "prompt": "Berapa nomor atom Chromium?",
@@ -4650,7 +4650,7 @@
     "25",
     "20"
    ],
-   "explanation": "24 adalah jawaban yang benar."
+   "explanation": "Chromium punya 24 proton, jadi nomor atomnya 24."
   },
   "q1p9isyj": {
    "prompt": "Apa simbol kimia untuk Nitrogen?",
@@ -4660,7 +4660,7 @@
     "Ar",
     "Mn"
    ],
-   "explanation": "N adalah jawaban yang benar."
+   "explanation": "Lambang Nitrogen adalah N."
   },
   "q6e15nd": {
    "prompt": "Komponen darah mana yang membantu pembekuan?",
@@ -4680,7 +4680,7 @@
     "Xenon",
     "Radon"
    ],
-   "explanation": "Radium adalah jawaban yang benar."
+   "explanation": "Ra adalah lambang Radium (nomor atom 88)."
   },
   "qscehf7": {
    "prompt": "Siapa yang paling dikenal karena: pioneering research on radioactivity?",
@@ -4690,7 +4690,7 @@
     "Nicolaus Copernicus",
     "Max Planck"
    ],
-   "explanation": "Marie Curie adalah jawaban yang benar."
+   "explanation": "Marie Curie paling dikenal karena pioneering research on radioactivity."
   },
   "qb5tik5": {
    "prompt": "Unsur mana yang punya simbol kimia Mg?",
@@ -4700,7 +4700,7 @@
     "Copper",
     "Plutonium"
    ],
-   "explanation": "Magnesium adalah jawaban yang benar."
+   "explanation": "Mg adalah lambang Magnesium (nomor atom 12)."
   },
   "q1nc0t7x": {
    "prompt": "Unsur mana yang punya simbol kimia As?",
@@ -4710,37 +4710,37 @@
     "Sodium",
     "Argon"
    ],
-   "explanation": "Arsenic adalah jawaban yang benar."
+   "explanation": "As adalah lambang Arsenic (nomor atom 33)."
   },
   "q1qf5uza": {
    "prompt": "Tim Berners-Lee paling dikenal karena apa?",
    "options": [
-    "Inventing the World Wide Web",
-    "The laws of genetic inheritance",
-    "Silent Spring and the environmental movement",
-    "The system for naming species"
+    "Menemukan World Wide Web",
+    "Hukum pewarisan genetik",
+    "Silent Spring dan gerakan lingkungan",
+    "Sistem penamaan spesies"
    ],
-   "explanation": "Inventing the World Wide Web adalah jawaban yang benar."
+   "explanation": "Tim Berners-Lee paling dikenal karena inventing the World Wide Web."
   },
   "q1roaavi": {
    "prompt": "Michael Faraday paling dikenal karena apa?",
    "options": [
-    "Electromagnetic induction",
-    "The theory of relativity",
-    "The system for naming species",
-    "The theorem about right-angled triangles"
+    "Induksi elektromagnetik",
+    "Teori relativitas",
+    "Sistem penamaan spesies",
+    "Teorema tentang segitiga siku-siku"
    ],
-   "explanation": "Electromagnetic induction adalah jawaban yang benar."
+   "explanation": "Michael Faraday paling dikenal karena Induksi elektromagnetik."
   },
   "q14orwoa": {
    "prompt": "Rachel Carson paling dikenal karena apa?",
    "options": [
-    "Silent Spring and the environmental movement",
-    "Long-term study of wild chimpanzees",
-    "The principle of buoyancy",
-    "The theory of relativity"
+    "Silent Spring dan gerakan lingkungan",
+    "Studi jangka panjang simpanse liar",
+    "Prinsip gaya apung",
+    "Teori relativitas"
    ],
-   "explanation": "Silent Spring and the environmental movement adalah jawaban yang benar."
+   "explanation": "Rachel Carson paling dikenal karena silent Spring and the environmental movement."
   },
   "qe2qgb5": {
    "prompt": "Apa simbol kimia untuk Hydrogen?",
@@ -4750,7 +4750,7 @@
     "Ba",
     "Cs"
    ],
-   "explanation": "H adalah jawaban yang benar."
+   "explanation": "Lambang Hydrogen adalah H."
   },
   "q11dbew8": {
    "prompt": "Siapa yang paling dikenal karena: long-term study of wild chimpanzees?",
@@ -4760,7 +4760,7 @@
     "Ernest Rutherford",
     "Dmitri Mendeleev"
    ],
-   "explanation": "Jane Goodall adalah jawaban yang benar."
+   "explanation": "Jane Goodall paling dikenal karena long-term study of wild chimpanzees."
   },
   "qx7df2e": {
    "prompt": "Unsur mana yang punya simbol kimia Mn?",
@@ -4770,7 +4770,7 @@
     "Lead",
     "Chlorine"
    ],
-   "explanation": "Manganese adalah jawaban yang benar."
+   "explanation": "Mn adalah lambang Manganese (nomor atom 25)."
   },
   "q1iehkf7": {
    "prompt": "Apa nama proses cairan berubah menjadi gas?",
@@ -4790,17 +4790,17 @@
     "Max Planck",
     "Alexander Fleming"
    ],
-   "explanation": "Euclid adalah jawaban yang benar."
+   "explanation": "Euclid paling dikenal karena the foundations of geometry (Elements)."
   },
   "qwontg7": {
    "prompt": "Niels Bohr paling dikenal karena apa?",
    "options": [
-    "The model of the atom with electron shells",
-    "The laws of genetic inheritance",
-    "Evidence that the universe is expanding",
-    "The foundations of geometry (Elements)"
+    "Model atom dengan kulit elektron",
+    "Hukum pewarisan genetik",
+    "Bukti bahwa alam semesta mengembang",
+    "Dasar-dasar geometri (Elemen)"
    ],
-   "explanation": "The model of the atom with electron shells adalah jawaban yang benar."
+   "explanation": "Niels Bohr paling dikenal karena the model of the atom with electron shells."
   },
   "q1mwp3i2": {
    "prompt": "Vitamin apa yang melimpah di buah sitrus?",
@@ -4820,7 +4820,7 @@
     "Gregor Mendel",
     "Niels Bohr"
    ],
-   "explanation": "Edwin Hubble adalah jawaban yang benar."
+   "explanation": "Edwin Hubble paling dikenal karena evidence that the universe is expanding."
   },
   "q11hquy4": {
    "prompt": "Apa simbol kimia untuk Palladium?",
@@ -4830,7 +4830,7 @@
     "Ne",
     "K"
    ],
-   "explanation": "Pd adalah jawaban yang benar."
+   "explanation": "Lambang Palladium adalah Pd."
   },
   "qa1aekl": {
    "prompt": "Ilmuwan mana yang mengusulkan E = mc²?",
@@ -4850,7 +4850,7 @@
     "As",
     "Ba"
    ],
-   "explanation": "I adalah jawaban yang benar."
+   "explanation": "Lambang Iodine adalah I."
   },
   "q1ft0yv7": {
    "prompt": "Unsur mana yang punya simbol kimia Co?",
@@ -4860,7 +4860,7 @@
     "Silver",
     "Oxygen"
    ],
-   "explanation": "Cobalt adalah jawaban yang benar."
+   "explanation": "Co adalah lambang Cobalt (nomor atom 27)."
   },
   "qzl4mjp": {
    "prompt": "Apa nama pusat atom?",
@@ -4880,7 +4880,7 @@
     "Archimedes",
     "Isaac Newton"
    ],
-   "explanation": "Rosalind Franklin adalah jawaban yang benar."
+   "explanation": "Rosalind Franklin paling dikenal karena citra sinar-X yang mengungkap struktur DNA."
   },
   "q1daqmrv": {
    "prompt": "Apa simbol kimia untuk Cadmium?",
@@ -4890,17 +4890,17 @@
     "Fe",
     "Zn"
    ],
-   "explanation": "Cd adalah jawaban yang benar."
+   "explanation": "Lambang Cadmium adalah Cd."
   },
   "qpkw4fg": {
    "prompt": "Charles Darwin paling dikenal karena apa?",
    "options": [
-    "Evolution by natural selection",
-    "The theory of relativity",
-    "The foundations of computer science",
-    "Silent Spring and the environmental movement"
+    "Evolusi melalui seleksi alam",
+    "Teori relativitas",
+    "Dasar-dasar ilmu komputer",
+    "Silent Spring dan gerakan lingkungan"
    ],
-   "explanation": "Evolution by natural selection adalah jawaban yang benar."
+   "explanation": "Charles Darwin paling dikenal karena evolution by natural selection."
   },
   "q1xlz4lj": {
    "prompt": "Planet mana yang terpanas di tata surya kita?",
@@ -4920,7 +4920,7 @@
     "24",
     "28"
    ],
-   "explanation": "25 adalah jawaban yang benar."
+   "explanation": "Manganese punya 25 proton, jadi nomor atomnya 25."
   },
   "q1bwar": {
    "prompt": "Apa simbol kimia untuk setrika?",
@@ -4930,7 +4930,7 @@
     "Mn",
     "Pu"
    ],
-   "explanation": "Fe adalah jawaban yang benar."
+   "explanation": "Lambang setrika adalah Fe."
   },
   "q1q57l5t": {
    "prompt": "Apa simbol kimia untuk Calcium?",
@@ -4940,17 +4940,17 @@
     "Li",
     "P"
    ],
-   "explanation": "Ca adalah jawaban yang benar."
+   "explanation": "Lambang Calcium adalah Ca."
   },
   "q149j7uj": {
    "prompt": "Ernest Rutherford paling dikenal karena apa?",
    "options": [
-    "Discovering the atomic nucleus",
-    "The equations of electromagnetism",
-    "The system for naming species",
-    "The theory of relativity"
+    "Menemukan inti atom",
+    "Persamaan elektromagnetisme",
+    "Sistem penamaan spesies",
+    "Teori relativitas"
    ],
-   "explanation": "Discovering the atomic nucleus adalah jawaban yang benar."
+   "explanation": "Ernest Rutherford paling dikenal karena discovering the atomic nucleus."
   },
   "qqpl8nr": {
    "prompt": "Apa simbol kimia untuk Gold?",
@@ -4960,7 +4960,7 @@
     "F",
     "Ra"
    ],
-   "explanation": "Au adalah jawaban yang benar."
+   "explanation": "Lambang Gold adalah Au."
   },
   "q1nnq6xc": {
    "prompt": "Unsur mana yang punya simbol kimia I?",
@@ -4970,7 +4970,7 @@
     "Beryllium",
     "setrika"
    ],
-   "explanation": "Iodine adalah jawaban yang benar."
+   "explanation": "I adalah lambang Iodine (nomor atom 53)."
   },
   "qy28hji": {
    "prompt": "Unsur mana yang punya simbol kimia Xe?",
@@ -4980,7 +4980,7 @@
     "Rubidium",
     "Germanium"
    ],
-   "explanation": "Xenon adalah jawaban yang benar."
+   "explanation": "Xe adalah lambang Xenon (nomor atom 54)."
   },
   "qoghapx": {
    "prompt": "Unsur mana yang punya simbol kimia Cu?",
@@ -4990,7 +4990,7 @@
     "Carbon",
     "Chromium"
    ],
-   "explanation": "Copper adalah jawaban yang benar."
+   "explanation": "Cu adalah lambang Copper (nomor atom 29)."
   },
   "q13wxzyh": {
    "prompt": "Unsur mana yang punya simbol kimia Si?",
@@ -5000,7 +5000,7 @@
     "Cobalt",
     "Caesium"
    ],
-   "explanation": "Silicon adalah jawaban yang benar."
+   "explanation": "Si adalah lambang Silicon (nomor atom 14)."
   },
   "q1ntco5k": {
    "prompt": "Bidak catur mana yang bergerak membentuk huruf L?",
@@ -5016,21 +5016,21 @@
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1988?",
    "options": [
     "Seoul",
-    "Munich",
+    "Munchen",
     "London",
     "Atlanta"
    ],
-   "explanation": "Seoul adalah jawaban yang benar."
+   "explanation": "Seoul menjadi tuan rumah Olimpiade Musim Panas 1988."
   },
   "qm2joy0": {
    "prompt": "Mark Spitz terkenal di olahraga apa?",
    "options": [
     "Swimming",
-    "Figure skating",
+    "Seluncur indah",
     "Snowboarding",
     "Formula One"
    ],
-   "explanation": "Swimming adalah jawaban yang benar."
+   "explanation": "Mark Spitz adalah bintang renang."
   },
   "qe5wn48": {
    "prompt": "Olahraga mana yang memakai istilah \"Strike (all ten pins)\"?",
@@ -5040,7 +5040,7 @@
     "senam",
     "bisbol"
    ],
-   "explanation": "bowling adalah jawaban yang benar."
+   "explanation": "\"Strike\" adalah istilah bowling."
   },
   "qxfgbt7": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1896?",
@@ -5048,19 +5048,19 @@
     "Athena",
     "London",
     "Rio de Janeiro",
-    "Mexico City"
+    "Kota Meksiko"
    ],
-   "explanation": "Athena adalah jawaban yang benar."
+   "explanation": "Athena menjadi tuan rumah Olimpiade Musim Panas 1896."
   },
   "qg088qk": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1972?",
    "options": [
-    "Munich",
+    "Munchen",
     "Los Angeles",
     "Seoul",
     "Sydney"
    ],
-   "explanation": "Munich adalah jawaban yang benar."
+   "explanation": "Munchen menjadi tuan rumah Olimpiade Musim Panas 1972."
   },
   "q171xsvz": {
    "prompt": "Simone Biles terkenal di olahraga apa?",
@@ -5070,7 +5070,7 @@
     "kriket",
     "tinju"
    ],
-   "explanation": "senam adalah jawaban yang benar."
+   "explanation": "Simone Biles adalah bintang senam."
   },
   "q1a4pl2v": {
    "prompt": "Pada tahun berapa Paris menjadi tuan rumah Olimpiade Musim Panas?",
@@ -5080,7 +5080,7 @@
     "1968",
     "1948"
    ],
-   "explanation": "2024 adalah jawaban yang benar."
+   "explanation": "Paris menjadi tuan rumah Olimpiade Musim Panas 2024."
   },
   "qc6nucp": {
    "prompt": "Olahraga mana yang memakai istilah \"Chukka\"?",
@@ -5088,9 +5088,9 @@
     "Polo",
     "senam",
     "golf",
-    "Football (soccer)"
+    "Sepak bola"
    ],
-   "explanation": "Polo adalah jawaban yang benar."
+   "explanation": "\"Chukka\" adalah istilah polo."
   },
   "q1o7n0mj": {
    "prompt": "Dalam tenis, apa sebutan untuk skor nol?",
@@ -5108,9 +5108,9 @@
     "Los Angeles",
     "Sydney",
     "London",
-    "Mexico City"
+    "Kota Meksiko"
    ],
-   "explanation": "Los Angeles adalah jawaban yang benar."
+   "explanation": "Los Angeles menjadi tuan rumah Olimpiade Musim Panas 1984."
   },
   "q18shp3e": {
    "prompt": "Olahraga mana yang memakai istilah \"Foil (light thrusting weapon)\"?",
@@ -5120,7 +5120,7 @@
     "kriket",
     "bulu tangkis"
    ],
-   "explanation": "anggarda adalah jawaban yang benar."
+   "explanation": "\"Foil\" adalah istilah fencing."
   },
   "q15ijxq0": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 2021?",
@@ -5130,7 +5130,7 @@
     "Paris",
     "Beijing"
    ],
-   "explanation": "Tokyo adalah jawaban yang benar."
+   "explanation": "Tokyo menjadi tuan rumah Olimpiade Musim Panas 2021, yang digelar setahun kemudian."
   },
   "q1hnxfg8": {
    "prompt": "Olahraga mana yang memakai istilah \"Raid\"?",
@@ -5140,17 +5140,17 @@
     "senam",
     "Darts"
    ],
-   "explanation": "Kabaddi adalah jawaban yang benar."
+   "explanation": "\"Raid\" adalah istilah kabaddi."
   },
   "q1jxxxht": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 1968?",
    "options": [
-    "Mexico City",
+    "Kota Meksiko",
     "Berlin",
     "Montreal",
     "Barcelona"
    ],
-   "explanation": "Mexico City adalah jawaban yang benar."
+   "explanation": "Kota Meksiko menjadi tuan rumah Olimpiade Musim Panas 1968."
   },
   "qwk93vm": {
    "prompt": "Usain Bolt terkenal di olahraga apa?",
@@ -5160,7 +5160,7 @@
     "golf",
     "bulu tangkis"
    ],
-   "explanation": "Athletics adalah jawaban yang benar."
+   "explanation": "Usain Bolt adalah bintang atletik."
   },
   "qq6hvwz": {
    "prompt": "Berapa skor sempurna dalam bowling sepuluh pin?",
@@ -5175,12 +5175,12 @@
   "q1ck0nq9": {
    "prompt": "Olahraga mana yang memakai istilah \"Dohyō (ring)\"?",
    "options": [
-    "Sumo wrestling",
+    "Gulat sumo",
     "golf",
     "bermain ski",
     "bola basket"
    ],
-   "explanation": "Sumo wrestling adalah jawaban yang benar."
+   "explanation": "\"Dohyō\" adalah istilah dalam Gulat sumo."
   },
   "qz65gwa": {
    "prompt": "Berapa pemain satu tim basket di lapangan?",
@@ -5196,11 +5196,11 @@
    "prompt": "Olahraga mana yang memakai istilah \"Leg before wicket\"?",
    "options": [
     "kriket",
-    "Football (soccer)",
+    "Sepak bola",
     "Curling",
     "bola basket"
    ],
-   "explanation": "kriket adalah jawaban yang benar."
+   "explanation": "\"Leg before wicket\" adalah istilah cricket."
   },
   "qdaqbxy": {
    "prompt": "Siapa nama lahir pesepakbola Brasil Pelé?",
@@ -5220,7 +5220,7 @@
     "senam",
     "hoki es"
    ],
-   "explanation": "golf adalah jawaban yang benar."
+   "explanation": "Tiger Woods adalah bintang golf."
   },
   "q8rrf37": {
    "prompt": "Dalam olahraga apa tim berebut Piala Webb Ellis?",
@@ -5235,12 +5235,12 @@
   "qvvyh3u": {
    "prompt": "Yuzuru Hanyu terkenal di olahraga apa?",
    "options": [
-    "Figure skating",
+    "Seluncur indah",
     "tenis",
     "hoki es",
     "golf"
    ],
-   "explanation": "Figure skating adalah jawaban yang benar."
+   "explanation": "Yuzuru Hanyu adalah tokoh besar Seluncur indah."
   },
   "q1dhx0mt": {
    "prompt": "Olahraga mana yang memakai istilah \"Pommel horse\"?",
@@ -5250,7 +5250,7 @@
     "bisbol",
     "judo"
    ],
-   "explanation": "senam adalah jawaban yang benar."
+   "explanation": "\"Pommel horse\" adalah istilah gymnastics."
   },
   "qqwvkr7": {
    "prompt": "Dalam rugby union, berapa pemain per tim di lapangan?",
@@ -5260,7 +5260,7 @@
     "17",
     "20"
    ],
-   "explanation": "15 adalah jawaban yang benar."
+   "explanation": "Persatuan rugbi dimainkan 15 lawan 15."
   },
   "q16nsi4a": {
    "prompt": "Pada tahun berapa Berlin menjadi tuan rumah Olimpiade Musim Panas?",
@@ -5270,7 +5270,7 @@
     "2016",
     "2008"
    ],
-   "explanation": "1936 adalah jawaban yang benar."
+   "explanation": "Berlin menjadi tuan rumah Olimpiade Musim Panas 1936."
   },
   "q1rl9nr0": {
    "prompt": "Negara mana yang paling sering juara Piala Dunia FIFA?",
@@ -5287,10 +5287,10 @@
    "options": [
     "tenis",
     "hoki es",
-    "Figure skating",
+    "Seluncur indah",
     "senam"
    ],
-   "explanation": "tenis adalah jawaban yang benar."
+   "explanation": "Martina Navratilova adalah bintang tenis."
   },
   "q1ggoefz": {
    "prompt": "Pada tahun berapa Los Angeles menjadi tuan rumah Olimpiade Musim Panas?",
@@ -5300,17 +5300,17 @@
     "1976",
     "1988"
    ],
-   "explanation": "1984 adalah jawaban yang benar."
+   "explanation": "Los Angeles menjadi tuan rumah Olimpiade Musim Panas 1984."
   },
   "q1czrd5v": {
    "prompt": "Olahraga mana yang memakai istilah \"Quarterback\"?",
    "options": [
-    "American football",
+    "Sepak bola Amerika",
     "anggarda",
     "kriket",
     "Chess"
    ],
-   "explanation": "American football adalah jawaban yang benar."
+   "explanation": "\"Quarterback\" adalah istilah dalam Sepak bola Amerika."
   },
   "q1ij0ll3": {
    "prompt": "Ayrton Senna terkenal di olahraga apa?",
@@ -5320,27 +5320,27 @@
     "hoki es",
     "bulu tangkis"
    ],
-   "explanation": "Formula One adalah jawaban yang benar."
+   "explanation": "Ayrton Senna adalah bintang formula 1."
   },
   "q1s2r07b": {
    "prompt": "Olahraga mana yang memakai istilah \"Libero\"?",
    "options": [
     "bola voli",
     "Kabaddi",
-    "Sumo wrestling",
+    "Gulat sumo",
     "Snooker"
    ],
-   "explanation": "bola voli adalah jawaban yang benar."
+   "explanation": "\"Libero\" adalah istilah volleyball."
   },
   "qjhxysm": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 2012?",
    "options": [
     "London",
-    "Munich",
+    "Munchen",
     "Seoul",
     "Berlin"
    ],
-   "explanation": "London adalah jawaban yang benar."
+   "explanation": "London menjadi tuan rumah Olimpiade Musim Panas 2012."
   },
   "qp2fsyp": {
    "prompt": "Olahraga mana yang memakai istilah \"Castling\"?",
@@ -5350,7 +5350,7 @@
     "bulu tangkis",
     "bersepeda"
    ],
-   "explanation": "Chess adalah jawaban yang benar."
+   "explanation": "\"Castling\" adalah istilah chess."
   },
   "qz8qp0w": {
    "prompt": "Dalam water polo, berapa pemain per tim di lapangan?",
@@ -5360,7 +5360,7 @@
     "5",
     "12"
    ],
-   "explanation": "7 adalah jawaban yang benar."
+   "explanation": "Water polo dimainkan 7 lawan 7."
   },
   "q1xzu33u": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 2016?",
@@ -5370,37 +5370,37 @@
     "Athena",
     "London"
    ],
-   "explanation": "Rio de Janeiro adalah jawaban yang benar."
+   "explanation": "Rio de Janeiro menjadi tuan rumah Olimpiade Musim Panas 2016."
   },
   "q1od5upq": {
    "prompt": "Björn Borg terkenal di olahraga apa?",
    "options": [
     "tenis",
-    "Football (soccer)",
+    "Sepak bola",
     "Athletics",
     "Chess"
    ],
-   "explanation": "tenis adalah jawaban yang benar."
+   "explanation": "Björn Borg adalah bintang tenis."
   },
   "qjay824": {
    "prompt": "Jonah Lomu terkenal di olahraga apa?",
    "options": [
-    "Rugby union",
+    "Uni rugbi",
     "bisbol",
     "Snowboarding",
     "senam"
    ],
-   "explanation": "Rugby union adalah jawaban yang benar."
+   "explanation": "Jonah Lomu adalah bintang rugbi."
   },
   "qqo5nb1": {
    "prompt": "Olahraga mana yang memakai istilah \"Bullseye\"?",
    "options": [
     "Darts",
-    "Field hockey",
+    "Hoki lapangan",
     "kriket",
     "Swimming"
    ],
-   "explanation": "Darts adalah jawaban yang benar."
+   "explanation": "\"Bullseye\" adalah istilah darts."
   },
   "q1wzm0qh": {
    "prompt": "Seni bela diri mana yang berasal dari Korea?",
@@ -5420,17 +5420,17 @@
     "6",
     "8"
    ],
-   "explanation": "7 adalah jawaban yang benar."
+   "explanation": "Handball dimainkan 7 lawan 7."
   },
   "q7bd2ox": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 2024?",
    "options": [
     "Paris",
     "Moskwa",
-    "Munich",
+    "Munchen",
     "Barcelona"
    ],
-   "explanation": "Paris adalah jawaban yang benar."
+   "explanation": "Paris menjadi tuan rumah Olimpiade Musim Panas 2024."
   },
   "q1qorgzd": {
    "prompt": "Berapa break maksimum dalam snooker (standar)?",
@@ -5450,17 +5450,17 @@
     "9",
     "6"
    ],
-   "explanation": "7 adalah jawaban yang benar."
+   "explanation": "Kabaddi dimainkan 7 lawan 7."
   },
   "q199mrtj": {
    "prompt": "Kota mana yang menjadi tuan rumah Olimpiade Musim Panas 2008?",
    "options": [
     "Beijing",
     "Los Angeles",
-    "Mexico City",
+    "Kota Meksiko",
     "London"
    ],
-   "explanation": "Beijing adalah jawaban yang benar."
+   "explanation": "Beijing menjadi tuan rumah Olimpiade Musim Panas 2008."
   },
   "qexnm1f": {
    "prompt": "Dalam kriket, apa sebutan untuk skor nol?",
@@ -5486,11 +5486,11 @@
    "prompt": "Rafael Nadal terkenal di olahraga apa?",
    "options": [
     "tenis",
-    "Football (soccer)",
+    "Sepak bola",
     "hoki es",
-    "Figure skating"
+    "Seluncur indah"
    ],
-   "explanation": "tenis adalah jawaban yang benar."
+   "explanation": "Rafael Nadal adalah bintang tenis."
   },
   "q152g1ib": {
    "prompt": "Manny Pacquiao terkenal di olahraga apa?",
@@ -5500,27 +5500,27 @@
     "bulu tangkis",
     "bersepeda"
    ],
-   "explanation": "tinju adalah jawaban yang benar."
+   "explanation": "Manny Pacquiao adalah bintang tinju."
   },
   "q5xv6z5": {
-   "prompt": "Manakah yang paling dikenal dari The Wright brothers?",
+   "prompt": "Wright bersaudara paling dikenal karena apa?",
    "options": [
-    "the first successful powered aeroplane",
-    "the heliocentric model (Renaissance)",
-    "the theory of relativity",
-    "penicillin (discovery)"
+    "pesawat bermesin pertama yang berhasil",
+    "model heliosentris (Renaisans)",
+    "teori relativitas",
+    "penisilin (penemuan)"
    ],
-   "explanation": "the first successful powered aeroplane adalah jawaban yang benar."
+   "explanation": "Mereka dikenal karena pesawat bermesin pertama yang berhasil."
   },
   "q1vyjf9q": {
    "prompt": "Manakah yang paling dikenal dari Guglielmo Marconi?",
    "options": [
-    "the radio (long-distance wireless telegraphy)",
-    "the Turing machine concept",
-    "the World Wide Web",
-    "the alternating current induction motor"
+    "radio (telegraf nirkabel jarak jauh)",
+    "konsep mesin Turing",
+    "World Wide Web",
+    "motor induksi arus bolak-balik"
    ],
-   "explanation": "the radio (long-distance wireless telegraphy) adalah jawaban yang benar."
+   "explanation": "Guglielmo Marconi dikaitkan dengan radio (long-distance wireless telegraphy)."
   },
   "qbipwuy": {
    "prompt": "AM (radio) adalah singkatan dari apa?",
@@ -5530,7 +5530,7 @@
     "Artificial Intelligence",
     "As Soon As Possible"
    ],
-   "explanation": "Amplitude Modulation adalah jawaban yang benar."
+   "explanation": "AM (radio) adalah singkatan dari Amplitude Modulation."
   },
   "qyx14dq": {
    "prompt": "Siapa yang dikreditkan atas pasteurisation?",
@@ -5540,7 +5540,7 @@
     "James Watson and Francis Crick",
     "Christiaan Barnard"
    ],
-   "explanation": "Louis Pasteur adalah jawaban yang benar."
+   "explanation": "pasteurisasi dikaitkan dengan Louis Pasteur."
   },
   "q2i7a2k": {
    "prompt": "Siapa yang dikreditkan atas the alternating current induction motor?",
@@ -5550,17 +5550,17 @@
     "Elisha Otis",
     "Isaac Newton"
    ],
-   "explanation": "Nikola Tesla adalah jawaban yang benar."
+   "explanation": "Nikola Tesla dikaitkan dengan alternating current induction motor."
   },
   "q1vkdevj": {
    "prompt": "Manakah yang paling dikenal dari Frank Whittle?",
    "options": [
-    "the jet engine (British turbojet)",
-    "the laws of inheritance (pea plant experiments)",
-    "penicillin (discovery)",
-    "the Morse code"
+    "mesin jet (turbojet Britania)",
+    "hukum pewarisan (percobaan kacang polong)",
+    "penisilin (penemuan)",
+    "kode Morse"
    ],
-   "explanation": "the jet engine (British turbojet) adalah jawaban yang benar."
+   "explanation": "Frank Whittle dikaitkan dengan jet engine (British turbojet)."
   },
   "qhai04m": {
    "prompt": "Siapa yang mendirikan Amazon?",
@@ -5570,7 +5570,7 @@
     "Soichiro Honda",
     "Lee Byung-chul"
    ],
-   "explanation": "Jeff Bezos adalah jawaban yang benar."
+   "explanation": "Amazon didirikan oleh Jeff Bezos."
   },
   "qkgywjv": {
    "prompt": "Siapa yang dikreditkan atas the lightning rod?",
@@ -5580,37 +5580,37 @@
     "Ada Lovelace",
     "Nikola Tesla"
    ],
-   "explanation": "Benjamin Franklin adalah jawaban yang benar."
+   "explanation": "penangkal petir dikaitkan dengan Benjamin Franklin."
   },
   "qv25n5b": {
    "prompt": "Siapa yang dikreditkan atas the jet engine (British turbojet)?",
    "options": [
     "Frank Whittle",
     "Charles Richter",
-    "The Montgolfier brothers",
+    "Kakak-beradik Montgolfier",
     "Gregor Mendel"
    ],
-   "explanation": "Frank Whittle adalah jawaban yang benar."
+   "explanation": "mesin jet (turbojet Britania) dikaitkan dengan Frank Whittle."
   },
   "qwmlt6": {
    "prompt": "Siapa yang mendirikan Facebook?",
    "options": [
-    "Mark Zuckerberg and co-founders",
-    "Larry Ellison and co-founders",
+    "Mark Zuckerberg dan para pendiri bersama",
+    "Larry Ellison dan para pendiri bersama",
     "Soichiro Honda",
     "Reed Hastings and Marc Randolph"
    ],
-   "explanation": "Mark Zuckerberg and co-founders adalah jawaban yang benar."
+   "explanation": "Facebook didirikan oleh Mark Zuckerberg dan co-founders."
   },
   "q1m51uev": {
    "prompt": "Manakah yang paling dikenal dari Gregor Mendel?",
    "options": [
-    "the laws of inheritance (pea plant experiments)",
-    "the heliocentric model (Renaissance)",
-    "the smallpox vaccine",
-    "the Turing machine concept"
+    "hukum pewarisan (percobaan kacang polong)",
+    "model heliosentris (Renaisans)",
+    "vaksin cacar",
+    "konsep mesin Turing"
    ],
-   "explanation": "the laws of inheritance (pea plant experiments) adalah jawaban yang benar."
+   "explanation": "Gregor Mendel dikaitkan dengan laws of inheritance (pea plant experiments)."
   },
   "q140vrrx": {
    "prompt": "Siapa yang mendirikan Nintendo?",
@@ -5620,7 +5620,7 @@
     "Daniel Ek and Martin Lorentzon",
     "Michael Dell"
    ],
-   "explanation": "Fusajiro Yamauchi adalah jawaban yang benar."
+   "explanation": "Nintendo didirikan oleh Fusajiro Yamauchi."
   },
   "q1kpzxt8": {
    "prompt": "AR adalah singkatan dari apa?",
@@ -5630,17 +5630,17 @@
     "As Soon As Possible",
     "Radio Detection and Ranging"
    ],
-   "explanation": "Augmented Reality adalah jawaban yang benar."
+   "explanation": "AR adalah singkatan dari Augmented Reality."
   },
   "q102nvu4": {
    "prompt": "Siapa yang mendirikan Honda?",
    "options": [
     "Soichiro Honda",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg dan para pendiri bersama",
     "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
     "Ole Kirk Christiansen"
    ],
-   "explanation": "Soichiro Honda adalah jawaban yang benar."
+   "explanation": "Honda didirikan oleh Soichiro Honda."
   },
   "qz6ayy8": {
    "prompt": "Perusahaan mana yang didirikan Masaru Ibuka and Akio Morita?",
@@ -5650,7 +5650,7 @@
     "Honda",
     "Samsung"
    ],
-   "explanation": "Sony adalah jawaban yang benar."
+   "explanation": "Sony didirikan oleh Masaru Ibuka and Akio Morita."
   },
   "q1mqmo1y": {
    "prompt": "Siapa yang dikreditkan atas the telephone?",
@@ -5660,7 +5660,7 @@
     "Jonas Salk",
     "Rudolf Diesel"
    ],
-   "explanation": "Alexander Graham Bell adalah jawaban yang benar."
+   "explanation": "telepon dikaitkan dengan Alexander Graham Bell."
   },
   "q1ci7mhm": {
    "prompt": "Di negara mana Tata Group didirikan?",
@@ -5670,17 +5670,17 @@
     "Tiongkok",
     "Amerika Serikat"
    ],
-   "explanation": "India adalah jawaban yang benar."
+   "explanation": "Tata Group berasal dari India."
   },
   "qdkp3h": {
    "prompt": "Siapa yang mendirikan Puma?",
    "options": [
     "Rudolf Dassler",
     "Chad Hurley, Steve Chen and Jawed Karim",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg dan para pendiri bersama",
     "Ingvar Kamprad"
    ],
-   "explanation": "Rudolf Dassler adalah jawaban yang benar."
+   "explanation": "Puma didirikan oleh Rudolf Dassler."
   },
   "q1uc6jcl": {
    "prompt": "Siapa yang dikreditkan atas the World Wide Web?",
@@ -5690,7 +5690,7 @@
     "Alfred Nobel",
     "John Logie Baird"
    ],
-   "explanation": "Tim Berners-Lee adalah jawaban yang benar."
+   "explanation": "World Wide Web dikaitkan dengan Tim Berners-Lee."
   },
   "q45nz2z": {
    "prompt": "Perusahaan mana yang berasal dari India?",
@@ -5700,17 +5700,17 @@
     "Microsoft",
     "Nintendo"
    ],
-   "explanation": "Tata Group adalah jawaban yang benar."
+   "explanation": "Tata Group berasal dari India."
   },
   "q1r7odcv": {
    "prompt": "Manakah yang paling dikenal dari Daniel Gabriel Fahrenheit?",
    "options": [
-    "the mercury thermometer",
-    "the rabies vaccine",
-    "the dynamite",
-    "penicillin (discovery)"
+    "termometer raksa",
+    "vaksin rabies",
+    "dinamit",
+    "penisilin (penemuan)"
    ],
-   "explanation": "the mercury thermometer adalah jawaban yang benar."
+   "explanation": "Daniel Gabriel Fahrenheit dikaitkan dengan mercury thermometer."
   },
   "qfs0og5": {
    "prompt": "ATM adalah singkatan dari apa?",
@@ -5720,7 +5720,7 @@
     "Uniform Resource Locator",
     "Near-Field Communication"
    ],
-   "explanation": "Automated Teller Machine adalah jawaban yang benar."
+   "explanation": "ATM adalah singkatan dari Automated Teller Machine."
   },
   "q4lzqmq": {
    "prompt": "Di negara mana Heineken didirikan?",
@@ -5730,17 +5730,17 @@
     "Tiongkok",
     "Brasil"
    ],
-   "explanation": "Belanda adalah jawaban yang benar."
+   "explanation": "Heineken berasal dari Belanda."
   },
   "q1kelua1": {
    "prompt": "Manakah yang paling dikenal dari John Logie Baird?",
    "options": [
-    "the television (first working mechanical system)",
-    "the World Wide Web",
-    "the structure of DNA (1953 model)",
-    "the electric battery (voltaic pile)"
+    "televisi (sistem mekanis pertama yang berfungsi)",
+    "World Wide Web",
+    "struktur DNA (model 1953)",
+    "baterai listrik (tumpukan volta)"
    ],
-   "explanation": "the television (first working mechanical system) adalah jawaban yang benar."
+   "explanation": "John Logie Baird dikaitkan dengan television (first working mechanical system)."
   },
   "q48r92v": {
    "prompt": "Apa kepanjangan `www` dalam alamat situs web?",
@@ -5760,7 +5760,7 @@
     "Internet Service Provider",
     "Digital Versatile Disc"
    ],
-   "explanation": "Virtual Private Network adalah jawaban yang benar."
+   "explanation": "VPN adalah singkatan dari Virtual Private Network."
   },
   "q1hm3wis": {
    "prompt": "Perusahaan mana yang didirikan Rudolf Dassler?",
@@ -5770,7 +5770,7 @@
     "Netflix",
     "Alibaba"
    ],
-   "explanation": "Puma adalah jawaban yang benar."
+   "explanation": "Puma didirikan oleh Rudolf Dassler."
   },
   "qwz20ng": {
    "prompt": "Perusahaan mana yang didirikan Walt Disney and Roy O. Disney?",
@@ -5780,7 +5780,7 @@
     "Wikipedia",
     "Alibaba"
    ],
-   "explanation": "Disney adalah jawaban yang benar."
+   "explanation": "Disney didirikan oleh Walt Disney and Roy O. Disney."
   },
   "qj0qxpj": {
    "prompt": "SSD adalah singkatan dari apa?",
@@ -5790,7 +5790,7 @@
     "Ultraviolet",
     "Internet Protocol"
    ],
-   "explanation": "Solid-State Drive adalah jawaban yang benar."
+   "explanation": "SSD adalah singkatan dari Solid-State Drive."
   },
   "qfv1b63": {
    "prompt": "Perusahaan mana yang didirikan Larry Ellison and co-founders?",
@@ -5800,7 +5800,7 @@
     "Nike",
     "Facebook"
    ],
-   "explanation": "Oracle adalah jawaban yang benar."
+   "explanation": "Oracle didirikan oleh Larry Ellison and co-founders."
   },
   "qy5iyjv": {
    "prompt": "OS adalah singkatan dari apa?",
@@ -5810,7 +5810,7 @@
     "Liquid Crystal Display",
     "Random Access Memory"
    ],
-   "explanation": "Operating System adalah jawaban yang benar."
+   "explanation": "OS adalah singkatan dari Operating System."
   },
   "q1dqruqr": {
    "prompt": "Siapa yang dikreditkan atas the first computer program (for the analytical engine)?",
@@ -5820,7 +5820,7 @@
     "Louis Braille",
     "Edward Jenner"
    ],
-   "explanation": "Ada Lovelace adalah jawaban yang benar."
+   "explanation": "Ada Lovelace dikaitkan dengan first computer program (for the analytical engine)."
   },
   "q1kif681": {
    "prompt": "Di negara mana Havaianas didirikan?",
@@ -5830,7 +5830,7 @@
     "Jerman",
     "Italia"
    ],
-   "explanation": "Brasil adalah jawaban yang benar."
+   "explanation": "Havaianas berasal dari Brasil."
   },
   "qkp1a9e": {
    "prompt": "Di negara mana Coca-Cola didirikan?",
@@ -5840,7 +5840,7 @@
     "Austria",
     "India"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Coca-Cola berasal dari Amerika Serikat."
   },
   "qwvw1n8": {
    "prompt": "Di negara mana Tencent didirikan?",
@@ -5850,7 +5850,7 @@
     "Amerika Serikat",
     "Jepang"
    ],
-   "explanation": "Tiongkok adalah jawaban yang benar."
+   "explanation": "Tencent berasal dari Tiongkok."
   },
   "qrybpa5": {
    "prompt": "Siapa yang dikreditkan atas the mercury thermometer?",
@@ -5860,7 +5860,7 @@
     "Alessandro Volta",
     "<g id=\"1782538819\"><g id=\"1878423871\">Albert Einstein</g></g>"
    ],
-   "explanation": "Daniel Gabriel Fahrenheit adalah jawaban yang benar."
+   "explanation": "termometer raksa dikaitkan dengan Daniel Gabriel Fahrenheit."
   },
   "q1ky0otz": {
    "prompt": "Simbol # biasanya disebut apa di media sosial?",
@@ -5875,12 +5875,12 @@
   "q10mj44n": {
    "prompt": "Manakah yang paling dikenal dari Louis Braille?",
    "options": [
-    "the Braille reading system",
-    "the alternating current induction motor",
-    "the analytical engine design",
-    "the television (first working mechanical system)"
+    "sistem baca Braille",
+    "motor induksi arus bolak-balik",
+    "rancangan mesin analitik",
+    "televisi (sistem mekanis pertama yang berfungsi)"
    ],
-   "explanation": "the Braille reading system adalah jawaban yang benar."
+   "explanation": "Louis Braille dikaitkan dengan Braille reading system."
   },
   "qjoadr7": {
    "prompt": "Siapa yang dikreditkan atas the Richter scale?",
@@ -5890,7 +5890,7 @@
     "Rudolf Diesel",
     "Alfred Nobel"
    ],
-   "explanation": "Charles Richter adalah jawaban yang benar."
+   "explanation": "skala Richter dikaitkan dengan Charles Richter."
   },
   "qqzpdcp": {
    "prompt": "Di negara mana Boeing didirikan?",
@@ -5900,7 +5900,7 @@
     "Austria",
     "Italia"
    ],
-   "explanation": "Amerika Serikat adalah jawaban yang benar."
+   "explanation": "Boeing berasal dari Amerika Serikat."
   },
   "qjpdchq": {
    "prompt": "Perusahaan mana yang didirikan Michael Dell?",
@@ -5910,7 +5910,7 @@
     "Twitter",
     "Nintendo"
    ],
-   "explanation": "Dell adalah jawaban yang benar."
+   "explanation": "Dell didirikan oleh Michael Dell."
   },
   "q1k4cyc9": {
    "prompt": "Perusahaan mana yang didirikan Lee Byung-chul?",
@@ -5920,7 +5920,7 @@
     "Puma",
     "Disney"
    ],
-   "explanation": "Samsung adalah jawaban yang benar."
+   "explanation": "Samsung didirikan oleh Lee Byung-chul."
   },
   "q18olk5n": {
    "prompt": "Apa itu penyimpanan cloud?",
@@ -5935,12 +5935,12 @@
   "q1ai2rnl": {
    "prompt": "Manakah yang paling dikenal dari Anders Celsius?",
    "options": [
-    "the Celsius temperature scale",
-    "the diesel engine",
-    "the steam engine improvements (separate condenser)",
-    "radioactivity research and polonium"
+    "skala suhu Celsius",
+    "mesin diesel",
+    "penyempurnaan mesin uap (kondensor terpisah)",
+    "penelitian radioaktivitas dan polonium"
    ],
-   "explanation": "the Celsius temperature scale adalah jawaban yang benar."
+   "explanation": "Anders Celsius dikaitkan dengan Celsius temperature scale."
   },
   "q68yhu2": {
    "prompt": "Siapa yang dikreditkan atas the discovery of X-rays?",
@@ -5950,7 +5950,7 @@
     "Nikola Tesla",
     "Louis Braille"
    ],
-   "explanation": "Wilhelm Röntgen adalah jawaban yang benar."
+   "explanation": "penemuan sinar-X dikaitkan dengan Wilhelm Röntgen."
   },
   "q1xp845v": {
    "prompt": "USB adalah singkatan dari apa?",
@@ -5960,37 +5960,37 @@
     "MPEG Audio Layer III",
     "Portable Document Format"
    ],
-   "explanation": "Universal Serial Bus adalah jawaban yang benar."
+   "explanation": "USB adalah singkatan dari Universal Serial Bus."
   },
   "qdsu1kr": {
    "prompt": "Siapa yang dikreditkan atas the steam engine improvements (separate condenser)?",
    "options": [
     "James Watt",
-    "The Montgolfier brothers",
+    "Kakak-beradik Montgolfier",
     "Charles Richter",
     "Charles Babbage"
    ],
-   "explanation": "James Watt adalah jawaban yang benar."
+   "explanation": "James Watt dikaitkan dengan steam engine improvements (separate condenser)."
   },
   "qd2ugob": {
    "prompt": "Siapa yang mendirikan Sony?",
    "options": [
     "Masaru Ibuka and Akio Morita",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg dan para pendiri bersama",
     "Kevin Systrom and Mike Krieger",
     "Elon Musk"
    ],
-   "explanation": "Masaru Ibuka and Akio Morita adalah jawaban yang benar."
+   "explanation": "Sony didirikan oleh Masaru Ibuka dan Akio Morita."
   },
   "q1i4x4n0": {
    "prompt": "Manakah yang paling dikenal dari Marie Curie?",
    "options": [
-    "radioactivity research and polonium",
-    "the jet engine (British turbojet)",
-    "the telescope improvements to study Jupiter's moons",
-    "the three laws of planetary motion"
+    "penelitian radioaktivitas dan polonium",
+    "mesin jet (turbojet Britania)",
+    "penyempurnaan teleskop untuk mempelajari bulan Jupiter",
+    "tiga hukum gerak planet"
    ],
-   "explanation": "radioactivity research and polonium adalah jawaban yang benar."
+   "explanation": "Marie Curie dikaitkan dengan penelitian radioaktivitas dan polonium."
   },
   "qvelimf": {
    "prompt": "DVD adalah singkatan dari apa?",
@@ -6000,7 +6000,7 @@
     "Internet Service Provider",
     "Body Mass Index"
    ],
-   "explanation": "Digital Versatile Disc adalah jawaban yang benar."
+   "explanation": "DVD adalah singkatan dari Digital Versatile Disc."
   }
  }
 }

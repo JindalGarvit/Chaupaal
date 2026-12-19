@@ -283,6 +283,11 @@ function gtx(key, en, params) {
       ['zh', () => require('../data/locales/zh/rajamantri.zh.js')],
       ['fr', () => require('../data/locales/fr/rajamantri.fr.js')],
       ['ko', () => require('../data/locales/ko/rajamantri.ko.js')],
+      ['kn', () => require('../data/locales/kn/rajamantri.kn.js')],
+      ['ar', () => require('../data/locales/ar/rajamantri.ar.js')],
+      ['pt', () => require('../data/locales/pt/rajamantri.pt.js')],
+      ['de', () => require('../data/locales/de/rajamantri.de.js')],
+      ['id', () => require('../data/locales/id/rajamantri.id.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

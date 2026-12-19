@@ -5,12 +5,12 @@
   "q1wrk265": {
    "prompt": "Lequel de ces lieux se trouve en Turquie ?",
    "options": [
-    "Hagia Sophia",
-    "Plitvice Lakes",
-    "Great Sphinx",
-    "Manneken Pis"
+    "Sainte-Sophie",
+    "Lacs de Plitvice",
+    "Grand Sphinx",
+    "Manneken-Pis"
    ],
-   "explanation": "Hagia Sophia se trouve en Turquie."
+   "explanation": "Sainte-Sophie se trouve en Turquie."
   },
   "q3908v8": {
    "prompt": "Dans quel pays trouve-t-on Abu Simbel temples ?",
@@ -20,34 +20,34 @@
     "Islande",
     "Australie"
    ],
-   "explanation": "Abu Simbel temples se trouve en Égypte."
+   "explanation": "Temples d'Abou Simbel se trouve en Égypte."
   },
   "q1xyee61": {
    "prompt": "Laquelle de ces œuvres a été écrite par Umberto Eco ?",
    "options": [
-    "The Name of the Rose",
-    "Life of Pi",
-    "The Hobbit",
-    "Adventures of Huckleberry Finn"
+    "Le Nom de la rose",
+    "L'Histoire de Pi",
+    "Le Hobbit",
+    "Les Aventures de Huckleberry Finn"
    ],
-   "explanation": "« The Name of the Rose » a été écrit par Umberto Eco."
+   "explanation": "« Le Nom de la rose » a été écrit par Umberto Eco."
   },
   "qgft4xx": {
    "prompt": "Laquelle de ces œuvres a été écrite par Roald Dahl ?",
    "options": [
-    "Charlie and the Chocolate Factory",
-    "The Tale of Genji",
-    "The Hunchback of Notre-Dame",
-    "A Tale of Two Cities"
+    "Charlie et la chocolaterie",
+    "Le Dit du Genji",
+    "Notre-Dame de Paris",
+    "Un conte de deux villes"
    ],
-   "explanation": "« Charlie and the Chocolate Factory » a été écrit par Roald Dahl."
+   "explanation": "« Charlie et la chocolaterie » a été écrit par Roald Dahl."
   },
   "qixywt4": {
    "prompt": "Laquelle de ces œuvres a été écrite par Rabindranath Tagore ?",
    "options": [
     "Gitanjali",
     "Hamlet",
-    "A Tale of Two Cities",
+    "Un conte de deux villes",
     "Dracula"
    ],
    "explanation": "« Gitanjali » a été écrit par Rabindranath Tagore."
@@ -60,7 +60,7 @@
     "Grant Wood",
     "Leonardo da Vinci"
    ],
-   "explanation": "Jeff Koons est la bonne réponse."
+   "explanation": "Balloon Dog est de Jeff Koons."
   },
   "qe9vwez": {
    "prompt": "Quelle poupée russe s'emboîte dans des copies d'elle-même ?",
@@ -75,12 +75,12 @@
   "qmrafnm": {
    "prompt": "Laquelle de ces œuvres a été écrite par Leo Tolstoy ?",
    "options": [
-    "War and Peace",
+    "Guerre et Paix",
     "Peter Pan",
-    "The Lord of the Rings",
-    "Adventures of Huckleberry Finn"
+    "Le Seigneur des anneaux",
+    "Les Aventures de Huckleberry Finn"
    ],
-   "explanation": "« War and Peace » a été écrit par Leo Tolstoy."
+   "explanation": "« Guerre et Paix » a été écrit par Leo Tolstoy."
   },
   "q1lj3vba": {
    "prompt": "Qui a écrit « A Farewell to Arms » ?",
@@ -90,7 +90,7 @@
     "Virginia Woolf",
     "C. S. Lewis"
    ],
-   "explanation": "« A Farewell to Arms » a été écrit par Ernest Hemingway."
+   "explanation": "« L'Adieu aux armes » a été écrit par Ernest Hemingway."
   },
   "qt6it79": {
    "prompt": "Quelle couleur obtient-on en mélangeant rouge et jaune ?",
@@ -105,7 +105,7 @@
   "qt3k5l": {
    "prompt": "Dans quel pays trouve-t-on Galápagos Islands ?",
    "options": [
-    "Ecuador",
+    "Équateur",
     "Royaume-Uni",
     "Viêt Nam",
     "Canada"
@@ -115,12 +115,12 @@
   "q1ihfnga": {
    "prompt": "Laquelle de ces œuvres a été écrite par Geoffrey Chaucer ?",
    "options": [
-    "The Canterbury Tales",
-    "Winnie-the-Pooh",
+    "Les Contes de Canterbury",
+    "Winnie l'ourson",
     "Emma",
-    "Harry Potter and the Philosopher's Stone"
+    "Harry Potter à l'école des sorciers"
    ],
-   "explanation": "« The Canterbury Tales » a été écrit par Geoffrey Chaucer."
+   "explanation": "« Les Contes de Canterbury » a été écrit par Geoffrey Chaucer."
   },
   "q1e5umle": {
    "prompt": "Qui a créé Mona Lisa ?",
@@ -130,7 +130,7 @@
     "James McNeill Whistler",
     "Hieronymus Bosch"
    ],
-   "explanation": "Leonardo da Vinci est la bonne réponse."
+   "explanation": "La Joconde est de Leonardo da Vinci."
   },
   "q1h63r1r": {
    "prompt": "À quel mouvement artistique Pablo Picasso est-il associé comme cofondateur ?",
@@ -173,14 +173,14 @@
    "explanation": "« Jane Eyre » a été écrit par Charlotte Brontë."
   },
   "qjxdp94": {
-   "prompt": "Qui a créé The Hay Wain ?",
+   "prompt": "Qui a créé « La Charrette de foin » ?",
    "options": [
     "John Constable",
     "Claude Monet",
     "Jan van Eyck",
     "Edvard Munch"
    ],
-   "explanation": "John Constable est la bonne réponse."
+   "explanation": "Le tableau est de John Constable."
   },
   "qe0imsi": {
    "prompt": "Dans quel pays trouve-t-on Petronas Towers ?",
@@ -195,22 +195,22 @@
   "qpo5w9z": {
    "prompt": "Lequel de ces lieux se trouve en Viêt Nam ?",
    "options": [
-    "Ha Long Bay",
-    "Brandenburg Gate",
-    "Little Mermaid statue",
-    "Wieliczka Salt Mine"
+    "Baie d'Ha Long",
+    "Porte de Brandebourg",
+    "Statue de la Petite Sirène",
+    "Mine de sel de Wieliczka"
    ],
-   "explanation": "Ha Long Bay se trouve en Viêt Nam."
+   "explanation": "Baie d'Ha Long se trouve en Viêt Nam."
   },
   "q189mmdd": {
    "prompt": "Dans quel pays trouve-t-on Sheikh Zayed Grand Mosque ?",
    "options": [
-    "United Arab Emirates",
+    "Émirats arabes unis",
     "Inde",
-    "Ecuador",
+    "Équateur",
     "Égypte"
    ],
-   "explanation": "Sheikh Zayed Grand Mosque se trouve en United Arab Emirates."
+   "explanation": "Sheikh Zayed Grand Mosque se trouve en Émirats arabes unis."
   },
   "q1sczdwc": {
    "prompt": "Comment s'appelle la fête chinoise du Nouvel An avec danses du dragon et du lion ?",
@@ -225,12 +225,12 @@
   "q19ui0h9": {
    "prompt": "Laquelle de ces œuvres célèbres est de Frida Kahlo ?",
    "options": [
-    "The Two Fridas",
-    "Mona Lisa",
-    "The Persistence of Memory",
-    "The Hay Wain"
+    "Les Deux Frida",
+    "La Joconde",
+    "La Persistance de la mémoire",
+    "La Charrette de foin"
    ],
-   "explanation": "The Two Fridas est la bonne réponse."
+   "explanation": "Les Deux Frida est de Frida Kahlo."
   },
   "q6gyo5v": {
    "prompt": "Dans quel pays trouve-t-on Meteora monasteries ?",
@@ -238,19 +238,19 @@
     "Grèce",
     "Inde",
     "Pologne",
-    "Tanzania"
+    "Tanzanie"
    ],
    "explanation": "Meteora monasteries se trouve en Grèce."
   },
   "qb5mekh": {
-   "prompt": "Qui a écrit « The Great Gatsby » ?",
+   "prompt": "Qui a écrit « Gatsby le Magnifique » ?",
    "options": [
     "F. Scott Fitzgerald",
     "Douglas Adams",
     "Gustave Flaubert",
     "William Shakespeare"
    ],
-   "explanation": "« The Great Gatsby » a été écrit par F. Scott Fitzgerald."
+   "explanation": "Le roman a été écrit par F. Scott Fitzgerald."
   },
   "q1vllur6": {
    "prompt": "Qui a écrit « Norwegian Wood » ?",
@@ -260,7 +260,7 @@
     "Jonathan Swift",
     "Daniel Defoe"
    ],
-   "explanation": "« Norwegian Wood » a été écrit par Haruki Murakami."
+   "explanation": "« La Ballade de l'impossible » a été écrit par Haruki Murakami."
   },
   "qz4iimi": {
    "prompt": "Qui a écrit « Paradise Lost » ?",
@@ -283,14 +283,14 @@
    "explanation": "Forbidden City se trouve en Chine."
   },
   "qkujod2": {
-   "prompt": "Qui a créé The Two Fridas ?",
+   "prompt": "Qui a créé « Les Deux Frida » ?",
    "options": [
     "Frida Kahlo",
     "Hokusai",
     "J. M. W. Turner",
     "James McNeill Whistler"
    ],
-   "explanation": "Frida Kahlo est la bonne réponse."
+   "explanation": "Le tableau est de Frida Kahlo."
   },
   "q3gzw6x": {
    "prompt": "Dans quel pays trouve-t-on Hallgrímskirkja church ?",
@@ -310,7 +310,7 @@
     "Andy Warhol",
     "Raphael"
    ],
-   "explanation": "Claude Monet est la bonne réponse."
+   "explanation": "Nymphéas est de Claude Monet."
   },
   "qos7z4u": {
    "prompt": "Dans quel pays trouve-t-on Atomium ?",
@@ -323,14 +323,14 @@
    "explanation": "Atomium se trouve en Belgique."
   },
   "q99cmgk": {
-   "prompt": "Qui a créé The Garden of Earthly Delights ?",
+   "prompt": "Qui a créé « Le Jardin des délices » ?",
    "options": [
     "Hieronymus Bosch",
     "Gustav Klimt",
     "Jeff Koons",
     "Jan van Eyck"
    ],
-   "explanation": "Hieronymus Bosch est la bonne réponse."
+   "explanation": "Le tableau est de Jérôme Bosch."
   },
   "qv8jiww": {
    "prompt": "Dans quel pays trouve-t-on Big Ben ?",
@@ -338,59 +338,59 @@
     "Royaume-Uni",
     "Pérou",
     "Inde",
-    "Ecuador"
+    "Équateur"
    ],
    "explanation": "Big Ben se trouve en Royaume-Uni."
   },
   "qpcb98g": {
    "prompt": "Laquelle de ces œuvres a été écrite par Kenneth Grahame ?",
    "options": [
-    "The Wind in the Willows",
+    "Le Vent dans les saules",
     "Les Misérables",
-    "The Hound of the Baskervilles",
-    "The Name of the Rose"
+    "Le Chien des Baskerville",
+    "Le Nom de la rose"
    ],
-   "explanation": "« The Wind in the Willows » a été écrit par Kenneth Grahame."
+   "explanation": "« Le Vent dans les saules » a été écrit par Kenneth Grahame."
   },
   "qnrqc7l": {
-   "prompt": "Qui a créé The Fighting Temeraire ?",
+   "prompt": "Qui a créé « Le Dernier Voyage du Téméraire » ?",
    "options": [
     "J. M. W. Turner",
     "Henri Matisse",
     "Paul Cézanne",
     "Grant Wood"
    ],
-   "explanation": "J. M. W. Turner est la bonne réponse."
+   "explanation": "Le tableau est de J. M. W. Turner."
   },
   "qb2l59u": {
    "prompt": "Laquelle de ces œuvres a été écrite par C. S. Lewis ?",
    "options": [
-    "The Chronicles of Narnia",
-    "The Kite Runner",
+    "Le Monde de Narnia",
+    "Les Cerfs-volants de Kaboul",
     "Dune",
-    "The Old Man and the Sea"
+    "Le Vieil Homme et la Mer"
    ],
-   "explanation": "« The Chronicles of Narnia » a été écrit par C. S. Lewis."
+   "explanation": "« Le Monde de Narnia » a été écrit par C. S. Lewis."
   },
   "qtkz7h9": {
-   "prompt": "Qui a créé The Thinker (sculpture) ?",
+   "prompt": "Qui a créé la sculpture « Le Penseur » ?",
    "options": [
     "Auguste Rodin",
     "Sandro Botticelli",
     "Pierre-Auguste Renoir",
     "Jeff Koons"
    ],
-   "explanation": "Auguste Rodin est la bonne réponse."
+   "explanation": "La sculpture est d'Auguste Rodin."
   },
   "q19wbemz": {
    "prompt": "Laquelle de ces œuvres célèbres est de Édouard Manet ?",
    "options": [
-    "Olympia",
-    "Wanderer above the Sea of Fog",
-    "The Night Watch",
-    "The Last Supper"
+    "Olympie",
+    "Le Voyageur contemplant une mer de nuages",
+    "La Ronde de nuit",
+    "La Cène"
    ],
-   "explanation": "Olympia est la bonne réponse."
+   "explanation": "Olympie est de Édouard Manet."
   },
   "q1ao1s5k": {
    "prompt": "Lequel de ces lieux se trouve en Inde ?",
@@ -398,7 +398,7 @@
     "Taj Mahal",
     "Borobudur",
     "Stonehenge",
-    "Sydney Opera House"
+    "Opéra de Sydney"
    ],
    "explanation": "Taj Mahal se trouve en Inde."
   },
@@ -406,9 +406,9 @@
    "prompt": "Dans quel pays trouve-t-on Easter Island moai ?",
    "options": [
     "Chili",
-    "Bolivia",
-    "Ecuador",
-    "United Arab Emirates"
+    "Bolivie",
+    "Équateur",
+    "Émirats arabes unis"
    ],
    "explanation": "Easter Island moai se trouve en Chili."
   },
@@ -425,22 +425,22 @@
   "qwyzk1p": {
    "prompt": "Lequel de ces lieux se trouve en Tanzania ?",
    "options": [
-    "Kilimanjaro",
-    "Fushimi Inari Shrine",
-    "Golden Gate Bridge",
-    "Abu Simbel temples"
+    "Kilimandjaro",
+    "Sanctuaire Fushimi Inari",
+    "Pont du Golden Gate",
+    "Temples d'Abou Simbel"
    ],
-   "explanation": "Kilimanjaro se trouve en Tanzania."
+   "explanation": "Kilimandjaro se trouve en Tanzania."
   },
   "qhther6": {
    "prompt": "Laquelle de ces œuvres a été écrite par Chinua Achebe ?",
    "options": [
-    "Things Fall Apart",
-    "Life of Pi",
-    "The Hitchhiker's Guide to the Galaxy",
+    "Le Monde s'effondre",
+    "L'Histoire de Pi",
+    "H2G2 : Le Guide du voyageur galactique",
     "Hamlet"
    ],
-   "explanation": "« Things Fall Apart » a été écrit par Chinua Achebe."
+   "explanation": "« Le Monde s'effondre » a été écrit par Chinua Achebe."
   },
   "qf1vxti": {
    "prompt": "Dans quel pays trouve-t-on Wieliczka Salt Mine ?",
@@ -450,57 +450,57 @@
     "Chine",
     "Espagne"
    ],
-   "explanation": "Wieliczka Salt Mine se trouve en Pologne."
+   "explanation": "Mine de sel de Wieliczka se trouve en Pologne."
   },
   "qsahw8g": {
    "prompt": "Laquelle de ces œuvres a été écrite par Suzanne Collins ?",
    "options": [
-    "The Hunger Games",
-    "The Catcher in the Rye",
-    "The Hobbit",
-    "Love in the Time of Cholera"
+    "Hunger Games",
+    "L'Attrape-cœurs",
+    "Le Hobbit",
+    "L'Amour aux temps du choléra"
    ],
-   "explanation": "« The Hunger Games » a été écrit par Suzanne Collins."
+   "explanation": "« Hunger Games » a été écrit par Suzanne Collins."
   },
   "q1j9nayf": {
-   "prompt": "Qui a écrit « The Count of Monte Cristo » ?",
+   "prompt": "Qui a écrit « Le Comte de Monte-Cristo » ?",
    "options": [
     "Alexandre Dumas",
     "Dante Alighieri",
     "Jules Verne",
     "Gustave Flaubert"
    ],
-   "explanation": "« The Count of Monte Cristo » a été écrit par Alexandre Dumas."
+   "explanation": "Le roman a été écrit par Alexandre Dumas."
   },
   "q4zdspa": {
    "prompt": "Dans quel pays trouve-t-on Plitvice Lakes ?",
    "options": [
-    "Croatia",
+    "Croatie",
     "Belgique",
     "Espagne",
-    "Bolivia"
+    "Bolivie"
    ],
-   "explanation": "Plitvice Lakes se trouve en Croatia."
+   "explanation": "Lacs de Plitvice se trouve en Croatia."
   },
   "q142hkag": {
    "prompt": "Laquelle de ces œuvres a été écrite par Jane Austen ?",
    "options": [
-    "Pride and Prejudice",
-    "The Kite Runner",
-    "The Little Prince",
-    "Twenty Thousand Leagues Under the Seas"
+    "Orgueil et Préjugés",
+    "Les Cerfs-volants de Kaboul",
+    "Le Petit Prince",
+    "Vingt Mille Lieues sous les mers"
    ],
-   "explanation": "« Pride and Prejudice » a été écrit par Jane Austen."
+   "explanation": "« Orgueil et Préjugés » a été écrit par Jane Austen."
   },
   "q1gvd1bn": {
    "prompt": "Laquelle de ces œuvres célèbres est de Edward Hopper ?",
    "options": [
     "Nighthawks",
-    "The Dance (1910)",
-    "Mona Lisa",
-    "Water Lilies"
+    "La Danse (1910)",
+    "La Joconde",
+    "Nymphéas"
    ],
-   "explanation": "Nighthawks est la bonne réponse."
+   "explanation": "Nighthawks est de Edward Hopper."
   },
   "q16w0766": {
    "prompt": "Lequel de ces plats vient de Thaïlande ?",
@@ -510,7 +510,7 @@
     "Kung Pao chicken",
     "Goulash"
    ],
-   "explanation": "Pad Thai est la bonne réponse."
+   "explanation": "Pad Thai vient de Thaïlande."
   },
   "qb3pl7v": {
    "prompt": "Quelle boisson est faite de feuilles de thé fermentées et a un goût vineux ?",
@@ -530,17 +530,17 @@
     "Indonésie",
     "Brésil"
    ],
-   "explanation": "Égypte est la bonne réponse."
+   "explanation": "Falafel vient de Égypte."
   },
   "q127b5hd": {
    "prompt": "De quel pays vient Enchiladas ?",
    "options": [
     "Mexique",
-    "Hungary",
+    "Hongrie",
     "Nigéria",
     "Venezuela"
    ],
-   "explanation": "Mexique est la bonne réponse."
+   "explanation": "Enchiladas vient de Mexique."
   },
   "q1m6zot1": {
    "prompt": "Quelle amande/noix sert à faire le massepain ?",
@@ -566,11 +566,11 @@
    "prompt": "De quel pays vient Crème brûlée ?",
    "options": [
     "France",
-    "Hungary",
+    "Hongrie",
     "Venezuela",
     "Belgique"
    ],
-   "explanation": "France est la bonne réponse."
+   "explanation": "Crème brûlée vient de France."
   },
   "q1mnxkqh": {
    "prompt": "De quel pays vient Couscous ?",
@@ -580,7 +580,7 @@
     "Allemagne",
     "France"
    ],
-   "explanation": "Maroc est la bonne réponse."
+   "explanation": "Couscous vient de Maroc."
   },
   "qfaqrs7": {
    "prompt": "Lequel de ces plats vient de Australie ?",
@@ -590,7 +590,7 @@
     "Tom yum",
     "Tzatziki"
    ],
-   "explanation": "Lamington est la bonne réponse."
+   "explanation": "Lamington vient de Australie."
   },
   "q1t1w9g5": {
    "prompt": "De quel pays vient Bratwurst ?",
@@ -600,17 +600,17 @@
     "Turquie",
     "Thaïlande"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Bratwurst vient de Allemagne."
   },
   "q1dcfkv8": {
    "prompt": "De quel pays vient Pierogi ?",
    "options": [
     "Pologne",
-    "Uzbekistan",
+    "Ouzbékistan",
     "Nouvelle-Zélande",
     "Pérou"
    ],
-   "explanation": "Pologne est la bonne réponse."
+   "explanation": "Pierogi vient de Pologne."
   },
   "qgtkth0": {
    "prompt": "Lequel de ces plats vient de Venezuela ?",
@@ -620,7 +620,7 @@
     "Moussaka",
     "Jollof rice"
    ],
-   "explanation": "Arepa est la bonne réponse."
+   "explanation": "Arepa vient de Venezuela."
   },
   "q53aq6y": {
    "prompt": "Quel est l'ingrédient principal d'un pesto traditionnel ?",
@@ -640,17 +640,17 @@
     "Croissant",
     "Risotto"
    ],
-   "explanation": "Jerk chicken est la bonne réponse."
+   "explanation": "Jerk chicken vient de Jamaïque."
   },
   "qp6dmlv": {
    "prompt": "De quel pays vient Laksa ?",
    "options": [
     "Malaisie",
     "Turquie",
-    "Hungary",
+    "Hongrie",
     "Pays-Bas"
    ],
-   "explanation": "Malaisie est la bonne réponse."
+   "explanation": "Laksa vient de Malaisie."
   },
   "q1cqwxs7": {
    "prompt": "Quel légume sert le plus souvent à faire des cornichons ?",
@@ -670,7 +670,7 @@
     "Belgique",
     "Brésil"
    ],
-   "explanation": "Australie est la bonne réponse."
+   "explanation": "Vegemite on toast vient de Australie."
   },
   "q1hb2jvs": {
    "prompt": "Lequel de ces plats vient de Nouvelle-Zélande ?",
@@ -680,7 +680,7 @@
     "Crème brûlée",
     "Pierogi"
    ],
-   "explanation": "Pavlova est la bonne réponse."
+   "explanation": "Pavlova vient de Nouvelle-Zélande."
   },
   "q188jw8w": {
    "prompt": "Quel type d'aliment est le brie ?",
@@ -710,7 +710,7 @@
     "Ceviche",
     "Couscous"
    ],
-   "explanation": "Khachapuri est la bonne réponse."
+   "explanation": "Khachapuri vient de Géorgie."
   },
   "q1bxuynp": {
    "prompt": "Quel est l'ingrédient principal du guacamole ?",
@@ -730,7 +730,7 @@
     "Éthiopie",
     "États-Unis"
    ],
-   "explanation": "Viêt Nam est la bonne réponse."
+   "explanation": "Bánh mì vient de Viêt Nam."
   },
   "q1f18sga": {
    "prompt": "Lequel de ces plats vient de Malaisie ?",
@@ -740,17 +740,17 @@
     "Fondue",
     "Enchiladas"
    ],
-   "explanation": "Laksa est la bonne réponse."
+   "explanation": "Laksa vient de Malaisie."
   },
   "q1dldho8": {
    "prompt": "Lequel de ces plats vient de Chine ?",
    "options": [
-    "Peking duck",
+    "canard laqué",
     "Hummus",
-    "Waffles (Brussels)",
+    "Gaufres (Bruxelles)",
     "Crème brûlée"
    ],
-   "explanation": "Peking duck est la bonne réponse."
+   "explanation": "canard laqué vient de Chine."
   },
   "q1pnzyr1": {
    "prompt": "De quel pays vient Asado ?",
@@ -760,17 +760,17 @@
     "Japon",
     "Nouvelle-Zélande"
    ],
-   "explanation": "Argentine est la bonne réponse."
+   "explanation": "Asado vient de Argentine."
   },
   "q1yhb81y": {
    "prompt": "De quel pays vient Plov ?",
    "options": [
-    "Uzbekistan",
+    "Ouzbékistan",
     "Belgique",
     "Suède",
     "Allemagne"
    ],
-   "explanation": "Uzbekistan est la bonne réponse."
+   "explanation": "Plov vient de Ouzbékistan."
   },
   "q1p2arku": {
    "prompt": "Quel fruit sert à faire de la gelée de goyave ?",
@@ -790,7 +790,7 @@
     "Smørrebrød",
     "Gazpacho"
    ],
-   "explanation": "Nasi goreng est la bonne réponse."
+   "explanation": "Nasi goreng vient de Indonésie."
   },
   "q1rgubkz": {
    "prompt": "De quoi est faite la boisson mexicaine « agua de jamaica » ?",
@@ -810,7 +810,7 @@
     "Argentine",
     "Espagne"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Risotto vient de Italie."
   },
   "qlgd5w8": {
    "prompt": "Quel grain sert à faire le riz à sushi ?",
@@ -826,11 +826,11 @@
    "prompt": "Lequel de ces plats vient de Danemark ?",
    "options": [
     "Smørrebrød",
-    "Swedish meatballs",
+    "Boulettes suédoises",
     "Ramen",
     "Tzatziki"
    ],
-   "explanation": "Smørrebrød est la bonne réponse."
+   "explanation": "Smørrebrød vient de Danemark."
   },
   "qat4af4": {
    "prompt": "De quel pays vient Lasagne ?",
@@ -838,19 +838,19 @@
     "Italie",
     "France",
     "Éthiopie",
-    "Hungary"
+    "Hongrie"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Lasagne vient de Italie."
   },
   "q1thxfm6": {
    "prompt": "De quel pays vient Jollof rice ?",
    "options": [
     "Nigéria",
-    "Lebanon",
+    "Liban",
     "Canada",
     "Royaume-Uni"
    ],
-   "explanation": "Nigéria est la bonne réponse."
+   "explanation": "Jollof rice vient de Nigéria."
   },
   "q11azqvk": {
    "prompt": "Lequel de ces plats vient de Afrique du Sud ?",
@@ -860,7 +860,7 @@
     "Coq au vin",
     "Pho"
    ],
-   "explanation": "Bobotie est la bonne réponse."
+   "explanation": "Bobotie vient de Afrique du Sud."
   },
   "q1l8acks": {
    "prompt": "Quel est l'ingrédient principal du houmous ?",
@@ -880,7 +880,7 @@
     "Mexique",
     "Maroc"
    ],
-   "explanation": "Brésil est la bonne réponse."
+   "explanation": "Feijoada vient de Brésil."
   },
   "qx8114o": {
    "prompt": "De quel pays vient Smørrebrød ?",
@@ -890,7 +890,7 @@
     "Thaïlande",
     "Autriche"
    ],
-   "explanation": "Danemark est la bonne réponse."
+   "explanation": "Smørrebrød vient de Danemark."
   },
   "q13ghszp": {
    "prompt": "Quel est l'ingrédient principal des frites traditionnelles ?",
@@ -906,11 +906,11 @@
    "prompt": "De quel pays vient Adobo ?",
    "options": [
     "Philippines",
-    "Georgia",
+    "Géorgie",
     "Pérou",
     "Autriche"
    ],
-   "explanation": "Philippines est la bonne réponse."
+   "explanation": "Adobo vient de Philippines."
   },
   "q1rcmgp5": {
    "prompt": "De quel pays vient Pão de queijo ?",
@@ -920,7 +920,7 @@
     "Chine",
     "Pays-Bas"
    ],
-   "explanation": "Brésil est la bonne réponse."
+   "explanation": "Pão de queijo vient de Brésil."
   },
   "q1ykgmme": {
    "prompt": "De quel pays vient Paella ?",
@@ -930,27 +930,27 @@
     "Autriche",
     "Jamaïque"
    ],
-   "explanation": "Espagne est la bonne réponse."
+   "explanation": "Paella vient de Espagne."
   },
   "q1e7wqda": {
    "prompt": "De quel pays vient Sauerkraut ?",
    "options": [
     "Allemagne",
     "Argentine",
-    "Uzbekistan",
+    "Ouzbékistan",
     "Thaïlande"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Sauerkraut vient de Allemagne."
   },
   "q1xs0zyj": {
    "prompt": "De quel pays vient Khachapuri ?",
    "options": [
-    "Georgia",
+    "Géorgie",
     "France",
     "Grèce",
     "Turquie"
    ],
-   "explanation": "Georgia est la bonne réponse."
+   "explanation": "Khachapuri vient de Géorgie."
   },
   "q1tkmv0f": {
    "prompt": "De quel pays vient Pizza Margherita ?",
@@ -960,7 +960,7 @@
     "Inde",
     "Espagne"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Pizza Margherita vient de Italie."
   },
   "qvtliaj": {
    "prompt": "De quel pays vient Baklava ?",
@@ -970,7 +970,7 @@
     "Brésil",
     "Suisse"
    ],
-   "explanation": "Turquie est la bonne réponse."
+   "explanation": "Baklava vient de Turquie."
   },
   "q1jla9u3": {
    "prompt": "De quel pays vient Mole poblano ?",
@@ -980,7 +980,7 @@
     "Corée du Sud",
     "Philippines"
    ],
-   "explanation": "Mexique est la bonne réponse."
+   "explanation": "Mole poblano vient de Mexique."
   },
   "q19ioikx": {
    "prompt": "De quel pays vient Tiramisu ?",
@@ -990,7 +990,7 @@
     "Suède",
     "Jamaïque"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Tiramisu vient de Italie."
   },
   "qri006e": {
    "prompt": "De quel pays vient Clam chowder ?",
@@ -998,9 +998,9 @@
     "États-Unis",
     "Brésil",
     "Éthiopie",
-    "Uzbekistan"
+    "Ouzbékistan"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Clam chowder vient de États-Unis."
   },
   "q9p9ncg": {
    "prompt": "Sur quel continent coule Ganges river ?",
@@ -1047,7 +1047,7 @@
    "options": [
     "Dakar",
     "Kigali",
-    "Algiers",
+    "Alger",
     "Abuja"
    ],
    "explanation": "Dakar est la capitale de Senegal."
@@ -1065,19 +1065,19 @@
   "qweutef": {
    "prompt": "Quelle est la capitale de Danemark ?",
    "options": [
-    "Copenhagen",
+    "Copenhague",
     "Riga",
     "Stockholm",
     "Sarajevo"
    ],
-   "explanation": "Copenhagen est la capitale de Danemark."
+   "explanation": "Copenhague est la capitale de Danemark."
   },
   "q1sy6efv": {
    "prompt": "Quelle est la capitale de Maroc ?",
    "options": [
     "Rabat",
     "Maputo",
-    "Algiers",
+    "Alger",
     "Nairobi"
    ],
    "explanation": "Rabat est la capitale de Maroc."
@@ -1085,7 +1085,7 @@
   "q1yhcov1": {
    "prompt": "Quelle est la capitale de Syria ?",
    "options": [
-    "Damascus",
+    "Damas",
     "Islamabad",
     "New Delhi",
     "Séoul"
@@ -1117,7 +1117,7 @@
    "options": [
     "Maldives",
     "Japon",
-    "Lebanon",
+    "Liban",
     "Afghanistan"
    ],
    "explanation": "Malé est la capitale de Maldives."
@@ -1145,12 +1145,12 @@
   "qjvb8jf": {
    "prompt": "Quelle est la capitale de Dominican Republic ?",
    "options": [
-    "Santo Domingo",
+    "Saint-Domingue",
     "Ottawa",
     "Kingston",
     "Nassau"
    ],
-   "explanation": "Santo Domingo est la capitale de Dominican Republic."
+   "explanation": "Saint-Domingue est la capitale de la République dominicaine."
   },
   "qkgtyvw": {
    "prompt": "Copenhagen est la capitale de quel pays ?",
@@ -1160,13 +1160,13 @@
     "Espagne",
     "Italie"
    ],
-   "explanation": "Copenhagen est la capitale de Danemark."
+   "explanation": "Copenhague est la capitale de Danemark."
   },
   "qpky4u1": {
    "prompt": "Baghdad est la capitale de quel pays ?",
    "options": [
     "Irak",
-    "United Arab Emirates",
+    "Émirats arabes unis",
     "Arabie saoudite",
     "Laos"
    ],
@@ -1197,7 +1197,7 @@
    "options": [
     "Caracas",
     "Lima",
-    "Bogotá",
+    "Bogota",
     "Paramaribo"
    ],
    "explanation": "Caracas est la capitale de Venezuela."
@@ -1225,10 +1225,10 @@
   "q14o3kzz": {
    "prompt": "Quelle est la capitale de Iran ?",
    "options": [
-    "Tehran",
-    "Beirut",
+    "Téhéran",
+    "Beyrouth",
     "Phnom Penh",
-    "Dhaka"
+    "Dacca"
    ],
    "explanation": "Tehran est la capitale de Iran."
   },
@@ -1237,8 +1237,8 @@
    "options": [
     "Rwanda",
     "Éthiopie",
-    "Zambia",
-    "Cameroon"
+    "Zambie",
+    "Cameroun"
    ],
    "explanation": "Kigali est la capitale de Rwanda."
   },
@@ -1247,7 +1247,7 @@
    "options": [
     "Japon",
     "Arabie saoudite",
-    "Mongolia",
+    "Mongolie",
     "Afghanistan"
    ],
    "explanation": "Tokyo est la capitale de Japon."
@@ -1286,19 +1286,19 @@
    "prompt": "Kyiv est la capitale de quel pays ?",
    "options": [
     "Ukraine",
-    "Serbia",
-    "Albania",
-    "Bosnia and Herzegovina"
+    "Serbie",
+    "Albanie",
+    "Bosnie-Herzégovine"
    ],
    "explanation": "Kyiv est la capitale de Ukraine."
   },
   "q1w10t80": {
    "prompt": "Quelle est la capitale de Malta ?",
    "options": [
-    "Valletta",
+    "La Valette",
     "Bratislava",
-    "Bern",
-    "Bucharest"
+    "Berne",
+    "Bucarest"
    ],
    "explanation": "Valletta est la capitale de Malta."
   },
@@ -1335,12 +1335,12 @@
   "qc6bbpa": {
    "prompt": "Quelle est la capitale de États-Unis ?",
    "options": [
-    "Washington, D.C.",
+    "Washington",
     "Kingston",
-    "Havana",
-    "Mexico City"
+    "La Havane",
+    "Mexico"
    ],
-   "explanation": "Washington, D.C. est la capitale de États-Unis."
+   "explanation": "Washington est la capitale des États-Unis."
   },
   "qv4jwud": {
    "prompt": "Quelle est la capitale de Pérou ?",
@@ -1388,7 +1388,7 @@
     "Minsk",
     "Prague",
     "Stockholm",
-    "Bucharest"
+    "Bucarest"
    ],
    "explanation": "Minsk est la capitale de Belarus."
   },
@@ -1416,8 +1416,8 @@
    "prompt": "Quelle est la capitale de Myanmar ?",
    "options": [
     "Naypyidaw",
-    "Riyadh",
-    "Hanoi",
+    "Riyad",
+    "Hanoï",
     "Séoul"
    ],
    "explanation": "Naypyidaw est la capitale de Myanmar."
@@ -1426,9 +1426,9 @@
    "prompt": "Quelle est la capitale de Russie ?",
    "options": [
     "Moscou",
-    "Baku",
-    "Yerevan",
-    "Tbilisi"
+    "Bakou",
+    "Erevan",
+    "Tbilissi"
    ],
    "explanation": "Moscou est la capitale de Russie."
   },
@@ -1436,7 +1436,7 @@
    "prompt": "Kathmandu est la capitale de quel pays ?",
    "options": [
     "Népal",
-    "Lebanon",
+    "Liban",
     "Cambodge",
     "Pakistan"
    ],
@@ -1445,12 +1445,12 @@
   "q1f593pp": {
    "prompt": "Quelle est la capitale de Uzbekistan ?",
    "options": [
-    "Tashkent",
+    "Tachkent",
     "Doha",
-    "Hanoi",
+    "Hanoï",
     "Phnom Penh"
    ],
-   "explanation": "Tashkent est la capitale de Uzbekistan."
+   "explanation": "Tashkent est la capitale de Ouzbékistan."
   },
   "qyr27ek": {
    "prompt": "Sur quel continent se trouve Allemagne ?",
@@ -1466,9 +1466,9 @@
    "prompt": "Harare est la capitale de quel pays ?",
    "options": [
     "Zimbabwe",
-    "Cameroon",
-    "Algeria",
-    "Tanzania"
+    "Cameroun",
+    "Algérie",
+    "Tanzanie"
    ],
    "explanation": "Harare est la capitale de Zimbabwe."
   },
@@ -1515,22 +1515,22 @@
   "q1mjgey7": {
    "prompt": "Quelle monnaie est utilisée en Uruguay ?",
    "options": [
-    "Uruguayan peso",
-    "Paraguayan guaraní",
-    "Surinamese dollar",
-    "Argentine peso"
+    "Peso uruguayen",
+    "Guaraní paraguayen",
+    "Dollar surinamais",
+    "Peso argentin"
    ],
-   "explanation": "En Uruguay on utilise Uruguayan peso."
+   "explanation": "Uruguay utilise le peso uruguayen."
   },
   "q1xbw02y": {
    "prompt": "Quelle monnaie est utilisée en Costa Rica ?",
    "options": [
-    "Costa Rican colón",
-    "Canadian dollar",
-    "Cuban peso",
-    "Mexican peso"
+    "Colón costaricain",
+    "Dollar canadien",
+    "Peso cubain",
+    "Peso mexicain"
    ],
-   "explanation": "En Costa Rica on utilise Costa Rican colón."
+   "explanation": "Costa Rica utilise le colón costaricain."
   },
   "q17ajb6e": {
    "prompt": "Combien de côtés a un hexagone ?",
@@ -1550,15 +1550,15 @@
     "XCVIII",
     "XLIX"
    ],
-   "explanation": "XCIX est la bonne réponse."
+   "explanation": "99 s'écrit XCIX."
   },
   "q1imeaj1": {
    "prompt": "Quelle monnaie est utilisée en Slovakia ?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Ukrainian hryvnia",
-    "Swedish krona"
+    "Denar macédonien",
+    "Hryvnia ukrainienne",
+    "Couronne suédoise"
    ],
    "explanation": "En Slovakia on utilise Euro."
   },
@@ -1570,13 +1570,13 @@
     "4",
     "8"
    ],
-   "explanation": "9 est la bonne réponse."
+   "explanation": "IX vaut 9."
   },
   "q148efxi": {
    "prompt": "Iraqi dinar est la monnaie de quel pays ?",
    "options": [
     "Irak",
-    "Lebanon",
+    "Liban",
     "Inde",
     "Viêt Nam"
    ],
@@ -1590,37 +1590,37 @@
     "DC",
     "CD"
    ],
-   "explanation": "D est la bonne réponse."
+   "explanation": "500 s'écrit D."
   },
   "q1qsieuo": {
    "prompt": "Danish krone est la monnaie de quel pays ?",
    "options": [
     "Danemark",
-    "Belarus",
+    "Biélorussie",
     "Irlande",
-    "Malta"
+    "Malte"
    ],
-   "explanation": "En Danemark on utilise Danish krone."
+   "explanation": "En Danemark on utilise Couronne danoise."
   },
   "qsra3nc": {
    "prompt": "Quelle monnaie est utilisée en Suisse ?",
    "options": [
-    "Swiss franc",
-    "Convertible mark",
-    "Belarusian ruble",
-    "Pound sterling"
+    "Franc suisse",
+    "Mark convertible",
+    "Rouble biélorusse",
+    "livre sterling"
    ],
-   "explanation": "En Suisse on utilise Swiss franc."
+   "explanation": "En Suisse on utilise Franc suisse."
   },
   "q14yghkj": {
    "prompt": "Quelle monnaie est utilisée en Uzbekistan ?",
    "options": [
-    "Uzbekistani som",
-    "Burmese kyat",
-    "South Korean won",
+    "Som ouzbek",
+    "Kyat birman",
+    "won sud-coréen",
     "Renminbi (yuan)"
    ],
-   "explanation": "En Uzbekistan on utilise Uzbekistani som."
+   "explanation": "L'Ouzbékistan utilise le som ouzbek."
   },
   "q1em4wud": {
    "prompt": "Quelle est la plus grande planète de notre système solaire ?",
@@ -1640,7 +1640,7 @@
     "XXXIX",
     "XXXIV"
    ],
-   "explanation": "XXIX est la bonne réponse."
+   "explanation": "29 s'écrit XXIX."
   },
   "qdhd688": {
    "prompt": "Maldivian rufiyaa est la monnaie de quel pays ?",
@@ -1655,40 +1655,40 @@
   "qke83o3": {
    "prompt": "Quelle monnaie est utilisée en Japon ?",
    "options": [
-    "Japanese yen",
-    "Burmese kyat",
-    "Lebanese pound",
-    "South Korean won"
+    "Yen japonais",
+    "Kyat birman",
+    "Livre libanaise",
+    "won sud-coréen"
    ],
-   "explanation": "En Japon on utilise Japanese yen."
+   "explanation": "En Japon on utilise Yen japonais."
   },
   "q1rrjnxk": {
    "prompt": "Nigerian naira est la monnaie de quel pays ?",
    "options": [
     "Nigéria",
     "Mozambique",
-    "Libya",
-    "Tunisia"
+    "Libye",
+    "Tunisie"
    ],
    "explanation": "En Nigéria on utilise Nigerian naira."
   },
   "q179uqdm": {
    "prompt": "Quelle monnaie est utilisée en Nicaragua ?",
    "options": [
-    "Nicaraguan córdoba",
-    "Trinidad and Tobago dollar",
-    "Cuban peso",
-    "Bahamian dollar"
+    "Córdoba nicaraguayen",
+    "dollar de Trinité-et-Tobago",
+    "Peso cubain",
+    "Dollar bahaméen"
    ],
-   "explanation": "En Nicaragua on utilise Nicaraguan córdoba."
+   "explanation": "Nicaragua utilise le córdoba nicaraguayen."
   },
   "q7gq9mg": {
    "prompt": "Quelle monnaie est utilisée en Grèce ?",
    "options": [
     "Euro",
-    "Ukrainian hryvnia",
-    "Belarusian ruble",
-    "Danish krone"
+    "Hryvnia ukrainienne",
+    "Rouble biélorusse",
+    "Couronne danoise"
    ],
    "explanation": "En Grèce on utilise Euro."
   },
@@ -1710,7 +1710,7 @@
     "445",
     "434"
    ],
-   "explanation": "444 est la bonne réponse."
+   "explanation": "CDXLIV vaut 444."
   },
   "q7l7ap2": {
    "prompt": "Quel célèbre navire a coulé lors de son voyage inaugural en 1912 ?",
@@ -1726,21 +1726,21 @@
    "prompt": "Quelle monnaie est utilisée en Pays-Bas ?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Czech koruna",
-    "Moldovan leu"
+    "Denar macédonien",
+    "Couronne tchèque",
+    "Leu moldave"
    ],
    "explanation": "En Pays-Bas on utilise Euro."
   },
   "q1lu42a2": {
    "prompt": "Quelle monnaie est utilisée en Bosnia and Herzegovina ?",
    "options": [
-    "Convertible mark",
-    "Hungarian forint",
-    "Icelandic króna",
-    "Moldovan leu"
+    "Mark convertible",
+    "Forint hongrois",
+    "Couronne islandaise",
+    "Leu moldave"
    ],
-   "explanation": "En Bosnia and Herzegovina on utilise Convertible mark."
+   "explanation": "Bosnie-Herzégovine utilise le mark convertible."
   },
   "q13a4k6s": {
    "prompt": "Qu'est-ce qui est plus lourd : un kilo de plumes ou un kilo de pierre ?",
@@ -1760,17 +1760,17 @@
     "114",
     "14"
    ],
-   "explanation": "64 est la bonne réponse."
+   "explanation": "LXIV vaut 64."
   },
   "q1o7ir4u": {
    "prompt": "Quelle monnaie est utilisée en Algeria ?",
    "options": [
-    "Algerian dinar",
-    "Ethiopian birr",
-    "Botswana pula",
-    "Namibian dollar"
+    "Dinar algérien",
+    "Birr éthiopien",
+    "Pula botswanais",
+    "Dollar namibien"
    ],
-   "explanation": "En Algeria on utilise Algerian dinar."
+   "explanation": "L'Algérie utilise le dinar algérien."
   },
   "q1w2gxzo": {
    "prompt": "Mexican peso est la monnaie de quel pays ?",
@@ -1780,7 +1780,7 @@
     "Honduras",
     "Nicaragua"
    ],
-   "explanation": "En Mexique on utilise Mexican peso."
+   "explanation": "En Mexique on utilise Peso mexicain."
   },
   "qt2azjc": {
    "prompt": "Quel nombre est XLIV en chiffres romains ?",
@@ -1790,17 +1790,17 @@
     "43",
     "39"
    ],
-   "explanation": "44 est la bonne réponse."
+   "explanation": "XLIV vaut 44."
   },
   "qdzjws1": {
    "prompt": "Quelle monnaie est utilisée en Madagascar ?",
    "options": [
-    "Malagasy ariary",
-    "Mozambican metical",
-    "Ugandan shilling",
-    "Zambian kwacha"
+    "Ariary malgache",
+    "Metical mozambicain",
+    "shilling ougandais",
+    "Kwacha zambien"
    ],
-   "explanation": "En Madagascar on utilise Malagasy ariary."
+   "explanation": "Madagascar utilise l'ariary malgache."
   },
   "q1afvuna": {
    "prompt": "Combien de zéros dans un million ?",
@@ -1815,18 +1815,18 @@
   "q58ji40": {
    "prompt": "Quelle monnaie est utilisée en Malaisie ?",
    "options": [
-    "Malaysian ringgit",
-    "Cambodian riel",
-    "Sri Lankan rupee",
-    "Burmese kyat"
+    "Ringgit malaisien",
+    "Riel cambodgien",
+    "roupie srilankaise",
+    "Kyat birman"
    ],
-   "explanation": "En Malaisie on utilise Malaysian ringgit."
+   "explanation": "Malaisie utilise le ringgit malaisien."
   },
   "q1gn0ixn": {
    "prompt": "Libyan dinar est la monnaie de quel pays ?",
    "options": [
-    "Libya",
-    "Tanzania",
+    "Libye",
+    "Tanzanie",
     "Égypte",
     "Madagascar"
    ],
@@ -1850,17 +1850,17 @@
     "14",
     "25"
    ],
-   "explanation": "24 est la bonne réponse."
+   "explanation": "XXIV vaut 24."
   },
   "q11qlaln": {
    "prompt": "Quelle monnaie est utilisée en Albania ?",
    "options": [
-    "Albanian lek",
-    "Czech koruna",
-    "Danish krone",
-    "Convertible mark"
+    "Lek albanais",
+    "Couronne tchèque",
+    "Couronne danoise",
+    "Mark convertible"
    ],
-   "explanation": "En Albania on utilise Albanian lek."
+   "explanation": "En Albania on utilise Lek albanais."
   },
   "q1s4p5ee": {
    "prompt": "Combien de côtés a un pentagone ?",
@@ -1875,12 +1875,12 @@
   "qi9dpa1": {
    "prompt": "Quelle monnaie est utilisée en Uganda ?",
    "options": [
-    "Ugandan shilling",
-    "Moroccan dirham",
-    "Botswana pula",
-    "Tunisian dinar"
+    "shilling ougandais",
+    "Dirham marocain",
+    "Pula botswanais",
+    "Dinar tunisien"
    ],
-   "explanation": "En Uganda on utilise Ugandan shilling."
+   "explanation": "En Uganda on utilise shilling ougandais."
   },
   "q1opadjg": {
    "prompt": "Comment écrit-on 150 en chiffres romains ?",
@@ -1890,7 +1890,7 @@
     "CLX",
     "CXL"
    ],
-   "explanation": "CL est la bonne réponse."
+   "explanation": "150 s'écrit CL."
   },
   "q22nbc6": {
    "prompt": "Comment écrit-on 19 en chiffres romains ?",
@@ -1900,7 +1900,7 @@
     "IX",
     "XVIII"
    ],
-   "explanation": "XIX est la bonne réponse."
+   "explanation": "19 s'écrit XIX."
   },
   "qgy1hp4": {
    "prompt": "Comment écrit-on 40 en chiffres romains ?",
@@ -1910,7 +1910,7 @@
     "XXXIX",
     "XXX"
    ],
-   "explanation": "XL est la bonne réponse."
+   "explanation": "40 s'écrit XL."
   },
   "q1eeez8p": {
    "prompt": "Quel nombre est D en chiffres romains ?",
@@ -1920,15 +1920,15 @@
     "499",
     "490"
    ],
-   "explanation": "500 est la bonne réponse."
+   "explanation": "D vaut 500."
   },
   "qhgemx1": {
    "prompt": "Egyptian pound est la monnaie de quel pays ?",
    "options": [
     "Égypte",
-    "Uganda",
+    "Ouganda",
     "Kenya",
-    "Zambia"
+    "Zambie"
    ],
    "explanation": "En Égypte on utilise Egyptian pound."
   },
@@ -1940,17 +1940,17 @@
     "C",
     "XL"
    ],
-   "explanation": "L est la bonne réponse."
+   "explanation": "50 s'écrit L."
   },
   "q1jpa1fd": {
    "prompt": "Zambian kwacha est la monnaie de quel pays ?",
    "options": [
-    "Zambia",
-    "Libya",
+    "Zambie",
+    "Libye",
     "Rwanda",
     "Afrique du Sud"
    ],
-   "explanation": "En Zambia on utilise Zambian kwacha."
+   "explanation": "En Zambia on utilise Kwacha zambien."
   },
   "qdelc65": {
    "prompt": "Comment écrit-on 12 en chiffres romains ?",
@@ -1960,7 +1960,7 @@
     "XXII",
     "XIII"
    ],
-   "explanation": "XII est la bonne réponse."
+   "explanation": "12 s'écrit XII."
   },
   "q1jj2rx7": {
    "prompt": "Combien font 25 × 25 ?",
@@ -1970,7 +1970,7 @@
     "674",
     "624"
    ],
-   "explanation": "625 est la bonne réponse."
+   "explanation": "25 au carré fait 625."
   },
   "q1bv9jsb": {
    "prompt": "Quel nombre est MM en chiffres romains ?",
@@ -1980,7 +1980,7 @@
     "1900",
     "1999"
    ],
-   "explanation": "2000 est la bonne réponse."
+   "explanation": "MM vaut 2000."
   },
   "qtfc3xc": {
    "prompt": "Quelle couleur obtiens-tu en mélangeant du bleu et du jaune ?",
@@ -2010,27 +2010,27 @@
     "Venezuela",
     "États-Unis"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Queen Victoria est une figure marquante de l'histoire de Royaume-Uni."
   },
   "qys2la1": {
-   "prompt": "En quelle année : The first successful Mount Everest summit (Hillary and Norgay) ?",
+   "prompt": "En quelle année a eu lieu la première ascension réussie de l'Everest par Hillary et Norgay ?",
    "options": [
     "1953",
     "1943",
     "1952",
     "1948"
    ],
-   "explanation": "1953 est la bonne réponse."
+   "explanation": "La première ascension réussie a eu lieu en 1953."
   },
   "qg2285z": {
-   "prompt": "En quelle année : The Panama Canal opened ?",
+   "prompt": "En quelle année le canal de Panama a-t-il été inauguré ?",
    "options": [
     "1914",
     "1917",
     "1904",
     "1919"
    ],
-   "explanation": "1914 est la bonne réponse."
+   "explanation": "Le canal de Panama a été inauguré en 1914."
   },
   "q1ckyv81": {
    "prompt": "Qui fut la première femme à recevoir un prix Nobel ?",
@@ -2050,7 +2050,7 @@
     "Japon",
     "Mexique"
    ],
-   "explanation": "Portugal est la bonne réponse."
+   "explanation": "Vasco de Gama est une figure marquante de l'histoire de Portugal."
   },
   "qpy7qum": {
    "prompt": "À quel pays actuel associe-t-on le plus Robert the Bruce ?",
@@ -2060,17 +2060,17 @@
     "Espagne",
     "Éthiopie"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Robert the Bruce est une figure marquante de l'histoire de Royaume-Uni."
   },
   "q1kszvwv": {
-   "prompt": "En quelle année : Christopher Columbus first reached the Americas ?",
+   "prompt": "En quelle année Christophe Colomb a-t-il atteint l'Amérique pour la première fois ?",
    "options": [
     "1492",
     "1491",
     "1512",
     "1495"
    ],
-   "explanation": "1492 est la bonne réponse."
+   "explanation": "Christophe Colomb a atteint l'Amérique en 1492."
   },
   "qixy5eb": {
    "prompt": "À quel pays actuel associe-t-on le plus Ramesses II ?",
@@ -2080,17 +2080,17 @@
     "Japon",
     "Irlande"
    ],
-   "explanation": "Égypte est la bonne réponse."
+   "explanation": "Ramesses II est une figure marquante de l'histoire de Égypte."
   },
   "qntzumi": {
-   "prompt": "En quelle année : The Great Fire of London broke out ?",
+   "prompt": "En quelle année le Grand Incendie de Londres a-t-il éclaté ?",
    "options": [
     "1666",
     "1669",
     "1676",
     "1646"
    ],
-   "explanation": "1666 est la bonne réponse."
+   "explanation": "Le Grand Incendie de Londres a éclaté en 1666."
   },
   "q145eg6q": {
    "prompt": "À quel pays actuel associe-t-on le plus Winston Churchill ?",
@@ -2100,7 +2100,7 @@
     "Mexique",
     "Turquie"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Winston Churchill est une figure marquante de l'histoire de Royaume-Uni."
   },
   "q46j3jc": {
    "prompt": "À quel pays actuel associe-t-on le plus Florence Nightingale ?",
@@ -2110,7 +2110,7 @@
     "Irlande",
     "Espagne"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Florence Nightingale est une figure marquante de l'histoire de Royaume-Uni."
   },
   "q96y4v1": {
    "prompt": "Quelle figure historique est le plus associée à l'actuelle Ghana ?",
@@ -2120,7 +2120,7 @@
     "Genghis Khan",
     "Nelson Mandela"
    ],
-   "explanation": "Kwame Nkrumah est la bonne réponse."
+   "explanation": "Kwame Nkrumah est une figure célèbre de l'histoire du Ghana."
   },
   "q5cwxqz": {
    "prompt": "Qui a inventé la première presse à imprimer pratique en Europe ?",
@@ -2133,24 +2133,24 @@
    "explanation": "Vers 1440, à Mayence."
   },
   "q1nw4l57": {
-   "prompt": "En quelle année : Napoleon was defeated at the Battle of Waterloo ?",
+   "prompt": "En quelle année Napoléon a-t-il été vaincu à la bataille de Waterloo ?",
    "options": [
     "1815",
     "1810",
     "1818",
     "1812"
    ],
-   "explanation": "1815 est la bonne réponse."
+   "explanation": "Napoléon a été vaincu à Waterloo en 1815."
   },
   "q1xfbvq3": {
-   "prompt": "En quelle année : The Black Death reached Europe (c.) ?",
+   "prompt": "Vers quelle année la peste noire a-t-elle atteint l'Europe ?",
    "options": [
     "1347",
     "1367",
     "1337",
     "1357"
    ],
-   "explanation": "1347 est la bonne réponse."
+   "explanation": "La peste noire a atteint l'Europe vers 1347."
   },
   "qqoq2rn": {
    "prompt": "À quel pays actuel associe-t-on le plus Confucius ?",
@@ -2160,7 +2160,7 @@
     "Éthiopie",
     "Argentine"
    ],
-   "explanation": "Chine est la bonne réponse."
+   "explanation": "Confucius est une figure marquante de l'histoire de Chine."
   },
   "q1jz67iu": {
    "prompt": "À quel pays actuel associe-t-on le plus Amelia Earhart ?",
@@ -2170,17 +2170,17 @@
     "Russie",
     "Irlande"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Amelia Earhart est une figure marquante de l'histoire de États-Unis."
   },
   "q1sawtzw": {
-   "prompt": "En quelle année : Gutenberg's printing press began printing the Bible (c.) ?",
+   "prompt": "Vers quelle année l'imprimerie de Gutenberg a-t-elle commencé à imprimer la Bible ?",
    "options": [
     "1455",
     "1454",
     "1458",
     "1475"
    ],
-   "explanation": "1455 est la bonne réponse."
+   "explanation": "L'impression de la Bible a commencé vers 1455."
   },
   "q64brxl": {
    "prompt": "À quel pays actuel associe-t-on le plus Abraham Lincoln ?",
@@ -2190,7 +2190,7 @@
     "Argentine",
     "Pérou"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Abraham Lincoln est une figure marquante de l'histoire de États-Unis."
   },
   "qpmlzp9": {
    "prompt": "À quel pays actuel associe-t-on le plus Mustafa Kemal Atatürk ?",
@@ -2200,17 +2200,17 @@
     "Royaume-Uni",
     "États-Unis"
    ],
-   "explanation": "Turquie est la bonne réponse."
+   "explanation": "Mustafa Kemal Atatürk est une figure marquante de l'histoire de Turquie."
   },
   "qz01mwa": {
-   "prompt": "En quelle année : The Suez Canal opened ?",
+   "prompt": "En quelle année le canal de Suez a-t-il été inauguré ?",
    "options": [
     "1869",
     "1889",
     "1866",
     "1864"
    ],
-   "explanation": "1869 est la bonne réponse."
+   "explanation": "Le canal de Suez a été inauguré en 1869."
   },
   "qvisjfy": {
    "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
@@ -2240,7 +2240,7 @@
     "Marco Polo",
     "Montezuma II"
    ],
-   "explanation": "Jomo Kenyatta est la bonne réponse."
+   "explanation": "Jomo Kenyatta est une figure célèbre de l'histoire du Kenya."
   },
   "qttt2kc": {
    "prompt": "Quelle reine égyptienne s'est alliée à Jules César et Marc Antoine ?",
@@ -2253,24 +2253,24 @@
    "explanation": "Cléopâtre VII fut la dernière souveraine ptolémaïque active."
   },
   "qia72ne": {
-   "prompt": "En quelle année : The Wall Street Crash began ?",
+   "prompt": "En quelle année le krach de Wall Street a-t-il commencé ?",
    "options": [
     "1929",
     "1939",
     "1928",
     "1934"
    ],
-   "explanation": "1929 est la bonne réponse."
+   "explanation": "Le krach de Wall Street a commencé en 1929."
   },
   "qk5tqnz": {
-   "prompt": "En quelle année : The telephone was patented by Bell ?",
+   "prompt": "En quelle année Bell a-t-il fait breveter le téléphone ?",
    "options": [
     "1876",
     "1896",
     "1873",
     "1866"
    ],
-   "explanation": "1876 est la bonne réponse."
+   "explanation": "Bell a fait breveter le téléphone en 1876."
   },
   "q1fhdo4w": {
    "prompt": "Quelle civilisation antique a construit les pyramides de Gizeh ?",
@@ -2293,14 +2293,14 @@
    "explanation": "Il est arrivé à Calicut en 1498."
   },
   "q1sl72wj": {
-   "prompt": "En quelle année : Pompeii was buried by the eruption of Mount Vesuvius ?",
+   "prompt": "En quelle année Pompéi a-t-elle été ensevelie par l'éruption du Vésuve ?",
    "options": [
     "79",
     "100",
     "34",
     "89"
    ],
-   "explanation": "79 est la bonne réponse."
+   "explanation": "Pompéi a été ensevelie en l'an 79."
   },
   "qvl0xy0": {
    "prompt": "À quel pays actuel associe-t-on le plus Marco Polo ?",
@@ -2310,7 +2310,7 @@
     "Inde",
     "Kenya"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Marco Polo est une figure marquante de l'histoire de Italie."
   },
   "q10yr0rt": {
    "prompt": "Quel empereur moghol a fait construire le Taj Mahal ?",
@@ -2323,14 +2323,14 @@
    "explanation": "Construit en mémoire de Mumtaz Mahal."
   },
   "q1ev41dy": {
-   "prompt": "En quelle année : The Boston Tea Party took place ?",
+   "prompt": "En quelle année a eu lieu la Boston Tea Party ?",
    "options": [
     "1773",
     "1776",
     "1753",
     "1778"
    ],
-   "explanation": "1773 est la bonne réponse."
+   "explanation": "La Boston Tea Party a eu lieu en 1773."
   },
   "qgcmr3t": {
    "prompt": "Qui fut le premier ministre britannique pendant la majeure partie de la Seconde Guerre mondiale ?",
@@ -2343,14 +2343,14 @@
    "explanation": "Churchill a dirigé le gouvernement de 1940 à 1945."
   },
   "q1y2wxu": {
-   "prompt": "En quelle année : The French Revolution began (storming of the Bastille) ?",
+   "prompt": "En quelle année la Révolution française a-t-elle commencé avec la prise de la Bastille ?",
    "options": [
     "1789",
     "1794",
     "1769",
     "1792"
    ],
-   "explanation": "1789 est la bonne réponse."
+   "explanation": "La Révolution française a commencé en 1789."
   },
   "q1h50bme": {
    "prompt": "À quel pays actuel associe-t-on le plus Shaka Zulu ?",
@@ -2360,7 +2360,7 @@
     "Allemagne",
     "Turquie"
    ],
-   "explanation": "Afrique du Sud est la bonne réponse."
+   "explanation": "Shaka Zulu est une figure marquante de l'histoire de Afrique du Sud."
   },
   "q89sdm": {
    "prompt": "À quel pays actuel associe-t-on le plus Leonardo da Vinci ?",
@@ -2370,27 +2370,27 @@
     "Pérou",
     "Ghana"
    ],
-   "explanation": "Italie est la bonne réponse."
+   "explanation": "Leonardo da Vinci est une figure marquante de l'histoire de Italie."
   },
   "q16j183n": {
    "prompt": "Quelle figure historique est le plus associée à l'actuelle Russie ?",
    "options": [
-    "Catherine the Great",
+    "Catherine la Grande",
     "Simón Bolívar",
     "Frida Kahlo",
     "Shaka Zulu"
    ],
-   "explanation": "Catherine the Great est la bonne réponse."
+   "explanation": "Catherine la Grande est une figure célèbre de l'histoire de la Russie."
   },
   "q1ha4181": {
-   "prompt": "En quelle année : The World Wide Web was proposed by Tim Berners-Lee ?",
+   "prompt": "En quelle année Tim Berners-Lee a-t-il proposé le World Wide Web ?",
    "options": [
     "1989",
     "2009",
     "1986",
     "1979"
    ],
-   "explanation": "1989 est la bonne réponse."
+   "explanation": "Tim Berners-Lee a proposé le World Wide Web en 1989."
   },
   "q1531uin": {
    "prompt": "À quel pays actuel associe-t-on le plus Frida Kahlo ?",
@@ -2400,17 +2400,17 @@
     "Irlande",
     "Italie"
    ],
-   "explanation": "Mexique est la bonne réponse."
+   "explanation": "Frida Kahlo est une figure marquante de l'histoire de Mexique."
   },
   "q1ls36ye": {
-   "prompt": "En quelle année : Martin Luther King Jr. gave his \"I Have a Dream\" speech ?",
+   "prompt": "En quelle année Martin Luther King Jr. a-t-il prononcé son discours « I Have a Dream » ?",
    "options": [
     "1963",
     "1962",
     "1953",
     "1943"
    ],
-   "explanation": "1963 est la bonne réponse."
+   "explanation": "Il a prononcé ce discours en 1963."
   },
   "qjl2bax": {
    "prompt": "À quel pays actuel associe-t-on le plus Kwame Nkrumah ?",
@@ -2420,7 +2420,7 @@
     "Japon",
     "Égypte"
    ],
-   "explanation": "Ghana est la bonne réponse."
+   "explanation": "Kwame Nkrumah est une figure marquante de l'histoire de Ghana."
   },
   "q3trwdw": {
    "prompt": "Quel mur a été construit pour protéger la Chine des invasions du nord ?",
@@ -2440,7 +2440,7 @@
     "Amelia Earhart",
     "Mahatma Gandhi"
    ],
-   "explanation": "Simón Bolívar est la bonne réponse."
+   "explanation": "Simón Bolívar est une figure célèbre de l'histoire du Venezuela."
   },
   "q1t1dhdd": {
    "prompt": "À quel pays actuel associe-t-on le plus Tokugawa Ieyasu ?",
@@ -2450,7 +2450,7 @@
     "Ghana",
     "Venezuela"
    ],
-   "explanation": "Japon est la bonne réponse."
+   "explanation": "Tokugawa Ieyasu est une figure marquante de l'histoire de Japon."
   },
   "q1aelpzc": {
    "prompt": "Quelle civilisation a construit le Machu Picchu ?",
@@ -2463,24 +2463,24 @@
    "explanation": "Construit au XVe siècle dans les Andes."
   },
   "q769pyy": {
-   "prompt": "En quelle année : The United Nations was founded ?",
+   "prompt": "En quelle année l'Organisation des Nations unies a-t-elle été fondée ?",
    "options": [
     "1945",
     "1944",
     "1948",
     "1950"
    ],
-   "explanation": "1945 est la bonne réponse."
+   "explanation": "Les Nations unies ont été fondées en 1945."
   },
   "q14u97i6": {
-   "prompt": "En quelle année : The Human Genome Project was declared complete ?",
+   "prompt": "En quelle année le Projet génome humain a-t-il été déclaré achevé ?",
    "options": [
     "2003",
     "1983",
     "2000",
     "2023"
    ],
-   "explanation": "2003 est la bonne réponse."
+   "explanation": "Le Projet génome humain a été déclaré achevé en 2003."
   },
   "qicyhai": {
    "prompt": "Quelle ville a été détruite par le Vésuve en 79 apr. J.-C. ?",
@@ -2493,14 +2493,14 @@
    "explanation": "Les cendres ont préservé Pompéi."
   },
   "q1fd2bxx": {
-   "prompt": "En quelle année : The Soviet Union dissolved ?",
+   "prompt": "En quelle année l'Union soviétique s'est-elle dissoute ?",
    "options": [
     "1991",
     "1994",
     "1992",
     "1988"
    ],
-   "explanation": "1991 est la bonne réponse."
+   "explanation": "L'Union soviétique s'est dissoute en 1991."
   },
   "q1c3cylb": {
    "prompt": "Quel est le pluriel anglais de « tooth » ?",
@@ -2530,7 +2530,7 @@
     "Hawaiian",
     "Swahili"
    ],
-   "explanation": "Polish est la bonne réponse."
+   "explanation": "« Dzień dobry » est une salutation en Polish."
   },
   "qsrqygv": {
    "prompt": "Quel mot anglais signifie la même chose que « happy » ?",
@@ -2560,7 +2560,7 @@
     "Swahili",
     "russe"
    ],
-   "explanation": "Zulu est la bonne réponse."
+   "explanation": "« Sawubona » est une salutation en Zulu."
   },
   "qxfg1nt": {
    "prompt": "Quel mot anglais signifie la même chose que « mistake » ?",
@@ -2660,7 +2660,7 @@
     "français",
     "Māori"
    ],
-   "explanation": "portugais est la bonne réponse."
+   "explanation": "« Olá » est une salutation en portugais."
   },
   "q1va5o69": {
    "prompt": "Quel mot anglais signifie la même chose que « generous » ?",
@@ -2720,7 +2720,7 @@
     "Zulu",
     "Swedish"
    ],
-   "explanation": "italien est la bonne réponse."
+   "explanation": "« Ciao » est une salutation en italien."
   },
   "q13x2chn": {
    "prompt": "Que signifie l'acronyme \"i.e.\" ?",
@@ -2730,12 +2730,12 @@
     "In essence",
     "Et cetera"
    ],
-   "explanation": "That is est la bonne réponse."
+   "explanation": "Cela vient du latin id est."
   },
   "q1qzckf0": {
    "prompt": "Quel mot anglais signifie la même chose que « ephemeral » ?",
    "options": [
-    "Fleeting",
+    "fugace",
     "Candid",
     "Praise",
     "Majority"
@@ -3000,24 +3000,24 @@
     "Zulu",
     "Dutch"
    ],
-   "explanation": "Thai est la bonne réponse."
+   "explanation": "« Sawasdee » est une salutation en Thaï."
   },
   "q1tpd7jv": {
    "prompt": "Dans quel film ou quelle série apparaît Gandalf ?",
    "options": [
-    "The Lord of the Rings",
+    "Le Seigneur des anneaux",
     "Shrek",
-    "Spirited Away",
-    "Pirates of the Caribbean"
+    "Le Voyage de Chihiro",
+    "Pirates des Caraïbes"
    ],
-   "explanation": "The Lord of the Rings est la bonne réponse."
+   "explanation": "Gandalf apparaît dans Le Seigneur des anneaux."
   },
   "qtlysk4": {
    "prompt": "Lequel de ces films a été réalisé par Greta Gerwig ?",
    "options": [
     "Barbie (2023)",
     "Goodfellas",
-    "Back to the Future",
+    "Retour vers le futur",
     "Gladiator"
    ],
    "explanation": "« Barbie » a été réalisé par Greta Gerwig."
@@ -3050,7 +3050,7 @@
     "Guillermo del Toro",
     "Michael Curtiz"
    ],
-   "explanation": "« The Social Network » a été réalisé par David Fincher."
+   "explanation": "Le film a été réalisé par David Fincher."
   },
   "q1xzkje8": {
    "prompt": "Qui a réalisé « Little Women (2019) » ?",
@@ -3073,14 +3073,14 @@
    "explanation": "« Titanic » a été réalisé par James Cameron."
   },
   "q6hvg63": {
-   "prompt": "Qui a réalisé « The Shining » ?",
+   "prompt": "Qui a réalisé « Shining » ?",
    "options": [
     "Stanley Kubrick",
     "James Cameron",
     "Steven Spielberg",
     "Peter Jackson"
    ],
-   "explanation": "« The Shining » a été réalisé par Stanley Kubrick."
+   "explanation": "Le film a été réalisé par Stanley Kubrick."
   },
   "q13ipt8p": {
    "prompt": "Le Lion d'or est la récompense suprême de quel festival de cinéma ?",
@@ -3096,17 +3096,17 @@
    "prompt": "Dans quel film ou quelle série apparaît Mary Poppins ?",
    "options": [
     "Mary Poppins",
-    "My Neighbor Totoro",
+    "Mon voisin Totoro",
     "The Office (US)",
     "Up"
    ],
-   "explanation": "Mary Poppins est la bonne réponse."
+   "explanation": "Mary Poppins apparaît dans Mary Poppins."
   },
   "qqajkxl": {
    "prompt": "Lequel de ces films a été réalisé par Danny Boyle ?",
    "options": [
     "Slumdog Millionaire",
-    "Rear Window",
+    "Fenêtre sur cour",
     "Parasite",
     "Casablanca"
    ],
@@ -3130,7 +3130,7 @@
     "Mary Poppins",
     "Eleven"
    ],
-   "explanation": "Forrest Gump est la bonne réponse."
+   "explanation": "Forrest Gump apparaît dans Forrest Gump."
   },
   "qaseqmi": {
    "prompt": "Quel personnage apparaît dans Alien ?",
@@ -3138,39 +3138,39 @@
     "Ellen Ripley",
     "Jack Sparrow",
     "Jon Snow",
-    "Moana"
+    "Vaiana"
    ],
-   "explanation": "Ellen Ripley est la bonne réponse."
+   "explanation": "Ellen Ripley apparaît dans Alien."
   },
   "qtutf9c": {
    "prompt": "Lequel de ces films a été réalisé par David Lean ?",
    "options": [
-    "Lawrence of Arabia",
+    "Lawrence d'Arabie",
     "Whiplash",
-    "The Terminator",
-    "Rear Window"
+    "Terminator",
+    "Fenêtre sur cour"
    ],
-   "explanation": "« Lawrence of Arabia » a été réalisé par David Lean."
+   "explanation": "« Lawrence d'Arabie » a été réalisé par David Lean."
   },
   "q16c4pp8": {
    "prompt": "Dans quel film ou quelle série apparaît Homer Simpson ?",
    "options": [
-    "The Simpsons",
-    "The Godfather",
+    "Les Simpson",
+    "Le Parrain",
     "Toy Story",
     "Harry Potter"
    ],
-   "explanation": "The Simpsons est la bonne réponse."
+   "explanation": "Homer Simpson apparaît dans Les Simpson."
   },
   "q551z6q": {
-   "prompt": "Qui a réalisé « The Great Dictator » ?",
+   "prompt": "Qui a réalisé « Le Dictateur » ?",
    "options": [
     "Charlie Chaplin",
     "Danny Boyle",
     "Alfonso Cuarón",
     "Guillermo del Toro"
    ],
-   "explanation": "« The Great Dictator » a été réalisé par Charlie Chaplin."
+   "explanation": "Le film a été réalisé par Charlie Chaplin."
   },
   "q7fuv1j": {
    "prompt": "Qui a réalisé « Amélie » ?",
@@ -3180,7 +3180,7 @@
     "Satyajit Ray",
     "Francis Ford Coppola"
    ],
-   "explanation": "« Amélie » a été réalisé par Jean-Pierre Jeunet."
+   "explanation": "« Le Fabuleux Destin d'Amélie Poulain » a été réalisé par Jean-Pierre Jeunet."
   },
   "q1iy7gt3": {
    "prompt": "Dans quel film ou quelle série apparaît Rocky Balboa ?",
@@ -3190,7 +3190,7 @@
     "Cars",
     "James Bond (007)"
    ],
-   "explanation": "Rocky est la bonne réponse."
+   "explanation": "Rocky Balboa apparaît dans Rocky."
   },
   "q1x3lag4": {
    "prompt": "Qui a réalisé « Taxi Driver » ?",
@@ -3210,17 +3210,17 @@
     "The Wachowskis",
     "Ang Lee"
    ],
-   "explanation": "« A Clockwork Orange » a été réalisé par Stanley Kubrick."
+   "explanation": "« Orange mécanique » a été réalisé par Stanley Kubrick."
   },
   "q15ohih2": {
    "prompt": "Dans quel film ou quelle série apparaît Forrest Gump ?",
    "options": [
     "Forrest Gump",
-    "The Simpsons",
+    "Les Simpson",
     "Ratatouille",
     "Kung Fu Panda"
    ],
-   "explanation": "Forrest Gump est la bonne réponse."
+   "explanation": "Forrest Gump apparaît dans Forrest Gump."
   },
   "q4dc759": {
    "prompt": "Quel personnage apparaît dans Spirited Away ?",
@@ -3230,14 +3230,14 @@
     "Groot",
     "Woody"
    ],
-   "explanation": "Chihiro est la bonne réponse."
+   "explanation": "Chihiro apparaît dans Le Voyage de Chihiro."
   },
   "q1m9jmfx": {
    "prompt": "Lequel de ces films a été réalisé par Satyajit Ray ?",
    "options": [
     "Pather Panchali",
     "Inception",
-    "The Great Dictator",
+    "Le Dictateur",
     "Psycho"
    ],
    "explanation": "« Pather Panchali » a été réalisé par Satyajit Ray."
@@ -3245,7 +3245,7 @@
   "qjbmhnv": {
    "prompt": "Quel film montre un garçon et un tigre à la dérive sur un canot de sauvetage ?",
    "options": [
-    "Life of Pi",
+    "L'Histoire de Pi",
     "Seul au monde",
     "Le Livre de la jungle",
     "Castaway on the Moon"
@@ -3253,14 +3253,14 @@
    "explanation": "Adapté du roman de Yann Martel."
   },
   "qj9httu": {
-   "prompt": "Quel personnage apparaît dans The Office (US) ?",
+   "prompt": "Quel personnage apparaît dans The Office (États-Unis) ?",
    "options": [
     "Michael Scott",
     "Lightning McQueen",
     "Eleven",
     "Mary Poppins"
    ],
-   "explanation": "Michael Scott est la bonne réponse."
+   "explanation": "Michael Scott apparaît dans The Office (États-Unis)."
   },
   "qt5mcv0": {
    "prompt": "Qui a réalisé « Lawrence of Arabia » ?",
@@ -3270,27 +3270,27 @@
     "Alfonso Cuarón",
     "Hayao Miyazaki"
    ],
-   "explanation": "« Lawrence of Arabia » a été réalisé par David Lean."
+   "explanation": "« Lawrence d'Arabie » a été réalisé par David Lean."
   },
   "q7euuyk": {
    "prompt": "Lequel de ces films a été réalisé par Steven Spielberg ?",
    "options": [
     "Jaws",
-    "2001: A Space Odyssey",
+    "2001, l'Odyssée de l'espace",
     "Inception",
-    "The Wolf of Wall Street"
+    "Le Loup de Wall Street"
    ],
    "explanation": "« Jaws » a été réalisé par Steven Spielberg."
   },
   "qpa8rl6": {
-   "prompt": "Quel personnage apparaît dans The Silence of the Lambs ?",
+   "prompt": "Quel personnage apparaît dans « Le Silence des agneaux » ?",
    "options": [
     "Hannibal Lecter",
     "Darth Vader",
     "Wednesday Addams",
     "Groot"
    ],
-   "explanation": "Hannibal Lecter est la bonne réponse."
+   "explanation": "Hannibal Lecter apparaît dans « Le Silence des agneaux »."
   },
   "q19i33k5": {
    "prompt": "Dans quel film ou quelle série apparaît Captain Jack Aubrey ?",
@@ -3298,9 +3298,9 @@
     "Master and Commander",
     "Harry Potter",
     "Mary Poppins",
-    "How to Train Your Dragon"
+    "Dragons"
    ],
-   "explanation": "Master and Commander est la bonne réponse."
+   "explanation": "Captain Jack Aubrey apparaît dans Master and Commander."
   },
   "q1m21mrt": {
    "prompt": "Qui a réalisé « Interstellar » ?",
@@ -3320,13 +3320,13 @@
     "David Lean",
     "Quentin Tarantino"
    ],
-   "explanation": "« Life of Pi » a été réalisé par Ang Lee."
+   "explanation": "« L'Histoire de Pi » a été réalisé par Ang Lee."
   },
   "q1w2efto": {
    "prompt": "Lequel de ces films a été réalisé par Jean-Pierre Jeunet ?",
    "options": [
-    "Amélie",
-    "Crouching Tiger, Hidden Dragon",
+    "Le Fabuleux Destin d'Amélie Poulain",
+    "Tigre et Dragon",
     "Titanic",
     "Avatar"
    ],
@@ -3336,11 +3336,11 @@
    "prompt": "Dans quel film ou quelle série apparaît Po the panda ?",
    "options": [
     "Kung Fu Panda",
-    "The Godfather",
-    "Frozen",
+    "Le Parrain",
+    "La Reine des neiges",
     "Ratatouille"
    ],
-   "explanation": "Kung Fu Panda est la bonne réponse."
+   "explanation": "Po le panda apparaît dans Kung Fu Panda."
   },
   "q3bly0n": {
    "prompt": "Qui a réalisé « Alien » ?",
@@ -3356,9 +3356,9 @@
    "prompt": "Lequel de ces films a été réalisé par Michael Curtiz ?",
    "options": [
     "Casablanca",
-    "Little Women (2019)",
+    "Les Filles du docteur March (2019)",
     "Vertigo",
-    "Crouching Tiger, Hidden Dragon"
+    "Tigre et Dragon"
    ],
    "explanation": "« Casablanca » a été réalisé par Michael Curtiz."
   },
@@ -3378,7 +3378,7 @@
     "Alien",
     "Casablanca",
     "Oppenheimer",
-    "Seven Samurai"
+    "Les Sept Samouraïs"
    ],
    "explanation": "« Alien » a été réalisé par Ridley Scott."
   },
@@ -3393,14 +3393,14 @@
    "explanation": "« Roma » a été réalisé par Alfonso Cuarón."
   },
   "q1h0sm2b": {
-   "prompt": "Qui a réalisé « The Lord of the Rings: The Fellowship of the Ring » ?",
+   "prompt": "Qui a réalisé « Le Seigneur des anneaux : La Communauté de l'anneau » ?",
    "options": [
     "Peter Jackson",
     "Orson Welles",
     "Alfred Hitchcock",
     "David Fincher"
    ],
-   "explanation": "« The Lord of the Rings: The Fellowship of the Ring » a été réalisé par Peter Jackson."
+   "explanation": "Le film a été réalisé par Peter Jackson."
   },
   "qkdwoci": {
    "prompt": "Quel personnage apparaît dans How to Train Your Dragon ?",
@@ -3410,7 +3410,7 @@
     "Totoro",
     "Marty McFly"
    ],
-   "explanation": "Hiccup est la bonne réponse."
+   "explanation": "Hiccup apparaît dans Dragons."
   },
   "qdg7kjt": {
    "prompt": "Qui a réalisé « Rashomon » ?",
@@ -3420,7 +3420,7 @@
     "Francis Ford Coppola",
     "Peter Jackson"
    ],
-   "explanation": "« Rashomon » a été réalisé par Akira Kurosawa."
+   "explanation": "« Rashōmon » a été réalisé par Akira Kurosawa."
   },
   "q1xbk8o9": {
    "prompt": "Quelle série se déroule dans la ville fictive de Hawkins, Indiana ?",
@@ -3438,9 +3438,9 @@
     "Up",
     "Breaking Bad",
     "Cars",
-    "The Matrix"
+    "Matrix"
    ],
-   "explanation": "Up est la bonne réponse."
+   "explanation": "Carl Fredricksen apparaît dans Up."
   },
   "q171tb7a": {
    "prompt": "Lequel de ces films a été réalisé par Sofia Coppola ?",
@@ -3448,7 +3448,7 @@
     "Lost in Translation",
     "Oppenheimer",
     "Blade Runner",
-    "Spirited Away"
+    "Le Voyage de Chihiro"
    ],
    "explanation": "« Lost in Translation » a été réalisé par Sofia Coppola."
   },
@@ -3466,11 +3466,11 @@
    "prompt": "Dans quel film ou quelle série apparaît Walter White ?",
    "options": [
     "Breaking Bad",
-    "Moana",
+    "Vaiana",
     "WALL-E",
-    "Guardians of the Galaxy"
+    "Les Gardiens de la Galaxie"
    ],
-   "explanation": "Breaking Bad est la bonne réponse."
+   "explanation": "Walter White apparaît dans Breaking Bad."
   },
   "qzkt68": {
    "prompt": "Quel personnage apparaît dans Master and Commander ?",
@@ -3480,27 +3480,27 @@
     "Luke Skywalker",
     "Jack Sparrow"
    ],
-   "explanation": "Captain Jack Aubrey est la bonne réponse."
+   "explanation": "Captain Jack Aubrey apparaît dans Master and Commander."
   },
   "qzu5j18": {
-   "prompt": "Quel personnage apparaît dans The Simpsons ?",
+   "prompt": "Quel personnage apparaît dans « Les Simpson » ?",
    "options": [
     "Homer Simpson",
     "Chihiro",
     "Hannibal Lecter",
     "Woody"
    ],
-   "explanation": "Homer Simpson est la bonne réponse."
+   "explanation": "Homer Simpson apparaît dans « Les Simpson »."
   },
   "qgu92fy": {
    "prompt": "Lequel de ces films a été réalisé par Ang Lee ?",
    "options": [
-    "Life of Pi",
+    "L'Histoire de Pi",
     "Jaws",
-    "Modern Times",
-    "Little Women (2019)"
+    "Les Temps modernes",
+    "Les Filles du docteur March (2019)"
    ],
-   "explanation": "« Life of Pi » a été réalisé par Ang Lee."
+   "explanation": "« L'Histoire de Pi » a été réalisé par Ang Lee."
   },
   "qwd376w": {
    "prompt": "De quel pays est originaire Elvis Presley ?",
@@ -3510,7 +3510,7 @@
     "Norvège",
     "Canada"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Elvis Presley vient de États-Unis."
   },
   "q10f01ot": {
    "prompt": "De quel pays est originaire Burna Boy ?",
@@ -3520,7 +3520,7 @@
     "Norvège",
     "Irlande"
    ],
-   "explanation": "Nigéria est la bonne réponse."
+   "explanation": "Burna Boy vient de Nigéria."
   },
   "qqxsfcx": {
    "prompt": "Lequel de ces artistes vient de Nigéria ?",
@@ -3530,7 +3530,7 @@
     "Coldplay",
     "Bob Marley"
    ],
-   "explanation": "Fela Kuti est la bonne réponse."
+   "explanation": "Fela Kuti vient de Nigéria."
   },
   "q1iigwqa": {
    "prompt": "Comment appelle-t-on un groupe de five musicians en anglais ?",
@@ -3540,7 +3540,7 @@
     "Sextet (sextet)",
     "Octet (octet)"
    ],
-   "explanation": "Quintet (quintet) est la bonne réponse."
+   "explanation": "Cinq interprètes forment un quintette."
   },
   "qkch9mm": {
    "prompt": "À quelle famille d'instruments appartient tabla ?",
@@ -3548,9 +3548,9 @@
     "Percussion",
     "Woodwind",
     "clavier",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "Percussion est la bonne réponse."
+   "explanation": "tabla est un instrument de la famille des percussion."
   },
   "q159les6": {
    "prompt": "De quel pays est originaire Roxette ?",
@@ -3560,17 +3560,17 @@
     "France",
     "Australie"
    ],
-   "explanation": "Suède est la bonne réponse."
+   "explanation": "Roxette vient de Suède."
   },
   "qnyd9wp": {
    "prompt": "À quelle famille d'instruments appartient harp ?",
    "options": [
-    "String",
+    "Instrument à cordes",
     "clavier",
     "Percussion",
     "Brass"
    ],
-   "explanation": "String est la bonne réponse."
+   "explanation": "harp est un instrument de la famille des cordes."
   },
   "q1o2g4by": {
    "prompt": "Lequel de ces artistes vient de Puerto Rico ?",
@@ -3580,7 +3580,7 @@
     "Led Zeppelin",
     "Rammstein"
    ],
-   "explanation": "Bad Bunny est la bonne réponse."
+   "explanation": "Bad Bunny vient de Porto Rico."
   },
   "q380t94": {
    "prompt": "De quel pays est originaire Kraftwerk ?",
@@ -3590,7 +3590,7 @@
     "États-Unis",
     "Royaume-Uni"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Kraftwerk vient de Allemagne."
   },
   "qwepzlr": {
    "prompt": "Quel groupe britannique était surnommé les « Fab Four » ?",
@@ -3610,17 +3610,17 @@
     "Australie",
     "Canada"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Rammstein vient de Allemagne."
   },
   "q5d6qt9": {
    "prompt": "De quel pays venait le compositeur Antonín Dvořák ?",
    "options": [
-    "Czech Republic",
+    "République tchèque",
     "Royaume-Uni",
     "France",
     "Russie"
    ],
-   "explanation": "Czech Republic est la bonne réponse."
+   "explanation": "Antonín Dvořák était originaire de République tchèque."
   },
   "q1t0v4t4": {
    "prompt": "De quel pays est originaire AC/DC ?",
@@ -3630,17 +3630,17 @@
     "Irlande",
     "Canada"
    ],
-   "explanation": "Australie est la bonne réponse."
+   "explanation": "AC/DC vient de Australie."
   },
   "q1s8px92": {
    "prompt": "De quel pays venait le compositeur George Frideric Handel ?",
    "options": [
     "Allemagne",
     "Royaume-Uni",
-    "Czech Republic",
+    "République tchèque",
     "France"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Georg Friedrich Haendel était originaire de Allemagne."
   },
   "q1x02hit": {
    "prompt": "De quel pays venait le compositeur Edward Elgar ?",
@@ -3650,7 +3650,7 @@
     "Allemagne",
     "Norvège"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Edward Elgar était originaire de Royaume-Uni."
   },
   "qqznide": {
    "prompt": "Combien de cordes a une guitare standard ?",
@@ -3680,7 +3680,7 @@
     "Royaume-Uni",
     "Norvège"
    ],
-   "explanation": "France est la bonne réponse."
+   "explanation": "Maurice Ravel était originaire de France."
   },
   "q7uei02": {
    "prompt": "De quel pays est originaire U2 ?",
@@ -3690,7 +3690,7 @@
     "Jamaïque",
     "États-Unis"
    ],
-   "explanation": "Irlande est la bonne réponse."
+   "explanation": "U2 vient de Irlande."
   },
   "q116mc38": {
    "prompt": "De quel pays est originaire Radiohead ?",
@@ -3700,7 +3700,7 @@
     "Irlande",
     "États-Unis"
    ],
-   "explanation": "Royaume-Uni est la bonne réponse."
+   "explanation": "Radiohead vient de Royaume-Uni."
   },
   "q17a3ubh": {
    "prompt": "À quelle famille d'instruments appartient celesta ?",
@@ -3708,9 +3708,9 @@
     "clavier",
     "Woodwind",
     "Brass",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "clavier est la bonne réponse."
+   "explanation": "celesta est un instrument de la famille des clavier."
   },
   "q66agmw": {
    "prompt": "Que signifie « piano » comme indication musicale ?",
@@ -3725,12 +3725,12 @@
   "q1jdx1bg": {
    "prompt": "À quelle famille d'instruments appartient banjo ?",
    "options": [
-    "String",
+    "Instrument à cordes",
     "Percussion",
     "clavier",
     "Brass"
    ],
-   "explanation": "String est la bonne réponse."
+   "explanation": "banjo est un instrument de la famille des cordes."
   },
   "q1ew0ffo": {
    "prompt": "Lequel de ces compositeurs venait de Royaume-Uni ?",
@@ -3740,27 +3740,27 @@
     "Johannes Brahms",
     "Giacomo Puccini"
    ],
-   "explanation": "Edward Elgar est la bonne réponse."
+   "explanation": "Edward Elgar était originaire de Royaume-Uni."
   },
   "qnbizbe": {
    "prompt": "À quelle famille d'instruments appartient guitar ?",
    "options": [
-    "String",
+    "Instrument à cordes",
     "Percussion",
     "Woodwind",
     "Brass"
    ],
-   "explanation": "String est la bonne réponse."
+   "explanation": "guitar est un instrument de la famille des cordes."
   },
   "q6kg2a4": {
    "prompt": "À quelle famille d'instruments appartient castanets ?",
    "options": [
     "Percussion",
     "Woodwind",
-    "String",
+    "Instrument à cordes",
     "Brass"
    ],
-   "explanation": "Percussion est la bonne réponse."
+   "explanation": "castanets est un instrument de la famille des percussion."
   },
   "qmfe1ii": {
    "prompt": "À quelle famille d'instruments appartient euphonium ?",
@@ -3768,9 +3768,9 @@
     "Brass",
     "clavier",
     "Woodwind",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "Brass est la bonne réponse."
+   "explanation": "euphonium est un instrument de la famille des cuivres."
   },
   "q1bt5oss": {
    "prompt": "Quel instrument a des pédales et des tuyaux et se trouve souvent dans les églises ?",
@@ -3786,21 +3786,21 @@
    "prompt": "À quelle famille d'instruments appartient french horn ?",
    "options": [
     "Brass",
-    "String",
+    "Instrument à cordes",
     "Woodwind",
     "Percussion"
    ],
-   "explanation": "Brass est la bonne réponse."
+   "explanation": "french horn est un instrument de la famille des cuivres."
   },
   "q6e1c4h": {
    "prompt": "De quel pays venait le compositeur Edvard Grieg ?",
    "options": [
     "Norvège",
     "Royaume-Uni",
-    "Czech Republic",
+    "République tchèque",
     "Autriche"
    ],
-   "explanation": "Norvège est la bonne réponse."
+   "explanation": "Edvard Grieg était originaire de Norvège."
   },
   "q1yxzr05": {
    "prompt": "De quel pays venait le compositeur Pyotr Ilyich Tchaikovsky ?",
@@ -3808,9 +3808,9 @@
     "Russie",
     "Italie",
     "France",
-    "Czech Republic"
+    "République tchèque"
    ],
-   "explanation": "Russie est la bonne réponse."
+   "explanation": "Pyotr Ilyich Tchaikovsky était originaire de Russie."
   },
   "qkrxf3f": {
    "prompt": "À quelle famille d'instruments appartient harpsichord ?",
@@ -3818,9 +3818,9 @@
     "clavier",
     "Percussion",
     "Brass",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "clavier est la bonne réponse."
+   "explanation": "harpsichord est un instrument de la famille des clavier."
   },
   "qk06mgk": {
    "prompt": "De quel pays est originaire Fela Kuti ?",
@@ -3830,7 +3830,7 @@
     "Suède",
     "Irlande"
    ],
-   "explanation": "Nigéria est la bonne réponse."
+   "explanation": "Fela Kuti vient de Nigéria."
   },
   "qmzehzf": {
    "prompt": "Lequel de ces compositeurs venait de Russie ?",
@@ -3840,27 +3840,27 @@
     "Antonio Vivaldi",
     "Richard Wagner"
    ],
-   "explanation": "Pyotr Ilyich Tchaikovsky est la bonne réponse."
+   "explanation": "Pyotr Ilyich Tchaikovsky était originaire de Russie."
   },
   "q1hbo6sn": {
    "prompt": "De quel pays est originaire Metallica ?",
    "options": [
     "États-Unis",
-    "Puerto Rico",
+    "Porto Rico",
     "Suède",
     "Australie"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Metallica vient de États-Unis."
   },
   "q1aufef0": {
    "prompt": "De quel pays venait le compositeur Sergei Rachmaninoff ?",
    "options": [
     "Russie",
     "Autriche",
-    "Czech Republic",
+    "République tchèque",
     "France"
    ],
-   "explanation": "Russie est la bonne réponse."
+   "explanation": "Sergei Rachmaninoff était originaire de Russie."
   },
   "qjurzyl": {
    "prompt": "Combien de lignes a une portée musicale standard ?",
@@ -3886,11 +3886,11 @@
    "prompt": "De quel pays est originaire INXS ?",
    "options": [
     "Australie",
-    "Puerto Rico",
+    "Porto Rico",
     "Jamaïque",
     "Nigéria"
    ],
-   "explanation": "Australie est la bonne réponse."
+   "explanation": "INXS vient de Australie."
   },
   "q1h9b3lm": {
    "prompt": "Quel groupe coréen a sorti « Dynamite » en 2020 ?",
@@ -3907,20 +3907,20 @@
    "options": [
     "France",
     "Royaume-Uni",
-    "Puerto Rico",
+    "Porto Rico",
     "États-Unis"
    ],
-   "explanation": "France est la bonne réponse."
+   "explanation": "Édith Piaf vient de France."
   },
   "qc1su83": {
    "prompt": "De quel pays venait le compositeur Jean Sibelius ?",
    "options": [
     "Finlande",
     "Norvège",
-    "Czech Republic",
+    "République tchèque",
     "Pologne"
    ],
-   "explanation": "Finlande est la bonne réponse."
+   "explanation": "Jean Sibelius était originaire de Finlande."
   },
   "qq4g53v": {
    "prompt": "Quel compositeur a écrit « Les Quatre Saisons » ?",
@@ -3940,7 +3940,7 @@
     "Russie",
     "Italie"
    ],
-   "explanation": "Allemagne est la bonne réponse."
+   "explanation": "Johannes Brahms était originaire de Allemagne."
   },
   "q1jwkgyf": {
    "prompt": "Lequel de ces compositeurs venait de Czech Republic ?",
@@ -3950,7 +3950,7 @@
     "Ludwig van Beethoven",
     "Franz Schubert"
    ],
-   "explanation": "Antonín Dvořák est la bonne réponse."
+   "explanation": "Antonín Dvořák était originaire de République tchèque."
   },
   "q1w29com": {
    "prompt": "Lequel de ces artistes vient de Royaume-Uni ?",
@@ -3960,7 +3960,7 @@
     "Daft Punk",
     "a-ha"
    ],
-   "explanation": "The Beatles est la bonne réponse."
+   "explanation": "The Beatles vient de Royaume-Uni."
   },
   "qaqim2l": {
    "prompt": "À quelle famille d'instruments appartient piccolo ?",
@@ -3968,9 +3968,9 @@
     "Woodwind",
     "Percussion",
     "Brass",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "Woodwind est la bonne réponse."
+   "explanation": "piccolo est un instrument de la famille des bois."
   },
   "q1h8r6ir": {
    "prompt": "De quel pays est originaire Gipsy Kings ?",
@@ -3980,17 +3980,17 @@
     "Norvège",
     "Suède"
    ],
-   "explanation": "France est la bonne réponse."
+   "explanation": "Gipsy Kings vient de France."
   },
   "q1xsceb4": {
    "prompt": "À quelle famille d'instruments appartient triangle ?",
    "options": [
     "Percussion",
-    "String",
+    "Instrument à cordes",
     "Woodwind",
     "clavier"
    ],
-   "explanation": "Percussion est la bonne réponse."
+   "explanation": "triangle est un instrument de la famille des percussion."
   },
   "q1buz50t": {
    "prompt": "À quelle famille d'instruments appartient djembe ?",
@@ -3998,9 +3998,9 @@
     "Percussion",
     "Woodwind",
     "clavier",
-    "String"
+    "Instrument à cordes"
    ],
-   "explanation": "Percussion est la bonne réponse."
+   "explanation": "djembe est un instrument de la famille des percussion."
   },
   "q1na3thk": {
    "prompt": "Quel type d'animal est owl ?",
@@ -4010,7 +4010,7 @@
     "insecte",
     "poisson"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "owl est un oiseau."
   },
   "q1leuq9s": {
    "prompt": "Quel grand félin a des taches en rosettes et grimpe aux arbres avec sa proie ?",
@@ -4030,7 +4030,7 @@
     "amphibien",
     "reptile"
    ],
-   "explanation": "mammifère est la bonne réponse."
+   "explanation": "echidna est un mammifère."
   },
   "qbzhmtc": {
    "prompt": "Quel type d'animal est pelican ?",
@@ -4040,7 +4040,7 @@
     "poisson",
     "mammifère"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "pelican est un oiseau."
   },
   "qm1e2jz": {
    "prompt": "Quel type d'animal est anglerfish ?",
@@ -4050,7 +4050,7 @@
     "mammifère",
     "amphibien"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "anglerfish est un poisson."
   },
   "q1k0ly9u": {
    "prompt": "Quel type d'animal est tuatara ?",
@@ -4060,7 +4060,7 @@
     "poisson",
     "insecte"
    ],
-   "explanation": "reptile est la bonne réponse."
+   "explanation": "tuatara est un reptile."
   },
   "qcekg3a": {
    "prompt": "Quel type d'animal est python ?",
@@ -4070,7 +4070,7 @@
     "amphibien",
     "mammifère"
    ],
-   "explanation": "reptile est la bonne réponse."
+   "explanation": "python est un reptile."
   },
   "qr4egdh": {
    "prompt": "Quel type d'animal est stingray ?",
@@ -4080,7 +4080,7 @@
     "amphibien",
     "reptile"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "stingray est un poisson."
   },
   "q1dcl7g0": {
    "prompt": "Comment appelle-t-on le bébé d'un(e) hare ?",
@@ -4090,7 +4090,7 @@
     "Tadpole",
     "Cygnet"
    ],
-   "explanation": "Leveret est la bonne réponse."
+   "explanation": "En anglais, un petit hare s'appelle leveret."
   },
   "q168yd21": {
    "prompt": "Quel type d'animal est beetle ?",
@@ -4100,7 +4100,7 @@
     "amphibien",
     "poisson"
    ],
-   "explanation": "insecte est la bonne réponse."
+   "explanation": "beetle est un insecte."
   },
   "qqz92wx": {
    "prompt": "Quel type d'animal est firefly ?",
@@ -4110,7 +4110,7 @@
     "oiseau",
     "poisson"
    ],
-   "explanation": "insecte est la bonne réponse."
+   "explanation": "firefly est un insecte."
   },
   "q1ffzmg4": {
    "prompt": "Quel type d'animal est cassowary ?",
@@ -4120,7 +4120,7 @@
     "insecte",
     "amphibien"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "cassowary est un oiseau."
   },
   "q2a9hqo": {
    "prompt": "Quel type d'animal est chameleon ?",
@@ -4130,7 +4130,7 @@
     "insecte",
     "oiseau"
    ],
-   "explanation": "reptile est la bonne réponse."
+   "explanation": "chameleon est un reptile."
   },
   "q1skqnwr": {
    "prompt": "Comment appelle-t-on le bébé d'un(e) seal ?",
@@ -4140,7 +4140,7 @@
     "Squab",
     "Elver"
    ],
-   "explanation": "Pup est la bonne réponse."
+   "explanation": "En anglais, un petit seal s'appelle pup."
   },
   "q1jt2e1n": {
    "prompt": "Quel type d'animal est gila monster ?",
@@ -4150,7 +4150,7 @@
     "insecte",
     "oiseau"
    ],
-   "explanation": "reptile est la bonne réponse."
+   "explanation": "gila monster est un reptile."
   },
   "q1ojk6lk": {
    "prompt": "Quelle partie de la plante absorbe l'eau du sol ?",
@@ -4180,7 +4180,7 @@
     "Eaglet",
     "Duckling"
    ],
-   "explanation": "Poult est la bonne réponse."
+   "explanation": "En anglais, un petit turkey s'appelle poult."
   },
   "qzhcpw6": {
    "prompt": "Quel type d'animal est hummingbird ?",
@@ -4190,7 +4190,7 @@
     "reptile",
     "poisson"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "hummingbird est un oiseau."
   },
   "q1pomhap": {
    "prompt": "Combien de cœurs a une pieuvre ?",
@@ -4210,7 +4210,7 @@
     "murder (murder)",
     "dazzle (dazzle)"
    ],
-   "explanation": "crash (crash) est la bonne réponse."
+   "explanation": "En anglais, un groupe de rhinos s'appelle crash."
   },
   "qouzw34": {
    "prompt": "Que mangent surtout les koalas ?",
@@ -4240,7 +4240,7 @@
     "Foal",
     "Poult"
    ],
-   "explanation": "Elver est la bonne réponse."
+   "explanation": "En anglais, un petit eel s'appelle elver."
   },
   "qd3jxzq": {
    "prompt": "Comment appelle-t-on un groupe de cows en anglais ?",
@@ -4250,7 +4250,7 @@
     "parliament (parliament)",
     "crash (crash)"
    ],
-   "explanation": "herd (herd) est la bonne réponse."
+   "explanation": "En anglais, un groupe de cows s'appelle herd."
   },
   "q17eoqg5": {
    "prompt": "Quel type d'animal est albatross ?",
@@ -4260,7 +4260,7 @@
     "reptile",
     "insecte"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "albatross est un oiseau."
   },
   "q1xrjav7": {
    "prompt": "Comment appelle-t-on un groupe de zebras en anglais ?",
@@ -4270,7 +4270,7 @@
     "murder (murder)",
     "cackle (cackle)"
    ],
-   "explanation": "dazzle (dazzle) est la bonne réponse."
+   "explanation": "En anglais, un groupe de zebras s'appelle dazzle."
   },
   "qzyb0ni": {
    "prompt": "Quel type d'animal est bee ?",
@@ -4280,7 +4280,7 @@
     "amphibien",
     "poisson"
    ],
-   "explanation": "insecte est la bonne réponse."
+   "explanation": "bee est un insecte."
   },
   "qjrsfxr": {
    "prompt": "Quel type d'animal est kookaburra ?",
@@ -4290,7 +4290,7 @@
     "amphibien",
     "poisson"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "kookaburra est un oiseau."
   },
   "qx72t6m": {
    "prompt": "Comment appelle-t-on un groupe de hyenas en anglais ?",
@@ -4300,7 +4300,7 @@
     "bask (bask)",
     "flamboyance (flamboyance)"
    ],
-   "explanation": "cackle (cackle) est la bonne réponse."
+   "explanation": "En anglais, un groupe de hyenas s'appelle cackle."
   },
   "q18zgvou": {
    "prompt": "Quel type d'animal est tuna ?",
@@ -4310,7 +4310,7 @@
     "mammifère",
     "reptile"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "tuna est un poisson."
   },
   "qrxow98": {
    "prompt": "Quel type d'animal est eel ?",
@@ -4320,7 +4320,7 @@
     "oiseau",
     "reptile"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "eel est un poisson."
   },
   "qbakvys": {
    "prompt": "Comment appelle-t-on le bébé d'un(e) pigeon ?",
@@ -4330,7 +4330,7 @@
     "Piglet",
     "Leveret"
    ],
-   "explanation": "Squab est la bonne réponse."
+   "explanation": "En anglais, un petit pigeon s'appelle squab."
   },
   "qpqoqqw": {
    "prompt": "Comment appelle-t-on un groupe de poisson en anglais ?",
@@ -4340,7 +4340,7 @@
     "gaggle (gaggle)",
     "smack (smack)"
    ],
-   "explanation": "school (school) est la bonne réponse."
+   "explanation": "En anglais, un groupe de fish s'appelle school."
   },
   "q1j17ujf": {
    "prompt": "Quel est le seul continent sans serpents indigènes ?",
@@ -4360,7 +4360,7 @@
     "gaggle (gaggle)",
     "crash (crash)"
    ],
-   "explanation": "bask (bask) est la bonne réponse."
+   "explanation": "En anglais, un groupe de crocodiles s'appelle bask."
   },
   "q1wtkulp": {
    "prompt": "Quel type d'animal est tortoise ?",
@@ -4370,7 +4370,7 @@
     "insecte",
     "oiseau"
    ],
-   "explanation": "reptile est la bonne réponse."
+   "explanation": "tortoise est un reptile."
   },
   "q1z3thl": {
    "prompt": "Quel type d'animal est cicada ?",
@@ -4380,7 +4380,7 @@
     "oiseau",
     "amphibien"
    ],
-   "explanation": "insecte est la bonne réponse."
+   "explanation": "cicada est un insecte."
   },
   "qk9b2a8": {
    "prompt": "Comment appelle-t-on un groupe de jellyfish en anglais ?",
@@ -4390,7 +4390,7 @@
     "gaggle (gaggle)",
     "bask (bask)"
    ],
-   "explanation": "smack (smack) est la bonne réponse."
+   "explanation": "En anglais, un groupe de jellyfish s'appelle smack."
   },
   "qilpeku": {
    "prompt": "Quel type d'animal est newt ?",
@@ -4400,7 +4400,7 @@
     "insecte",
     "mammifère"
    ],
-   "explanation": "amphibien est la bonne réponse."
+   "explanation": "newt est un amphibien."
   },
   "q1lh70g3": {
    "prompt": "Quel type d'animal est condor ?",
@@ -4410,7 +4410,7 @@
     "insecte",
     "poisson"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "condor est un oiseau."
   },
   "q1krwapz": {
    "prompt": "De quelle couleur est la peau d'un ours polaire ?",
@@ -4430,7 +4430,7 @@
     "mammifère",
     "reptile"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "piranha est un poisson."
   },
   "q6z5qq0": {
    "prompt": "Quel type d'animal est puffin ?",
@@ -4440,7 +4440,7 @@
     "mammifère",
     "poisson"
    ],
-   "explanation": "oiseau est la bonne réponse."
+   "explanation": "puffin est un oiseau."
   },
   "q128h1cl": {
    "prompt": "Comment appelle-t-on un groupe de kangaroos en anglais ?",
@@ -4450,7 +4450,7 @@
     "smack (smack)",
     "crash (crash)"
    ],
-   "explanation": "mob (mob) est la bonne réponse."
+   "explanation": "En anglais, un groupe de kangaroos s'appelle mob."
   },
   "q1rg6hio": {
    "prompt": "Quel type d'animal est catfish ?",
@@ -4460,7 +4460,7 @@
     "oiseau",
     "reptile"
    ],
-   "explanation": "poisson est la bonne réponse."
+   "explanation": "catfish est un poisson."
   },
   "qror98g": {
    "prompt": "Quel type d'animal est pangolin ?",
@@ -4470,7 +4470,7 @@
     "oiseau",
     "reptile"
    ],
-   "explanation": "mammifère est la bonne réponse."
+   "explanation": "pangolin est un mammifère."
   },
   "q1h9dv6k": {
    "prompt": "Comment appelle-t-on le bébé d'un(e) salmon ?",
@@ -4480,7 +4480,7 @@
     "Foal",
     "Elver"
    ],
-   "explanation": "Fry est la bonne réponse."
+   "explanation": "En anglais, un petit salmon s'appelle fry."
   },
   "q98zwm2": {
    "prompt": "Quel arbre a la feuille sur le drapeau du Canada ?",
@@ -4500,7 +4500,7 @@
     "crash (crash)",
     "murder (murder)"
    ],
-   "explanation": "pod (pod) est la bonne réponse."
+   "explanation": "En anglais, un groupe de whales s'appelle pod."
   },
   "qa98ct0": {
    "prompt": "Quel élément a le symbole chimique Na ?",
@@ -4510,17 +4510,17 @@
     "Phosphorus",
     "Strontium"
    ],
-   "explanation": "Sodium est la bonne réponse."
+   "explanation": "Na est le symbole de Sodium (numéro atomique 11)."
   },
   "q1fro95b": {
    "prompt": "Pour quoi Hippocrates est-il/elle surtout connu(e) ?",
    "options": [
-    "The father of Western medicine",
-    "Evidence that the universe is expanding",
-    "The theorem about right-angled triangles",
-    "The origin of quantum theory"
+    "Le père de la médecine occidentale",
+    "La preuve que l’univers est en expansion",
+    "Le théorème sur les triangles rectangles",
+    "L’origine de la théorie quantique"
    ],
-   "explanation": "The father of Western medicine est la bonne réponse."
+   "explanation": "Hippocrates est surtout connu pour the father of Western medicine."
   },
   "q1m0tlds": {
    "prompt": "Qui est le plus connu pour : the system for naming species ?",
@@ -4530,7 +4530,7 @@
     "Srinivasa Ramanujan",
     "Stephen Hawking"
    ],
-   "explanation": "Carl Linnaeus est la bonne réponse."
+   "explanation": "Carl Linnaeus est surtout connu pour le système de nomenclature des espèces."
   },
   "qqm4gce": {
    "prompt": "Comment appelle-t-on les animaux qui ne mangent que des plantes ?",
@@ -4550,7 +4550,7 @@
     "5",
     "3"
    ],
-   "explanation": "2 est la bonne réponse."
+   "explanation": "Helium a 2 protons, donc son numéro atomique est 2."
   },
   "q1et7gas": {
    "prompt": "Quel est le symbole chimique de Germanium ?",
@@ -4560,7 +4560,7 @@
     "H",
     "Fe"
    ],
-   "explanation": "Ge est la bonne réponse."
+   "explanation": "Le symbole de Germanium est Ge."
   },
   "qp7xxvu": {
    "prompt": "Quel est le symbole chimique de Potassium ?",
@@ -4570,7 +4570,7 @@
     "Ba",
     "Xe"
    ],
-   "explanation": "K est la bonne réponse."
+   "explanation": "Le symbole de Potassium est K."
   },
   "q1bboydj": {
    "prompt": "Qu'est-ce qui transporte l'oxygène dans les globules rouges ?",
@@ -4590,17 +4590,17 @@
     "Selenium",
     "Radium"
    ],
-   "explanation": "Cadmium est la bonne réponse."
+   "explanation": "Cd est le symbole de Cadmium (numéro atomique 48)."
   },
   "q1ttz3y3": {
    "prompt": "Pour quoi Pythagoras est-il/elle surtout connu(e) ?",
    "options": [
-    "The theorem about right-angled triangles",
-    "The foundations of geometry (Elements)",
-    "Long-term study of wild chimpanzees",
-    "The laws of genetic inheritance"
+    "Le théorème sur les triangles rectangles",
+    "Les fondements de la géométrie (Éléments)",
+    "L’étude à long terme des chimpanzés sauvages",
+    "Les lois de l’hérédité génétique"
    ],
-   "explanation": "The theorem about right-angled triangles est la bonne réponse."
+   "explanation": "Pythagoras est surtout connu pour the theorem about right-angled triangles."
   },
   "q1yrq12e": {
    "prompt": "Quel est le symbole chimique de Aluminium ?",
@@ -4610,7 +4610,7 @@
     "Sn",
     "B"
    ],
-   "explanation": "Al est la bonne réponse."
+   "explanation": "Le symbole de Aluminium est Al."
   },
   "qdke1iz": {
    "prompt": "Quel est le numéro atomique de Zinc ?",
@@ -4620,7 +4620,7 @@
     "26",
     "31"
    ],
-   "explanation": "30 est la bonne réponse."
+   "explanation": "Zinc a 30 protons, donc son numéro atomique est 30."
   },
   "qkeyuz2": {
    "prompt": "Quel est le symbole chimique de Sodium ?",
@@ -4630,7 +4630,7 @@
     "Sb",
     "Au"
    ],
-   "explanation": "Na est la bonne réponse."
+   "explanation": "Le symbole de Sodium est Na."
   },
   "q1qb1iy6": {
    "prompt": "Quel est le symbole chimique de Argon ?",
@@ -4640,7 +4640,7 @@
     "Ne",
     "He"
    ],
-   "explanation": "Ar est la bonne réponse."
+   "explanation": "Le symbole de Argon est Ar."
   },
   "q16tob2t": {
    "prompt": "Quel est le numéro atomique de Chromium ?",
@@ -4650,7 +4650,7 @@
     "25",
     "20"
    ],
-   "explanation": "24 est la bonne réponse."
+   "explanation": "Chromium a 24 protons, donc son numéro atomique est 24."
   },
   "q1p9isyj": {
    "prompt": "Quel est le symbole chimique de Nitrogen ?",
@@ -4660,7 +4660,7 @@
     "Ar",
     "Mn"
    ],
-   "explanation": "N est la bonne réponse."
+   "explanation": "Le symbole de Nitrogen est N."
   },
   "q6e15nd": {
    "prompt": "Quel composant du sang aide à la coagulation ?",
@@ -4680,7 +4680,7 @@
     "Xenon",
     "Radon"
    ],
-   "explanation": "Radium est la bonne réponse."
+   "explanation": "Ra est le symbole de Radium (numéro atomique 88)."
   },
   "qscehf7": {
    "prompt": "Qui est le plus connu pour : pioneering research on radioactivity ?",
@@ -4690,7 +4690,7 @@
     "Nicolaus Copernicus",
     "Max Planck"
    ],
-   "explanation": "Marie Curie est la bonne réponse."
+   "explanation": "Marie Curie est surtout connu pour pioneering research on radioactivity."
   },
   "qb5tik5": {
    "prompt": "Quel élément a le symbole chimique Mg ?",
@@ -4700,7 +4700,7 @@
     "Copper",
     "Plutonium"
    ],
-   "explanation": "Magnesium est la bonne réponse."
+   "explanation": "Mg est le symbole de Magnesium (numéro atomique 12)."
   },
   "q1nc0t7x": {
    "prompt": "Quel élément a le symbole chimique As ?",
@@ -4710,37 +4710,37 @@
     "Sodium",
     "Argon"
    ],
-   "explanation": "Arsenic est la bonne réponse."
+   "explanation": "As est le symbole de Arsenic (numéro atomique 33)."
   },
   "q1qf5uza": {
    "prompt": "Pour quoi Tim Berners-Lee est-il/elle surtout connu(e) ?",
    "options": [
-    "Inventing the World Wide Web",
-    "The laws of genetic inheritance",
-    "Silent Spring and the environmental movement",
-    "The system for naming species"
+    "L’invention du World Wide Web",
+    "Les lois de l’hérédité génétique",
+    "Printemps silencieux et le mouvement écologiste",
+    "Le système de nommage des espèces"
    ],
-   "explanation": "Inventing the World Wide Web est la bonne réponse."
+   "explanation": "Tim Berners-Lee est surtout connu pour inventing the World Wide Web."
   },
   "q1roaavi": {
    "prompt": "Pour quoi Michael Faraday est-il/elle surtout connu(e) ?",
    "options": [
-    "Electromagnetic induction",
-    "The theory of relativity",
-    "The system for naming species",
-    "The theorem about right-angled triangles"
+    "Induction électromagnétique",
+    "La théorie de la relativité",
+    "Le système de nommage des espèces",
+    "Le théorème sur les triangles rectangles"
    ],
-   "explanation": "Electromagnetic induction est la bonne réponse."
+   "explanation": "Michael Faraday est surtout connu pour Induction électromagnétique."
   },
   "q14orwoa": {
    "prompt": "Pour quoi Rachel Carson est-il/elle surtout connu(e) ?",
    "options": [
-    "Silent Spring and the environmental movement",
-    "Long-term study of wild chimpanzees",
-    "The principle of buoyancy",
-    "The theory of relativity"
+    "Printemps silencieux et le mouvement écologiste",
+    "L’étude à long terme des chimpanzés sauvages",
+    "Le principe de la poussée d’Archimède",
+    "La théorie de la relativité"
    ],
-   "explanation": "Silent Spring and the environmental movement est la bonne réponse."
+   "explanation": "Rachel Carson est surtout connu pour silent Spring and the environmental movement."
   },
   "qe2qgb5": {
    "prompt": "Quel est le symbole chimique de Hydrogen ?",
@@ -4750,7 +4750,7 @@
     "Ba",
     "Cs"
    ],
-   "explanation": "H est la bonne réponse."
+   "explanation": "Le symbole de Hydrogen est H."
   },
   "q11dbew8": {
    "prompt": "Qui est le plus connu pour : long-term study of wild chimpanzees ?",
@@ -4760,7 +4760,7 @@
     "Ernest Rutherford",
     "Dmitri Mendeleev"
    ],
-   "explanation": "Jane Goodall est la bonne réponse."
+   "explanation": "Jane Goodall est surtout connu pour long-term study of wild chimpanzees."
   },
   "qx7df2e": {
    "prompt": "Quel élément a le symbole chimique Mn ?",
@@ -4770,7 +4770,7 @@
     "Lead",
     "Chlorine"
    ],
-   "explanation": "Manganese est la bonne réponse."
+   "explanation": "Mn est le symbole de Manganese (numéro atomique 25)."
   },
   "q1iehkf7": {
    "prompt": "Comment appelle-t-on le passage d'un liquide à un gaz ?",
@@ -4790,17 +4790,17 @@
     "Max Planck",
     "Alexander Fleming"
    ],
-   "explanation": "Euclid est la bonne réponse."
+   "explanation": "Euclid est surtout connu pour the foundations of geometry (Elements)."
   },
   "qwontg7": {
    "prompt": "Pour quoi Niels Bohr est-il/elle surtout connu(e) ?",
    "options": [
-    "The model of the atom with electron shells",
-    "The laws of genetic inheritance",
-    "Evidence that the universe is expanding",
-    "The foundations of geometry (Elements)"
+    "Le modèle de l’atome avec des couches d’électrons",
+    "Les lois de l’hérédité génétique",
+    "La preuve que l’univers est en expansion",
+    "Les fondements de la géométrie (Éléments)"
    ],
-   "explanation": "The model of the atom with electron shells est la bonne réponse."
+   "explanation": "Niels Bohr est surtout connu pour the model of the atom with electron shells."
   },
   "q1mwp3i2": {
    "prompt": "Quelle vitamine est abondante dans les agrumes ?",
@@ -4820,7 +4820,7 @@
     "Gregor Mendel",
     "Niels Bohr"
    ],
-   "explanation": "Edwin Hubble est la bonne réponse."
+   "explanation": "Edwin Hubble est surtout connu pour evidence that the universe is expanding."
   },
   "q11hquy4": {
    "prompt": "Quel est le symbole chimique de Palladium ?",
@@ -4830,7 +4830,7 @@
     "Ne",
     "K"
    ],
-   "explanation": "Pd est la bonne réponse."
+   "explanation": "Le symbole de Palladium est Pd."
   },
   "qa1aekl": {
    "prompt": "Quel scientifique a proposé E = mc² ?",
@@ -4850,7 +4850,7 @@
     "As",
     "Ba"
    ],
-   "explanation": "I est la bonne réponse."
+   "explanation": "Le symbole de Iodine est I."
   },
   "q1ft0yv7": {
    "prompt": "Quel élément a le symbole chimique Co ?",
@@ -4860,7 +4860,7 @@
     "Silver",
     "Oxygen"
    ],
-   "explanation": "Cobalt est la bonne réponse."
+   "explanation": "Co est le symbole de Cobalt (numéro atomique 27)."
   },
   "qzl4mjp": {
    "prompt": "Comment s'appelle le centre d'un atome ?",
@@ -4880,7 +4880,7 @@
     "Archimedes",
     "Isaac Newton"
    ],
-   "explanation": "Rosalind Franklin est la bonne réponse."
+   "explanation": "Rosalind Franklin est surtout connu pour des images aux rayons X révélant la structure de l'ADN."
   },
   "q1daqmrv": {
    "prompt": "Quel est le symbole chimique de Cadmium ?",
@@ -4890,17 +4890,17 @@
     "Fe",
     "Zn"
    ],
-   "explanation": "Cd est la bonne réponse."
+   "explanation": "Le symbole de Cadmium est Cd."
   },
   "qpkw4fg": {
    "prompt": "Pour quoi Charles Darwin est-il/elle surtout connu(e) ?",
    "options": [
-    "Evolution by natural selection",
-    "The theory of relativity",
-    "The foundations of computer science",
-    "Silent Spring and the environmental movement"
+    "L’évolution par sélection naturelle",
+    "La théorie de la relativité",
+    "Les fondements de l’informatique",
+    "Printemps silencieux et le mouvement écologiste"
    ],
-   "explanation": "Evolution by natural selection est la bonne réponse."
+   "explanation": "Charles Darwin est surtout connu pour evolution by natural selection."
   },
   "q1xlz4lj": {
    "prompt": "Quelle est la planète la plus chaude du système solaire ?",
@@ -4920,7 +4920,7 @@
     "24",
     "28"
    ],
-   "explanation": "25 est la bonne réponse."
+   "explanation": "Manganese a 25 protons, donc son numéro atomique est 25."
   },
   "q1bwar": {
    "prompt": "Quel est le symbole chimique de fer ?",
@@ -4930,7 +4930,7 @@
     "Mn",
     "Pu"
    ],
-   "explanation": "Fe est la bonne réponse."
+   "explanation": "Le symbole de fer est Fe."
   },
   "q1q57l5t": {
    "prompt": "Quel est le symbole chimique de Calcium ?",
@@ -4940,17 +4940,17 @@
     "Li",
     "P"
    ],
-   "explanation": "Ca est la bonne réponse."
+   "explanation": "Le symbole de Calcium est Ca."
   },
   "q149j7uj": {
    "prompt": "Pour quoi Ernest Rutherford est-il/elle surtout connu(e) ?",
    "options": [
-    "Discovering the atomic nucleus",
-    "The equations of electromagnetism",
-    "The system for naming species",
-    "The theory of relativity"
+    "La découverte du noyau atomique",
+    "Les équations de l’électromagnétisme",
+    "Le système de nommage des espèces",
+    "La théorie de la relativité"
    ],
-   "explanation": "Discovering the atomic nucleus est la bonne réponse."
+   "explanation": "Ernest Rutherford est surtout connu pour discovering the atomic nucleus."
   },
   "qqpl8nr": {
    "prompt": "Quel est le symbole chimique de Gold ?",
@@ -4960,7 +4960,7 @@
     "F",
     "Ra"
    ],
-   "explanation": "Au est la bonne réponse."
+   "explanation": "Le symbole de Gold est Au."
   },
   "q1nnq6xc": {
    "prompt": "Quel élément a le symbole chimique I ?",
@@ -4970,7 +4970,7 @@
     "Beryllium",
     "fer"
    ],
-   "explanation": "Iodine est la bonne réponse."
+   "explanation": "I est le symbole de Iodine (numéro atomique 53)."
   },
   "qy28hji": {
    "prompt": "Quel élément a le symbole chimique Xe ?",
@@ -4980,7 +4980,7 @@
     "Rubidium",
     "Germanium"
    ],
-   "explanation": "Xenon est la bonne réponse."
+   "explanation": "Xe est le symbole de Xenon (numéro atomique 54)."
   },
   "qoghapx": {
    "prompt": "Quel élément a le symbole chimique Cu ?",
@@ -4990,7 +4990,7 @@
     "Carbon",
     "Chromium"
    ],
-   "explanation": "Copper est la bonne réponse."
+   "explanation": "Cu est le symbole de Copper (numéro atomique 29)."
   },
   "q13wxzyh": {
    "prompt": "Quel élément a le symbole chimique Si ?",
@@ -5000,7 +5000,7 @@
     "Cobalt",
     "Caesium"
    ],
-   "explanation": "Silicon est la bonne réponse."
+   "explanation": "Si est le symbole de Silicon (numéro atomique 14)."
   },
   "q1ntco5k": {
    "prompt": "Quelle pièce d'échecs se déplace en L ?",
@@ -5020,17 +5020,17 @@
     "Londres",
     "Atlanta"
    ],
-   "explanation": "Séoul est la bonne réponse."
+   "explanation": "Séoul a accueilli les Jeux olympiques d'été de 1988."
   },
   "qm2joy0": {
    "prompt": "Pour quel sport Mark Spitz est-il/elle célèbre ?",
    "options": [
     "Swimming",
-    "Figure skating",
+    "Patinage artistique",
     "Snowboarding",
     "Formula One"
    ],
-   "explanation": "Swimming est la bonne réponse."
+   "explanation": "Mark Spitz est une grande figure de natation."
   },
   "qe5wn48": {
    "prompt": "Quel sport utilise le terme « Strike (all ten pins) » ?",
@@ -5040,7 +5040,7 @@
     "Gymnastics",
     "baseball"
    ],
-   "explanation": "Bowling est la bonne réponse."
+   "explanation": "« Strike » est un terme de bowling."
   },
   "qxfgbt7": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 1896 ?",
@@ -5048,9 +5048,9 @@
     "Athènes",
     "Londres",
     "Rio de Janeiro",
-    "Mexico City"
+    "Mexico"
    ],
-   "explanation": "Athènes est la bonne réponse."
+   "explanation": "Athènes a accueilli les Jeux olympiques d'été de 1896."
   },
   "qg088qk": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 1972 ?",
@@ -5060,7 +5060,7 @@
     "Séoul",
     "Sydney"
    ],
-   "explanation": "Munich est la bonne réponse."
+   "explanation": "Munich a accueilli les Jeux olympiques d'été de 1972."
   },
   "q171xsvz": {
    "prompt": "Pour quel sport Simone Biles est-il/elle célèbre ?",
@@ -5070,7 +5070,7 @@
     "cricket",
     "Boxing"
    ],
-   "explanation": "Gymnastics est la bonne réponse."
+   "explanation": "Simone Biles est une grande figure de gymnastique."
   },
   "q1a4pl2v": {
    "prompt": "En quelle année Paris a-t-il/elle accueilli les Jeux olympiques d'été ?",
@@ -5080,7 +5080,7 @@
     "1968",
     "1948"
    ],
-   "explanation": "2024 est la bonne réponse."
+   "explanation": "Paris a accueilli les Jeux olympiques d'été de 2024."
   },
   "qc6nucp": {
    "prompt": "Quel sport utilise le terme « Chukka » ?",
@@ -5088,9 +5088,9 @@
     "Polo",
     "Gymnastics",
     "Golf",
-    "Football (soccer)"
+    "Football"
    ],
-   "explanation": "Polo est la bonne réponse."
+   "explanation": "« Chukka » est un terme de polo."
   },
   "q1o7n0mj": {
    "prompt": "Au tennis, comment appelle-t-on un score de zéro ?",
@@ -5108,29 +5108,29 @@
     "Los Angeles",
     "Sydney",
     "Londres",
-    "Mexico City"
+    "Mexico"
    ],
-   "explanation": "Los Angeles est la bonne réponse."
+   "explanation": "Los Angeles a accueilli les Jeux olympiques d'été de 1984."
   },
   "q18shp3e": {
    "prompt": "Quel sport utilise le terme « Foil (light thrusting weapon) » ?",
    "options": [
     "Fencing",
-    "Ice hockey",
+    "Hockey sur glace",
     "cricket",
     "badminton"
    ],
-   "explanation": "Fencing est la bonne réponse."
+   "explanation": "« Foil » est un terme de fencing."
   },
   "q15ijxq0": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2021 ?",
    "options": [
     "Tokyo",
-    "Barcelona",
+    "Barcelone",
     "Paris",
     "Pékin"
    ],
-   "explanation": "Tokyo est la bonne réponse."
+   "explanation": "Tokyo a accueilli les Jeux olympiques d'été de 2021, disputés un an plus tard."
   },
   "q1hnxfg8": {
    "prompt": "Quel sport utilise le terme « Raid » ?",
@@ -5140,17 +5140,17 @@
     "Gymnastics",
     "Darts"
    ],
-   "explanation": "Kabaddi est la bonne réponse."
+   "explanation": "« Raid » est un terme de kabaddi."
   },
   "q1jxxxht": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 1968 ?",
    "options": [
-    "Mexico City",
+    "Mexico",
     "Berlin",
-    "Montreal",
-    "Barcelona"
+    "Montréal",
+    "Barcelone"
    ],
-   "explanation": "Mexico City est la bonne réponse."
+   "explanation": "Mexico a accueilli les Jeux olympiques d'été de 1968."
   },
   "qwk93vm": {
    "prompt": "Pour quel sport Usain Bolt est-il/elle célèbre ?",
@@ -5160,7 +5160,7 @@
     "Golf",
     "badminton"
    ],
-   "explanation": "Athletics est la bonne réponse."
+   "explanation": "Usain Bolt est une grande figure de athlétisme."
   },
   "qq6hvwz": {
    "prompt": "Quel est le score parfait au bowling à dix quilles ?",
@@ -5175,12 +5175,12 @@
   "q1ck0nq9": {
    "prompt": "Quel sport utilise le terme « Dohyō (ring) » ?",
    "options": [
-    "Sumo wrestling",
+    "Lutte sumo",
     "Golf",
     "Skiing",
     "basket-ball"
    ],
-   "explanation": "Sumo wrestling est la bonne réponse."
+   "explanation": "« Dohyō » est un terme de Lutte sumo."
   },
   "qz65gwa": {
    "prompt": "Combien de joueurs par équipe sont sur le terrain au basket ?",
@@ -5196,11 +5196,11 @@
    "prompt": "Quel sport utilise le terme « Leg before wicket » ?",
    "options": [
     "cricket",
-    "Football (soccer)",
+    "Football",
     "Curling",
     "basket-ball"
    ],
-   "explanation": "cricket est la bonne réponse."
+   "explanation": "« Leg before wicket » est un terme de cricket."
   },
   "qdaqbxy": {
    "prompt": "Quel était le vrai nom du footballeur brésilien Pelé ?",
@@ -5216,11 +5216,11 @@
    "prompt": "Pour quel sport Tiger Woods est-il/elle célèbre ?",
    "options": [
     "Golf",
-    "Table tennis",
+    "Tennis de table",
     "Gymnastics",
-    "Ice hockey"
+    "Hockey sur glace"
    ],
-   "explanation": "Golf est la bonne réponse."
+   "explanation": "Tiger Woods est une grande figure de golf."
   },
   "q8rrf37": {
    "prompt": "Dans quel sport les équipes disputent-elles la Coupe Webb Ellis ?",
@@ -5235,12 +5235,12 @@
   "qvvyh3u": {
    "prompt": "Pour quel sport Yuzuru Hanyu est-il/elle célèbre ?",
    "options": [
-    "Figure skating",
+    "Patinage artistique",
     "tennis",
-    "Ice hockey",
+    "Hockey sur glace",
     "Golf"
    ],
-   "explanation": "Figure skating est la bonne réponse."
+   "explanation": "Yuzuru Hanyu est une grande figure du Patinage artistique."
   },
   "q1dhx0mt": {
    "prompt": "Quel sport utilise le terme « Pommel horse » ?",
@@ -5250,7 +5250,7 @@
     "baseball",
     "Judo"
    ],
-   "explanation": "Gymnastics est la bonne réponse."
+   "explanation": "« Pommel horse » est un terme de gymnastics."
   },
   "qqwvkr7": {
    "prompt": "Combien de joueurs chaque équipe a-t-elle sur le terrain au rugby union ?",
@@ -5260,7 +5260,7 @@
     "17",
     "20"
    ],
-   "explanation": "15 est la bonne réponse."
+   "explanation": "Rugby à XV se joue à 15 contre 15."
   },
   "q16nsi4a": {
    "prompt": "En quelle année Berlin a-t-il/elle accueilli les Jeux olympiques d'été ?",
@@ -5270,7 +5270,7 @@
     "2016",
     "2008"
    ],
-   "explanation": "1936 est la bonne réponse."
+   "explanation": "Berlin a accueilli les Jeux olympiques d'été de 1936."
   },
   "q1rl9nr0": {
    "prompt": "Quel pays a remporté le plus de Coupes du monde de la FIFA ?",
@@ -5286,11 +5286,11 @@
    "prompt": "Pour quel sport Martina Navratilova est-il/elle célèbre ?",
    "options": [
     "tennis",
-    "Ice hockey",
-    "Figure skating",
+    "Hockey sur glace",
+    "Patinage artistique",
     "Gymnastics"
    ],
-   "explanation": "tennis est la bonne réponse."
+   "explanation": "Martina Navratilova est une grande figure de tennis."
   },
   "q1ggoefz": {
    "prompt": "En quelle année Los Angeles a-t-il/elle accueilli les Jeux olympiques d'été ?",
@@ -5300,37 +5300,37 @@
     "1976",
     "1988"
    ],
-   "explanation": "1984 est la bonne réponse."
+   "explanation": "Los Angeles a accueilli les Jeux olympiques d'été de 1984."
   },
   "q1czrd5v": {
    "prompt": "Quel sport utilise le terme « Quarterback » ?",
    "options": [
-    "American football",
+    "Football américain",
     "Fencing",
     "cricket",
     "échecs"
    ],
-   "explanation": "American football est la bonne réponse."
+   "explanation": "« Quarterback » est un terme de Football américain."
   },
   "q1ij0ll3": {
    "prompt": "Pour quel sport Ayrton Senna est-il/elle célèbre ?",
    "options": [
     "Formula One",
     "Athletics",
-    "Ice hockey",
+    "Hockey sur glace",
     "badminton"
    ],
-   "explanation": "Formula One est la bonne réponse."
+   "explanation": "Ayrton Senna est une grande figure de formule 1."
   },
   "q1s2r07b": {
    "prompt": "Quel sport utilise le terme « Libero » ?",
    "options": [
     "Volleyball",
     "Kabaddi",
-    "Sumo wrestling",
+    "Lutte sumo",
     "Snooker"
    ],
-   "explanation": "Volleyball est la bonne réponse."
+   "explanation": "« Libero » est un terme de volleyball."
   },
   "qjhxysm": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2012 ?",
@@ -5340,7 +5340,7 @@
     "Séoul",
     "Berlin"
    ],
-   "explanation": "Londres est la bonne réponse."
+   "explanation": "Londres a accueilli les Jeux olympiques d'été de 2012."
   },
   "qp2fsyp": {
    "prompt": "Quel sport utilise le terme « Castling » ?",
@@ -5350,7 +5350,7 @@
     "badminton",
     "Cycling"
    ],
-   "explanation": "échecs est la bonne réponse."
+   "explanation": "« Castling » est un terme de chess."
   },
   "qz8qp0w": {
    "prompt": "Combien de joueurs chaque équipe a-t-elle sur le terrain au water polo ?",
@@ -5360,7 +5360,7 @@
     "5",
     "12"
    ],
-   "explanation": "7 est la bonne réponse."
+   "explanation": "Water polo se joue à 7 contre 7."
   },
   "q1xzu33u": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2016 ?",
@@ -5370,37 +5370,37 @@
     "Athènes",
     "Londres"
    ],
-   "explanation": "Rio de Janeiro est la bonne réponse."
+   "explanation": "Rio de Janeiro a accueilli les Jeux olympiques d'été de 2016."
   },
   "q1od5upq": {
    "prompt": "Pour quel sport Björn Borg est-il/elle célèbre ?",
    "options": [
     "tennis",
-    "Football (soccer)",
+    "Football",
     "Athletics",
     "échecs"
    ],
-   "explanation": "tennis est la bonne réponse."
+   "explanation": "Björn Borg est une grande figure de tennis."
   },
   "qjay824": {
    "prompt": "Pour quel sport Jonah Lomu est-il/elle célèbre ?",
    "options": [
-    "Rugby union",
+    "Rugby à XV",
     "baseball",
     "Snowboarding",
     "Gymnastics"
    ],
-   "explanation": "Rugby union est la bonne réponse."
+   "explanation": "Jonah Lomu est une grande figure de rugby."
   },
   "qqo5nb1": {
    "prompt": "Quel sport utilise le terme « Bullseye » ?",
    "options": [
     "Darts",
-    "Field hockey",
+    "Hockey sur gazon",
     "cricket",
     "Swimming"
    ],
-   "explanation": "Darts est la bonne réponse."
+   "explanation": "« Bullseye » est un terme de darts."
   },
   "q1wzm0qh": {
    "prompt": "Quel art martial est originaire de Corée ?",
@@ -5420,7 +5420,7 @@
     "6",
     "8"
    ],
-   "explanation": "7 est la bonne réponse."
+   "explanation": "Handball se joue à 7 contre 7."
   },
   "q7bd2ox": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
@@ -5428,9 +5428,9 @@
     "Paris",
     "Moscou",
     "Munich",
-    "Barcelona"
+    "Barcelone"
    ],
-   "explanation": "Paris est la bonne réponse."
+   "explanation": "Paris a accueilli les Jeux olympiques d'été de 2024."
   },
   "q1qorgzd": {
    "prompt": "Quel est le break maximum au snooker (standard) ?",
@@ -5450,17 +5450,17 @@
     "9",
     "6"
    ],
-   "explanation": "7 est la bonne réponse."
+   "explanation": "Kabaddi se joue à 7 contre 7."
   },
   "q199mrtj": {
    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2008 ?",
    "options": [
     "Pékin",
     "Los Angeles",
-    "Mexico City",
+    "Mexico",
     "Londres"
    ],
-   "explanation": "Pékin est la bonne réponse."
+   "explanation": "Pékin a accueilli les Jeux olympiques d'été de 2008."
   },
   "qexnm1f": {
    "prompt": "Au cricket, comment appelle-t-on un score de zéro ?",
@@ -5486,11 +5486,11 @@
    "prompt": "Pour quel sport Rafael Nadal est-il/elle célèbre ?",
    "options": [
     "tennis",
-    "Football (soccer)",
-    "Ice hockey",
-    "Figure skating"
+    "Football",
+    "Hockey sur glace",
+    "Patinage artistique"
    ],
-   "explanation": "tennis est la bonne réponse."
+   "explanation": "Rafael Nadal est une grande figure de tennis."
   },
   "q152g1ib": {
    "prompt": "Pour quel sport Manny Pacquiao est-il/elle célèbre ?",
@@ -5500,27 +5500,27 @@
     "badminton",
     "Cycling"
    ],
-   "explanation": "Boxing est la bonne réponse."
+   "explanation": "Manny Pacquiao est une grande figure de boxe."
   },
   "q5xv6z5": {
-   "prompt": "Pour quoi The Wright brothers est-il/elle surtout connu(e) ?",
+   "prompt": "Pourquoi les frères Wright sont-ils surtout connus ?",
    "options": [
-    "the first successful powered aeroplane",
-    "the heliocentric model (Renaissance)",
-    "the theory of relativity",
-    "penicillin (discovery)"
+    "le premier avion à moteur réussi",
+    "le modèle héliocentrique (Renaissance)",
+    "la théorie de la relativité",
+    "la pénicilline (découverte)"
    ],
-   "explanation": "the first successful powered aeroplane est la bonne réponse."
+   "explanation": "Ils sont connus pour le premier avion à moteur réussi."
   },
   "q1vyjf9q": {
    "prompt": "Pour quoi Guglielmo Marconi est-il/elle surtout connu(e) ?",
    "options": [
-    "the radio (long-distance wireless telegraphy)",
-    "the Turing machine concept",
-    "the World Wide Web",
-    "the alternating current induction motor"
+    "la radio (télégraphie sans fil à longue distance)",
+    "le concept de machine de Turing",
+    "le World Wide Web",
+    "le moteur à induction à courant alternatif"
    ],
-   "explanation": "the radio (long-distance wireless telegraphy) est la bonne réponse."
+   "explanation": "On attribue à Guglielmo Marconi radio (long-distance wireless telegraphy)."
   },
   "qbipwuy": {
    "prompt": "Que signifie l'acronyme AM (radio) ?",
@@ -5530,7 +5530,7 @@
     "Artificial Intelligence",
     "As Soon As Possible"
    ],
-   "explanation": "Amplitude Modulation est la bonne réponse."
+   "explanation": "AM (radio) signifie Amplitude Modulation."
   },
   "qyx14dq": {
    "prompt": "À qui attribue-t-on pasteurisation ?",
@@ -5540,7 +5540,7 @@
     "James Watson and Francis Crick",
     "Christiaan Barnard"
    ],
-   "explanation": "Louis Pasteur est la bonne réponse."
+   "explanation": "On attribue pasteurisation à Louis Pasteur."
   },
   "q2i7a2k": {
    "prompt": "À qui attribue-t-on the alternating current induction motor ?",
@@ -5550,17 +5550,17 @@
     "Elisha Otis",
     "Isaac Newton"
    ],
-   "explanation": "Nikola Tesla est la bonne réponse."
+   "explanation": "On attribue à Nikola Tesla alternating current induction motor."
   },
   "q1vkdevj": {
    "prompt": "Pour quoi Frank Whittle est-il/elle surtout connu(e) ?",
    "options": [
-    "the jet engine (British turbojet)",
-    "the laws of inheritance (pea plant experiments)",
-    "penicillin (discovery)",
-    "the Morse code"
+    "le moteur à réaction (turboréacteur britannique)",
+    "les lois de l’hérédité (expériences sur les pois)",
+    "la pénicilline (découverte)",
+    "le code Morse"
    ],
-   "explanation": "the jet engine (British turbojet) est la bonne réponse."
+   "explanation": "On attribue à Frank Whittle jet engine (British turbojet)."
   },
   "qhai04m": {
    "prompt": "Qui a fondé Amazon ?",
@@ -5570,7 +5570,7 @@
     "Soichiro Honda",
     "Lee Byung-chul"
    ],
-   "explanation": "Jeff Bezos est la bonne réponse."
+   "explanation": "Amazon a été fondée par Jeff Bezos."
   },
   "qkgywjv": {
    "prompt": "À qui attribue-t-on the lightning rod ?",
@@ -5580,37 +5580,37 @@
     "Ada Lovelace",
     "Nikola Tesla"
    ],
-   "explanation": "Benjamin Franklin est la bonne réponse."
+   "explanation": "On attribue le paratonnerre à Benjamin Franklin."
   },
   "qv25n5b": {
    "prompt": "À qui attribue-t-on the jet engine (British turbojet) ?",
    "options": [
     "Frank Whittle",
     "Charles Richter",
-    "The Montgolfier brothers",
+    "Les frères Montgolfier",
     "Gregor Mendel"
    ],
-   "explanation": "Frank Whittle est la bonne réponse."
+   "explanation": "On attribue le moteur à réaction (turboréacteur britannique) à Frank Whittle."
   },
   "qwmlt6": {
    "prompt": "Qui a fondé Facebook ?",
    "options": [
-    "Mark Zuckerberg and co-founders",
-    "Larry Ellison and co-founders",
+    "Mark Zuckerberg et cofondateurs",
+    "Larry Ellison et cofondateurs",
     "Soichiro Honda",
     "Reed Hastings and Marc Randolph"
    ],
-   "explanation": "Mark Zuckerberg and co-founders est la bonne réponse."
+   "explanation": "Facebook a été fondée par Mark Zuckerberg et co-founders."
   },
   "q1m51uev": {
    "prompt": "Pour quoi Gregor Mendel est-il/elle surtout connu(e) ?",
    "options": [
-    "the laws of inheritance (pea plant experiments)",
-    "the heliocentric model (Renaissance)",
-    "the smallpox vaccine",
-    "the Turing machine concept"
+    "les lois de l’hérédité (expériences sur les pois)",
+    "le modèle héliocentrique (Renaissance)",
+    "le vaccin contre la variole",
+    "le concept de machine de Turing"
    ],
-   "explanation": "the laws of inheritance (pea plant experiments) est la bonne réponse."
+   "explanation": "On attribue à Gregor Mendel laws of inheritance (pea plant experiments)."
   },
   "q140vrrx": {
    "prompt": "Qui a fondé Nintendo ?",
@@ -5620,7 +5620,7 @@
     "Daniel Ek and Martin Lorentzon",
     "Michael Dell"
    ],
-   "explanation": "Fusajiro Yamauchi est la bonne réponse."
+   "explanation": "Nintendo a été fondée par Fusajiro Yamauchi."
   },
   "q1kpzxt8": {
    "prompt": "Que signifie l'acronyme AR ?",
@@ -5630,17 +5630,17 @@
     "As Soon As Possible",
     "Radio Detection and Ranging"
    ],
-   "explanation": "Augmented Reality est la bonne réponse."
+   "explanation": "AR signifie Augmented Reality."
   },
   "q102nvu4": {
    "prompt": "Qui a fondé Honda ?",
    "options": [
     "Soichiro Honda",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg et cofondateurs",
     "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
     "Ole Kirk Christiansen"
    ],
-   "explanation": "Soichiro Honda est la bonne réponse."
+   "explanation": "Honda a été fondée par Soichiro Honda."
   },
   "qz6ayy8": {
    "prompt": "Quelle entreprise a été fondée par Masaru Ibuka and Akio Morita ?",
@@ -5650,7 +5650,7 @@
     "Honda",
     "Samsung"
    ],
-   "explanation": "Sony est la bonne réponse."
+   "explanation": "Sony a été fondée par Masaru Ibuka and Akio Morita."
   },
   "q1mqmo1y": {
    "prompt": "À qui attribue-t-on the telephone ?",
@@ -5660,7 +5660,7 @@
     "Jonas Salk",
     "Rudolf Diesel"
    ],
-   "explanation": "Alexander Graham Bell est la bonne réponse."
+   "explanation": "On attribue le téléphone à Alexander Graham Bell."
   },
   "q1ci7mhm": {
    "prompt": "Dans quel pays Tata Group a-t-il/elle été fondé(e) ?",
@@ -5670,17 +5670,17 @@
     "Chine",
     "États-Unis"
    ],
-   "explanation": "Inde est la bonne réponse."
+   "explanation": "Tata Group vient de Inde."
   },
   "qdkp3h": {
    "prompt": "Qui a fondé Puma ?",
    "options": [
     "Rudolf Dassler",
     "Chad Hurley, Steve Chen and Jawed Karim",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg et cofondateurs",
     "Ingvar Kamprad"
    ],
-   "explanation": "Rudolf Dassler est la bonne réponse."
+   "explanation": "Puma a été fondée par Rudolf Dassler."
   },
   "q1uc6jcl": {
    "prompt": "À qui attribue-t-on the World Wide Web ?",
@@ -5690,7 +5690,7 @@
     "Alfred Nobel",
     "John Logie Baird"
    ],
-   "explanation": "Tim Berners-Lee est la bonne réponse."
+   "explanation": "On attribue le World Wide Web à Tim Berners-Lee."
   },
   "q45nz2z": {
    "prompt": "Laquelle de ces entreprises vient de Inde ?",
@@ -5700,17 +5700,17 @@
     "Microsoft",
     "Nintendo"
    ],
-   "explanation": "Tata Group est la bonne réponse."
+   "explanation": "Tata Group vient de Inde."
   },
   "q1r7odcv": {
    "prompt": "Pour quoi Daniel Gabriel Fahrenheit est-il/elle surtout connu(e) ?",
    "options": [
-    "the mercury thermometer",
-    "the rabies vaccine",
-    "the dynamite",
-    "penicillin (discovery)"
+    "le thermomètre à mercure",
+    "le vaccin contre la rage",
+    "la dynamite",
+    "la pénicilline (découverte)"
    ],
-   "explanation": "the mercury thermometer est la bonne réponse."
+   "explanation": "On attribue à Daniel Gabriel Fahrenheit mercury thermometer."
   },
   "qfs0og5": {
    "prompt": "Que signifie l'acronyme ATM ?",
@@ -5720,7 +5720,7 @@
     "Uniform Resource Locator",
     "Near-Field Communication"
    ],
-   "explanation": "Automated Teller Machine est la bonne réponse."
+   "explanation": "ATM signifie Automated Teller Machine."
   },
   "q4lzqmq": {
    "prompt": "Dans quel pays Heineken a-t-il/elle été fondé(e) ?",
@@ -5730,17 +5730,17 @@
     "Chine",
     "Brésil"
    ],
-   "explanation": "Pays-Bas est la bonne réponse."
+   "explanation": "Heineken vient de Pays-Bas."
   },
   "q1kelua1": {
    "prompt": "Pour quoi John Logie Baird est-il/elle surtout connu(e) ?",
    "options": [
-    "the television (first working mechanical system)",
-    "the World Wide Web",
-    "the structure of DNA (1953 model)",
-    "the electric battery (voltaic pile)"
+    "la télévision (premier système mécanique fonctionnel)",
+    "le World Wide Web",
+    "la structure de l’ADN (modèle de 1953)",
+    "la pile électrique (pile voltaïque)"
    ],
-   "explanation": "the television (first working mechanical system) est la bonne réponse."
+   "explanation": "On attribue à John Logie Baird television (first working mechanical system)."
   },
   "q48r92v": {
    "prompt": "Que signifie « www » dans l'adresse d'un site web ?",
@@ -5760,7 +5760,7 @@
     "Internet Service Provider",
     "Digital Versatile Disc"
    ],
-   "explanation": "Virtual Private Network est la bonne réponse."
+   "explanation": "VPN signifie Virtual Private Network."
   },
   "q1hm3wis": {
    "prompt": "Quelle entreprise a été fondée par Rudolf Dassler ?",
@@ -5770,7 +5770,7 @@
     "Netflix",
     "Alibaba"
    ],
-   "explanation": "Puma est la bonne réponse."
+   "explanation": "Puma a été fondée par Rudolf Dassler."
   },
   "qwz20ng": {
    "prompt": "Quelle entreprise a été fondée par Walt Disney and Roy O. Disney ?",
@@ -5780,7 +5780,7 @@
     "Wikipedia",
     "Alibaba"
    ],
-   "explanation": "Disney est la bonne réponse."
+   "explanation": "Disney a été fondée par Walt Disney and Roy O. Disney."
   },
   "qj0qxpj": {
    "prompt": "Que signifie l'acronyme SSD ?",
@@ -5790,7 +5790,7 @@
     "Ultraviolet",
     "Internet Protocol"
    ],
-   "explanation": "Solid-State Drive est la bonne réponse."
+   "explanation": "SSD signifie Solid-State Drive."
   },
   "qfv1b63": {
    "prompt": "Quelle entreprise a été fondée par Larry Ellison and co-founders ?",
@@ -5800,7 +5800,7 @@
     "Nike",
     "Facebook"
    ],
-   "explanation": "Oracle est la bonne réponse."
+   "explanation": "Oracle a été fondée par Larry Ellison and co-founders."
   },
   "qy5iyjv": {
    "prompt": "Que signifie l'acronyme OS ?",
@@ -5810,7 +5810,7 @@
     "Liquid Crystal Display",
     "Random Access Memory"
    ],
-   "explanation": "Operating System est la bonne réponse."
+   "explanation": "OS signifie Operating System."
   },
   "q1dqruqr": {
    "prompt": "À qui attribue-t-on the first computer program (for the analytical engine) ?",
@@ -5820,7 +5820,7 @@
     "Louis Braille",
     "Edward Jenner"
    ],
-   "explanation": "Ada Lovelace est la bonne réponse."
+   "explanation": "On attribue à Ada Lovelace first computer program (for the analytical engine)."
   },
   "q1kif681": {
    "prompt": "Dans quel pays Havaianas a-t-il/elle été fondé(e) ?",
@@ -5830,7 +5830,7 @@
     "Allemagne",
     "Italie"
    ],
-   "explanation": "Brésil est la bonne réponse."
+   "explanation": "Havaianas vient de Brésil."
   },
   "qkp1a9e": {
    "prompt": "Dans quel pays Coca-Cola a-t-il/elle été fondé(e) ?",
@@ -5840,7 +5840,7 @@
     "Autriche",
     "Inde"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Coca-Cola vient de États-Unis."
   },
   "qwvw1n8": {
    "prompt": "Dans quel pays Tencent a-t-il/elle été fondé(e) ?",
@@ -5850,7 +5850,7 @@
     "États-Unis",
     "Japon"
    ],
-   "explanation": "Chine est la bonne réponse."
+   "explanation": "Tencent vient de Chine."
   },
   "qrybpa5": {
    "prompt": "À qui attribue-t-on the mercury thermometer ?",
@@ -5860,7 +5860,7 @@
     "Alessandro Volta",
     "Albert Einstein"
    ],
-   "explanation": "Daniel Gabriel Fahrenheit est la bonne réponse."
+   "explanation": "On attribue le thermomètre à mercure à Daniel Gabriel Fahrenheit."
   },
   "q1ky0otz": {
    "prompt": "Comment appelle-t-on souvent le symbole # sur les réseaux sociaux ?",
@@ -5875,12 +5875,12 @@
   "q10mj44n": {
    "prompt": "Pour quoi Louis Braille est-il/elle surtout connu(e) ?",
    "options": [
-    "the Braille reading system",
-    "the alternating current induction motor",
-    "the analytical engine design",
-    "the television (first working mechanical system)"
+    "le système de lecture braille",
+    "le moteur à induction à courant alternatif",
+    "la conception de la machine analytique",
+    "la télévision (premier système mécanique fonctionnel)"
    ],
-   "explanation": "the Braille reading system est la bonne réponse."
+   "explanation": "On attribue à Louis Braille Braille reading system."
   },
   "qjoadr7": {
    "prompt": "À qui attribue-t-on the Richter scale ?",
@@ -5890,7 +5890,7 @@
     "Rudolf Diesel",
     "Alfred Nobel"
    ],
-   "explanation": "Charles Richter est la bonne réponse."
+   "explanation": "On attribue l'échelle de Richter à Charles Richter."
   },
   "qqzpdcp": {
    "prompt": "Dans quel pays Boeing a-t-il/elle été fondé(e) ?",
@@ -5900,7 +5900,7 @@
     "Autriche",
     "Italie"
    ],
-   "explanation": "États-Unis est la bonne réponse."
+   "explanation": "Boeing vient de États-Unis."
   },
   "qjpdchq": {
    "prompt": "Quelle entreprise a été fondée par Michael Dell ?",
@@ -5910,7 +5910,7 @@
     "Twitter",
     "Nintendo"
    ],
-   "explanation": "Dell est la bonne réponse."
+   "explanation": "Dell a été fondée par Michael Dell."
   },
   "q1k4cyc9": {
    "prompt": "Quelle entreprise a été fondée par Lee Byung-chul ?",
@@ -5920,7 +5920,7 @@
     "Puma",
     "Disney"
    ],
-   "explanation": "Samsung est la bonne réponse."
+   "explanation": "Samsung a été fondée par Lee Byung-chul."
   },
   "q18olk5n": {
    "prompt": "Qu'est-ce que le stockage cloud ?",
@@ -5935,12 +5935,12 @@
   "q1ai2rnl": {
    "prompt": "Pour quoi Anders Celsius est-il/elle surtout connu(e) ?",
    "options": [
-    "the Celsius temperature scale",
-    "the diesel engine",
-    "the steam engine improvements (separate condenser)",
-    "radioactivity research and polonium"
+    "l’échelle de température Celsius",
+    "le moteur diesel",
+    "les améliorations de la machine à vapeur (condenseur séparé)",
+    "la recherche sur la radioactivité et le polonium"
    ],
-   "explanation": "the Celsius temperature scale est la bonne réponse."
+   "explanation": "On attribue à Anders Celsius Celsius temperature scale."
   },
   "q68yhu2": {
    "prompt": "À qui attribue-t-on the discovery of X-rays ?",
@@ -5950,7 +5950,7 @@
     "Nikola Tesla",
     "Louis Braille"
    ],
-   "explanation": "Wilhelm Röntgen est la bonne réponse."
+   "explanation": "On attribue la découverte des rayons X à Wilhelm Röntgen."
   },
   "q1xp845v": {
    "prompt": "Que signifie l'acronyme USB ?",
@@ -5960,37 +5960,37 @@
     "MPEG Audio Layer III",
     "Portable Document Format"
    ],
-   "explanation": "Universal Serial Bus est la bonne réponse."
+   "explanation": "USB signifie Universal Serial Bus."
   },
   "qdsu1kr": {
    "prompt": "À qui attribue-t-on the steam engine improvements (separate condenser) ?",
    "options": [
     "James Watt",
-    "The Montgolfier brothers",
+    "Les frères Montgolfier",
     "Charles Richter",
     "Charles Babbage"
    ],
-   "explanation": "James Watt est la bonne réponse."
+   "explanation": "On attribue à James Watt steam engine improvements (separate condenser)."
   },
   "qd2ugob": {
    "prompt": "Qui a fondé Sony ?",
    "options": [
     "Masaru Ibuka and Akio Morita",
-    "Mark Zuckerberg and co-founders",
+    "Mark Zuckerberg et cofondateurs",
     "Kevin Systrom and Mike Krieger",
     "Elon Musk"
    ],
-   "explanation": "Masaru Ibuka and Akio Morita est la bonne réponse."
+   "explanation": "Sony a été fondée par Masaru Ibuka et Akio Morita."
   },
   "q1i4x4n0": {
    "prompt": "Pour quoi Marie Curie est-il/elle surtout connu(e) ?",
    "options": [
-    "radioactivity research and polonium",
-    "the jet engine (British turbojet)",
-    "the telescope improvements to study Jupiter's moons",
-    "the three laws of planetary motion"
+    "la recherche sur la radioactivité et le polonium",
+    "le moteur à réaction (turboréacteur britannique)",
+    "les améliorations du télescope pour étudier les lunes de Jupiter",
+    "les trois lois du mouvement des planètes"
    ],
-   "explanation": "radioactivity research and polonium est la bonne réponse."
+   "explanation": "On attribue à Marie Curie la recherche sur la radioactivité et le polonium."
   },
   "qvelimf": {
    "prompt": "Que signifie l'acronyme DVD ?",
@@ -6000,7 +6000,7 @@
     "Internet Service Provider",
     "Body Mass Index"
    ],
-   "explanation": "Digital Versatile Disc est la bonne réponse."
+   "explanation": "DVD signifie Digital Versatile Disc."
   }
  }
 }
