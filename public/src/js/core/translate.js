@@ -11,8 +11,9 @@
  * Privacy: scope 'private' (chats, private posts / profiles, room text) asks once for consent
  * (the text goes to the translation provider and isn't stored by Chaupaal), is never cached on the
  * server, and is cached on this device only (IndexedDB, bounded, cleared on logout). Public text can
- * also hit the shared server cache. Auto-translate: per chat (opt-in) and "public posts" (opt-in),
- * only for messages that scroll into view, batched.
+ * also hit the shared server cache. Auto-translate: public news and posts default on, and only when
+ * the text is not already in the reader's target language; per chat stays opt-in. Only text that
+ * scrolls into view is requested, batched. A public translation is stored once and reused.
  */
 (function (root) {
   'use strict';
@@ -86,8 +87,8 @@
     if (det.trivial(text)) return { offer: false, reason: 'trivial' };
     const r = det.detect(text);
     if (r.lang === 'und' || r.confidence < MIN_CONFIDENCE) return { offer: false, reason: 'unsure', lang: r.lang, confidence: r.confidence };
-    const read = (o.readLangs || readLangs()).map(norm);
-    if (read.indexOf(r.lang) >= 0) return { offer: false, reason: 'reads', lang: r.lang, confidence: r.confidence };
+    const target = norm(o.target || targetLang());
+    if (r.lang === target) return { offer: false, reason: 'same', lang: r.lang, confidence: r.confidence };
     return { offer: true, lang: r.lang, confidence: r.confidence, romanized: r.romanized };
   }
 
@@ -263,10 +264,18 @@
     });
   }
 
+  const inflight = new Map();
   /** Device cache → consent gate (private) → server. Returns { ok, text, src, target, error }. */
   async function translateText(text, meta) {
     const m = meta || {};
     const target = targetLang();
+    const key = target + '|' + String(text);
+    if (inflight.has(key)) return inflight.get(key);
+    const pending = translateTextFresh(text, m, target).finally(() => inflight.delete(key));
+    inflight.set(key, pending);
+    return pending;
+  }
+  async function translateTextFresh(text, m, target) {
     const hit = await deviceGet(text, target);
     if (hit) return { ok: true, text: hit.t, src: hit.s, target, cached: true };
     if (m.scope !== 'public' && !(await (m.consent || askConsent)())) return { ok: false, error: 'consent' };
@@ -372,7 +381,9 @@
     }
   }
   function autoPublic() {
-    return !!(store() && store().getItem(AUTO_PUBLIC_KEY) === '1');
+    const s = store();
+    if (!s) return true;
+    return s.getItem(AUTO_PUBLIC_KEY) !== '0';
   }
   function setAutoPublic(on) {
     const s = store();
@@ -409,7 +420,10 @@
   /** Only messages that scroll into view are translated (lazily, batched by request()). */
   let io = null;
   function observeVisible(el) {
-    if (typeof root.IntersectionObserver !== 'function') return;
+    if (typeof root.IntersectionObserver !== 'function') {
+      if (el.getAttribute('data-tr') === 'offer' && !limited()) run(el, true);
+      return;
+    }
     if (!io) {
       io = new root.IntersectionObserver(
         (entries) => {

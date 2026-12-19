@@ -253,6 +253,7 @@ function createTranslator(deps) {
   const userCap = num(env.TRANSLATE_USER_DAILY_CAP, 150);
   const globalCap = num(env.TRANSLATE_DAILY_CAP, 3000);
   const local = { day: '', global: 0, users: new Map() };
+  const inflight = new Map();
   const FV = () => d.admin && d.admin.firestore && d.admin.firestore.FieldValue;
 
   function roll() {
@@ -386,29 +387,71 @@ function createTranslator(deps) {
         out.push({ ok: false, error: 'failed' });
         continue;
       }
+      const src = String((it && it.src) || '')
+        .trim()
+        .toLowerCase()
+        .split(/[-_]/)[0];
+      if (src && src !== 'und' && src === target) {
+        out.push({ ok: true, text, src, cached: true, skipped: true });
+        continue;
+      }
       if (scope === 'private' && privateBlocked) {
         out.push({ ok: false, error: 'ai_off' });
         continue;
       }
       const id = scope === 'public' ? cacheId(text, target, it.v) : null;
+      if (id && inflight.has(id)) {
+        const shared = await inflight.get(id);
+        if (shared && shared.ok) {
+          r.cacheHits++;
+          out.push({ ok: true, text: shared.text, src: shared.src || 'und', cached: true, truncated: !!shared.truncated });
+          continue;
+        }
+      }
+      let release = null;
+      if (id && !inflight.has(id)) {
+        inflight.set(
+          id,
+          new Promise((resolve) => {
+            release = resolve;
+          })
+        );
+      }
       if (id) {
         const hit = await cacheGet(id);
         if (hit) {
+          if (release) release({ ok: true, text: hit.t, src: hit.s || 'und', truncated: !!hit.tr });
+          if (release) inflight.delete(id);
           r.cacheHits++;
           out.push({ ok: true, text: hit.t, src: hit.s || 'und', cached: true, truncated: !!hit.tr });
           continue;
         }
       }
       if (paused || mine >= userCap || global >= globalCap) {
+        if (release) release({ ok: false });
+        if (release) inflight.delete(id);
         r.capped++;
         out.push({ ok: false, error: 'limit' });
         continue;
       }
+      const work = (async () => {
+        let res;
+        try {
+          res = await translateOne(text, it.src || 'und', target, f);
+        } catch (e) {
+          res = { ok: false, calls: 1 };
+        }
+        if (!res.ok) return { ok: false, calls: res.calls || 0 };
+        const clean = moderate(surface, text, res.text);
+        if (id) await cachePut(id, { t: clean, s: it.src || 'und', target, surface, tr: !!res.truncated, at: now() });
+        return { ok: true, text: clean, src: it.src || 'und', truncated: !!res.truncated, calls: res.calls || 0 };
+      })();
       let res;
       try {
-        res = await translateOne(text, it.src || 'und', target, f);
-      } catch (e) {
-        res = { ok: false, calls: 1 };
+        res = await work;
+      } finally {
+        if (release) release(res);
+        if (id) inflight.delete(id);
       }
       r.aiCalls += res.calls || 0;
       mine += 1;
@@ -422,9 +465,7 @@ function createTranslator(deps) {
         out.push({ ok: false, error: 'failed' });
         continue;
       }
-      const clean = moderate(surface, text, res.text);
-      if (id) await cachePut(id, { t: clean, s: it.src || 'und', target, surface, tr: !!res.truncated, at: now() });
-      out.push({ ok: true, text: clean, src: it.src || 'und', cached: false, truncated: !!res.truncated });
+      out.push({ ok: true, text: res.text, src: res.src || 'und', cached: false, truncated: !!res.truncated });
     }
     await stats(day, rows);
     return { target, items: out };

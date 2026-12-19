@@ -262,6 +262,14 @@ function consumeAkhbaarBeatChallenge(){
 function akhbaarEscAttr(s){
   return String(s==null?'':s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 }
+function akhbaarEsc(s){
+  return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function akhbaarUgc(surface, text, v){
+  const safe=akhbaarEsc(text);
+  if(!safe) return '';
+  return typeof ugcHtml==='function'?ugcHtml(surface, safe, { scope:'public', v:v||'' }):safe;
+}
 
 /** Category stays the stored English code (data-cat); the visible tag is its label. */
 function akhbaarTagLabel(data,{ personal, breaking, sample }){
@@ -278,8 +286,8 @@ function renderQuestion(inner,data,idx,updateProgress){
   const tagLabel=akhbaarTagLabel(data,{ personal:isPersonal, breaking:liveBreaking, sample });
   inner.innerHTML=`
     <div class="q-tag ${isPersonal?'personal':liveBreaking?'breaking':'news'}" data-cat="${akhbaarEscAttr(data.category||'News')}"${liveBreaking?' data-breaking="1"':''}>${tagLabel}</div>
-    <div class="q-text">${data.q}</div>
-    <div class="options">${data.options.map((o,i)=>`<button class="opt" data-i="${i}"><span>${o}</span><span class="mark"></span></button>`).join('')}</div>
+    <div class="q-text">${akhbaarUgc('akhbaar_question', data.q, data.updatedAt||data.id||'')}</div>
+    <div class="options">${data.options.map((o,i)=>`<button class="opt" data-i="${i}"><span>${akhbaarUgc('akhbaar_option', o, data.updatedAt||data.id||'')}</span><span class="mark"></span></button>`).join('')}</div>
     <div class="hint" id="hint-${idx}">${t('scroll_next')}</div>
     <div class="float-layer" id="floatLayer-${idx}"></div>
   `;
@@ -354,7 +362,7 @@ function showNewsSummary(inner,data,idx){
   } else {
     sourceLine = `<div class="news-source">${t('source_news',{date:new Date().toDateString()})}</div>`;
   }
-  const explainHtml=(!wasCorrect&&data.explain)?`<div class="explain-box">💡 <strong>${t('why')}</strong> ${data.explain}</div>`:'';
+  const explainHtml=(!wasCorrect&&data.explain)?`<div class="explain-box">💡 <strong>${t('why')}</strong> ${akhbaarUgc('akhbaar_explain', data.explain, data.updatedAt||data.id||'')}</div>`:'';
   const linkHtml=data.link?`<a class="news-link" href="${data.link}" target="_blank" rel="noopener">${t('read_more')}</a>`:'';
   const hintText=idx===QUESTIONS.length-1?t('scroll_recap'):t('scroll_next');
   const friendUid=data.friendUid||data.uid||data.authorUid||'';
@@ -374,10 +382,10 @@ function showNewsSummary(inner,data,idx){
   inner.innerHTML=`
     <div class="q-tag ${data.personal?'personal':'news'}" data-cat="${akhbaarEscAttr(data.category||'News')}">${tagLabel}</div>
     <div class="news-summary">
-      <div class="news-headline">${data.headline?(typeof ugcHtml==='function'?ugcHtml('akhbaar_headline',data.headline,{ scope:'public', v:data.updatedAt||data.id||'' }):data.headline):tHtml('akhbaar.about_this_question')}</div>
+      <div class="news-headline">${data.headline?akhbaarUgc('akhbaar_headline', data.headline, data.updatedAt||data.id||''):tHtml('akhbaar.about_this_question')}</div>
       ${explainHtml}
       ${proofHtml}
-      <div class="news-body">${data.news?(typeof ugcHtml==='function'?ugcHtml('akhbaar_summary',data.news,{ scope:'public', v:data.updatedAt||data.id||'' }):data.news):tHtml('akhbaar.this_question_is_based_on_recent')}</div>
+      <div class="news-body">${data.news?akhbaarUgc('akhbaar_summary', data.news, data.updatedAt||data.id||''):tHtml('akhbaar.this_question_is_based_on_recent')}</div>
       ${linkHtml}${sourceLine}${wishHtml}${flagHtml}
       <div class="hint show">${hintText}</div>
     </div>

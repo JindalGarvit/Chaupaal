@@ -52,7 +52,7 @@ const LANG_CATALOG = [
 const I18N_RETIRED_LANGS = ['gu', 'or', 'as', 'ne', 'it', 'tr', 'ru'];
 
 /** Content hashes of public/src/i18n/{code}.json — stamped by scripts/bust-assets.js. */
-const I18N_PACK_VERSIONS = {"ar":"0a58d802","bn":"570ce64d","de":"0abd4be8","es":"d31ecd1f","fr":"0ec18a56","hi":"77ccdc36","id":"94aec0cb","ja":"ba34f1ea","kn":"1a2e5733","ko":"5d1a933f","ml":"5d8694b6","mr":"1d8187ab","pa":"bf7bfc10","pt":"87d49386","ta":"fbb0eed0","te":"70b2df90","ur":"88b8fb5e","zh":"11159a84"};
+const I18N_PACK_VERSIONS = {"ar":"a4d93c58","bn":"2731daea","de":"2739b2f5","es":"265b4081","fr":"67069b9d","hi":"ddbe7f27","id":"1262b24d","ja":"f021d5d5","kn":"13aded40","ko":"1e628cd9","ml":"73747dd8","mr":"43b508ff","pa":"480a0008","pt":"8f92c5bf","ta":"0b7fd384","te":"624335a1","ur":"85595995","zh":"cd11c770"};
 
 /** Brand / surface / proper-noun game names. Messages reference them as {{@id}}; never translated. */
 const I18N_GLOSSARY = Object.freeze({

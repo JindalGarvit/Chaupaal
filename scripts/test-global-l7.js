@@ -2,7 +2,7 @@
 /**
  * Global L7 — Translate for user content.
  *   detect     on-device detection across the 16 languages + mixed / short / emoji / numbers
- *   visibility Translate offered only when: flag on, not trivial, confident, not a "Languages I read" language
+ *   visibility Translate offered only when: flag on, not trivial, confident, and not already the target language
  *   flag       hidden with AI off / missing credentials / kill switch; provider swap via env
  *   quality    mentions, hashtags, URLs, emoji, code, numbers, glossary, line breaks preserved (mocked provider);
  *              wrong output language / commentary / lost placeholder → "Couldn't translate right now"
@@ -198,6 +198,11 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     assert(!f.writes.some((w) => w.c === 'translateCache'), 'private: no translateCache write');
     assert(!f.writes.some((w) => JSON.stringify(w.v).includes('partido') || JSON.stringify(w.v).includes('match')), 'private: no server write contains the text or its translation (usage / stats are counts only)');
 
+    const same = await tr.translate('u2', { target: 'es', items: [{ text: 'gracias por todo amigos, nos vemos mañana en el partido', surface: 'akhbaar_summary', scope: 'public', src: 'es' }] });
+    assert(same.items[0].ok && same.items[0].skipped && same.items[0].text.indexOf('gracias') === 0 && ai.calls.length === 2, 'same language as the target → original text, no provider call');
+    const und = await tr.translate('u2', { target: 'en', items: [{ text: 'nos vemos mañana en el partido, gracias por todo', surface: 'akhbaar_headline', scope: 'private', src: 'und' }] });
+    assert(und.items[0].ok && !und.items[0].skipped && ai.calls.length === 3, 'unknown source language still translates');
+
     const pub = { text: 'gracias por todo amigos, nos vemos mañana en el partido', surface: 'duniya_caption', scope: 'public', v: 'v1' };
     const a = await tr.translate('u2', { target: 'en', items: [pub] });
     const before = ai.calls.length;
@@ -206,6 +211,22 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     assert(f.writes.filter((w) => w.c === 'translateCache').length === 1, 'public: one cache row keyed by content hash');
     await tr.translate('u3', { target: 'en', items: [Object.assign({}, pub, { v: 'v2' })] });
     assert(ai.calls.length === before + 1, 'public: an edit (new version) misses the cache');
+    let slowCalls = 0;
+    const slowAi = {
+      async callAI(opts) {
+        slowCalls++;
+        await new Promise((r) => setTimeout(r, 30));
+        const req = JSON.parse(opts.messages[0].content);
+        return { text: JSON.stringify(req.segments.map((s) => ES_EN(s))) };
+      },
+    };
+    const slowTr = T.createTranslator({ env: AI_ON, callAI: slowAi.callAI, db: fakeDb().db, admin: fakeDb().admin });
+    const raceText = { text: 'nos vemos mañana en el partido, gracias por todo amigos', surface: 'akhbaar_summary', scope: 'public', v: 'race', src: 'es' };
+    const raced = await Promise.all([
+      slowTr.translate('u4', { target: 'en', items: [raceText] }),
+      slowTr.translate('u5', { target: 'en', items: [raceText] }),
+    ]);
+    assert(slowCalls === 1 && raced.every((r) => r.items[0].ok), 'two readers of the same public text share one provider call');
     await tr.translate('u3', { target: 'fr', items: [pub] }).catch(() => null);
     assert(T.cacheId(pub.text, 'en', 'v1') !== T.cacheId(pub.text, 'fr', 'v1') && T.cacheId(pub.text, 'en', 'v1') !== T.cacheId(pub.text + '!', 'en', 'v1'), 'cache key = content hash + target + version');
     const stats = f.data['translateStats/' + new Date().toISOString().slice(0, 10)];
@@ -287,8 +308,12 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     assert(!TR.enabled() && TR.offerFor(es).reason === 'off', 'server flag off (AI off / no credentials) → no Translate link anywhere');
     TR._setFlag({ enabled: true, maxItems: 8, maxChars: 1500, maxChunks: 4 });
     assert(TR.offerFor(es).offer === true && TR.offerFor(es).lang === 'es', 'Spanish for an English reader → Translate');
-    assert(TR.offerFor(es, { readLangs: ['en', 'es'] }).reason === 'reads', 'language in "Languages I read" → no link');
-    assert(TR.offerFor('I think we should meet at the cafe this evening').reason === 'reads', 'own language → no link');
+    assert(TR.offerFor(es, { target: 'en' }).offer === true, 'Spanish still translates when the target is English, even if Spanish is also read');
+    assert(TR.offerFor('I think we should meet at the cafe this evening').reason === 'same', 'own language → no link');
+    assert(TR.autoPublic() === true, 'public auto-translate is on until the reader turns it off');
+    TR.setAutoPublic(false);
+    assert(TR.autoPublic() === false, 'turning public auto-translate off is remembered');
+    TR.setAutoPublic(true);
     assert(TR.offerFor('😂😂🔥🔥').reason === 'trivial' && TR.offerFor('42 · 7:30').reason === 'trivial', 'emoji-only / number-only → no link');
     assert(TR.offerFor('si si ok la').reason !== 'reads' && TR.offerFor('si si ok la').offer === false, 'low confidence → no link');
     ctx.currentLang = 'hi';
@@ -320,6 +345,17 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     assert((await TR.deviceGet(es, 'en')) === null, 'logout clears the on-device cache');
     assert(/ChaupaalTranslate\?\.clearAll/.test(read('public/src/js/main.js')), 'signed-out → ChaupaalTranslate.clearAll()');
     TR._setFlag({ enabled: true, maxItems: 8 });
+    let inflightSends = 0;
+    const slow = () => new Promise((resolve) => setTimeout(() => {
+      inflightSends++;
+      resolve({ ok: true, text: 'EN:shared', src: 'es' });
+    }, 20));
+    const twin = 'Nos vemos mañana en el partido, gracias por todo otra vez';
+    const both = await Promise.all([
+      TR.translateText(twin, { scope: 'public', send: slow }),
+      TR.translateText(twin, { scope: 'public', send: slow }),
+    ]);
+    assert(both.every((r) => r.ok) && inflightSends === 1, 'the same public text in flight is requested once');
     const limitOnce = await TR.translateText('Hola amigos, nos vemos en el partido de mañana', { scope: 'public', send: async () => ({ ok: false, error: 'limit' }) });
     let after = 0;
     const blocked = await TR.translateText('Otro mensaje largo para traducir, por favor', { scope: 'public', send: async () => (after++, { ok: true, text: 'x' }) });
@@ -337,7 +373,7 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     const src = read('public/src/js/core/translate.js');
     assert(/IntersectionObserver/.test(src) && /if \(wantsAuto\(el\)\) observeVisible\(el\)/.test(src), 'auto-translate observes visibility (lazy on scroll)');
     assert(/isChatAuto\(openChatId\(\)\) && hasConsent\(\)/.test(src) && /if \(on && !\(await askConsent\(\)\)\) return false;/.test(src), 'per-chat auto-translate is opt-in and needs the private consent');
-    assert(/AUTO_PUBLIC_KEY\) === '1'/.test(src), 'auto-translate public posts is off unless switched on');
+    assert(/AUTO_PUBLIC_KEY\) !== '0'/.test(src), 'auto-translate public content is on unless switched off');
 
     // render: in place, lang + dir="auto", Show original restores
     function el(html) {
@@ -381,8 +417,8 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     has('public/src/js/features/duniya-story.js', /ugcHtml\('duniya_story_text', esc\(ov\.text\), \{ scope: 'private', place: 'inside' \}\)/, 'Duniya: story text overlays (text layer only)');
     has('public/src/js/features/baithak-chat.js', /ugcHtml\('baithak_msg'/, 'Baithak: chat message text');
     has('public/src/js/features/baithak-chat.js', /ugcHtml\('baithak_caption'/, 'Baithak: captions');
-    has('public/src/js/features/akhbaar.js', /ugcHtml\('akhbaar_headline'/, 'Akhbaar: headline');
-    has('public/src/js/features/akhbaar.js', /ugcHtml\('akhbaar_summary'/, 'Akhbaar: summary');
+    has('public/src/js/features/akhbaar.js', /akhbaarUgc\('akhbaar_headline'/, 'Akhbaar: headline');
+    has('public/src/js/features/akhbaar.js', /akhbaarUgc\('akhbaar_summary'/, 'Akhbaar: summary');
     has('public/src/js/core/deeplinks.js', /ugcHtml\('profile_bio'/, 'Profiles: bio');
     has('public/src/js/core/deeplinks.js', /ugcHtml\('profile_identity'/, 'Profiles: occupation / industry / purpose free text');
     has('public/src/js/features/categories.js', /ugcHtml\('peepal_question'/, 'Peepal: question / prompt text');
@@ -394,7 +430,10 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     assert(!/<span>\$\{String\(post\.caption\|\|''\)\.slice\(0,150\)\}<\/span>/.test(read('public/src/js/features/duniya.js')), 'Duniya comment sheet escapes the caption (was raw HTML)');
     const idx = read('public/index.html');
     assert(idx.indexOf('core/lang-detect.js') > 0 && idx.indexOf('core/lang-detect.js') < idx.indexOf('core/translate.js'), 'index.html loads lang-detect.js then translate.js');
-    assert(/id="autoTranslateRow" hidden/.test(idx) && /id="toggleAutoTranslate"/.test(idx), 'Settings: "Auto-translate public posts" (hidden until available, off by default)');
+    assert(/id="autoTranslateRow" hidden/.test(idx) && /id="toggleAutoTranslate"/.test(idx), 'Settings: "Auto-translate public content" (hidden until available, on by default)');
+    has('public/src/js/features/akhbaar.js', /akhbaarUgc\('akhbaar_question'/, 'Akhbaar: question text');
+    has('public/src/js/features/categories.js', /catNewsUgc\('cat_news_headline'/, 'Peepal category news: headline');
+    has('public/src/js/features/categories.js', /catNewsUgc\('cat_news_body'/, 'Peepal category news: body');
     assert(/translate\.auto_chat_on/.test(read('public/src/js/features/baithak-chat-actions.js')) && /TR\.enabled\(\)/.test(read('public/src/js/features/baithak-chat-actions.js')), 'chat menu: "Auto-translate this chat" (only when Translate is available)');
     const mc = read('api/media-config.js');
     assert(/action === 'translate_config'/.test(mc) && /action === 'translate'/.test(mc) && /require\('\.\.\/server-lib\/translate'\)/.test(mc), 'route folded into api/media-config.js → server-lib/translate.js');

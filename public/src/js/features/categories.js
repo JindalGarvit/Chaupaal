@@ -299,15 +299,22 @@ async function loadCatNews(cat, body){
   renderCatNewsItems(items, body);
 }
 
+function catNewsUgc(surface, text, v){
+  const safe=escPeepalText(text||'');
+  if(!safe) return '';
+  return typeof ugcHtml==='function'?ugcHtml(surface, safe, { scope:'public', v:v||'' }):safe;
+}
+
 function renderCatNewsItems(items, body){
   items.forEach(item=>{
     const card=document.createElement('div');card.className='cat-news-card';
     const linkHtml=item.link
       ? `<a class="cat-news-link" href="${item.link}" target="_blank" rel="noopener">${tHtml('peepal.read_full_article')}</a>`
       : '';
+    const ver=item.link||item.date||'';
     card.innerHTML=`
-      <div class="cat-news-headline">${item.headline||''}</div>
-      <div class="cat-news-body">${item.body||''}</div>
+      <div class="cat-news-headline">${catNewsUgc('cat_news_headline', item.headline, ver)}</div>
+      <div class="cat-news-body">${catNewsUgc('cat_news_body', item.body, ver)}</div>
       <div class="cat-news-footer">
         ${linkHtml}
         <span class="cat-news-badge">${item.source||''}</span>
@@ -353,17 +360,18 @@ async function loadCatMCQ(cat, body){
 function renderCatMCQItems(items, body){
   items.forEach((item,idx)=>{
     const card=document.createElement('div');card.className='cat-mcq-card';
+    const ver=item.link||item.source||'';
     card.innerHTML=`
-      <div class="cat-mcq-q">${tHtml('peepal.q_number', { n: idx+1 })} ${item.q}</div>
+      <div class="cat-mcq-q">${tHtml('peepal.q_number', { n: idx+1 })} ${catNewsUgc('cat_mcq_question', item.q, ver)}</div>
       <div class="cat-mcq-opts">
-        ${item.options.map((o,i)=>`<button class="cat-mcq-opt" data-i="${i}" data-correct="${item.correct}"><span>${o}</span><span></span></button>`).join('')}
+        ${item.options.map((o,i)=>`<button class="cat-mcq-opt" data-i="${i}" data-correct="${item.correct}"><span>${catNewsUgc('cat_mcq_option', o, ver)}</span><span></span></button>`).join('')}
       </div>
       <div class="cat-mcq-result hidden" id="catRes${idx}">
-        ${item.explain?`<div style="margin-bottom:10px;">💡 ${item.explain}</div>`:''}
+        ${item.explain?`<div style="margin-bottom:10px;">💡 ${catNewsUgc('cat_mcq_explain', item.explain, ver)}</div>`:''}
         ${item.synopsis?`
           <div style="background:var(--cream);border-radius:10px;padding:12px;margin-bottom:8px;">
             <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">${tHtml('peepal.source_news', { source: item.source||'' })}</div>
-            <div style="font-size:13px;line-height:1.6;color:var(--ink);">${item.synopsis}</div>
+            <div style="font-size:13px;line-height:1.6;color:var(--ink);">${catNewsUgc('cat_mcq_synopsis', item.synopsis, ver)}</div>
             ${item.link?`<a href="${item.link}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:12px;font-weight:700;color:var(--red);text-decoration:none;">${tHtml('peepal.read_full_article')}</a>`:''}
           </div>
         `:''}
