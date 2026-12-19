@@ -421,7 +421,12 @@ const AI_ON = { AI_FEATURES_ENABLED: 'true', ANTHROPIC_API_KEY: 'test-key-not-re
     has('public/src/js/features/akhbaar.js', /akhbaarUgc\('akhbaar_summary'/, 'Akhbaar: summary');
     has('public/src/js/core/deeplinks.js', /ugcHtml\('profile_bio'/, 'Profiles: bio');
     has('public/src/js/core/deeplinks.js', /ugcHtml\('profile_identity'/, 'Profiles: occupation / industry / purpose free text');
-    has('public/src/js/features/categories.js', /ugcHtml\('peepal_question'/, 'Peepal: question / prompt text');
+    has('public/src/js/features/categories.js', /peepalUgc\('peepal_question'/, 'Peepal: question / prompt text');
+    has('public/src/js/features/categories.js', /class="pc-question">\$\{peepalUgc\('peepal_question'/, 'Peepal feed: question auto-translates');
+    has('public/src/js/features/categories.js', /peepalUgc\('peepal_option'/, 'Peepal: answer options');
+    has('public/src/js/features/categories.js', /function peepalPostScope/, 'Peepal: shared cache only for everyone-audience posts');
+    has('public/src/js/core/comments.js', /ugcHtml\(\(o\.prefix \|\| 'peepal'\) \+ '_comment'/, 'Feed comment previews use the same translate marker');
+    has('public/src/js/core/deeplinks.js', /ugcHtml\('peepal_question'/, 'Public profile: Peepal snippets');
     has('public/src/js/features/mehfil.js', /ugcHtml\('mehfil_title'/, 'Mehfil: room title');
     has('public/src/js/games/party-kit.js', /ugcHtml\('party_chat'/, 'Dangal: room chat');
     has('public/src/js/games/scribble-ui.js', /ugcHtml\('scribble_chat'/, 'Dangal: Scribble chat');

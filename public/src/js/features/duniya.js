@@ -733,6 +733,7 @@ function createDuniyaPost(post, {variant='list'}={}){
           totalCount: previewTotal,
           showEmpty: previewTotal===0 && own,
           postId: post.firestoreId || post.id,
+          scope: duniyaPostScope(post),
         })
       : '');
   const locName=post.location?.placeName||post.location?.label||'';

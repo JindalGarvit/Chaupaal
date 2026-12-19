@@ -195,11 +195,16 @@
               ? `<img src="${escapeHtml(c.user.photoURL)}" alt="">`
               : escapeHtml((c.user && c.user.avatar) || '👤');
         const text = c.deleted ? tt('comment_deleted', 'Comment deleted') : c.text || '';
+        const shown = c.deleted
+          ? escapeHtml(text)
+          : typeof ugcHtml === 'function'
+            ? ugcHtml((o.prefix || 'peepal') + '_comment', formatCommentText(text), { scope: o.scope === 'public' ? 'public' : 'private', v: c.editedAt || '' })
+            : formatCommentText(text);
         return `<div class="feed-comment-row" data-comment-id="${escapeHtml(c.id)}" role="group">
           <button type="button" class="feed-comment-avatar" aria-label="${tHtml('duniya.open_profile')}">${avatar}</button>
           <div class="feed-comment-body">
             <button type="button" class="feed-comment-name">${typeof formatDisplayNameHtml === 'function' ? formatDisplayNameHtml(name, c.user) : escapeHtml(name)}</button>
-            <span class="feed-comment-text">${formatCommentText(text)}</span>
+            <span class="feed-comment-text">${shown}</span>
             ${replyHint}
           </div>
         </div>`;

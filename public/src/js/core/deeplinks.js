@@ -513,7 +513,14 @@
           }
           peepalEl.innerHTML = posts
             .slice(0, 8)
-            .map((p) => `<div class="public-profile-peepal-card"><strong>${p.tag || 'Peepal'}</strong><p>${(p.question || '').slice(0, 120)}</p></div>`)
+            .map((p) => {
+              const snippet = esc(String(p.question || '').slice(0, 120));
+              const scope = !p.audience || p.audience === 'everyone' || p.audience === 'public' || p.audience === 'ai' ? 'public' : 'private';
+              const stamp = p.updatedAt || p.editedAt || '';
+              const ver = stamp && typeof stamp.toMillis === 'function' ? String(stamp.toMillis()) : stamp && stamp.seconds ? String(stamp.seconds * 1000) : String(stamp || '');
+              const body = typeof ugcHtml === 'function' ? ugcHtml('peepal_question', snippet, { scope, v: ver }) : snippet;
+              return `<div class="public-profile-peepal-card"><strong>${esc(p.tag || 'Peepal')}</strong><p>${body}</p></div>`;
+            })
             .join('');
         })
         .catch(() => {
