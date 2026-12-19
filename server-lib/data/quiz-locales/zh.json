@@ -5,92 +5,92 @@
   "q1wrk265": {
    "prompt": "以下哪个地标位于土耳其？",
    "options": [
-    "Hagia Sophia",
-    "Plitvice Lakes",
-    "Great Sphinx",
-    "Manneken Pis"
+    "圣索菲亚大教堂",
+    "普利特维采湖群",
+    "狮身人面像",
+    "小于连撒尿雕像"
    ],
-   "explanation": "Hagia Sophia位于土耳其。"
+   "explanation": "圣索菲亚大教堂位于土耳其。"
   },
   "q3908v8": {
-   "prompt": "Abu Simbel temples在哪个国家？",
+   "prompt": "阿布辛贝勒神庙在哪个国家？",
    "options": [
     "埃及",
     "柬埔寨",
     "冰岛",
     "澳大利亚"
    ],
-   "explanation": "Abu Simbel temples位于埃及。"
+   "explanation": "阿布辛贝勒神庙位于埃及。"
   },
   "q1xyee61": {
-   "prompt": "以下哪部作品是 Umberto Eco 写的？",
+   "prompt": "以下哪部作品是翁贝托·埃科写的？",
    "options": [
-    "The Name of the Rose",
-    "Life of Pi",
-    "The Hobbit",
-    "Adventures of Huckleberry Finn"
+    "玫瑰的名字",
+    "少年派的奇幻漂流",
+    "霍比特人",
+    "哈克贝利·费恩历险记"
    ],
-   "explanation": "“The Name of the Rose”由Umberto Eco创作。"
+   "explanation": "《玫瑰的名字》由翁贝托·埃科创作。"
   },
   "qgft4xx": {
-   "prompt": "以下哪部作品是 Roald Dahl 写的？",
+   "prompt": "以下哪部作品是罗尔德·达尔写的？",
    "options": [
-    "Charlie and the Chocolate Factory",
-    "The Tale of Genji",
-    "The Hunchback of Notre-Dame",
-    "A Tale of Two Cities"
+    "查理和巧克力工厂",
+    "源氏物语",
+    "巴黎圣母院",
+    "双城记"
    ],
-   "explanation": "“Charlie and the Chocolate Factory”由Roald Dahl创作。"
+   "explanation": "《查理和巧克力工厂》由罗尔德·达尔创作。"
   },
   "qixywt4": {
-   "prompt": "以下哪部作品是 Rabindranath Tagore 写的？",
+   "prompt": "以下哪部作品是罗宾德拉纳特·泰戈尔写的？",
    "options": [
-    "Gitanjali",
-    "Hamlet",
-    "A Tale of Two Cities",
-    "Dracula"
+    "吉檀迦利",
+    "哈姆雷特",
+    "双城记",
+    "德古拉"
    ],
-   "explanation": "“Gitanjali”由Rabindranath Tagore创作。"
+   "explanation": "《吉檀迦利》由罗宾德拉纳特·泰戈尔创作。"
   },
   "q1a7jskv": {
-   "prompt": "谁创作了Balloon Dog？",
+   "prompt": "谁创作了《气球狗》？",
    "options": [
-    "Jeff Koons",
-    "Raphael",
-    "Grant Wood",
-    "Leonardo da Vinci"
+    "杰夫·昆斯",
+    "拉斐尔",
+    "格兰特·伍德",
+    "达芬奇"
    ],
-   "explanation": "Jeff Koons是正确答案。"
+   "explanation": "《气球狗》是杰夫·昆斯的作品。"
   },
   "qe9vwez": {
    "prompt": "哪种俄罗斯玩偶能一节套一节？",
    "options": [
-    "Matryoshka",
-    "Babushka hat",
-    "Kokeshi",
-    "Pysanka"
+    "套娃",
+    "祖母头巾帽",
+    "小芥子木偶",
+    "乌克兰彩蛋"
    ],
-   "explanation": "套娃。"
+   "explanation": "俄罗斯套娃可以一层层套在一起。"
   },
   "qmrafnm": {
-   "prompt": "以下哪部作品是 Leo Tolstoy 写的？",
+   "prompt": "以下哪部作品是列夫·托尔斯泰写的？",
    "options": [
-    "War and Peace",
-    "Peter Pan",
-    "The Lord of the Rings",
-    "Adventures of Huckleberry Finn"
+    "战争与和平",
+    "彼得·潘",
+    "指环王",
+    "哈克贝利·费恩历险记"
    ],
-   "explanation": "“War and Peace”由Leo Tolstoy创作。"
+   "explanation": "《战争与和平》由列夫·托尔斯泰创作。"
   },
   "q1lj3vba": {
-   "prompt": "谁写了“A Farewell to Arms”？",
+   "prompt": "谁写了《永别了，武器》？",
    "options": [
-    "Ernest Hemingway",
-    "Chinua Achebe",
-    "Virginia Woolf",
-    "C. S. Lewis"
+    "欧内斯特·海明威",
+    "钦努阿·阿契贝",
+    "弗吉尼亚·伍尔夫",
+    "C·S·刘易斯"
    ],
-   "explanation": "“A Farewell to Arms”由Ernest Hemingway创作。"
+   "explanation": "《永别了，武器》由欧内斯特·海明威创作。"
   },
   "qt6it79": {
    "prompt": "红色和黄色混合会得到什么颜色？",
@@ -103,34 +103,34 @@
    "explanation": "一种间色。"
   },
   "qt3k5l": {
-   "prompt": "Galápagos Islands在哪个国家？",
+   "prompt": "加拉帕戈斯群岛在哪个国家？",
    "options": [
-    "Ecuador",
+    "厄瓜多尔",
     "英国",
     "越南",
     "加拿大"
    ],
-   "explanation": "Galápagos Islands位于Ecuador。"
+   "explanation": "加拉帕戈斯群岛位于厄瓜多尔。"
   },
   "q1ihfnga": {
-   "prompt": "以下哪部作品是 Geoffrey Chaucer 写的？",
+   "prompt": "以下哪部作品是杰弗里·乔叟写的？",
    "options": [
-    "The Canterbury Tales",
-    "Winnie-the-Pooh",
-    "Emma",
-    "Harry Potter and the Philosopher's Stone"
+    "坎特伯雷故事集",
+    "小熊维尼",
+    "爱玛",
+    "哈利·波特与魔法石"
    ],
-   "explanation": "“The Canterbury Tales”由Geoffrey Chaucer创作。"
+   "explanation": "《坎特伯雷故事集》由杰弗里·乔叟创作。"
   },
   "q1e5umle": {
-   "prompt": "谁创作了Mona Lisa？",
+   "prompt": "谁创作了《蒙娜丽莎》？",
    "options": [
-    "Leonardo da Vinci",
-    "Auguste Rodin",
-    "James McNeill Whistler",
-    "Hieronymus Bosch"
+    "达芬奇",
+    "奥古斯特·罗丹",
+    "詹姆斯·麦克尼尔·惠斯勒",
+    "希罗尼穆斯·博斯"
    ],
-   "explanation": "Leonardo da Vinci是正确答案。"
+   "explanation": "《蒙娜丽莎》是达芬奇的作品。"
   },
   "q1h63r1r": {
    "prompt": "巴勃罗·毕加索与创立哪种艺术运动相关？",
@@ -143,14 +143,14 @@
    "explanation": "毕加索与布拉克发展了立体主义。"
   },
   "qym6cm8": {
-   "prompt": "Banff National Park在哪个国家？",
+   "prompt": "班夫国家公园在哪个国家？",
    "options": [
     "加拿大",
     "巴西",
     "日本",
     "法国"
    ],
-   "explanation": "Banff National Park位于加拿大。"
+   "explanation": "班夫国家公园位于加拿大。"
   },
   "q1lj16e9": {
    "prompt": "用小块彩色玻璃或石头拼成的图画叫什么？",
@@ -163,54 +163,54 @@
    "explanation": "常见于罗马和拜占庭艺术。"
   },
   "qzzq3cw": {
-   "prompt": "谁写了“Jane Eyre”？",
+   "prompt": "谁写了《简·爱》？",
    "options": [
-    "Charlotte Brontë",
-    "Antoine de Saint-Exupéry",
-    "A. A. Milne",
-    "Rudyard Kipling"
+    "夏洛蒂·勃朗特",
+    "安托万·德·圣埃克苏佩里",
+    "A·A·米尔恩",
+    "鲁德亚德·吉卜林"
    ],
-   "explanation": "“Jane Eyre”由Charlotte Brontë创作。"
+   "explanation": "《简·爱》由夏洛蒂·勃朗特创作。"
   },
   "qjxdp94": {
-   "prompt": "谁创作了The Hay Wain？",
+   "prompt": "谁创作了《干草车》？",
    "options": [
-    "John Constable",
-    "Claude Monet",
-    "Jan van Eyck",
-    "Edvard Munch"
+    "约翰·康斯特布尔",
+    "克劳德·莫奈",
+    "扬·凡·艾克",
+    "爱德华·蒙克"
    ],
-   "explanation": "John Constable是正确答案。"
+   "explanation": "《干草车》是约翰·康斯特布尔的作品。"
   },
   "qe0imsi": {
-   "prompt": "Petronas Towers在哪个国家？",
+   "prompt": "双子塔在哪个国家？",
    "options": [
     "马来西亚",
     "南非",
     "丹麦",
     "中国"
    ],
-   "explanation": "Petronas Towers位于马来西亚。"
+   "explanation": "双子塔位于马来西亚。"
   },
   "qpo5w9z": {
    "prompt": "以下哪个地标位于越南？",
    "options": [
-    "Ha Long Bay",
-    "Brandenburg Gate",
-    "Little Mermaid statue",
-    "Wieliczka Salt Mine"
+    "下龙湾",
+    "勃兰登堡门",
+    "小美人鱼雕像",
+    "维利奇卡盐矿"
    ],
-   "explanation": "Ha Long Bay位于越南。"
+   "explanation": "下龙湾位于越南。"
   },
   "q189mmdd": {
-   "prompt": "Sheikh Zayed Grand Mosque在哪个国家？",
+   "prompt": "谢赫扎耶德大清真寺在哪个国家？",
    "options": [
-    "United Arab Emirates",
+    "阿拉伯联合酋长国",
     "印度",
-    "Ecuador",
+    "厄瓜多尔",
     "埃及"
    ],
-   "explanation": "Sheikh Zayed Grand Mosque位于United Arab Emirates。"
+   "explanation": "谢赫扎耶德大清真寺位于阿拉伯联合酋长国。"
   },
   "q1sczdwc": {
    "prompt": "新年有舞龙舞狮的中国节日叫什么？",
@@ -223,294 +223,294 @@
    "explanation": "标志农历新年的开始。"
   },
   "q19ui0h9": {
-   "prompt": "以下哪部名作出自 Frida Kahlo？",
+   "prompt": "以下哪部名作出自弗里达·卡罗？",
    "options": [
-    "The Two Fridas",
-    "Mona Lisa",
-    "The Persistence of Memory",
-    "The Hay Wain"
+    "两个弗里达",
+    "蒙娜丽莎",
+    "记忆的永恒",
+    "干草车"
    ],
-   "explanation": "The Two Fridas是正确答案。"
+   "explanation": "《两个弗里达》是弗里达·卡罗的作品。"
   },
   "q6gyo5v": {
-   "prompt": "Meteora monasteries在哪个国家？",
+   "prompt": "迈泰奥拉修道院在哪个国家？",
    "options": [
     "希腊",
     "印度",
     "波兰",
-    "Tanzania"
+    "坦桑尼亚"
    ],
-   "explanation": "Meteora monasteries位于希腊。"
+   "explanation": "迈泰奥拉修道院位于希腊。"
   },
   "qb5mekh": {
-   "prompt": "谁写了“The Great Gatsby”？",
+   "prompt": "谁写了《了不起的盖茨比》？",
    "options": [
-    "F. Scott Fitzgerald",
-    "Douglas Adams",
-    "Gustave Flaubert",
-    "William Shakespeare"
+    "F·斯科特·菲茨杰拉德",
+    "道格拉斯·亚当斯",
+    "居斯塔夫·福楼拜",
+    "莎士比亚"
    ],
-   "explanation": "“The Great Gatsby”由F. Scott Fitzgerald创作。"
+   "explanation": "《了不起的盖茨比》由F·斯科特·菲茨杰拉德创作。"
   },
   "q1vllur6": {
-   "prompt": "谁写了“Norwegian Wood”？",
+   "prompt": "谁写了《挪威的森林》？",
    "options": [
-    "Haruki Murakami",
-    "Mark Twain",
-    "Jonathan Swift",
-    "Daniel Defoe"
+    "村上春树",
+    "马克·吐温",
+    "乔纳森·斯威夫特",
+    "丹尼尔·笛福"
    ],
-   "explanation": "“Norwegian Wood”由Haruki Murakami创作。"
+   "explanation": "《挪威的森林》由村上春树创作。"
   },
   "qz4iimi": {
-   "prompt": "谁写了“Paradise Lost”？",
+   "prompt": "谁写了《失乐园》？",
    "options": [
-    "John Milton",
-    "Oscar Wilde",
-    "Khaled Hosseini",
-    "Mark Twain"
+    "约翰·弥尔顿",
+    "奥斯卡·王尔德",
+    "卡勒德·胡赛尼",
+    "马克·吐温"
    ],
-   "explanation": "“Paradise Lost”由John Milton创作。"
+   "explanation": "《失乐园》由约翰·弥尔顿创作。"
   },
   "qkxpbb6": {
-   "prompt": "Forbidden City在哪个国家？",
+   "prompt": "故宫在哪个国家？",
    "options": [
     "中国",
     "新西兰",
     "缅甸",
     "柬埔寨"
    ],
-   "explanation": "Forbidden City位于中国。"
+   "explanation": "故宫位于中国。"
   },
   "qkujod2": {
-   "prompt": "谁创作了The Two Fridas？",
+   "prompt": "谁创作了《两个弗里达》？",
    "options": [
-    "Frida Kahlo",
-    "Hokusai",
-    "J. M. W. Turner",
-    "James McNeill Whistler"
+    "弗里达·卡罗",
+    "葛饰北斋",
+    "J·M·W·透纳",
+    "詹姆斯·麦克尼尔·惠斯勒"
    ],
-   "explanation": "Frida Kahlo是正确答案。"
+   "explanation": "《两个弗里达》是弗里达·卡罗的作品。"
   },
   "q3gzw6x": {
-   "prompt": "Hallgrímskirkja church在哪个国家？",
+   "prompt": "哈尔格林姆斯教堂在哪个国家？",
    "options": [
     "冰岛",
     "南非",
     "意大利",
     "埃及"
    ],
-   "explanation": "Hallgrímskirkja church位于冰岛。"
+   "explanation": "哈尔格林姆斯教堂位于冰岛。"
   },
   "q1m81x6h": {
-   "prompt": "谁创作了Water Lilies？",
+   "prompt": "谁创作了《睡莲》？",
    "options": [
-    "Claude Monet",
-    "Rembrandt",
-    "Andy Warhol",
-    "Raphael"
+    "克劳德·莫奈",
+    "伦勃朗",
+    "安迪·沃霍尔",
+    "拉斐尔"
    ],
-   "explanation": "Claude Monet是正确答案。"
+   "explanation": "《睡莲》是克劳德·莫奈的作品。"
   },
   "qos7z4u": {
-   "prompt": "Atomium在哪个国家？",
+   "prompt": "原子塔在哪个国家？",
    "options": [
     "比利时",
     "缅甸",
     "德国",
     "美国"
    ],
-   "explanation": "Atomium位于比利时。"
+   "explanation": "原子塔位于比利时。"
   },
   "q99cmgk": {
-   "prompt": "谁创作了The Garden of Earthly Delights？",
+   "prompt": "谁创作了《人间乐园》？",
    "options": [
-    "Hieronymus Bosch",
-    "Gustav Klimt",
-    "Jeff Koons",
-    "Jan van Eyck"
+    "希罗尼穆斯·博斯",
+    "古斯塔夫·克里姆特",
+    "杰夫·昆斯",
+    "扬·凡·艾克"
    ],
-   "explanation": "Hieronymus Bosch是正确答案。"
+   "explanation": "《人间乐园》是希罗尼穆斯·博斯的作品。"
   },
   "qv8jiww": {
-   "prompt": "Big Ben在哪个国家？",
+   "prompt": "大本钟在哪个国家？",
    "options": [
     "英国",
     "秘鲁",
     "印度",
-    "Ecuador"
+    "厄瓜多尔"
    ],
-   "explanation": "Big Ben位于英国。"
+   "explanation": "大本钟位于英国。"
   },
   "qpcb98g": {
-   "prompt": "以下哪部作品是 Kenneth Grahame 写的？",
+   "prompt": "以下哪部作品是肯尼思·格雷厄姆写的？",
    "options": [
-    "The Wind in the Willows",
-    "Les Misérables",
-    "The Hound of the Baskervilles",
-    "The Name of the Rose"
+    "柳林风声",
+    "悲惨世界",
+    "巴斯克维尔的猎犬",
+    "玫瑰的名字"
    ],
-   "explanation": "“The Wind in the Willows”由Kenneth Grahame创作。"
+   "explanation": "《柳林风声》由肯尼思·格雷厄姆创作。"
   },
   "qnrqc7l": {
-   "prompt": "谁创作了The Fighting Temeraire？",
+   "prompt": "谁创作了《被拖去解体的战舰无畏号》？",
    "options": [
-    "J. M. W. Turner",
-    "Henri Matisse",
-    "Paul Cézanne",
-    "Grant Wood"
+    "J·M·W·透纳",
+    "亨利·马蒂斯",
+    "保罗·塞尚",
+    "格兰特·伍德"
    ],
-   "explanation": "J. M. W. Turner是正确答案。"
+   "explanation": "《被拖去解体的战舰无畏号》是J·M·W·透纳的作品。"
   },
   "qb2l59u": {
-   "prompt": "以下哪部作品是 C. S. Lewis 写的？",
+   "prompt": "以下哪部作品是C·S·刘易斯写的？",
    "options": [
-    "The Chronicles of Narnia",
-    "The Kite Runner",
-    "Dune",
-    "The Old Man and the Sea"
+    "纳尼亚传奇",
+    "追风筝的人",
+    "沙丘",
+    "老人与海"
    ],
-   "explanation": "“The Chronicles of Narnia”由C. S. Lewis创作。"
+   "explanation": "《纳尼亚传奇》由C·S·刘易斯创作。"
   },
   "qtkz7h9": {
-   "prompt": "谁创作了The Thinker (sculpture)？",
+   "prompt": "谁创作了雕塑《思想者》？",
    "options": [
-    "Auguste Rodin",
-    "Sandro Botticelli",
-    "Pierre-Auguste Renoir",
-    "Jeff Koons"
+    "奥古斯特·罗丹",
+    "桑德罗·波提切利",
+    "皮埃尔·奥古斯特·雷诺阿",
+    "杰夫·昆斯"
    ],
-   "explanation": "Auguste Rodin是正确答案。"
+   "explanation": "《思想者》是奥古斯特·罗丹的作品。"
   },
   "q19wbemz": {
-   "prompt": "以下哪部名作出自 Édouard Manet？",
+   "prompt": "以下哪部名作出自爱德华·马奈？",
    "options": [
-    "Olympia",
-    "Wanderer above the Sea of Fog",
-    "The Night Watch",
-    "The Last Supper"
+    "奥林匹亚",
+    "雾海上的旅人",
+    "夜巡",
+    "最后的晚餐"
    ],
-   "explanation": "Olympia是正确答案。"
+   "explanation": "《奥林匹亚》是爱德华·马奈的作品。"
   },
   "q1ao1s5k": {
    "prompt": "以下哪个地标位于印度？",
    "options": [
-    "Taj Mahal",
-    "Borobudur",
-    "Stonehenge",
-    "Sydney Opera House"
+    "泰姬陵",
+    "婆罗浮屠",
+    "巨石阵",
+    "悉尼歌剧院"
    ],
-   "explanation": "Taj Mahal位于印度。"
+   "explanation": "泰姬陵位于印度。"
   },
   "q9znh1p": {
-   "prompt": "Easter Island moai在哪个国家？",
+   "prompt": "复活节岛摩艾石像在哪个国家？",
    "options": [
     "智利",
-    "Bolivia",
-    "Ecuador",
-    "United Arab Emirates"
+    "玻利维亚",
+    "厄瓜多尔",
+    "阿拉伯联合酋长国"
    ],
-   "explanation": "Easter Island moai位于智利。"
+   "explanation": "复活节岛摩艾石像位于智利。"
   },
   "qqjnnwu": {
-   "prompt": "Moraine Lake在哪个国家？",
+   "prompt": "梦莲湖在哪个国家？",
    "options": [
     "加拿大",
     "英国",
     "爱尔兰",
     "埃及"
    ],
-   "explanation": "Moraine Lake位于加拿大。"
+   "explanation": "梦莲湖位于加拿大。"
   },
   "qwyzk1p": {
-   "prompt": "以下哪个地标位于Tanzania？",
+   "prompt": "以下哪个地标位于坦桑尼亚？",
    "options": [
-    "Kilimanjaro",
-    "Fushimi Inari Shrine",
-    "Golden Gate Bridge",
-    "Abu Simbel temples"
+    "乞力马扎罗山",
+    "伏见稻荷大社",
+    "金门大桥",
+    "阿布辛贝勒神庙"
    ],
-   "explanation": "Kilimanjaro位于Tanzania。"
+   "explanation": "乞力马扎罗山位于坦桑尼亚。"
   },
   "qhther6": {
-   "prompt": "以下哪部作品是 Chinua Achebe 写的？",
+   "prompt": "以下哪部作品是钦努阿·阿契贝写的？",
    "options": [
-    "Things Fall Apart",
-    "Life of Pi",
-    "The Hitchhiker's Guide to the Galaxy",
-    "Hamlet"
+    "瓦解",
+    "少年派的奇幻漂流",
+    "银河系漫游指南",
+    "哈姆雷特"
    ],
-   "explanation": "“Things Fall Apart”由Chinua Achebe创作。"
+   "explanation": "《瓦解》由钦努阿·阿契贝创作。"
   },
   "qf1vxti": {
-   "prompt": "Wieliczka Salt Mine在哪个国家？",
+   "prompt": "维利奇卡盐矿在哪个国家？",
    "options": [
     "波兰",
     "澳大利亚",
     "中国",
     "西班牙"
    ],
-   "explanation": "Wieliczka Salt Mine位于波兰。"
+   "explanation": "维利奇卡盐矿位于波兰。"
   },
   "qsahw8g": {
-   "prompt": "以下哪部作品是 Suzanne Collins 写的？",
+   "prompt": "以下哪部作品是苏珊·柯林斯写的？",
    "options": [
-    "The Hunger Games",
-    "The Catcher in the Rye",
-    "The Hobbit",
-    "Love in the Time of Cholera"
+    "饥饿游戏",
+    "麦田里的守望者",
+    "霍比特人",
+    "霍乱时期的爱情"
    ],
-   "explanation": "“The Hunger Games”由Suzanne Collins创作。"
+   "explanation": "《饥饿游戏》由苏珊·柯林斯创作。"
   },
   "q1j9nayf": {
-   "prompt": "谁写了“The Count of Monte Cristo”？",
+   "prompt": "谁写了《基督山伯爵》？",
    "options": [
-    "Alexandre Dumas",
-    "Dante Alighieri",
-    "Jules Verne",
-    "Gustave Flaubert"
+    "大仲马",
+    "但丁·阿利吉耶里",
+    "儒勒·凡尔纳",
+    "居斯塔夫·福楼拜"
    ],
-   "explanation": "“The Count of Monte Cristo”由Alexandre Dumas创作。"
+   "explanation": "《基督山伯爵》由大仲马创作。"
   },
   "q4zdspa": {
-   "prompt": "Plitvice Lakes在哪个国家？",
+   "prompt": "普利特维采湖群在哪个国家？",
    "options": [
-    "Croatia",
+    "克罗地亚",
     "比利时",
     "西班牙",
-    "Bolivia"
+    "玻利维亚"
    ],
-   "explanation": "Plitvice Lakes位于Croatia。"
+   "explanation": "普利特维采湖群位于克罗地亚。"
   },
   "q142hkag": {
-   "prompt": "以下哪部作品是 Jane Austen 写的？",
+   "prompt": "以下哪部作品是简·奥斯汀写的？",
    "options": [
-    "Pride and Prejudice",
-    "The Kite Runner",
-    "The Little Prince",
-    "Twenty Thousand Leagues Under the Seas"
+    "傲慢与偏见",
+    "追风筝的人",
+    "小王子",
+    "海底两万里"
    ],
-   "explanation": "“Pride and Prejudice”由Jane Austen创作。"
+   "explanation": "《傲慢与偏见》由简·奥斯汀创作。"
   },
   "q1gvd1bn": {
-   "prompt": "以下哪部名作出自 Edward Hopper？",
+   "prompt": "以下哪部名作出自爱德华·霍普？",
    "options": [
-    "Nighthawks",
-    "The Dance (1910)",
-    "Mona Lisa",
-    "Water Lilies"
+    "夜游者",
+    "舞蹈（1910）",
+    "蒙娜丽莎",
+    "睡莲"
    ],
-   "explanation": "Nighthawks是正确答案。"
+   "explanation": "《夜游者》是爱德华·霍普的作品。"
   },
   "q16w0766": {
-   "prompt": "以下哪道菜来自 泰国？",
+   "prompt": "以下哪道菜来自泰国？",
    "options": [
     "泰式炒河粉",
     "天妇罗",
-    "Kung Pao chicken",
-    "Goulash"
+    "宫保鸡丁",
+    "匈牙利烩牛肉"
    ],
-   "explanation": "泰式炒河粉是正确答案。"
+   "explanation": "泰式炒河粉是泰国菜。"
   },
   "qb3pl7v": {
    "prompt": "哪种饮料由发酵茶叶制成，味道偏酸？",
@@ -523,24 +523,24 @@
    "explanation": "康普茶是发酵甜茶。"
   },
   "q1kcrsk4": {
-   "prompt": "沙拉三明治来自哪个国家？",
+   "prompt": "法拉费来自哪个国家？",
    "options": [
     "埃及",
     "中国",
     "印度尼西亚",
     "巴西"
    ],
-   "explanation": "埃及是正确答案。"
+   "explanation": "法拉费来自埃及。"
   },
   "q127b5hd": {
-   "prompt": "Enchiladas来自哪个国家？",
+   "prompt": "墨西哥玉米卷来自哪个国家？",
    "options": [
     "墨西哥",
-    "Hungary",
+    "匈牙利",
     "尼日利亚",
-    "Venezuela"
+    "委内瑞拉"
    ],
-   "explanation": "墨西哥是正确答案。"
+   "explanation": "墨西哥玉米卷来自墨西哥。"
   },
   "q1m6zot1": {
    "prompt": "杏仁软糖通常用哪种坚果制作？",
@@ -555,72 +555,72 @@
   "qpa2ey1": {
    "prompt": "哪种意大利面的名字意为“小舌头”？",
    "options": [
-    "Linguine",
-    "Penne",
-    "Fusilli",
-    "Farfalle"
+    "扁面条",
+    "斜管面",
+    "螺旋面",
+    "蝴蝶面"
    ],
-   "explanation": "来自意大利语 lingua（舌头）。"
+   "explanation": "来自意大利语“舌头”。"
   },
   "qtl3qde": {
    "prompt": "Crème brûlée来自哪个国家？",
    "options": [
     "法国",
-    "Hungary",
-    "Venezuela",
+    "匈牙利",
+    "委内瑞拉",
     "比利时"
    ],
-   "explanation": "法国是正确答案。"
+   "explanation": "Crème brûlée来自法国。"
   },
   "q1mnxkqh": {
-   "prompt": "Couscous来自哪个国家？",
+   "prompt": "库斯库斯来自哪个国家？",
    "options": [
     "摩洛哥",
     "加拿大",
     "德国",
     "法国"
    ],
-   "explanation": "摩洛哥是正确答案。"
+   "explanation": "库斯库斯来自摩洛哥。"
   },
   "qfaqrs7": {
-   "prompt": "以下哪道菜来自 澳大利亚？",
+   "prompt": "以下哪道菜来自澳大利亚？",
    "options": [
-    "Lamington",
-    "Adobo",
-    "Tom yum",
-    "Tzatziki"
+    "拉明顿蛋糕",
+    "阿多波",
+    "冬阴功汤",
+    "希腊酸奶黄瓜酱"
    ],
-   "explanation": "Lamington是正确答案。"
+   "explanation": "拉明顿蛋糕是澳大利亚甜点。"
   },
   "q1t1w9g5": {
-   "prompt": "Bratwurst来自哪个国家？",
+   "prompt": "德国煎香肠来自哪个国家？",
    "options": [
     "德国",
     "阿根廷",
     "土耳其",
     "泰国"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "德国煎香肠来自德国。"
   },
   "q1dcfkv8": {
-   "prompt": "Pierogi来自哪个国家？",
+   "prompt": "波兰饺子来自哪个国家？",
    "options": [
     "波兰",
-    "Uzbekistan",
+    "乌兹别克斯坦",
     "新西兰",
     "秘鲁"
    ],
-   "explanation": "波兰是正确答案。"
+   "explanation": "波兰饺子来自波兰。"
   },
   "qgtkth0": {
-   "prompt": "以下哪道菜来自 Venezuela？",
+   "prompt": "以下哪道菜来自委内瑞拉？",
    "options": [
-    "Arepa",
-    "Mole poblano",
-    "Moussaka",
-    "Jollof rice"
+    "阿瑞帕玉米饼",
+    "普埃布拉莫雷酱",
+    "慕沙卡",
+    "乔洛夫饭"
    ],
-   "explanation": "Arepa是正确答案。"
+   "explanation": "阿瑞帕玉米饼是委内瑞拉主食。"
   },
   "q53aq6y": {
    "prompt": "传统青酱的主要原料是什么？",
@@ -633,24 +633,24 @@
    "explanation": "罗勒、松子、大蒜、奶酪和橄榄油。"
   },
   "q1iapo4n": {
-   "prompt": "以下哪道菜来自 牙买加？",
+   "prompt": "以下哪道菜来自牙买加？",
    "options": [
-    "Jerk chicken",
-    "Enchiladas",
+    "牙买加香烤鸡",
+    "墨西哥玉米卷",
     "羊角面包",
-    "Risotto"
+    "意大利烩饭"
    ],
-   "explanation": "Jerk chicken是正确答案。"
+   "explanation": "牙买加香烤鸡是牙买加菜。"
   },
   "qp6dmlv": {
-   "prompt": "Laksa来自哪个国家？",
+   "prompt": "叻沙来自哪个国家？",
    "options": [
     "马来西亚",
     "土耳其",
-    "Hungary",
+    "匈牙利",
     "荷兰"
    ],
-   "explanation": "马来西亚是正确答案。"
+   "explanation": "叻沙来自马来西亚。"
   },
   "q1cqwxs7": {
    "prompt": "最常见用来做泡菜的蔬菜是什么？",
@@ -663,34 +663,34 @@
    "explanation": "腌黄瓜是经典泡菜。"
   },
   "q6n7e39": {
-   "prompt": "Vegemite on toast来自哪个国家？",
+   "prompt": "维吉麦吐司来自哪个国家？",
    "options": [
     "澳大利亚",
     "阿根廷",
     "比利时",
     "巴西"
    ],
-   "explanation": "澳大利亚是正确答案。"
+   "explanation": "维吉麦吐司来自澳大利亚。"
   },
   "q1hb2jvs": {
-   "prompt": "以下哪道菜来自 新西兰？",
+   "prompt": "以下哪道菜来自新西兰？",
    "options": [
-    "Pavlova",
+    "帕夫洛娃蛋糕",
     "印度香饭",
-    "Crème brûlée",
-    "Pierogi"
+    "焦糖布丁",
+    "波兰饺子"
    ],
-   "explanation": "Pavlova是正确答案。"
+   "explanation": "帕夫洛娃蛋糕与新西兰密切相关。"
   },
   "q188jw8w": {
-   "prompt": "布里（Brie）属于哪类食物？",
+   "prompt": "布里奶酪属于哪类食物？",
    "options": [
     "奶酪",
     "面包",
     "香肠",
     "葡萄酒"
    ],
-   "explanation": "法国软质奶酪。"
+   "explanation": "布里是法国软质奶酪。"
   },
   "q1m69oqx": {
    "prompt": "哪道意大利甜点的名字意为“把我提起来”？",
@@ -703,14 +703,14 @@
    "explanation": "用咖啡浸渍的手指饼干做成。"
   },
   "q67d7ot": {
-   "prompt": "以下哪道菜来自 Georgia？",
+   "prompt": "以下哪道菜来自格鲁吉亚？",
    "options": [
-    "Khachapuri",
-    "Mole poblano",
+    "奶酪船面包",
+    "普埃布拉莫雷酱",
     "腌生鱼片",
-    "Couscous"
+    "库斯库斯"
    ],
-   "explanation": "Khachapuri是正确答案。"
+   "explanation": "奶酪船面包是格鲁吉亚菜。"
   },
   "q1bxuynp": {
    "prompt": "鳄梨酱的主要原料是什么？",
@@ -730,47 +730,47 @@
     "埃塞俄比亚",
     "美国"
    ],
-   "explanation": "越南是正确答案。"
+   "explanation": "Bánh mì来自越南。"
   },
   "q1f18sga": {
-   "prompt": "以下哪道菜来自 马来西亚？",
+   "prompt": "以下哪道菜来自马来西亚？",
    "options": [
-    "Laksa",
-    "Feijoada",
-    "芝士火鍋",
-    "Enchiladas"
+    "叻沙",
+    "巴西黑豆炖肉",
+    "芝士火锅",
+    "墨西哥玉米卷"
    ],
-   "explanation": "Laksa是正确答案。"
+   "explanation": "叻沙是马来西亚菜。"
   },
   "q1dldho8": {
    "prompt": "以下哪道菜来自 中国？",
    "options": [
     "北京烤鸭",
     "鹰嘴豆泥",
-    "Waffles (Brussels)",
+    "华夫饼（布鲁塞尔）",
     "Crème brûlée"
    ],
-   "explanation": "北京烤鸭是正确答案。"
+   "explanation": "北京烤鸭来自中国。"
   },
   "q1pnzyr1": {
-   "prompt": "Asado来自哪个国家？",
+   "prompt": "阿根廷烤肉来自哪个国家？",
    "options": [
     "阿根廷",
     "瑞典",
     "日本",
     "新西兰"
    ],
-   "explanation": "阿根廷是正确答案。"
+   "explanation": "阿根廷烤肉来自阿根廷。"
   },
   "q1yhb81y": {
-   "prompt": "Plov来自哪个国家？",
+   "prompt": "中亚抓饭来自哪个国家？",
    "options": [
-    "Uzbekistan",
+    "乌兹别克斯坦",
     "比利时",
     "瑞典",
     "德国"
    ],
-   "explanation": "Uzbekistan是正确答案。"
+   "explanation": "中亚抓饭来自乌兹别克斯坦。"
   },
   "q1p2arku": {
    "prompt": "番石榴酱通常用什么水果制作？",
@@ -783,34 +783,34 @@
    "explanation": "名字里就有答案！"
   },
   "qi21mlj": {
-   "prompt": "以下哪道菜来自 印度尼西亚？",
+   "prompt": "以下哪道菜来自印度尼西亚？",
    "options": [
-    "Nasi goreng",
-    "Jollof rice",
-    "Smørrebrød",
-    "Gazpacho"
+    "印尼炒饭",
+    "乔洛夫饭",
+    "丹麦开面三明治",
+    "西班牙冷汤"
    ],
-   "explanation": "Nasi goreng是正确答案。"
+   "explanation": "印尼炒饭是印度尼西亚菜。"
   },
   "q1rgubkz": {
-   "prompt": "墨西哥饮料 agua de jamaica 用什么制作？",
+   "prompt": "墨西哥饮料洛神花水用什么制作？",
    "options": [
     "木槿花",
     "芒果",
     "罗望子",
     "菠萝"
    ],
-   "explanation": "冰镇木槿花茶。"
+   "explanation": "这是冰镇木槿花茶。"
   },
   "q132me0v": {
-   "prompt": "Risotto来自哪个国家？",
+   "prompt": "意大利烩饭来自哪个国家？",
    "options": [
     "意大利",
     "希腊",
     "阿根廷",
     "西班牙"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "意大利烩饭来自意大利。"
   },
   "qlgd5w8": {
    "prompt": "寿司饭通常用哪种米？",
@@ -823,44 +823,44 @@
    "explanation": "黏性较强的短粒米。"
   },
   "q16g463f": {
-   "prompt": "以下哪道菜来自 丹麦？",
+   "prompt": "以下哪道菜来自丹麦？",
    "options": [
-    "Smørrebrød",
-    "Swedish meatballs",
+    "丹麦开面三明治",
+    "瑞典肉丸",
     "拉面",
-    "Tzatziki"
+    "希腊酸奶黄瓜酱"
    ],
-   "explanation": "Smørrebrød是正确答案。"
+   "explanation": "丹麦开面三明治是丹麦菜。"
   },
   "qat4af4": {
-   "prompt": "Lasagne来自哪个国家？",
+   "prompt": "千层面来自哪个国家？",
    "options": [
     "意大利",
     "法国",
     "埃塞俄比亚",
-    "Hungary"
+    "匈牙利"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "千层面来自意大利。"
   },
   "q1thxfm6": {
-   "prompt": "Jollof rice来自哪个国家？",
+   "prompt": "乔洛夫饭来自哪个国家？",
    "options": [
     "尼日利亚",
-    "Lebanon",
+    "黎巴嫩",
     "加拿大",
     "英国"
    ],
-   "explanation": "尼日利亚是正确答案。"
+   "explanation": "乔洛夫饭来自尼日利亚。"
   },
   "q11azqvk": {
-   "prompt": "以下哪道菜来自 南非？",
+   "prompt": "以下哪道菜来自南非？",
    "options": [
-    "Bobotie",
-    "Adobo",
-    "Coq au vin",
-    "Pho"
+    "南非咖喱肉糜",
+    "阿多波",
+    "红酒炖鸡",
+    "越南河粉"
    ],
-   "explanation": "Bobotie是正确答案。"
+   "explanation": "南非咖喱肉糜是南非菜。"
   },
   "q1l8acks": {
    "prompt": "鹰嘴豆泥的主要原料是什么？",
@@ -873,24 +873,24 @@
    "explanation": "鹰嘴豆与芝麻酱捣成泥。"
   },
   "q1m8utwa": {
-   "prompt": "Feijoada来自哪个国家？",
+   "prompt": "巴西黑豆炖肉来自哪个国家？",
    "options": [
     "巴西",
     "荷兰",
     "墨西哥",
     "摩洛哥"
    ],
-   "explanation": "巴西是正确答案。"
+   "explanation": "巴西黑豆炖肉来自巴西。"
   },
   "qx8114o": {
-   "prompt": "Smørrebrød来自哪个国家？",
+   "prompt": "丹麦开面三明治来自哪个国家？",
    "options": [
     "丹麦",
     "英国",
     "泰国",
     "奥地利"
    ],
-   "explanation": "丹麦是正确答案。"
+   "explanation": "丹麦开面三明治来自丹麦。"
   },
   "q13ghszp": {
    "prompt": "传统薯条的主要原料是什么？",
@@ -903,84 +903,84 @@
    "explanation": "切成条炸制的土豆。"
   },
   "qhyzj9g": {
-   "prompt": "Adobo来自哪个国家？",
+   "prompt": "阿多波来自哪个国家？",
    "options": [
     "菲律宾",
-    "Georgia",
+    "格鲁吉亚",
     "秘鲁",
     "奥地利"
    ],
-   "explanation": "菲律宾是正确答案。"
+   "explanation": "阿多波来自菲律宾。"
   },
   "q1rcmgp5": {
-   "prompt": "Pão de queijo来自哪个国家？",
+   "prompt": "巴西奶酪面包来自哪个国家？",
    "options": [
     "巴西",
     "越南",
     "中国",
     "荷兰"
    ],
-   "explanation": "巴西是正确答案。"
+   "explanation": "巴西奶酪面包来自巴西。"
   },
   "q1ykgmme": {
-   "prompt": "西班牙大鍋飯来自哪个国家？",
+   "prompt": "西班牙海鲜饭来自哪个国家？",
    "options": [
     "西班牙",
     "希腊",
     "奥地利",
     "牙买加"
    ],
-   "explanation": "西班牙是正确答案。"
+   "explanation": "西班牙海鲜饭来自西班牙。"
   },
   "q1e7wqda": {
-   "prompt": "Sauerkraut来自哪个国家？",
+   "prompt": "德国酸菜来自哪个国家？",
    "options": [
     "德国",
     "阿根廷",
-    "Uzbekistan",
+    "乌兹别克斯坦",
     "泰国"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "德国酸菜来自德国。"
   },
   "q1xs0zyj": {
-   "prompt": "Khachapuri来自哪个国家？",
+   "prompt": "奶酪船面包来自哪个国家？",
    "options": [
-    "Georgia",
+    "格鲁吉亚",
     "法国",
     "希腊",
     "土耳其"
    ],
-   "explanation": "Georgia是正确答案。"
+   "explanation": "奶酪船面包来自格鲁吉亚。"
   },
   "q1tkmv0f": {
-   "prompt": "Pizza Margherita来自哪个国家？",
+   "prompt": "玛格丽特披萨来自哪个国家？",
    "options": [
     "意大利",
     "乌克兰",
     "印度",
     "西班牙"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "玛格丽特披萨来自意大利。"
   },
   "qvtliaj": {
-   "prompt": "Baklava来自哪个国家？",
+   "prompt": "果仁蜜饼来自哪个国家？",
    "options": [
     "土耳其",
     "瑞典",
     "巴西",
     "瑞士"
    ],
-   "explanation": "土耳其是正确答案。"
+   "explanation": "果仁蜜饼来自土耳其。"
   },
   "q1jla9u3": {
-   "prompt": "Mole poblano来自哪个国家？",
+   "prompt": "普埃布拉莫雷酱来自哪个国家？",
    "options": [
     "墨西哥",
     "比利时",
     "韩国",
     "菲律宾"
    ],
-   "explanation": "墨西哥是正确答案。"
+   "explanation": "普埃布拉莫雷酱来自墨西哥。"
   },
   "q19ioikx": {
    "prompt": "提拉米苏来自哪个国家？",
@@ -990,50 +990,50 @@
     "瑞典",
     "牙买加"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "提拉米苏来自意大利。"
   },
   "qri006e": {
-   "prompt": "Clam chowder来自哪个国家？",
+   "prompt": "蛤蜊浓汤来自哪个国家？",
    "options": [
     "美国",
     "巴西",
     "埃塞俄比亚",
-    "Uzbekistan"
+    "乌兹别克斯坦"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "蛤蜊浓汤来自美国。"
   },
   "q9p9ncg": {
-   "prompt": "Ganges river流经哪个大洲？",
+   "prompt": "恒河流经哪个大洲？",
    "options": [
     "亚洲",
     "南美洲",
     "欧洲",
     "大洋洲"
    ],
-   "explanation": "The Ganges位于亚洲。"
+   "explanation": "恒河位于亚洲。"
   },
   "q1d29rf8": {
-   "prompt": "Mekong river流经哪个大洲？",
+   "prompt": "湄公河流经哪个大洲？",
    "options": [
     "亚洲",
     "北美洲",
     "南美洲",
     "欧洲"
    ],
-   "explanation": "The Mekong位于亚洲。"
+   "explanation": "湄公河位于亚洲。"
   },
   "q152hzar": {
-   "prompt": "Somalia在哪个大洲？",
+   "prompt": "索马里在哪个大洲？",
    "options": [
     "非洲",
     "欧洲",
     "大洋洲",
     "亚洲"
    ],
-   "explanation": "Somalia位于非洲。"
+   "explanation": "索马里位于非洲。"
   },
   "qie80ev": {
-   "prompt": "哪座城市被称为“大苹果”（Big Apple）？",
+   "prompt": "哪座城市被称为“大苹果”？",
    "options": [
     "纽约",
     "洛杉矶",
@@ -1043,54 +1043,54 @@
    "explanation": "这个昵称在20世纪20年代流行开来。"
   },
   "qqk5pz2": {
-   "prompt": "Senegal的首都是哪里？",
+   "prompt": "塞内加尔的首都是哪里？",
    "options": [
-    "Dakar",
-    "Kigali",
-    "Algiers",
-    "Abuja"
+    "达喀尔",
+    "基加利",
+    "阿尔及尔",
+    "阿布贾"
    ],
-   "explanation": "Dakar是Senegal的首都。"
+   "explanation": "达喀尔是塞内加尔的首都。"
   },
   "q15ub51q": {
-   "prompt": "Samoa在哪个大洲？",
+   "prompt": "萨摩亚在哪个大洲？",
    "options": [
     "大洋洲",
     "北美洲",
     "亚洲",
     "欧洲"
    ],
-   "explanation": "Samoa位于大洋洲。"
+   "explanation": "萨摩亚位于大洋洲。"
   },
   "qweutef": {
    "prompt": "丹麦的首都是哪里？",
    "options": [
-    "Copenhagen",
-    "Riga",
-    "Stockholm",
-    "Sarajevo"
+    "哥本哈根",
+    "里加",
+    "斯德哥尔摩",
+    "萨拉热窝"
    ],
-   "explanation": "Copenhagen是丹麦的首都。"
+   "explanation": "哥本哈根是丹麦的首都。"
   },
   "q1sy6efv": {
    "prompt": "摩洛哥的首都是哪里？",
    "options": [
-    "Rabat",
-    "Maputo",
-    "Algiers",
-    "Nairobi"
+    "拉巴特",
+    "马普托",
+    "阿尔及尔",
+    "内罗毕"
    ],
-   "explanation": "Rabat是摩洛哥的首都。"
+   "explanation": "拉巴特是摩洛哥的首都。"
   },
   "q1yhcov1": {
-   "prompt": "Syria的首都是哪里？",
+   "prompt": "叙利亚的首都是哪里？",
    "options": [
-    "Damascus",
-    "Islamabad",
-    "New Delhi",
+    "大马士革",
+    "伊斯兰堡",
+    "新德里",
     "首尔"
    ],
-   "explanation": "Damascus是Syria的首都。"
+   "explanation": "大马士革是叙利亚的首都。"
   },
   "q6uefgp": {
    "prompt": "肯尼亚在哪个大洲？",
@@ -1113,104 +1113,104 @@
    "explanation": "朝鲜位于亚洲。"
   },
   "q1rv74h5": {
-   "prompt": "Malé是哪个国家的首都？",
+   "prompt": "马累是哪个国家的首都？",
    "options": [
-    "Maldives",
+    "马尔代夫",
     "日本",
-    "Lebanon",
+    "黎巴嫩",
     "阿富汗"
    ],
-   "explanation": "Malé是Maldives的首都。"
+   "explanation": "马累是马尔代夫的首都。"
   },
   "q15t8vik": {
    "prompt": "希腊的首都是哪里？",
    "options": [
     "雅典",
-    "Oslo",
+    "奥斯陆",
     "罗马",
-    "Budapest"
+    "布达佩斯"
    ],
    "explanation": "雅典是希腊的首都。"
   },
   "q1cfxp2g": {
-   "prompt": "Loire river流经哪个大洲？",
+   "prompt": "卢瓦尔河流经哪个大洲？",
    "options": [
     "欧洲",
     "大洋洲",
     "亚洲",
     "南美洲"
    ],
-   "explanation": "The Loire位于欧洲。"
+   "explanation": "卢瓦尔河位于欧洲。"
   },
   "qjvb8jf": {
-   "prompt": "Dominican Republic的首都是哪里？",
+   "prompt": "多米尼加共和国的首都是哪里？",
    "options": [
-    "Santo Domingo",
-    "Ottawa",
-    "Kingston",
-    "Nassau"
+    "圣多明各",
+    "渥太华",
+    "金斯敦",
+    "拿骚"
    ],
-   "explanation": "Santo Domingo是Dominican Republic的首都。"
+   "explanation": "圣多明各是多米尼加共和国的首都。"
   },
   "qkgtyvw": {
-   "prompt": "Copenhagen是哪个国家的首都？",
+   "prompt": "哥本哈根是哪个国家的首都？",
    "options": [
     "丹麦",
     "比利时",
     "西班牙",
     "意大利"
    ],
-   "explanation": "Copenhagen是丹麦的首都。"
+   "explanation": "哥本哈根是丹麦的首都。"
   },
   "qpky4u1": {
-   "prompt": "Baghdad是哪个国家的首都？",
+   "prompt": "巴格达是哪个国家的首都？",
    "options": [
     "伊拉克",
-    "United Arab Emirates",
+    "阿拉伯联合酋长国",
     "沙特阿拉伯",
-    "Laos"
+    "老挝"
    ],
-   "explanation": "Baghdad是伊拉克的首都。"
+   "explanation": "巴格达是伊拉克的首都。"
   },
   "q172lfhd": {
-   "prompt": "Serbia的首都是哪里？",
+   "prompt": "塞尔维亚的首都是哪里？",
    "options": [
-    "Belgrade",
-    "Dublin",
+    "贝尔格莱德",
+    "都柏林",
     "柏林",
-    "Tallinn"
+    "塔林"
    ],
-   "explanation": "Belgrade是Serbia的首都。"
+   "explanation": "贝尔格莱德是塞尔维亚的首都。"
   },
   "q1sexerp": {
-   "prompt": "Yangtze river流经哪个大洲？",
+   "prompt": "长江流经哪个大洲？",
    "options": [
     "亚洲",
     "大洋洲",
     "南美洲",
     "非洲"
    ],
-   "explanation": "The Yangtze位于亚洲。"
+   "explanation": "长江位于亚洲。"
   },
   "q1oqkcqe": {
-   "prompt": "Venezuela的首都是哪里？",
+   "prompt": "委内瑞拉的首都是哪里？",
    "options": [
-    "Caracas",
-    "Lima",
-    "Bogotá",
-    "Paramaribo"
+    "加拉加斯",
+    "利马",
+    "波哥大",
+    "帕拉马里博"
    ],
-   "explanation": "Caracas是Venezuela的首都。"
+   "explanation": "加拉加斯是委内瑞拉的首都。"
   },
   "qplzfou": {
-   "prompt": "Bulgaria的首都是哪里？",
+   "prompt": "保加利亚的首都是哪里？",
    "options": [
-    "Sofia",
-    "Riga",
-    "Ljubljana",
+    "索非亚",
+    "里加",
+    "卢布尔雅那",
     "巴黎"
    ],
-   "explanation": "Sofia是Bulgaria的首都。"
+   "explanation": "索非亚是保加利亚的首都。"
   },
   "qf0ks9m": {
    "prompt": "美国在哪个大洲？",
@@ -1225,52 +1225,52 @@
   "q14o3kzz": {
    "prompt": "伊朗的首都是哪里？",
    "options": [
-    "Tehran",
-    "Beirut",
-    "Phnom Penh",
-    "Dhaka"
+    "德黑兰",
+    "贝鲁特",
+    "金边",
+    "达卡"
    ],
-   "explanation": "Tehran是伊朗的首都。"
+   "explanation": "德黑兰是伊朗的首都。"
   },
   "qmm01jv": {
-   "prompt": "Kigali是哪个国家的首都？",
+   "prompt": "基加利是哪个国家的首都？",
    "options": [
-    "Rwanda",
+    "卢旺达",
     "埃塞俄比亚",
-    "Zambia",
-    "Cameroon"
+    "赞比亚",
+    "喀麦隆"
    ],
-   "explanation": "Kigali是Rwanda的首都。"
+   "explanation": "基加利是卢旺达的首都。"
   },
   "qn4fvsg": {
    "prompt": "东京是哪个国家的首都？",
    "options": [
     "日本",
     "沙特阿拉伯",
-    "Mongolia",
+    "蒙古",
     "阿富汗"
    ],
    "explanation": "东京是日本的首都。"
   },
   "qi72tak": {
-   "prompt": "Croatia在哪个大洲？",
+   "prompt": "克罗地亚在哪个大洲？",
    "options": [
     "欧洲",
     "北美洲",
     "南美洲",
     "非洲"
    ],
-   "explanation": "Croatia位于欧洲。"
+   "explanation": "克罗地亚位于欧洲。"
   },
   "q168owdw": {
-   "prompt": "Namibia在哪个大洲？",
+   "prompt": "纳米比亚在哪个大洲？",
    "options": [
     "非洲",
     "北美洲",
     "欧洲",
     "南美洲"
    ],
-   "explanation": "Namibia位于非洲。"
+   "explanation": "纳米比亚位于非洲。"
   },
   "q1ffpjbt": {
    "prompt": "英国在哪个大洲？",
@@ -1283,34 +1283,34 @@
    "explanation": "英国位于欧洲。"
   },
   "q19xp36b": {
-   "prompt": "Kyiv是哪个国家的首都？",
+   "prompt": "基辅是哪个国家的首都？",
    "options": [
     "乌克兰",
-    "Serbia",
-    "Albania",
-    "Bosnia and Herzegovina"
+    "塞尔维亚",
+    "阿尔巴尼亚",
+    "波斯尼亚和黑塞哥维那"
    ],
-   "explanation": "Kyiv是乌克兰的首都。"
+   "explanation": "基辅是乌克兰的首都。"
   },
   "q1w10t80": {
-   "prompt": "Malta的首都是哪里？",
+   "prompt": "马耳他的首都是哪里？",
    "options": [
-    "Valletta",
-    "Bratislava",
-    "Bern",
-    "Bucharest"
+    "瓦莱塔",
+    "布拉迪斯拉发",
+    "伯尔尼",
+    "布加勒斯特"
    ],
-   "explanation": "Valletta是Malta的首都。"
+   "explanation": "瓦莱塔是马耳他的首都。"
   },
   "qe4jeah": {
-   "prompt": "Seine river流经哪个大洲？",
+   "prompt": "塞纳河流经哪个大洲？",
    "options": [
     "欧洲",
     "南美洲",
     "大洋洲",
     "非洲"
    ],
-   "explanation": "The Seine位于欧洲。"
+   "explanation": "塞纳河位于欧洲。"
   },
   "qzdbzjw": {
    "prompt": "世界上面积最大的湖泊是哪一个？",
@@ -1335,32 +1335,32 @@
   "qc6bbpa": {
    "prompt": "美国的首都是哪里？",
    "options": [
-    "Washington, D.C.",
-    "Kingston",
-    "Havana",
-    "Mexico City"
+    "华盛顿哥伦比亚特区",
+    "金斯敦",
+    "哈瓦那",
+    "墨西哥城"
    ],
-   "explanation": "Washington, D.C.是美国的首都。"
+   "explanation": "华盛顿哥伦比亚特区是美国的首都。"
   },
   "qv4jwud": {
    "prompt": "秘鲁的首都是哪里？",
    "options": [
-    "Lima",
-    "Buenos Aires",
-    "Georgetown",
-    "Quito"
+    "利马",
+    "布宜诺斯艾利斯",
+    "乔治敦",
+    "基多"
    ],
-   "explanation": "Lima是秘鲁的首都。"
+   "explanation": "利马是秘鲁的首都。"
   },
   "q1o69iqa": {
-   "prompt": "Algeria在哪个大洲？",
+   "prompt": "阿尔及利亚在哪个大洲？",
    "options": [
     "非洲",
     "亚洲",
     "大洋洲",
     "南美洲"
    ],
-   "explanation": "Algeria位于非洲。"
+   "explanation": "阿尔及利亚位于非洲。"
   },
   "q1jvm5ni": {
    "prompt": "韩国在哪个大洲？",
@@ -1373,24 +1373,24 @@
    "explanation": "韩国位于亚洲。"
   },
   "q115vrgu": {
-   "prompt": "Zimbabwe的首都是哪里？",
+   "prompt": "津巴布韦的首都是哪里？",
    "options": [
-    "Harare",
-    "Kinshasa",
-    "Tripoli",
-    "Abuja"
+    "哈拉雷",
+    "金沙萨",
+    "的黎波里",
+    "阿布贾"
    ],
-   "explanation": "Harare是Zimbabwe的首都。"
+   "explanation": "哈拉雷是津巴布韦的首都。"
   },
   "q1ccys1l": {
-   "prompt": "Belarus的首都是哪里？",
+   "prompt": "白俄罗斯的首都是哪里？",
    "options": [
-    "Minsk",
-    "Prague",
-    "Stockholm",
-    "Bucharest"
+    "明斯克",
+    "布拉格",
+    "斯德哥尔摩",
+    "布加勒斯特"
    ],
-   "explanation": "Minsk是Belarus的首都。"
+   "explanation": "明斯克是白俄罗斯的首都。"
   },
   "qt1s5b8": {
    "prompt": "威尼斯以运河闻名。它在哪个国家？",
@@ -1405,52 +1405,52 @@
   "q1r3k3a": {
    "prompt": "尼日利亚的首都是哪里？",
    "options": [
-    "Abuja",
-    "Kigali",
-    "Dodoma",
-    "Dakar"
+    "阿布贾",
+    "基加利",
+    "多多马",
+    "达喀尔"
    ],
-   "explanation": "Abuja是尼日利亚的首都。"
+   "explanation": "阿布贾是尼日利亚的首都。"
   },
   "q1ywxkyy": {
    "prompt": "缅甸的首都是哪里？",
    "options": [
-    "Naypyidaw",
-    "Riyadh",
-    "Hanoi",
+    "内比都",
+    "利雅得",
+    "河内",
     "首尔"
    ],
-   "explanation": "Naypyidaw是缅甸的首都。"
+   "explanation": "内比都是缅甸的首都。"
   },
   "q3xe4oe": {
    "prompt": "俄罗斯的首都是哪里？",
    "options": [
     "莫斯科",
-    "Baku",
-    "Yerevan",
-    "Tbilisi"
+    "巴库",
+    "埃里温",
+    "第比利斯"
    ],
    "explanation": "莫斯科是俄罗斯的首都。"
   },
   "q1bkhe1h": {
-   "prompt": "Kathmandu是哪个国家的首都？",
+   "prompt": "加德满都是哪个国家的首都？",
    "options": [
     "尼泊尔",
-    "Lebanon",
+    "黎巴嫩",
     "柬埔寨",
     "巴基斯坦"
    ],
-   "explanation": "Kathmandu是尼泊尔的首都。"
+   "explanation": "加德满都是尼泊尔的首都。"
   },
   "q1f593pp": {
-   "prompt": "Uzbekistan的首都是哪里？",
+   "prompt": "乌兹别克斯坦的首都是哪里？",
    "options": [
-    "Tashkent",
-    "Doha",
-    "Hanoi",
-    "Phnom Penh"
+    "塔什干",
+    "多哈",
+    "河内",
+    "金边"
    ],
-   "explanation": "Tashkent是Uzbekistan的首都。"
+   "explanation": "塔什干是乌兹别克斯坦的首都。"
   },
   "qyr27ek": {
    "prompt": "德国在哪个大洲？",
@@ -1463,24 +1463,24 @@
    "explanation": "德国位于欧洲。"
   },
   "qbrr6v7": {
-   "prompt": "Harare是哪个国家的首都？",
+   "prompt": "哈拉雷是哪个国家的首都？",
    "options": [
-    "Zimbabwe",
-    "Cameroon",
-    "Algeria",
-    "Tanzania"
+    "津巴布韦",
+    "喀麦隆",
+    "阿尔及利亚",
+    "坦桑尼亚"
    ],
-   "explanation": "Harare是Zimbabwe的首都。"
+   "explanation": "哈拉雷是津巴布韦的首都。"
   },
   "qgyna9z": {
-   "prompt": "Slovakia在哪个大洲？",
+   "prompt": "斯洛伐克在哪个大洲？",
    "options": [
     "欧洲",
     "大洋洲",
     "非洲",
     "亚洲"
    ],
-   "explanation": "Slovakia位于欧洲。"
+   "explanation": "斯洛伐克位于欧洲。"
   },
   "q1szaiv4": {
    "prompt": "希腊在哪个大洲？",
@@ -1513,24 +1513,24 @@
    "explanation": "非洲、南极洲、亚洲、欧洲、北美洲、大洋洲和南美洲。"
   },
   "q1mjgey7": {
-   "prompt": "Uruguay使用什么货币？",
+   "prompt": "乌拉圭使用什么货币？",
    "options": [
-    "Uruguayan peso",
-    "Paraguayan guaraní",
-    "Surinamese dollar",
-    "Argentine peso"
+    "乌拉圭比索",
+    "巴拉圭瓜拉尼",
+    "苏里南元",
+    "阿根廷比索"
    ],
-   "explanation": "Uruguay使用Uruguayan peso。"
+   "explanation": "乌拉圭使用乌拉圭比索。"
   },
   "q1xbw02y": {
-   "prompt": "Costa Rica使用什么货币？",
+   "prompt": "哥斯达黎加使用什么货币？",
    "options": [
-    "Costa Rican colón",
-    "Canadian dollar",
-    "Cuban peso",
-    "Mexican peso"
+    "哥斯达黎加科朗",
+    "加拿大元",
+    "古巴比索",
+    "墨西哥比索"
    ],
-   "explanation": "Costa Rica使用Costa Rican colón。"
+   "explanation": "哥斯达黎加使用哥斯达黎加科朗。"
   },
   "q17ajb6e": {
    "prompt": "六边形有几条边？",
@@ -1540,7 +1540,7 @@
     "7",
     "8"
    ],
-   "explanation": "Hex 意为六。"
+   "explanation": "“六”对应六条边。"
   },
   "q10hjkum": {
    "prompt": "99 用罗马数字怎么写？",
@@ -1550,17 +1550,17 @@
     "XCVIII",
     "XLIX"
    ],
-   "explanation": "XCIX是正确答案。"
+   "explanation": "99写作XCIX。"
   },
   "q1imeaj1": {
-   "prompt": "Slovakia使用什么货币？",
+   "prompt": "斯洛伐克使用什么货币？",
    "options": [
-    "Euro",
-    "Macedonian denar",
-    "Ukrainian hryvnia",
-    "Swedish krona"
+    "欧元",
+    "马其顿第纳尔",
+    "乌克兰格里夫纳",
+    "瑞典克朗"
    ],
-   "explanation": "Slovakia使用Euro。"
+   "explanation": "斯洛伐克使用欧元。"
   },
   "qnyxc66": {
    "prompt": "罗马数字 IX 是多少？",
@@ -1573,14 +1573,14 @@
    "explanation": "9是正确写法。"
   },
   "q148efxi": {
-   "prompt": "Iraqi dinar是哪个国家的货币？",
+   "prompt": "伊拉克第纳尔是哪个国家的货币？",
    "options": [
     "伊拉克",
-    "Lebanon",
+    "黎巴嫩",
     "印度",
     "越南"
    ],
-   "explanation": "伊拉克使用Iraqi dinar。"
+   "explanation": "伊拉克使用伊拉克第纳尔。"
   },
   "qbrfcwj": {
    "prompt": "500 用罗马数字怎么写？",
@@ -1590,37 +1590,37 @@
     "DC",
     "CD"
    ],
-   "explanation": "D是正确答案。"
+   "explanation": "500写作D。"
   },
   "q1qsieuo": {
-   "prompt": "Danish krone是哪个国家的货币？",
+   "prompt": "丹麦克朗是哪个国家的货币？",
    "options": [
     "丹麦",
-    "Belarus",
+    "白俄罗斯",
     "爱尔兰",
-    "Malta"
+    "马耳他"
    ],
-   "explanation": "丹麦使用Danish krone。"
+   "explanation": "丹麦使用丹麦克朗。"
   },
   "qsra3nc": {
    "prompt": "瑞士使用什么货币？",
    "options": [
-    "Swiss franc",
-    "Convertible mark",
-    "Belarusian ruble",
-    "Pound sterling"
+    "瑞士法郎",
+    "可兑换马克",
+    "白俄罗斯卢布",
+    "英镑"
    ],
-   "explanation": "瑞士使用Swiss franc。"
+   "explanation": "瑞士使用瑞士法郎。"
   },
   "q14yghkj": {
-   "prompt": "Uzbekistan使用什么货币？",
+   "prompt": "乌兹别克斯坦使用什么货币？",
    "options": [
-    "Uzbekistani som",
-    "Burmese kyat",
-    "South Korean won",
-    "Renminbi (yuan)"
+    "乌兹别克斯坦苏姆",
+    "缅甸元",
+    "韩元",
+    "人民币（元）"
    ],
-   "explanation": "Uzbekistan使用Uzbekistani som。"
+   "explanation": "乌兹别克斯坦使用乌兹别克斯坦苏姆。"
   },
   "q1em4wud": {
    "prompt": "太阳系中最大的行星是哪一颗？",
@@ -1640,57 +1640,57 @@
     "XXXIX",
     "XXXIV"
    ],
-   "explanation": "XXIX是正确答案。"
+   "explanation": "29写作XXIX。"
   },
   "qdhd688": {
-   "prompt": "Maldivian rufiyaa是哪个国家的货币？",
+   "prompt": "马尔代夫拉菲亚是哪个国家的货币？",
    "options": [
-    "Maldives",
+    "马尔代夫",
     "泰国",
-    "Laos",
+    "老挝",
     "马来西亚"
    ],
-   "explanation": "Maldives使用Maldivian rufiyaa。"
+   "explanation": "马尔代夫使用马尔代夫拉菲亚。"
   },
   "qke83o3": {
    "prompt": "日本使用什么货币？",
    "options": [
-    "Japanese yen",
-    "Burmese kyat",
-    "Lebanese pound",
-    "South Korean won"
+    "日元",
+    "缅甸元",
+    "黎巴嫩镑",
+    "韩元"
    ],
-   "explanation": "日本使用Japanese yen。"
+   "explanation": "日本使用日元。"
   },
   "q1rrjnxk": {
-   "prompt": "Nigerian naira是哪个国家的货币？",
+   "prompt": "尼日利亚奈拉是哪个国家的货币？",
    "options": [
     "尼日利亚",
-    "Mozambique",
-    "Libya",
-    "Tunisia"
+    "莫桑比克",
+    "利比亚",
+    "突尼斯"
    ],
-   "explanation": "尼日利亚使用Nigerian naira。"
+   "explanation": "尼日利亚使用尼日利亚奈拉。"
   },
   "q179uqdm": {
-   "prompt": "Nicaragua使用什么货币？",
+   "prompt": "尼加拉瓜使用什么货币？",
    "options": [
-    "Nicaraguan córdoba",
-    "Trinidad and Tobago dollar",
-    "Cuban peso",
-    "Bahamian dollar"
+    "尼加拉瓜科多巴",
+    "特立尼达和多巴哥元",
+    "古巴比索",
+    "巴哈马元"
    ],
-   "explanation": "Nicaragua使用Nicaraguan córdoba。"
+   "explanation": "尼加拉瓜使用尼加拉瓜科多巴。"
   },
   "q7gq9mg": {
    "prompt": "希腊使用什么货币？",
    "options": [
-    "Euro",
-    "Ukrainian hryvnia",
-    "Belarusian ruble",
-    "Danish krone"
+    "欧元",
+    "乌克兰格里夫纳",
+    "白俄罗斯卢布",
+    "丹麦克朗"
    ],
-   "explanation": "希腊使用Euro。"
+   "explanation": "希腊使用欧元。"
   },
   "qbaqc9r": {
    "prompt": "一盘棋开始时棋盘上有多少颗棋子？",
@@ -1715,32 +1715,32 @@
   "q7l7ap2": {
    "prompt": "哪艘著名轮船在1912年首航时沉没？",
    "options": [
-    "Titanic",
-    "Lusitania",
-    "Queen Mary",
-    "Mayflower"
+    "泰坦尼克号",
+    "卢西塔尼亚号",
+    "玛丽女王号",
+    "五月花号"
    ],
-   "explanation": "RMS Titanic 在北大西洋撞上冰山。"
+   "explanation": "泰坦尼克号在北大西洋撞上冰山。"
   },
   "q1w0gcv7": {
    "prompt": "荷兰使用什么货币？",
    "options": [
-    "Euro",
-    "Macedonian denar",
-    "Czech koruna",
-    "Moldovan leu"
+    "欧元",
+    "马其顿第纳尔",
+    "捷克克朗",
+    "摩尔多瓦列伊"
    ],
-   "explanation": "荷兰使用Euro。"
+   "explanation": "荷兰使用欧元。"
   },
   "q1lu42a2": {
-   "prompt": "Bosnia and Herzegovina使用什么货币？",
+   "prompt": "波斯尼亚和黑塞哥维那使用什么货币？",
    "options": [
-    "Convertible mark",
-    "Hungarian forint",
-    "Icelandic króna",
-    "Moldovan leu"
+    "可兑换马克",
+    "匈牙利福林",
+    "冰岛克朗",
+    "摩尔多瓦列伊"
    ],
-   "explanation": "Bosnia and Herzegovina使用Convertible mark。"
+   "explanation": "波斯尼亚和黑塞哥维那使用可兑换马克。"
   },
   "q13a4k6s": {
    "prompt": "一公斤羽毛和一公斤石头，哪个更重？",
@@ -1763,24 +1763,24 @@
    "explanation": "64是正确写法。"
   },
   "q1o7ir4u": {
-   "prompt": "Algeria使用什么货币？",
+   "prompt": "阿尔及利亚使用什么货币？",
    "options": [
-    "Algerian dinar",
-    "Ethiopian birr",
-    "Botswana pula",
-    "Namibian dollar"
+    "阿尔及利亚第纳尔",
+    "埃塞俄比亚比尔",
+    "博茨瓦纳普拉",
+    "纳米比亚元"
    ],
-   "explanation": "Algeria使用Algerian dinar。"
+   "explanation": "阿尔及利亚使用阿尔及利亚第纳尔。"
   },
   "q1w2gxzo": {
-   "prompt": "Mexican peso是哪个国家的货币？",
+   "prompt": "墨西哥比索是哪个国家的货币？",
    "options": [
     "墨西哥",
     "古巴",
-    "Honduras",
-    "Nicaragua"
+    "洪都拉斯",
+    "尼加拉瓜"
    ],
-   "explanation": "墨西哥使用Mexican peso。"
+   "explanation": "墨西哥使用墨西哥比索。"
   },
   "qt2azjc": {
    "prompt": "罗马数字 XLIV 是多少？",
@@ -1793,14 +1793,14 @@
    "explanation": "44是正确写法。"
   },
   "qdzjws1": {
-   "prompt": "Madagascar使用什么货币？",
+   "prompt": "马达加斯加使用什么货币？",
    "options": [
-    "Malagasy ariary",
-    "Mozambican metical",
-    "Ugandan shilling",
-    "Zambian kwacha"
+    "马达加斯加阿里亚里",
+    "莫桑比克梅蒂卡尔",
+    "乌干达先令",
+    "赞比亚克瓦查"
    ],
-   "explanation": "Madagascar使用Malagasy ariary。"
+   "explanation": "马达加斯加使用马达加斯加阿里亚里。"
   },
   "q1afvuna": {
    "prompt": "一百万里有几个零？",
@@ -1815,22 +1815,22 @@
   "q58ji40": {
    "prompt": "马来西亚使用什么货币？",
    "options": [
-    "Malaysian ringgit",
-    "Cambodian riel",
-    "Sri Lankan rupee",
-    "Burmese kyat"
+    "马来西亚林吉特",
+    "柬埔寨瑞尔",
+    "斯里兰卡卢比",
+    "缅甸元"
    ],
-   "explanation": "马来西亚使用Malaysian ringgit。"
+   "explanation": "马来西亚使用马来西亚林吉特。"
   },
   "q1gn0ixn": {
-   "prompt": "Libyan dinar是哪个国家的货币？",
+   "prompt": "利比亚第纳尔是哪个国家的货币？",
    "options": [
-    "Libya",
-    "Tanzania",
+    "利比亚",
+    "坦桑尼亚",
     "埃及",
-    "Madagascar"
+    "马达加斯加"
    ],
-   "explanation": "Libya使用Libyan dinar。"
+   "explanation": "利比亚使用利比亚第纳尔。"
   },
   "q1aegvn5": {
    "prompt": "环绕地球中部的假想线叫什么？",
@@ -1853,14 +1853,14 @@
    "explanation": "24是正确写法。"
   },
   "q11qlaln": {
-   "prompt": "Albania使用什么货币？",
+   "prompt": "阿尔巴尼亚使用什么货币？",
    "options": [
-    "Albanian lek",
-    "Czech koruna",
-    "Danish krone",
-    "Convertible mark"
+    "阿尔巴尼亚列克",
+    "捷克克朗",
+    "丹麦克朗",
+    "可兑换马克"
    ],
-   "explanation": "Albania使用Albanian lek。"
+   "explanation": "阿尔巴尼亚使用阿尔巴尼亚列克。"
   },
   "q1s4p5ee": {
    "prompt": "五边形有几条边？",
@@ -1870,17 +1870,17 @@
     "4",
     "7"
    ],
-   "explanation": "Penta 意为五。"
+   "explanation": "“五”对应五条边。"
   },
   "qi9dpa1": {
-   "prompt": "Uganda使用什么货币？",
+   "prompt": "乌干达使用什么货币？",
    "options": [
-    "Ugandan shilling",
-    "Moroccan dirham",
-    "Botswana pula",
-    "Tunisian dinar"
+    "乌干达先令",
+    "摩洛哥迪拉姆",
+    "博茨瓦纳普拉",
+    "突尼斯第纳尔"
    ],
-   "explanation": "Uganda使用Ugandan shilling。"
+   "explanation": "乌干达使用乌干达先令。"
   },
   "q1opadjg": {
    "prompt": "150 用罗马数字怎么写？",
@@ -1890,7 +1890,7 @@
     "CLX",
     "CXL"
    ],
-   "explanation": "CL是正确答案。"
+   "explanation": "150写作CL。"
   },
   "q22nbc6": {
    "prompt": "19 用罗马数字怎么写？",
@@ -1900,7 +1900,7 @@
     "IX",
     "XVIII"
    ],
-   "explanation": "XIX是正确答案。"
+   "explanation": "19写作XIX。"
   },
   "qgy1hp4": {
    "prompt": "40 用罗马数字怎么写？",
@@ -1910,7 +1910,7 @@
     "XXXIX",
     "XXX"
    ],
-   "explanation": "XL是正确答案。"
+   "explanation": "40写作XL。"
   },
   "q1eeez8p": {
    "prompt": "罗马数字 D 是多少？",
@@ -1923,14 +1923,14 @@
    "explanation": "500是正确写法。"
   },
   "qhgemx1": {
-   "prompt": "Egyptian pound是哪个国家的货币？",
+   "prompt": "埃及镑是哪个国家的货币？",
    "options": [
     "埃及",
-    "Uganda",
+    "乌干达",
     "肯尼亚",
-    "Zambia"
+    "赞比亚"
    ],
-   "explanation": "埃及使用Egyptian pound。"
+   "explanation": "埃及使用埃及镑。"
   },
   "q1l0yu9b": {
    "prompt": "50 用罗马数字怎么写？",
@@ -1940,17 +1940,17 @@
     "C",
     "XL"
    ],
-   "explanation": "L是正确答案。"
+   "explanation": "50写作L。"
   },
   "q1jpa1fd": {
-   "prompt": "Zambian kwacha是哪个国家的货币？",
+   "prompt": "赞比亚克瓦查是哪个国家的货币？",
    "options": [
-    "Zambia",
-    "Libya",
-    "Rwanda",
+    "赞比亚",
+    "利比亚",
+    "卢旺达",
     "南非"
    ],
-   "explanation": "Zambia使用Zambian kwacha。"
+   "explanation": "赞比亚使用赞比亚克瓦查。"
   },
   "qdelc65": {
    "prompt": "12 用罗马数字怎么写？",
@@ -1960,7 +1960,7 @@
     "XXII",
     "XIII"
    ],
-   "explanation": "XII是正确答案。"
+   "explanation": "12写作XII。"
   },
   "q1jj2rx7": {
    "prompt": "25 × 25 等于多少？",
@@ -1970,7 +1970,7 @@
     "674",
     "624"
    ],
-   "explanation": "625是正确答案。"
+   "explanation": "25的平方是625。"
   },
   "q1bv9jsb": {
    "prompt": "罗马数字 MM 是多少？",
@@ -1993,284 +1993,284 @@
    "explanation": "蓝和黄是原色，混合得到绿色。"
   },
   "q1wqbhzf": {
-   "prompt": "Afghan afghani是哪个国家的货币？",
+   "prompt": "阿富汗尼是哪个国家的货币？",
    "options": [
     "阿富汗",
     "柬埔寨",
     "巴基斯坦",
     "缅甸"
    ],
-   "explanation": "阿富汗使用Afghan afghani。"
+   "explanation": "阿富汗使用阿富汗尼。"
   },
   "q14lcerf": {
-   "prompt": "Queen Victoria与当今哪个国家关联最深？",
+   "prompt": "维多利亚女王与当今哪个国家关联最深？",
    "options": [
     "英国",
     "肯尼亚",
-    "Venezuela",
+    "委内瑞拉",
     "美国"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "维多利亚女王是英国历史上的著名人物。"
   },
   "qys2la1": {
-   "prompt": "以下事件发生在哪一年：The first successful Mount Everest summit (Hillary and Norgay)？",
+   "prompt": "以下事件发生在哪一年：希拉里和诺尔盖首次成功登顶珠穆朗玛峰？",
    "options": [
     "1953",
     "1943",
     "1952",
     "1948"
    ],
-   "explanation": "1953是正确答案。"
+   "explanation": "首次成功登顶珠穆朗玛峰发生在1953年。"
   },
   "qg2285z": {
-   "prompt": "以下事件发生在哪一年：The Panama Canal opened？",
+   "prompt": "以下事件发生在哪一年：巴拿马运河开通？",
    "options": [
     "1914",
     "1917",
     "1904",
     "1919"
    ],
-   "explanation": "1914是正确答案。"
+   "explanation": "巴拿马运河于1914年开通。"
   },
   "q1ckyv81": {
    "prompt": "第一位获得诺贝尔奖的女性是谁？",
    "options": [
-    "Marie Curie",
-    "Mother Teresa",
-    "Rosalind Franklin",
-    "Florence Nightingale"
+    "玛丽·居里",
+    "特蕾莎修女",
+    "罗莎琳德·富兰克林",
+    "弗洛伦斯·南丁格尔"
    ],
    "explanation": "她于1903年获得物理学奖。"
   },
   "q7adp7x": {
-   "prompt": "Vasco da Gama与当今哪个国家关联最深？",
+   "prompt": "瓦斯科·达伽马与当今哪个国家关联最深？",
    "options": [
     "葡萄牙",
     "埃及",
     "日本",
     "墨西哥"
    ],
-   "explanation": "葡萄牙是正确答案。"
+   "explanation": "瓦斯科·达伽马是葡萄牙历史上的著名人物。"
   },
   "qpy7qum": {
-   "prompt": "Robert the Bruce与当今哪个国家关联最深？",
+   "prompt": "罗伯特·布鲁斯与当今哪个国家关联最深？",
    "options": [
     "英国",
     "葡萄牙",
     "西班牙",
     "埃塞俄比亚"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "罗伯特·布鲁斯与苏格兰、英国历史密切相关。"
   },
   "q1kszvwv": {
-   "prompt": "以下事件发生在哪一年：Christopher Columbus first reached the Americas？",
+   "prompt": "以下事件发生在哪一年：克里斯托弗·哥伦布首次到达美洲？",
    "options": [
     "1492",
     "1491",
     "1512",
     "1495"
    ],
-   "explanation": "1492是正确答案。"
+   "explanation": "哥伦布于1492年首次到达美洲。"
   },
   "qixy5eb": {
-   "prompt": "Ramesses II与当今哪个国家关联最深？",
+   "prompt": "拉美西斯二世与当今哪个国家关联最深？",
    "options": [
     "埃及",
     "中国",
     "日本",
     "爱尔兰"
    ],
-   "explanation": "埃及是正确答案。"
+   "explanation": "拉美西斯二世是埃及历史上的著名人物。"
   },
   "qntzumi": {
-   "prompt": "以下事件发生在哪一年：The Great Fire of London broke out？",
+   "prompt": "以下事件发生在哪一年：伦敦大火爆发？",
    "options": [
     "1666",
     "1669",
     "1676",
     "1646"
    ],
-   "explanation": "1666是正确答案。"
+   "explanation": "伦敦大火爆发于1666年。"
   },
   "q145eg6q": {
-   "prompt": "Winston Churchill与当今哪个国家关联最深？",
+   "prompt": "温斯顿·丘吉尔与当今哪个国家关联最深？",
    "options": [
     "英国",
     "秘鲁",
     "墨西哥",
     "土耳其"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "温斯顿·丘吉尔是英国历史上的著名人物。"
   },
   "q46j3jc": {
-   "prompt": "Florence Nightingale与当今哪个国家关联最深？",
+   "prompt": "弗洛伦斯·南丁格尔与当今哪个国家关联最深？",
    "options": [
     "英国",
     "印度",
     "爱尔兰",
     "西班牙"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "弗洛伦斯·南丁格尔是英国历史上的著名人物。"
   },
   "q96y4v1": {
-   "prompt": "与当今 Ghana 关联最深的历史人物是谁？",
+   "prompt": "与当今加纳关联最深的历史人物是谁？",
    "options": [
-    "Kwame Nkrumah",
-    "Akbar",
-    "Genghis Khan",
-    "Nelson Mandela"
+    "夸梅·恩克鲁玛",
+    "阿克巴",
+    "成吉思汗",
+    "纳尔逊·曼德拉"
    ],
-   "explanation": "Kwame Nkrumah是正确答案。"
+   "explanation": "夸梅·恩克鲁玛是加纳历史上的著名人物。"
   },
   "q5cwxqz": {
    "prompt": "谁发明了欧洲第一部实用印刷机？",
    "options": [
-    "Johannes Gutenberg",
-    "William Caxton",
-    "Leonardo da Vinci",
-    "Benjamin Franklin"
+    "约翰内斯·古腾堡",
+    "威廉·卡克斯顿",
+    "达芬奇",
+    "本杰明·富兰克林"
    ],
    "explanation": "约1440年在美因茨。"
   },
   "q1nw4l57": {
-   "prompt": "以下事件发生在哪一年：Napoleon was defeated at the Battle of Waterloo？",
+   "prompt": "以下事件发生在哪一年：拿破仑在滑铁卢战役中战败？",
    "options": [
     "1815",
     "1810",
     "1818",
     "1812"
    ],
-   "explanation": "1815是正确答案。"
+   "explanation": "滑铁卢战役发生在1815年。"
   },
   "q1xfbvq3": {
-   "prompt": "以下事件发生在哪一年：The Black Death reached Europe (c.)？",
+   "prompt": "以下事件发生在哪一年：黑死病传入欧洲（约）？",
    "options": [
     "1347",
     "1367",
     "1337",
     "1357"
    ],
-   "explanation": "1347是正确答案。"
+   "explanation": "黑死病约于1347年传入欧洲。"
   },
   "qqoq2rn": {
-   "prompt": "Confucius与当今哪个国家关联最深？",
+   "prompt": "孔子与当今哪个国家关联最深？",
    "options": [
     "中国",
-    "Venezuela",
+    "委内瑞拉",
     "埃塞俄比亚",
     "阿根廷"
    ],
-   "explanation": "中国是正确答案。"
+   "explanation": "孔子是中国历史上的著名人物。"
   },
   "q1jz67iu": {
-   "prompt": "Amelia Earhart与当今哪个国家关联最深？",
+   "prompt": "阿梅莉亚·埃尔哈特与当今哪个国家关联最深？",
    "options": [
     "美国",
     "英国",
     "俄罗斯",
     "爱尔兰"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "阿梅莉亚·埃尔哈特是美国历史上的著名人物。"
   },
   "q1sawtzw": {
-   "prompt": "以下事件发生在哪一年：Gutenberg's printing press began printing the Bible (c.)？",
+   "prompt": "以下事件发生在哪一年：古腾堡印刷机开始印刷圣经（约）？",
    "options": [
     "1455",
     "1454",
     "1458",
     "1475"
    ],
-   "explanation": "1455是正确答案。"
+   "explanation": "古腾堡圣经约于1455年印成。"
   },
   "q64brxl": {
-   "prompt": "Abraham Lincoln与当今哪个国家关联最深？",
+   "prompt": "亚伯拉罕·林肯与当今哪个国家关联最深？",
    "options": [
     "美国",
     "日本",
     "阿根廷",
     "秘鲁"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "亚伯拉罕·林肯是美国历史上的著名人物。"
   },
   "qpmlzp9": {
-   "prompt": "Mustafa Kemal Atatürk与当今哪个国家关联最深？",
+   "prompt": "穆斯塔法·凯末尔·阿塔图尔克与当今哪个国家关联最深？",
    "options": [
     "土耳其",
     "秘鲁",
     "英国",
     "美国"
    ],
-   "explanation": "土耳其是正确答案。"
+   "explanation": "阿塔图尔克是土耳其历史上的著名人物。"
   },
   "qz01mwa": {
-   "prompt": "以下事件发生在哪一年：The Suez Canal opened？",
+   "prompt": "以下事件发生在哪一年：苏伊士运河开通？",
    "options": [
     "1869",
     "1889",
     "1866",
     "1864"
    ],
-   "explanation": "1869是正确答案。"
+   "explanation": "苏伊士运河于1869年开通。"
   },
   "qvisjfy": {
    "prompt": "谁绘制了西斯廷教堂的天顶画？",
    "options": [
-    "Michelangelo",
-    "Leonardo da Vinci",
-    "Raphael",
-    "Donatello"
+    "米开朗基罗",
+    "达芬奇",
+    "拉斐尔",
+    "多纳泰罗"
    ],
    "explanation": "他在1508至1512年间完成。"
   },
   "q9r4m8u": {
    "prompt": "1957年发射的第一颗人造卫星叫什么？",
    "options": [
-    "Sputnik 1",
-    "Explorer 1",
-    "Vostok 1",
-    "Apollo 1"
+    "斯普特尼克1号",
+    "探险者1号",
+    "东方1号",
+    "阿波罗1号"
    ],
    "explanation": "由苏联发射。"
   },
   "q1egk6uy": {
-   "prompt": "与当今 肯尼亚 关联最深的历史人物是谁？",
+   "prompt": "与当今肯尼亚关联最深的历史人物是谁？",
    "options": [
-    "Jomo Kenyatta",
-    "Kwame Nkrumah",
-    "Marco Polo",
-    "Montezuma II"
+    "乔莫·肯雅塔",
+    "夸梅·恩克鲁玛",
+    "马可·波罗",
+    "蒙特祖马二世"
    ],
-   "explanation": "Jomo Kenyatta是正确答案。"
+   "explanation": "乔莫·肯雅塔是肯尼亚历史上的著名人物。"
   },
   "qttt2kc": {
    "prompt": "哪位埃及女王与凯撒和马克·安东尼结盟？",
    "options": [
-    "Cleopatra",
-    "Nefertiti",
-    "Hatshepsut",
-    "Nefertari"
+    "克娄巴特拉",
+    "奈费尔提蒂",
+    "哈特谢普苏特",
+    "奈菲尔塔利"
    ],
    "explanation": "克娄巴特拉七世是托勒密王朝最后一位在位的统治者。"
   },
   "qia72ne": {
-   "prompt": "以下事件发生在哪一年：The Wall Street Crash began？",
+   "prompt": "以下事件发生在哪一年：华尔街股灾开始？",
    "options": [
     "1929",
     "1939",
     "1928",
     "1934"
    ],
-   "explanation": "1929是正确答案。"
+   "explanation": "华尔街股灾开始于1929年。"
   },
   "qk5tqnz": {
-   "prompt": "以下事件发生在哪一年：The telephone was patented by Bell？",
+   "prompt": "以下事件发生在哪一年：贝尔获得电话专利？",
    "options": [
     "1876",
     "1896",
     "1873",
     "1866"
    ],
-   "explanation": "1876是正确答案。"
+   "explanation": "贝尔于1876年获得电话专利。"
   },
   "q1fhdo4w": {
    "prompt": "哪个古代文明建造了吉萨金字塔？",
@@ -2285,142 +2285,142 @@
   "qr6pnl7": {
    "prompt": "哪位探险家率先绕非洲从海上抵达印度？",
    "options": [
-    "Vasco da Gama",
-    "Marco Polo",
-    "Ferdinand Magellan",
-    "Amerigo Vespucci"
+    "瓦斯科·达伽马",
+    "马可·波罗",
+    "斐迪南·麦哲伦",
+    "亚美利哥·韦斯普奇"
    ],
    "explanation": "他于1498年抵达卡利卡特。"
   },
   "q1sl72wj": {
-   "prompt": "以下事件发生在哪一年：Pompeii was buried by the eruption of Mount Vesuvius？",
+   "prompt": "以下事件发生在哪一年：庞贝被维苏威火山爆发掩埋？",
    "options": [
     "79",
     "100",
     "34",
     "89"
    ],
-   "explanation": "79是正确答案。"
+   "explanation": "庞贝于公元79年被掩埋。"
   },
   "qvl0xy0": {
-   "prompt": "Marco Polo与当今哪个国家关联最深？",
+   "prompt": "马可·波罗与当今哪个国家关联最深？",
    "options": [
     "意大利",
     "爱尔兰",
     "印度",
     "肯尼亚"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "马可·波罗是意大利历史上的著名人物。"
   },
   "q10yr0rt": {
    "prompt": "哪位莫卧儿皇帝建造了泰姬陵？",
    "options": [
-    "Shah Jahan",
-    "Akbar",
-    "Babur",
-    "Aurangzeb"
+    "沙贾汗",
+    "阿克巴",
+    "巴布尔",
+    "奥朗则布"
    ],
-   "explanation": "为纪念 Mumtaz Mahal 而建。"
+   "explanation": "为纪念慕塔芝·玛哈尔而建。"
   },
   "q1ev41dy": {
-   "prompt": "以下事件发生在哪一年：The Boston Tea Party took place？",
+   "prompt": "以下事件发生在哪一年：波士顿倾茶事件发生？",
    "options": [
     "1773",
     "1776",
     "1753",
     "1778"
    ],
-   "explanation": "1773是正确答案。"
+   "explanation": "波士顿倾茶事件发生在1773年。"
   },
   "qgcmr3t": {
    "prompt": "第二次世界大战大部分时间英国的首相是谁？",
    "options": [
-    "Winston Churchill",
-    "Neville Chamberlain",
-    "Clement Attlee",
-    "Anthony Eden"
+    "温斯顿·丘吉尔",
+    "内维尔·张伯伦",
+    "克莱门特·艾德礼",
+    "安东尼·艾登"
    ],
    "explanation": "丘吉尔从1940年到1945年领导英国。"
   },
   "q1y2wxu": {
-   "prompt": "以下事件发生在哪一年：The French Revolution began (storming of the Bastille)？",
+   "prompt": "以下事件发生在哪一年：法国大革命开始（攻占巴士底狱）？",
    "options": [
     "1789",
     "1794",
     "1769",
     "1792"
    ],
-   "explanation": "1789是正确答案。"
+   "explanation": "法国大革命于1789年开始。"
   },
   "q1h50bme": {
-   "prompt": "Shaka Zulu与当今哪个国家关联最深？",
+   "prompt": "恰卡·祖鲁与当今哪个国家关联最深？",
    "options": [
     "南非",
     "葡萄牙",
     "德国",
     "土耳其"
    ],
-   "explanation": "南非是正确答案。"
+   "explanation": "恰卡·祖鲁是南非历史上的著名人物。"
   },
   "q89sdm": {
-   "prompt": "Leonardo da Vinci与当今哪个国家关联最深？",
+   "prompt": "达芬奇与当今哪个国家关联最深？",
    "options": [
     "意大利",
     "肯尼亚",
     "秘鲁",
-    "Ghana"
+    "加纳"
    ],
-   "explanation": "意大利是正确答案。"
+   "explanation": "达芬奇是意大利历史上的著名人物。"
   },
   "q16j183n": {
-   "prompt": "与当今 俄罗斯 关联最深的历史人物是谁？",
+   "prompt": "与当今俄罗斯关联最深的历史人物是谁？",
    "options": [
-    "Catherine the Great",
-    "Simón Bolívar",
-    "Frida Kahlo",
-    "Shaka Zulu"
+    "叶卡捷琳娜大帝",
+    "西蒙·玻利瓦尔",
+    "弗里达·卡罗",
+    "恰卡·祖鲁"
    ],
-   "explanation": "Catherine the Great是正确答案。"
+   "explanation": "叶卡捷琳娜大帝是俄罗斯历史上的著名人物。"
   },
   "q1ha4181": {
-   "prompt": "以下事件发生在哪一年：The World Wide Web was proposed by Tim Berners-Lee？",
+   "prompt": "以下事件发生在哪一年：蒂姆·伯纳斯-李提出万维网？",
    "options": [
     "1989",
     "2009",
     "1986",
     "1979"
    ],
-   "explanation": "1989是正确答案。"
+   "explanation": "万维网于1989年被提出。"
   },
   "q1531uin": {
-   "prompt": "Frida Kahlo与当今哪个国家关联最深？",
+   "prompt": "弗里达·卡罗与当今哪个国家关联最深？",
    "options": [
     "墨西哥",
     "肯尼亚",
     "爱尔兰",
     "意大利"
    ],
-   "explanation": "墨西哥是正确答案。"
+   "explanation": "弗里达·卡罗是墨西哥历史上的著名人物。"
   },
   "q1ls36ye": {
-   "prompt": "以下事件发生在哪一年：Martin Luther King Jr. gave his \"I Have a Dream\" speech？",
+   "prompt": "以下事件发生在哪一年：马丁·路德·金发表“我有一个梦想”演讲？",
    "options": [
     "1963",
     "1962",
     "1953",
     "1943"
    ],
-   "explanation": "1963是正确答案。"
+   "explanation": "这篇演讲发表于1963年。"
   },
   "qjl2bax": {
-   "prompt": "Kwame Nkrumah与当今哪个国家关联最深？",
+   "prompt": "夸梅·恩克鲁玛与当今哪个国家关联最深？",
    "options": [
-    "Ghana",
+    "加纳",
     "中国",
     "日本",
     "埃及"
    ],
-   "explanation": "Ghana是正确答案。"
+   "explanation": "夸梅·恩克鲁玛是加纳历史上的著名人物。"
   },
   "q3trwdw": {
    "prompt": "哪道长城是为了保护中原诸国免受北方入侵而修建的？",
@@ -2433,24 +2433,24 @@
    "explanation": "历经多个朝代修建和重建。"
   },
   "q1bp8y1l": {
-   "prompt": "与当今 Venezuela 关联最深的历史人物是谁？",
+   "prompt": "与当今委内瑞拉关联最深的历史人物是谁？",
    "options": [
-    "Simón Bolívar",
-    "Napoleon Bonaparte",
-    "Amelia Earhart",
-    "Mahatma Gandhi"
+    "西蒙·玻利瓦尔",
+    "拿破仑·波拿巴",
+    "阿梅莉亚·埃尔哈特",
+    "圣雄甘地"
    ],
-   "explanation": "Simón Bolívar是正确答案。"
+   "explanation": "西蒙·玻利瓦尔是委内瑞拉历史上的著名人物。"
   },
   "q1t1dhdd": {
-   "prompt": "Tokugawa Ieyasu与当今哪个国家关联最深？",
+   "prompt": "德川家康与当今哪个国家关联最深？",
    "options": [
     "日本",
     "意大利",
-    "Ghana",
-    "Venezuela"
+    "加纳",
+    "委内瑞拉"
    ],
-   "explanation": "日本是正确答案。"
+   "explanation": "德川家康是日本历史上的著名人物。"
   },
   "q1aelpzc": {
    "prompt": "哪个文明建造了马丘比丘？",
@@ -2463,24 +2463,24 @@
    "explanation": "15世纪建于安第斯山脉。"
   },
   "q769pyy": {
-   "prompt": "以下事件发生在哪一年：The United Nations was founded？",
+   "prompt": "以下事件发生在哪一年：联合国成立？",
    "options": [
     "1945",
     "1944",
     "1948",
     "1950"
    ],
-   "explanation": "1945是正确答案。"
+   "explanation": "联合国成立于1945年。"
   },
   "q14u97i6": {
-   "prompt": "以下事件发生在哪一年：The Human Genome Project was declared complete？",
+   "prompt": "以下事件发生在哪一年：人类基因组计划宣布完成？",
    "options": [
     "2003",
     "1983",
     "2000",
     "2023"
    ],
-   "explanation": "2003是正确答案。"
+   "explanation": "人类基因组计划于2003年宣布完成。"
   },
   "qicyhai": {
    "prompt": "公元79年维苏威火山摧毁了哪座城市？",
@@ -2493,14 +2493,14 @@
    "explanation": "火山灰保存了罗马城镇庞贝。"
   },
   "q1fd2bxx": {
-   "prompt": "以下事件发生在哪一年：The Soviet Union dissolved？",
+   "prompt": "以下事件发生在哪一年：苏联解体？",
    "options": [
     "1991",
     "1994",
     "1992",
     "1988"
    ],
-   "explanation": "1991是正确答案。"
+   "explanation": "苏联于1991年解体。"
   },
   "q1c3cylb": {
    "prompt": "英语中“tooth”的复数形式是什么？",
@@ -2513,7 +2513,7 @@
    "explanation": "这是英语复数形式。"
   },
   "qnjiajr": {
-   "prompt": "哪种语言使用谚文（Hangul）书写？",
+   "prompt": "哪种语言使用谚文书写？",
    "options": [
     "韩语",
     "日语",
@@ -2525,12 +2525,12 @@
   "q16dd0pf": {
    "prompt": "“Dzień dobry”在哪门语言里表示你好？",
    "options": [
-    "Polish",
-    "Greek",
-    "Hawaiian",
-    "Swahili"
+    "波兰语",
+    "希腊语",
+    "夏威夷语",
+    "斯瓦希里语"
    ],
-   "explanation": "Polish是正确答案。"
+   "explanation": "“Dzień dobry”是波兰语问候语。"
   },
   "qsrqygv": {
    "prompt": "英语中哪个词与“happy”意思相同？",
@@ -2545,22 +2545,22 @@
   "q1miytua": {
    "prompt": "孟加拉国的主要官方语言是什么？",
    "options": [
-    "Bengali",
+    "孟加拉语",
     "意大利语",
-    "Amharic",
-    "Danish"
+    "阿姆哈拉语",
+    "丹麦语"
    ],
-   "explanation": "Bengali是孟加拉国的主要官方语言。"
+   "explanation": "孟加拉语是孟加拉国的主要官方语言。"
   },
   "q1x19s45": {
    "prompt": "“Sawubona”在哪门语言里表示你好？",
    "options": [
-    "Zulu",
-    "Vietnamese",
-    "Swahili",
+    "祖鲁语",
+    "越南语",
+    "斯瓦希里语",
     "俄语"
    ],
-   "explanation": "Zulu是正确答案。"
+   "explanation": "“Sawubona”是祖鲁语问候语。"
   },
   "qxfg1nt": {
    "prompt": "英语中哪个词与“mistake”意思相同？",
@@ -2583,44 +2583,44 @@
    "explanation": "这是英语反义词。"
   },
   "qlbkwoc": {
-   "prompt": "Latvia的主要官方语言是什么？",
+   "prompt": "拉脱维亚的主要官方语言是什么？",
    "options": [
-    "Latvian",
-    "Amharic",
+    "拉脱维亚语",
+    "阿姆哈拉语",
     "西班牙语",
-    "Bengali"
+    "孟加拉语"
    ],
-   "explanation": "Latvian是Latvia的主要官方语言。"
+   "explanation": "拉脱维亚语是拉脱维亚的主要官方语言。"
   },
   "q54kdy2": {
    "prompt": "意大利的主要官方语言是什么？",
    "options": [
     "意大利语",
-    "Icelandic",
+    "冰岛语",
     "德语",
-    "Ukrainian"
+    "乌克兰语"
    ],
    "explanation": "意大利语是意大利的主要官方语言。"
   },
   "q1vlmclg": {
-   "prompt": "Croatia的主要官方语言是什么？",
+   "prompt": "克罗地亚的主要官方语言是什么？",
    "options": [
-    "Croatian",
-    "Icelandic",
-    "Vietnamese",
-    "Serbian"
+    "克罗地亚语",
+    "冰岛语",
+    "越南语",
+    "塞尔维亚语"
    ],
-   "explanation": "Croatian是Croatia的主要官方语言。"
+   "explanation": "克罗地亚语是克罗地亚的主要官方语言。"
   },
   "q7qaq26": {
-   "prompt": "Estonia的主要官方语言是什么？",
+   "prompt": "爱沙尼亚的主要官方语言是什么？",
    "options": [
-    "Estonian",
-    "Czech",
-    "Armenian",
-    "Bulgarian"
+    "爱沙尼亚语",
+    "捷克语",
+    "亚美尼亚语",
+    "保加利亚语"
    ],
-   "explanation": "Estonian是Estonia的主要官方语言。"
+   "explanation": "爱沙尼亚语是爱沙尼亚的主要官方语言。"
   },
   "qr0em9q": {
    "prompt": "英语中哪个词与“smart”意思相同？",
@@ -2658,9 +2658,9 @@
     "葡萄牙语",
     "日语",
     "法语",
-    "Māori"
+    "毛利语"
    ],
-   "explanation": "葡萄牙语是正确答案。"
+   "explanation": "“Olá”是葡萄牙语问候语。"
   },
   "q1va5o69": {
    "prompt": "英语中哪个词与“generous”意思相同？",
@@ -2716,26 +2716,26 @@
    "prompt": "“Ciao”在哪门语言里表示你好？",
    "options": [
     "意大利语",
-    "Polish",
-    "Zulu",
-    "Swedish"
+    "波兰语",
+    "祖鲁语",
+    "瑞典语"
    ],
-   "explanation": "意大利语是正确答案。"
+   "explanation": "“Ciao”是意大利语问候语。"
   },
   "q13x2chn": {
-   "prompt": "缩写 \"i.e.\" 代表什么？",
+   "prompt": "缩写“i.e.”代表什么？",
    "options": [
-    "That is",
-    "For example",
-    "In essence",
-    "Et cetera"
+    "即；也就是",
+    "例如",
+    "本质上",
+    "等等"
    ],
-   "explanation": "That is是正确答案。"
+   "explanation": "这是拉丁语“id est”的缩写，意思是“也就是”。"
   },
   "q1qzckf0": {
    "prompt": "英语中哪个词与“ephemeral”意思相同？",
    "options": [
-    "Fleeting",
+    "短暂的",
     "Candid",
     "Praise",
     "Majority"
@@ -2743,14 +2743,14 @@
    "explanation": "这是英语同义词。"
   },
   "q1tviq1l": {
-   "prompt": "hit the sack 是什么意思？",
+   "prompt": "习语“hit the sack”是什么意思？",
    "options": [
     "上床睡觉",
     "开始打架",
     "去购物",
     "努力工作"
    ],
-   "explanation": "去睡觉。"
+   "explanation": "“hit the sack”的意思是去睡觉。"
   },
   "qsay9h9": {
    "prompt": "英语中哪个词与“strange”意思相同？",
@@ -2765,12 +2765,12 @@
   "qa9v47o": {
    "prompt": "埃塞俄比亚的主要官方语言是什么？",
    "options": [
-    "Amharic",
+    "阿姆哈拉语",
     "韩语",
-    "Malay",
+    "马来语",
     "俄语"
    ],
-   "explanation": "Amharic是埃塞俄比亚的主要官方语言。"
+   "explanation": "阿姆哈拉语是埃塞俄比亚的主要官方语言。"
   },
   "q16xv85v": {
    "prompt": "英语中哪个词与“brave”意思相同？",
@@ -2793,14 +2793,14 @@
    "explanation": "这是英语反义词。"
   },
   "q1my016n": {
-   "prompt": "Mozambique的主要官方语言是什么？",
+   "prompt": "莫桑比克的主要官方语言是什么？",
    "options": [
     "葡萄牙语",
-    "Dutch",
-    "Albanian",
-    "Norwegian"
+    "荷兰语",
+    "阿尔巴尼亚语",
+    "挪威语"
    ],
-   "explanation": "葡萄牙语是Mozambique的主要官方语言。"
+   "explanation": "葡萄牙语是莫桑比克的主要官方语言。"
   },
   "q1r1o07f": {
    "prompt": "英语中“private”的反义词是什么？",
@@ -2823,14 +2823,14 @@
    "explanation": "莎士比亚体与彼特拉克体都是十四行。"
   },
   "q10yd6sb": {
-   "prompt": "英语单词 pyjamas 来自哪种语言？",
+   "prompt": "英语单词“pyjamas”来自哪种语言？",
    "options": [
     "印地语/乌尔都语（经由波斯语）",
     "法语",
     "西班牙语",
     "阿拉伯语"
    ],
-   "explanation": "源自 pāy-jāma，指裤装。"
+   "explanation": "源自表示裤装的词，经由波斯语进入英语。"
   },
   "qx8j2m4": {
    "prompt": "英语中“asleep”的反义词是什么？",
@@ -2883,7 +2883,7 @@
    "explanation": "这是英语同义词。"
   },
   "qhfuqu2": {
-   "prompt": "英语单词 chocolate 来自哪种语言？",
+   "prompt": "英语单词“chocolate”来自哪种语言？",
    "options": [
     "纳瓦特尔语（阿兹特克）",
     "西班牙语",
@@ -2933,24 +2933,24 @@
    "explanation": "这是英语反义词。"
   },
   "q97jmbu": {
-   "prompt": "Bulgaria的主要官方语言是什么？",
+   "prompt": "保加利亚的主要官方语言是什么？",
    "options": [
-    "Bulgarian",
-    "Bengali",
-    "Croatian",
-    "Thai"
+    "保加利亚语",
+    "孟加拉语",
+    "克罗地亚语",
+    "泰语"
    ],
-   "explanation": "Bulgarian是Bulgaria的主要官方语言。"
+   "explanation": "保加利亚语是保加利亚的主要官方语言。"
   },
   "q1ddopqy": {
-   "prompt": "Lithuania的主要官方语言是什么？",
+   "prompt": "立陶宛的主要官方语言是什么？",
    "options": [
-    "Lithuanian",
+    "立陶宛语",
     "法语",
-    "Greek",
-    "Armenian"
+    "希腊语",
+    "亚美尼亚语"
    ],
-   "explanation": "Lithuanian是Lithuania的主要官方语言。"
+   "explanation": "立陶宛语是立陶宛的主要官方语言。"
   },
   "q1qhpn1n": {
    "prompt": "习语 piece of cake 是什么意思？",
@@ -2995,92 +2995,92 @@
   "q1xkd3js": {
    "prompt": "“Sawasdee”在哪门语言里表示你好？",
    "options": [
-    "Thai",
-    "Hebrew",
-    "Zulu",
-    "Dutch"
+    "泰语",
+    "希伯来语",
+    "祖鲁语",
+    "荷兰语"
    ],
-   "explanation": "Thai是正确答案。"
+   "explanation": "“Sawasdee”是泰语问候语。"
   },
   "q1tpd7jv": {
-   "prompt": "Gandalf出现在哪部电影或剧集中？",
+   "prompt": "甘道夫出现在哪部电影或剧集中？",
    "options": [
-    "The Lord of the Rings",
-    "Shrek",
-    "Spirited Away",
-    "Pirates of the Caribbean"
+    "指环王",
+    "怪物史莱克",
+    "千与千寻",
+    "加勒比海盗"
    ],
-   "explanation": "The Lord of the Rings是正确答案。"
+   "explanation": "甘道夫出现在《指环王》中。"
   },
   "qtlysk4": {
-   "prompt": "以下哪部电影是 Greta Gerwig 导演的？",
+   "prompt": "以下哪部电影是格蕾塔·葛韦格导演的？",
    "options": [
-    "Barbie (2023)",
-    "Goodfellas",
-    "Back to the Future",
-    "Gladiator"
+    "芭比（2023）",
+    "好家伙",
+    "回到未来",
+    "角斗士"
    ],
-   "explanation": "“Barbie”由Greta Gerwig导演。"
+   "explanation": "《芭比》由格蕾塔·葛韦格导演。"
   },
   "q1ikn48w": {
-   "prompt": "谁导演了“Lost in Translation”？",
+   "prompt": "谁导演了《迷失东京》？",
    "options": [
-    "Sofia Coppola",
-    "Ang Lee",
-    "Wes Anderson",
-    "Guillermo del Toro"
+    "索菲亚·科波拉",
+    "李安",
+    "韦斯·安德森",
+    "吉尔莫·德尔·托罗"
    ],
-   "explanation": "“Lost in Translation”由Sofia Coppola导演。"
+   "explanation": "《迷失东京》由索菲亚·科波拉执导。"
   },
   "q1njbwxo": {
    "prompt": "《千与千寻》是由哪家工作室制作的？",
    "options": [
-    "Studio Ghibli",
-    "Pixar",
-    "Toei Animation",
-    "Laika"
+    "吉卜力工作室",
+    "皮克斯",
+    "东映动画",
+    "莱卡"
    ],
-   "explanation": "由宫崎骏执导。"
+   "explanation": "由宫崎骏执导，吉卜力工作室制作。"
   },
   "q17q7g34": {
-   "prompt": "谁导演了“The Social Network”？",
+   "prompt": "谁导演了《社交网络》？",
    "options": [
-    "David Fincher",
-    "Martin Scorsese",
-    "Guillermo del Toro",
-    "Michael Curtiz"
+    "大卫·芬奇",
+    "马丁·斯科塞斯",
+    "吉尔莫·德尔·托罗",
+    "迈克尔·柯蒂斯"
    ],
-   "explanation": "“The Social Network”由David Fincher导演。"
+   "explanation": "《社交网络》由大卫·芬奇执导。"
   },
   "q1xzkje8": {
-   "prompt": "谁导演了“Little Women (2019)”？",
+   "prompt": "谁导演了《小妇人》（2019）？",
    "options": [
-    "Greta Gerwig",
-    "Danny Boyle",
-    "Sofia Coppola",
-    "Satyajit Ray"
+    "格蕾塔·葛韦格",
+    "丹尼·博伊尔",
+    "索菲亚·科波拉",
+    "萨蒂亚吉特·雷伊"
    ],
-   "explanation": "“Little Women”由Greta Gerwig导演。"
+   "explanation": "《小妇人》由格蕾塔·葛韦格导演。"
   },
   "q15h6wzk": {
-   "prompt": "谁导演了“Titanic”？",
+   "prompt": "谁导演了《泰坦尼克号》？",
    "options": [
-    "James Cameron",
-    "David Fincher",
-    "Akira Kurosawa",
-    "Charlie Chaplin"
+    "詹姆斯·卡梅隆",
+    "大卫·芬奇",
+    "黑泽明",
+    "查理·卓别林"
    ],
-   "explanation": "“Titanic”由James Cameron导演。"
+   "explanation": "《泰坦尼克号》由詹姆斯·卡梅隆执导。"
   },
   "q6hvg63": {
-   "prompt": "谁导演了“The Shining”？",
+   "prompt": "谁导演了《闪灵》？",
    "options": [
-    "Stanley Kubrick",
-    "James Cameron",
-    "Steven Spielberg",
-    "Peter Jackson"
+    "斯坦利·库布里克",
+    "詹姆斯·卡梅隆",
+    "史蒂文·斯皮尔伯格",
+    "彼得·杰克逊"
    ],
-   "explanation": "“The Shining”由Stanley Kubrick导演。"
+   "explanation": "《闪灵》由斯坦利·库布里克执导。"
   },
   "q13ipt8p": {
    "prompt": "金狮奖是哪个电影节的最高奖项？",
@@ -3093,444 +3093,444 @@
    "explanation": "威尼斯电影节。"
   },
   "q19zhgvc": {
-   "prompt": "Mary Poppins出现在哪部电影或剧集中？",
+   "prompt": "玛丽·波平斯出现在哪部电影或剧集中？",
    "options": [
-    "Mary Poppins",
-    "My Neighbor Totoro",
-    "The Office (US)",
-    "Up"
+    "欢乐满人间",
+    "龙猫",
+    "办公室（美国版）",
+    "飞屋环游记"
    ],
-   "explanation": "Mary Poppins是正确答案。"
+   "explanation": "玛丽·波平斯是《欢乐满人间》中的角色。"
   },
   "qqajkxl": {
-   "prompt": "以下哪部电影是 Danny Boyle 导演的？",
+   "prompt": "以下哪部电影是丹尼·博伊尔导演的？",
    "options": [
-    "Slumdog Millionaire",
-    "Rear Window",
-    "Parasite",
-    "Casablanca"
+    "贫民窟的百万富翁",
+    "后窗",
+    "寄生虫",
+    "卡萨布兰卡"
    ],
-   "explanation": "“Slumdog Millionaire”由Danny Boyle导演。"
+   "explanation": "《贫民窟的百万富翁》由丹尼·博伊尔执导。"
   },
   "qk01ljj": {
-   "prompt": "谁导演了“Casablanca”？",
+   "prompt": "谁导演了《卡萨布兰卡》？",
    "options": [
-    "Michael Curtiz",
-    "David Lean",
-    "Martin Scorsese",
-    "Danny Boyle"
+    "迈克尔·柯蒂斯",
+    "大卫·利恩",
+    "马丁·斯科塞斯",
+    "丹尼·博伊尔"
    ],
-   "explanation": "“Casablanca”由Michael Curtiz导演。"
+   "explanation": "《卡萨布兰卡》由迈克尔·柯蒂斯执导。"
   },
   "q1sle0b5": {
-   "prompt": "Forrest Gump里出现了哪个角色？",
+   "prompt": "《阿甘正传》里出现了哪个角色？",
    "options": [
-    "Forrest Gump",
-    "Buzz Lightyear",
-    "Mary Poppins",
-    "Eleven"
+    "阿甘",
+    "巴斯光年",
+    "玛丽·波平斯",
+    "十一"
    ],
-   "explanation": "Forrest Gump是正确答案。"
+   "explanation": "阿甘是《阿甘正传》的主角。"
   },
   "qaseqmi": {
-   "prompt": "Alien里出现了哪个角色？",
+   "prompt": "《异形》里出现了哪个角色？",
    "options": [
-    "Ellen Ripley",
-    "Jack Sparrow",
-    "Jon Snow",
-    "Moana"
+    "艾伦·蕾普莉",
+    "杰克·斯派罗",
+    "琼恩·雪诺",
+    "莫阿娜"
    ],
-   "explanation": "Ellen Ripley是正确答案。"
+   "explanation": "艾伦·蕾普莉是《异形》中的角色。"
   },
   "qtutf9c": {
-   "prompt": "以下哪部电影是 David Lean 导演的？",
+   "prompt": "以下哪部电影是大卫·利恩导演的？",
    "options": [
-    "Lawrence of Arabia",
-    "Whiplash",
-    "The Terminator",
-    "Rear Window"
+    "阿拉伯的劳伦斯",
+    "爆裂鼓手",
+    "终结者",
+    "后窗"
    ],
-   "explanation": "“Lawrence of Arabia”由David Lean导演。"
+   "explanation": "《阿拉伯的劳伦斯》由大卫·利恩执导。"
   },
   "q16c4pp8": {
-   "prompt": "Homer Simpson出现在哪部电影或剧集中？",
+   "prompt": "荷马·辛普森出现在哪部电影或剧集中？",
    "options": [
-    "The Simpsons",
-    "The Godfather",
-    "Toy Story",
-    "Harry Potter"
+    "辛普森一家",
+    "教父",
+    "玩具总动员",
+    "哈利·波特"
    ],
-   "explanation": "The Simpsons是正确答案。"
+   "explanation": "荷马·辛普森是《辛普森一家》中的角色。"
   },
   "q551z6q": {
-   "prompt": "谁导演了“The Great Dictator”？",
+   "prompt": "谁导演了《大独裁者》？",
    "options": [
-    "Charlie Chaplin",
-    "Danny Boyle",
-    "Alfonso Cuarón",
-    "Guillermo del Toro"
+    "查理·卓别林",
+    "丹尼·博伊尔",
+    "阿方索·卡隆",
+    "吉尔莫·德尔·托罗"
    ],
-   "explanation": "“The Great Dictator”由Charlie Chaplin导演。"
+   "explanation": "《大独裁者》由查理·卓别林执导。"
   },
   "q7fuv1j": {
-   "prompt": "谁导演了“Amélie”？",
+   "prompt": "谁导演了《天使爱美丽》？",
    "options": [
-    "Jean-Pierre Jeunet",
-    "Steven Spielberg",
-    "Satyajit Ray",
-    "Francis Ford Coppola"
+    "让-皮埃尔·热内",
+    "史蒂文·斯皮尔伯格",
+    "萨蒂亚吉特·雷伊",
+    "弗朗西斯·福特·科波拉"
    ],
-   "explanation": "“Amélie”由Jean-Pierre Jeunet导演。"
+   "explanation": "《天使爱美丽》由让-皮埃尔·热内执导。"
   },
   "q1iy7gt3": {
-   "prompt": "Rocky Balboa出现在哪部电影或剧集中？",
+   "prompt": "洛奇·巴尔博亚出现在哪部电影或剧集中？",
    "options": [
-    "Rocky",
-    "Shrek",
-    "Cars",
-    "James Bond (007)"
+    "洛奇",
+    "怪物史莱克",
+    "赛车总动员",
+    "詹姆斯·邦德（007）"
    ],
-   "explanation": "Rocky是正确答案。"
+   "explanation": "洛奇·巴尔博亚是《洛奇》中的角色。"
   },
   "q1x3lag4": {
-   "prompt": "谁导演了“Taxi Driver”？",
+   "prompt": "谁导演了《出租车司机》？",
    "options": [
-    "Martin Scorsese",
-    "Bong Joon-ho",
-    "Stanley Kubrick",
-    "The Wachowskis"
+    "马丁·斯科塞斯",
+    "奉俊昊",
+    "斯坦利·库布里克",
+    "沃卓斯基姐妹"
    ],
-   "explanation": "“Taxi Driver”由Martin Scorsese导演。"
+   "explanation": "《出租车司机》由马丁·斯科塞斯执导。"
   },
   "qajcvku": {
-   "prompt": "谁导演了“A Clockwork Orange”？",
+   "prompt": "谁导演了《发条橙》？",
    "options": [
-    "Stanley Kubrick",
-    "James Cameron",
-    "The Wachowskis",
-    "Ang Lee"
+    "斯坦利·库布里克",
+    "詹姆斯·卡梅隆",
+    "沃卓斯基姐妹",
+    "李安"
    ],
-   "explanation": "“A Clockwork Orange”由Stanley Kubrick导演。"
+   "explanation": "《发条橙》由斯坦利·库布里克执导。"
   },
   "q15ohih2": {
-   "prompt": "Forrest Gump出现在哪部电影或剧集中？",
+   "prompt": "阿甘出现在哪部电影或剧集中？",
    "options": [
-    "Forrest Gump",
-    "The Simpsons",
-    "Ratatouille",
-    "Kung Fu Panda"
+    "阿甘正传",
+    "辛普森一家",
+    "美食总动员",
+    "功夫熊猫"
    ],
-   "explanation": "Forrest Gump是正确答案。"
+   "explanation": "阿甘是《阿甘正传》的主角。"
   },
   "q4dc759": {
-   "prompt": "Spirited Away里出现了哪个角色？",
+   "prompt": "《千与千寻》里出现了哪个角色？",
    "options": [
-    "Chihiro",
-    "Ross Geller",
-    "Groot",
-    "Woody"
+    "千寻",
+    "罗斯·盖勒",
+    "格鲁特",
+    "胡迪"
    ],
-   "explanation": "Chihiro是正确答案。"
+   "explanation": "千寻是《千与千寻》的主角。"
   },
   "q1m9jmfx": {
-   "prompt": "以下哪部电影是 Satyajit Ray 导演的？",
+   "prompt": "以下哪部电影是萨蒂亚吉特·雷伊导演的？",
    "options": [
-    "Pather Panchali",
-    "Inception",
-    "The Great Dictator",
-    "Psycho"
+    "大地之歌",
+    "盗梦空间",
+    "大独裁者",
+    "惊魂记"
    ],
-   "explanation": "“Pather Panchali”由Satyajit Ray导演。"
+   "explanation": "《大地之歌》由萨蒂亚吉特·雷伊执导。"
   },
   "qjbmhnv": {
    "prompt": "哪部电影讲述男孩与老虎困在救生艇上？",
    "options": [
-    "Life of Pi",
-    "Cast Away",
-    "The Jungle Book",
-    "Castaway on the Moon"
+    "少年派的奇幻漂流",
+    "荒岛余生",
+    "丛林之书",
+    "金氏漂流记"
    ],
-   "explanation": "改编自 Yann Martel 的小说。"
+   "explanation": "改编自扬·马特尔的小说。"
   },
   "qj9httu": {
-   "prompt": "The Office (US)里出现了哪个角色？",
+   "prompt": "《办公室（美国版）》里出现了哪个角色？",
    "options": [
-    "Michael Scott",
-    "Lightning McQueen",
-    "Eleven",
-    "Mary Poppins"
+    "迈克尔·斯科特",
+    "闪电麦昆",
+    "十一",
+    "玛丽·波平斯"
    ],
-   "explanation": "Michael Scott是正确答案。"
+   "explanation": "迈克尔·斯科特出现在《办公室（美国版）》中。"
   },
   "qt5mcv0": {
-   "prompt": "谁导演了“Lawrence of Arabia”？",
+   "prompt": "谁导演了《阿拉伯的劳伦斯》？",
    "options": [
-    "David Lean",
-    "Robert Zemeckis",
-    "Alfonso Cuarón",
-    "Hayao Miyazaki"
+    "大卫·利恩",
+    "罗伯特·泽米吉斯",
+    "阿方索·卡隆",
+    "宫崎骏"
    ],
-   "explanation": "“Lawrence of Arabia”由David Lean导演。"
+   "explanation": "《阿拉伯的劳伦斯》由大卫·利恩导演。"
   },
   "q7euuyk": {
-   "prompt": "以下哪部电影是 Steven Spielberg 导演的？",
+   "prompt": "以下哪部电影是史蒂文·斯皮尔伯格导演的？",
    "options": [
-    "Jaws",
-    "2001: A Space Odyssey",
-    "Inception",
-    "The Wolf of Wall Street"
+    "大白鲨",
+    "2001太空漫游",
+    "盗梦空间",
+    "华尔街之狼"
    ],
-   "explanation": "“Jaws”由Steven Spielberg导演。"
+   "explanation": "《大白鲨》由史蒂文·斯皮尔伯格导演。"
   },
   "qpa8rl6": {
-   "prompt": "The Silence of the Lambs里出现了哪个角色？",
+   "prompt": "《沉默的羔羊》里出现了哪个角色？",
    "options": [
-    "Hannibal Lecter",
-    "Darth Vader",
-    "Wednesday Addams",
-    "Groot"
+    "汉尼拔·莱克特",
+    "达斯·维达",
+    "星期三·亚当斯",
+    "格鲁特"
    ],
-   "explanation": "Hannibal Lecter是正确答案。"
+   "explanation": "汉尼拔·莱克特出现在《沉默的羔羊》中。"
   },
   "q19i33k5": {
-   "prompt": "Captain Jack Aubrey出现在哪部电影或剧集中？",
+   "prompt": "杰克·奥布里船长出现在哪部电影或剧集中？",
    "options": [
-    "Master and Commander",
-    "Harry Potter",
-    "Mary Poppins",
-    "How to Train Your Dragon"
+    "怒海争锋",
+    "哈利·波特",
+    "欢乐满人间",
+    "驯龙高手"
    ],
-   "explanation": "Master and Commander是正确答案。"
+   "explanation": "杰克·奥布里船长出现在《怒海争锋》中。"
   },
   "q1m21mrt": {
-   "prompt": "谁导演了“Interstellar”？",
+   "prompt": "谁导演了《星际穿越》？",
    "options": [
-    "Christopher Nolan",
-    "George Lucas",
-    "Sofia Coppola",
-    "Guillermo del Toro"
+    "克里斯托弗·诺兰",
+    "乔治·卢卡斯",
+    "索菲亚·科波拉",
+    "吉尔莫·德尔·托罗"
    ],
-   "explanation": "“Interstellar”由Christopher Nolan导演。"
+   "explanation": "《星际穿越》由克里斯托弗·诺兰执导。"
   },
   "qh7276q": {
-   "prompt": "谁导演了“Life of Pi”？",
+   "prompt": "谁导演了《少年派的奇幻漂流》？",
    "options": [
-    "Ang Lee",
-    "Stanley Kubrick",
-    "David Lean",
-    "Quentin Tarantino"
+    "李安",
+    "斯坦利·库布里克",
+    "大卫·利恩",
+    "昆汀·塔伦蒂诺"
    ],
-   "explanation": "“Life of Pi”由Ang Lee导演。"
+   "explanation": "《少年派的奇幻漂流》由李安导演。"
   },
   "q1w2efto": {
-   "prompt": "以下哪部电影是 Jean-Pierre Jeunet 导演的？",
+   "prompt": "以下哪部电影是让-皮埃尔·热内导演的？",
    "options": [
-    "Amélie",
-    "Crouching Tiger, Hidden Dragon",
-    "Titanic",
-    "Avatar"
+    "天使爱美丽",
+    "卧虎藏龙",
+    "泰坦尼克号",
+    "阿凡达"
    ],
-   "explanation": "“Amélie”由Jean-Pierre Jeunet导演。"
+   "explanation": "《天使爱美丽》由让-皮埃尔·热内导演。"
   },
   "qcu03ry": {
-   "prompt": "Po the panda出现在哪部电影或剧集中？",
+   "prompt": "熊猫阿宝出现在哪部电影或剧集中？",
    "options": [
-    "Kung Fu Panda",
-    "The Godfather",
-    "Frozen",
-    "Ratatouille"
+    "功夫熊猫",
+    "教父",
+    "冰雪奇缘",
+    "美食总动员"
    ],
-   "explanation": "Kung Fu Panda是正确答案。"
+   "explanation": "熊猫阿宝出现在《功夫熊猫》中。"
   },
   "q3bly0n": {
-   "prompt": "谁导演了“Alien”？",
+   "prompt": "谁导演了《异形》？",
    "options": [
-    "Ridley Scott",
-    "Francis Ford Coppola",
-    "Ang Lee",
-    "Danny Boyle"
+    "雷德利·斯科特",
+    "弗朗西斯·福特·科波拉",
+    "李安",
+    "丹尼·博伊尔"
    ],
-   "explanation": "“Alien”由Ridley Scott导演。"
+   "explanation": "《异形》由雷德利·斯科特导演。"
   },
   "q1wrxhj4": {
-   "prompt": "以下哪部电影是 Michael Curtiz 导演的？",
+   "prompt": "以下哪部电影是迈克尔·柯蒂斯导演的？",
    "options": [
-    "Casablanca",
-    "Little Women (2019)",
-    "Vertigo",
-    "Crouching Tiger, Hidden Dragon"
+    "卡萨布兰卡",
+    "小妇人（2019）",
+    "迷魂记",
+    "卧虎藏龙"
    ],
-   "explanation": "“Casablanca”由Michael Curtiz导演。"
+   "explanation": "《卡萨布兰卡》由迈克尔·柯蒂斯导演。"
   },
   "q16rl9go": {
    "prompt": "《纳尼亚传奇》中那头狮子的名字是什么？",
    "options": [
-    "Aslan",
-    "Simba",
-    "Mufasa",
-    "Leo"
+    "阿斯兰",
+    "辛巴",
+    "木法沙",
+    "里奥"
    ],
-   "explanation": "Aslan 是纳尼亚的伟大狮子。"
+   "explanation": "阿斯兰是纳尼亚的伟大狮子。"
   },
   "q1d7ttpu": {
-   "prompt": "以下哪部电影是 Ridley Scott 导演的？",
+   "prompt": "以下哪部电影是雷德利·斯科特导演的？",
    "options": [
-    "Alien",
-    "Casablanca",
-    "Oppenheimer",
-    "Seven Samurai"
+    "异形",
+    "卡萨布兰卡",
+    "奥本海默",
+    "七武士"
    ],
-   "explanation": "“Alien”由Ridley Scott导演。"
+   "explanation": "《异形》由雷德利·斯科特导演。"
   },
   "qemdqbf": {
-   "prompt": "谁导演了“Roma”？",
+   "prompt": "谁导演了《罗马》？",
    "options": [
-    "Alfonso Cuarón",
-    "Jordan Peele",
-    "George Lucas",
-    "Francis Ford Coppola"
+    "阿方索·卡隆",
+    "乔丹·皮尔",
+    "乔治·卢卡斯",
+    "弗朗西斯·福特·科波拉"
    ],
-   "explanation": "“Roma”由Alfonso Cuarón导演。"
+   "explanation": "《罗马》由阿方索·卡隆执导。"
   },
   "q1h0sm2b": {
-   "prompt": "谁导演了“The Lord of the Rings: The Fellowship of the Ring”？",
+   "prompt": "谁导演了《指环王：护戒使者》？",
    "options": [
-    "Peter Jackson",
-    "Orson Welles",
-    "Alfred Hitchcock",
-    "David Fincher"
+    "彼得·杰克逊",
+    "奥逊·威尔斯",
+    "阿尔弗雷德·希区柯克",
+    "大卫·芬奇"
    ],
-   "explanation": "“The Lord of the Rings: The Fellowship of the Ring”由Peter Jackson导演。"
+   "explanation": "《指环王：护戒使者》由彼得·杰克逊执导。"
   },
   "qkdwoci": {
-   "prompt": "How to Train Your Dragon里出现了哪个角色？",
+   "prompt": "《驯龙高手》里出现了哪个角色？",
    "options": [
-    "Hiccup",
-    "Dorothy Gale",
-    "Totoro",
-    "Marty McFly"
+    "小嗝嗝",
+    "桃乐丝·盖尔",
+    "龙猫",
+    "马蒂·麦克弗莱"
    ],
-   "explanation": "Hiccup是正确答案。"
+   "explanation": "小嗝嗝是《驯龙高手》中的角色。"
   },
   "qdg7kjt": {
-   "prompt": "谁导演了“Rashomon”？",
+   "prompt": "谁导演了《罗生门》？",
    "options": [
-    "Akira Kurosawa",
-    "Martin Scorsese",
-    "Francis Ford Coppola",
-    "Peter Jackson"
+    "黑泽明",
+    "马丁·斯科塞斯",
+    "弗朗西斯·福特·科波拉",
+    "彼得·杰克逊"
    ],
-   "explanation": "“Rashomon”由Akira Kurosawa导演。"
+   "explanation": "《罗生门》由黑泽明执导。"
   },
   "q1xbk8o9": {
    "prompt": "哪部电视剧发生在虚构的印第安纳州霍金斯镇？",
    "options": [
-    "Stranger Things",
-    "Twin Peaks",
-    "Riverdale",
-    "Wednesday"
+    "怪奇物语",
+    "双峰",
+    "河谷镇",
+    "星期三"
    ],
-   "explanation": "Netflix，2016年起。"
+   "explanation": "奈飞剧集，2016年起播出。"
   },
   "q1niqcxa": {
-   "prompt": "Carl Fredricksen出现在哪部电影或剧集中？",
+   "prompt": "卡尔·弗雷德里克森出现在哪部电影或剧集中？",
    "options": [
-    "Up",
-    "Breaking Bad",
-    "Cars",
-    "The Matrix"
+    "飞屋环游记",
+    "绝命毒师",
+    "赛车总动员",
+    "黑客帝国"
    ],
-   "explanation": "Up是正确答案。"
+   "explanation": "卡尔·弗雷德里克森是《飞屋环游记》中的角色。"
   },
   "q171tb7a": {
-   "prompt": "以下哪部电影是 Sofia Coppola 导演的？",
+   "prompt": "以下哪部电影是索菲亚·科波拉导演的？",
    "options": [
-    "Lost in Translation",
-    "Oppenheimer",
-    "Blade Runner",
-    "Spirited Away"
+    "迷失东京",
+    "奥本海默",
+    "银翼杀手",
+    "千与千寻"
    ],
-   "explanation": "“Lost in Translation”由Sofia Coppola导演。"
+   "explanation": "《迷失东京》由索菲亚·科波拉执导。"
   },
   "q1j7sdd6": {
-   "prompt": "哪部迪士尼电影有歌曲《Let It Go》？",
+   "prompt": "哪部迪士尼电影有歌曲《随它吧》？",
    "options": [
-    "Frozen",
-    "Moana",
-    "Tangled",
-    "Encanto"
+    "冰雪奇缘",
+    "海洋奇缘",
+    "魔发奇缘",
+    "魔法满屋"
    ],
    "explanation": "2013年由艾莎演唱。"
   },
   "qkyhyge": {
-   "prompt": "Walter White出现在哪部电影或剧集中？",
+   "prompt": "沃尔特·怀特出现在哪部电影或剧集中？",
    "options": [
-    "Breaking Bad",
-    "Moana",
-    "WALL-E",
-    "Guardians of the Galaxy"
+    "绝命毒师",
+    "海洋奇缘",
+    "机器人总动员",
+    "银河护卫队"
    ],
-   "explanation": "Breaking Bad是正确答案。"
+   "explanation": "沃尔特·怀特是《绝命毒师》中的角色。"
   },
   "qzkt68": {
-   "prompt": "Master and Commander里出现了哪个角色？",
+   "prompt": "《怒海争锋》里出现了哪个角色？",
    "options": [
-    "Captain Jack Aubrey",
-    "Lightning McQueen",
-    "Luke Skywalker",
-    "Jack Sparrow"
+    "杰克·奥布里船长",
+    "闪电麦昆",
+    "卢克·天行者",
+    "杰克·斯派罗"
    ],
-   "explanation": "Captain Jack Aubrey是正确答案。"
+   "explanation": "杰克·奥布里船长出现在《怒海争锋》中。"
   },
   "qzu5j18": {
-   "prompt": "The Simpsons里出现了哪个角色？",
+   "prompt": "《辛普森一家》里出现了哪个角色？",
    "options": [
-    "Homer Simpson",
-    "Chihiro",
-    "Hannibal Lecter",
-    "Woody"
+    "荷马·辛普森",
+    "千寻",
+    "汉尼拔·莱克特",
+    "胡迪"
    ],
-   "explanation": "Homer Simpson是正确答案。"
+   "explanation": "荷马·辛普森出现在《辛普森一家》中。"
   },
   "qgu92fy": {
-   "prompt": "以下哪部电影是 Ang Lee 导演的？",
+   "prompt": "以下哪部电影是李安导演的？",
    "options": [
-    "Life of Pi",
-    "Jaws",
-    "Modern Times",
-    "Little Women (2019)"
+    "少年派的奇幻漂流",
+    "大白鲨",
+    "摩登时代",
+    "小妇人（2019）"
    ],
-   "explanation": "“Life of Pi”由Ang Lee导演。"
+   "explanation": "《少年派的奇幻漂流》由李安导演。"
   },
   "qwd376w": {
-   "prompt": "Elvis Presley来自哪个国家？",
+   "prompt": "埃尔维斯·普雷斯利来自哪个国家？",
    "options": [
     "美国",
     "英国",
     "挪威",
     "加拿大"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "埃尔维斯·普雷斯利来自美国。"
   },
   "q10f01ot": {
-   "prompt": "Burna Boy来自哪个国家？",
+   "prompt": "伯纳男孩来自哪个国家？",
    "options": [
     "尼日利亚",
     "冰岛",
     "挪威",
     "爱尔兰"
    ],
-   "explanation": "尼日利亚是正确答案。"
+   "explanation": "伯纳男孩来自尼日利亚。"
   },
   "qqxsfcx": {
-   "prompt": "以下哪位艺人来自 尼日利亚？",
+   "prompt": "以下哪位艺人来自尼日利亚？",
    "options": [
-    "Fela Kuti",
-    "Beyoncé",
-    "Coldplay",
-    "Bob Marley"
+    "费拉·库蒂",
+    "碧昂丝",
+    "酷玩乐队",
+    "鲍勃·马利"
    ],
-   "explanation": "Fela Kuti是正确答案。"
+   "explanation": "费拉·库蒂来自尼日利亚。"
   },
   "q1iigwqa": {
    "prompt": "英语里一群 five musicians 叫什么？",
@@ -3540,87 +3540,87 @@
     "Sextet (sextet)",
     "Octet (octet)"
    ],
-   "explanation": "Quintet (quintet)是正确答案。"
+   "explanation": "五位表演者组成五重奏。"
   },
   "qkch9mm": {
-   "prompt": "tabla属于哪类乐器？",
+   "prompt": "塔布拉鼓属于哪类乐器？",
    "options": [
-    "Percussion",
-    "Woodwind",
-    "键盘",
-    "String"
+    "打击乐器",
+    "木管乐器",
+    "键盘乐器",
+    "弦乐器"
    ],
-   "explanation": "Percussion是正确答案。"
+   "explanation": "塔布拉鼓是打击乐器。"
   },
   "q159les6": {
-   "prompt": "Roxette来自哪个国家？",
+   "prompt": "洛克塞特来自哪个国家？",
    "options": [
     "瑞典",
     "尼日利亚",
     "法国",
     "澳大利亚"
    ],
-   "explanation": "瑞典是正确答案。"
+   "explanation": "洛克塞特是瑞典乐队。"
   },
   "qnyd9wp": {
-   "prompt": "harp属于哪类乐器？",
+   "prompt": "竖琴属于哪类乐器？",
    "options": [
-    "String",
-    "键盘",
-    "Percussion",
-    "Brass"
+    "弦乐器",
+    "键盘乐器",
+    "打击乐器",
+    "铜管乐器"
    ],
-   "explanation": "String是正确答案。"
+   "explanation": "竖琴是弦乐器。"
   },
   "q1o2g4by": {
-   "prompt": "以下哪位艺人来自 Puerto Rico？",
+   "prompt": "以下哪位艺人来自波多黎各？",
    "options": [
-    "Bad Bunny",
-    "Roxette",
-    "Led Zeppelin",
-    "Rammstein"
+    "坏痞兔",
+    "洛克塞特",
+    "齐柏林飞艇",
+    "德国战车"
    ],
-   "explanation": "Bad Bunny是正确答案。"
+   "explanation": "坏痞兔来自波多黎各。"
   },
   "q380t94": {
-   "prompt": "Kraftwerk来自哪个国家？",
+   "prompt": "发电站乐队来自哪个国家？",
    "options": [
     "德国",
     "尼日利亚",
     "美国",
     "英国"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "发电站乐队来自德国。"
   },
   "qwepzlr": {
-   "prompt": "哪支英国乐队被称为“Fab Four”？",
+   "prompt": "哪支英国乐队被称为“神奇四人组”？",
    "options": [
-    "The Beatles",
-    "The Rolling Stones",
-    "Queen",
-    "The Kinks"
+    "披头士",
+    "滚石乐队",
+    "皇后乐队",
+    "奇想乐队"
    ],
-   "explanation": "John、Paul、George 和 Ringo。"
+   "explanation": "约翰、保罗、乔治和林戈。"
   },
   "qabw1tr": {
-   "prompt": "Rammstein来自哪个国家？",
+   "prompt": "德国战车来自哪个国家？",
    "options": [
     "德国",
     "爱尔兰",
     "澳大利亚",
     "加拿大"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "德国战车来自德国。"
   },
   "q5d6qt9": {
-   "prompt": "作曲家 Antonín Dvořák 来自哪个国家？",
+   "prompt": "作曲家安东尼·德沃夏克来自哪个国家？",
    "options": [
-    "Czech Republic",
+    "捷克",
     "英国",
     "法国",
     "俄罗斯"
    ],
-   "explanation": "Czech Republic是正确答案。"
+   "explanation": "安东尼·德沃夏克来自捷克。"
   },
   "q1t0v4t4": {
    "prompt": "AC/DC来自哪个国家？",
@@ -3630,27 +3630,27 @@
     "爱尔兰",
     "加拿大"
    ],
-   "explanation": "澳大利亚是正确答案。"
+   "explanation": "AC/DC来自澳大利亚。"
   },
   "q1s8px92": {
-   "prompt": "作曲家 George Frideric Handel 来自哪个国家？",
+   "prompt": "作曲家乔治·弗里德里克·亨德尔来自哪个国家？",
    "options": [
     "德国",
     "英国",
-    "Czech Republic",
+    "捷克",
     "法国"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "乔治·弗里德里克·亨德尔来自德国。"
   },
   "q1x02hit": {
-   "prompt": "作曲家 Edward Elgar 来自哪个国家？",
+   "prompt": "作曲家爱德华·埃尔加来自哪个国家？",
    "options": [
     "英国",
     "意大利",
     "德国",
     "挪威"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "爱德华·埃尔加来自英国。"
   },
   "qqznide": {
    "prompt": "标准吉他有几根弦？",
@@ -3663,114 +3663,114 @@
    "explanation": "标准吉他有六根弦。"
   },
   "qj6guvz": {
-   "prompt": "a cappella 是什么意思？",
+   "prompt": "“a cappella”是什么意思？",
    "options": [
     "无乐器独唱/合唱",
     "大声唱歌",
     "在教堂唱歌",
     "用意大利语唱歌"
    ],
-   "explanation": "只用声音，不用乐器。"
+   "explanation": "只用声音演唱，不用乐器伴奏。"
   },
   "qwuf0dz": {
-   "prompt": "作曲家 Maurice Ravel 来自哪个国家？",
+   "prompt": "作曲家莫里斯·拉威尔来自哪个国家？",
    "options": [
     "法国",
     "芬兰",
     "英国",
     "挪威"
    ],
-   "explanation": "法国是正确答案。"
+   "explanation": "莫里斯·拉威尔来自法国。"
   },
   "q7uei02": {
-   "prompt": "U2来自哪个国家？",
+   "prompt": "U2乐队来自哪个国家？",
    "options": [
     "爱尔兰",
     "瑞典",
     "牙买加",
     "美国"
    ],
-   "explanation": "爱尔兰是正确答案。"
+   "explanation": "U2乐队来自爱尔兰。"
   },
   "q116mc38": {
-   "prompt": "Radiohead来自哪个国家？",
+   "prompt": "电台司令来自哪个国家？",
    "options": [
     "英国",
     "挪威",
     "爱尔兰",
     "美国"
    ],
-   "explanation": "英国是正确答案。"
+   "explanation": "电台司令来自英国。"
   },
   "q17a3ubh": {
-   "prompt": "celesta属于哪类乐器？",
+   "prompt": "钢片琴属于哪类乐器？",
    "options": [
-    "键盘",
-    "Woodwind",
-    "Brass",
-    "String"
+    "键盘乐器",
+    "木管乐器",
+    "铜管乐器",
+    "弦乐器"
    ],
-   "explanation": "键盘是正确答案。"
+   "explanation": "钢片琴是键盘乐器。"
   },
   "q66agmw": {
-   "prompt": "音乐术语 piano 表示什么意思？",
+   "prompt": "音乐术语“piano”表示什么意思？",
    "options": [
     "弱",
     "强",
     "快",
     "连贯"
    ],
-   "explanation": "piano (p) 表示弱奏。"
+   "explanation": "“piano”（p）表示弱奏。"
   },
   "q1jdx1bg": {
-   "prompt": "banjo属于哪类乐器？",
+   "prompt": "班卓琴属于哪类乐器？",
    "options": [
-    "String",
-    "Percussion",
-    "键盘",
-    "Brass"
+    "弦乐器",
+    "打击乐器",
+    "键盘乐器",
+    "铜管乐器"
    ],
-   "explanation": "String是正确答案。"
+   "explanation": "班卓琴是弦乐器。"
   },
   "q1ew0ffo": {
-   "prompt": "以下哪位作曲家来自 英国？",
+   "prompt": "以下哪位作曲家来自英国？",
    "options": [
-    "Edward Elgar",
-    "Richard Wagner",
-    "Johannes Brahms",
-    "Giacomo Puccini"
+    "爱德华·埃尔加",
+    "理查德·瓦格纳",
+    "约翰内斯·勃拉姆斯",
+    "贾科莫·普契尼"
    ],
-   "explanation": "Edward Elgar是正确答案。"
+   "explanation": "爱德华·埃尔加来自英国。"
   },
   "qnbizbe": {
-   "prompt": "guitar属于哪类乐器？",
+   "prompt": "吉他属于哪类乐器？",
    "options": [
-    "String",
-    "Percussion",
-    "Woodwind",
-    "Brass"
+    "弦乐器",
+    "打击乐器",
+    "木管乐器",
+    "铜管乐器"
    ],
-   "explanation": "String是正确答案。"
+   "explanation": "吉他是弦乐器。"
   },
   "q6kg2a4": {
-   "prompt": "castanets属于哪类乐器？",
+   "prompt": "响板属于哪类乐器？",
    "options": [
-    "Percussion",
-    "Woodwind",
-    "String",
-    "Brass"
+    "打击乐器",
+    "木管乐器",
+    "弦乐器",
+    "铜管乐器"
    ],
-   "explanation": "Percussion是正确答案。"
+   "explanation": "响板是打击乐器。"
   },
   "qmfe1ii": {
-   "prompt": "euphonium属于哪类乐器？",
+   "prompt": "上低音号属于哪类乐器？",
    "options": [
-    "Brass",
-    "键盘",
-    "Woodwind",
-    "String"
+    "铜管乐器",
+    "键盘乐器",
+    "木管乐器",
+    "弦乐器"
    ],
-   "explanation": "Brass是正确答案。"
+   "explanation": "上低音号是铜管乐器。"
   },
   "q1bt5oss": {
    "prompt": "哪种乐器有踏板和音管，常见于教堂？",
@@ -3783,84 +3783,84 @@
    "explanation": "管风琴。"
   },
   "q15a1vvj": {
-   "prompt": "french horn属于哪类乐器？",
+   "prompt": "圆号属于哪类乐器？",
    "options": [
-    "Brass",
-    "String",
-    "Woodwind",
-    "Percussion"
+    "铜管乐器",
+    "弦乐器",
+    "木管乐器",
+    "打击乐器"
    ],
-   "explanation": "Brass是正确答案。"
+   "explanation": "圆号是铜管乐器。"
   },
   "q6e1c4h": {
-   "prompt": "作曲家 Edvard Grieg 来自哪个国家？",
+   "prompt": "作曲家爱德华·格里格来自哪个国家？",
    "options": [
     "挪威",
     "英国",
-    "Czech Republic",
+    "捷克",
     "奥地利"
    ],
-   "explanation": "挪威是正确答案。"
+   "explanation": "爱德华·格里格来自挪威。"
   },
   "q1yxzr05": {
-   "prompt": "作曲家 Pyotr Ilyich Tchaikovsky 来自哪个国家？",
+   "prompt": "作曲家彼得·伊里奇·柴可夫斯基来自哪个国家？",
    "options": [
     "俄罗斯",
     "意大利",
     "法国",
-    "Czech Republic"
+    "捷克"
    ],
-   "explanation": "俄罗斯是正确答案。"
+   "explanation": "彼得·伊里奇·柴可夫斯基来自俄罗斯。"
   },
   "qkrxf3f": {
-   "prompt": "harpsichord属于哪类乐器？",
+   "prompt": "羽管键琴属于哪类乐器？",
    "options": [
-    "键盘",
-    "Percussion",
-    "Brass",
-    "String"
+    "键盘乐器",
+    "打击乐器",
+    "铜管乐器",
+    "弦乐器"
    ],
-   "explanation": "键盘是正确答案。"
+   "explanation": "羽管键琴是键盘乐器。"
   },
   "qk06mgk": {
-   "prompt": "Fela Kuti来自哪个国家？",
+   "prompt": "费拉·库蒂来自哪个国家？",
    "options": [
     "尼日利亚",
     "美国",
     "瑞典",
     "爱尔兰"
    ],
-   "explanation": "尼日利亚是正确答案。"
+   "explanation": "费拉·库蒂来自尼日利亚。"
   },
   "qmzehzf": {
-   "prompt": "以下哪位作曲家来自 俄罗斯？",
+   "prompt": "以下哪位作曲家来自俄罗斯？",
    "options": [
-    "Pyotr Ilyich Tchaikovsky",
-    "Jean Sibelius",
-    "Antonio Vivaldi",
-    "Richard Wagner"
+    "彼得·伊里奇·柴可夫斯基",
+    "让·西贝柳斯",
+    "安东尼奥·维瓦尔第",
+    "理查德·瓦格纳"
    ],
-   "explanation": "Pyotr Ilyich Tchaikovsky是正确答案。"
+   "explanation": "彼得·伊里奇·柴可夫斯基来自俄罗斯。"
   },
   "q1hbo6sn": {
-   "prompt": "Metallica来自哪个国家？",
+   "prompt": "金属乐队来自哪个国家？",
    "options": [
     "美国",
-    "Puerto Rico",
+    "波多黎各",
     "瑞典",
     "澳大利亚"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "金属乐队来自美国。"
   },
   "q1aufef0": {
-   "prompt": "作曲家 Sergei Rachmaninoff 来自哪个国家？",
+   "prompt": "作曲家谢尔盖·拉赫玛尼诺夫来自哪个国家？",
    "options": [
     "俄罗斯",
     "奥地利",
-    "Czech Republic",
+    "捷克",
     "法国"
    ],
-   "explanation": "俄罗斯是正确答案。"
+   "explanation": "谢尔盖·拉赫玛尼诺夫来自俄罗斯。"
   },
   "qjurzyl": {
    "prompt": "标准五线谱有几条线？",
@@ -3875,10 +3875,10 @@
   "q1i5d6ja": {
    "prompt": "1969年在美国纽约州一处农场举行的著名音乐节是？",
    "options": [
-    "Woodstock",
-    "Glastonbury",
-    "Coachella",
-    "Live Aid"
+    "伍德斯托克",
+    "格拉斯顿伯里",
+    "科切拉",
+    "拯救生命"
    ],
    "explanation": "伍德斯托克汇聚约四十万人。"
   },
@@ -3886,121 +3886,121 @@
    "prompt": "INXS来自哪个国家？",
    "options": [
     "澳大利亚",
-    "Puerto Rico",
+    "波多黎各",
     "牙买加",
     "尼日利亚"
    ],
-   "explanation": "澳大利亚是正确答案。"
+   "explanation": "INXS来自澳大利亚。"
   },
   "q1h9b3lm": {
    "prompt": "2020年演唱《Dynamite》的韩国组合是哪个？",
    "options": [
-    "BTS",
-    "Blackpink",
+    "防弹少年团",
+    "粉墨",
     "EXO",
-    "Stray Kids"
+    "迷孩"
    ],
-   "explanation": "BTS 首支全英文单曲。"
+   "explanation": "这是防弹少年团首支全英文单曲。"
   },
   "qh37sgn": {
-   "prompt": "Édith Piaf来自哪个国家？",
+   "prompt": "伊迪丝·琵雅芙来自哪个国家？",
    "options": [
     "法国",
     "英国",
-    "Puerto Rico",
+    "波多黎各",
     "美国"
    ],
-   "explanation": "法国是正确答案。"
+   "explanation": "伊迪丝·琵雅芙来自法国。"
   },
   "qc1su83": {
-   "prompt": "作曲家 Jean Sibelius 来自哪个国家？",
+   "prompt": "作曲家让·西贝柳斯来自哪个国家？",
    "options": [
     "芬兰",
     "挪威",
-    "Czech Republic",
+    "捷克",
     "波兰"
    ],
-   "explanation": "芬兰是正确答案。"
+   "explanation": "让·西贝柳斯来自芬兰。"
   },
   "qq4g53v": {
    "prompt": "哪位作曲家创作了《四季》？",
    "options": [
-    "Antonio Vivaldi",
-    "Johann Sebastian Bach",
-    "Wolfgang Amadeus Mozart",
-    "George Frideric Handel"
+    "安东尼奥·维瓦尔第",
+    "约翰·塞巴斯蒂安·巴赫",
+    "沃尔夫冈·阿马德乌斯·莫扎特",
+    "乔治·弗里德里克·亨德尔"
    ],
-   "explanation": "1720年代的四个小提琴协奏曲。"
+   "explanation": "1720年代的四首小提琴协奏曲。"
   },
   "qgxbods": {
-   "prompt": "作曲家 Johannes Brahms 来自哪个国家？",
+   "prompt": "作曲家约翰内斯·勃拉姆斯来自哪个国家？",
    "options": [
     "德国",
     "英国",
     "俄罗斯",
     "意大利"
    ],
-   "explanation": "德国是正确答案。"
+   "explanation": "约翰内斯·勃拉姆斯来自德国。"
   },
   "q1jwkgyf": {
-   "prompt": "以下哪位作曲家来自 Czech Republic？",
+   "prompt": "以下哪位作曲家来自捷克？",
    "options": [
-    "Antonín Dvořák",
-    "Edvard Grieg",
-    "Ludwig van Beethoven",
-    "Franz Schubert"
+    "安东尼·德沃夏克",
+    "爱德华·格里格",
+    "路德维希·范·贝多芬",
+    "弗朗茨·舒伯特"
    ],
-   "explanation": "Antonín Dvořák是正确答案。"
+   "explanation": "安东尼·德沃夏克来自捷克。"
   },
   "q1w29com": {
-   "prompt": "以下哪位艺人来自 英国？",
+   "prompt": "以下哪位艺人来自英国？",
    "options": [
-    "The Beatles",
-    "Michael Jackson",
-    "Daft Punk",
+    "披头士",
+    "迈克尔·杰克逊",
+    "傻瓜朋克",
     "a-ha"
    ],
-   "explanation": "The Beatles是正确答案。"
+   "explanation": "披头士是英国乐队。"
   },
   "qaqim2l": {
-   "prompt": "piccolo属于哪类乐器？",
+   "prompt": "短笛属于哪类乐器？",
    "options": [
-    "Woodwind",
-    "Percussion",
-    "Brass",
-    "String"
+    "木管乐器",
+    "打击乐器",
+    "铜管乐器",
+    "弦乐器"
    ],
-   "explanation": "Woodwind是正确答案。"
+   "explanation": "短笛是木管乐器。"
   },
   "q1h8r6ir": {
-   "prompt": "Gipsy Kings来自哪个国家？",
+   "prompt": "吉普赛国王来自哪个国家？",
    "options": [
     "法国",
     "英国",
     "挪威",
     "瑞典"
    ],
-   "explanation": "法国是正确答案。"
+   "explanation": "吉普赛国王来自法国。"
   },
   "q1xsceb4": {
-   "prompt": "triangle属于哪类乐器？",
+   "prompt": "三角铁属于哪类乐器？",
    "options": [
-    "Percussion",
-    "String",
-    "Woodwind",
-    "键盘"
+    "打击乐器",
+    "弦乐器",
+    "木管乐器",
+    "键盘乐器"
    ],
-   "explanation": "Percussion是正确答案。"
+   "explanation": "三角铁是打击乐器。"
   },
   "q1buz50t": {
-   "prompt": "djembe属于哪类乐器？",
+   "prompt": "金贝鼓属于哪类乐器？",
    "options": [
-    "Percussion",
-    "Woodwind",
-    "键盘",
-    "String"
+    "打击乐器",
+    "木管乐器",
+    "键盘乐器",
+    "弦乐器"
    ],
-   "explanation": "Percussion是正确答案。"
+   "explanation": "金贝鼓是打击乐器。"
   },
   "q1na3thk": {
    "prompt": "猫头鹰是什么类型的动物？",
@@ -4010,7 +4010,7 @@
     "昆虫",
     "鱼"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "猫头鹰属于鸟类。"
   },
   "q1leuq9s": {
    "prompt": "哪种大型猫科动物有玫瑰斑，并会把猎物拖上树？",
@@ -4023,24 +4023,24 @@
    "explanation": "豹会把猎物藏在树上。"
   },
   "qntsieq": {
-   "prompt": "echidna是什么类型的动物？",
+   "prompt": "针鼹是什么类型的动物？",
    "options": [
     "哺乳动物",
     "鸟",
     "两栖动物",
     "爬行动物"
    ],
-   "explanation": "哺乳动物是正确答案。"
+   "explanation": "针鼹是哺乳动物。"
   },
   "qbzhmtc": {
-   "prompt": "鵜鶘是什么类型的动物？",
+   "prompt": "鹈鹕是什么类型的动物？",
    "options": [
     "鸟",
     "昆虫",
     "鱼",
     "哺乳动物"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "鹈鹕属于鸟类。"
   },
   "qm1e2jz": {
    "prompt": "鮟鱇鱼是什么类型的动物？",
@@ -4050,27 +4050,27 @@
     "哺乳动物",
     "两栖动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "鮟鱇鱼属于鱼类。"
   },
   "q1k0ly9u": {
-   "prompt": "tuatara是什么类型的动物？",
+   "prompt": "喙头蜥是什么类型的动物？",
    "options": [
     "爬行动物",
     "两栖动物",
     "鱼",
     "昆虫"
    ],
-   "explanation": "爬行动物是正确答案。"
+   "explanation": "喙头蜥是爬行动物。"
   },
   "qcekg3a": {
-   "prompt": "python是什么类型的动物？",
+   "prompt": "蟒蛇是什么类型的动物？",
    "options": [
     "爬行动物",
     "昆虫",
     "两栖动物",
     "哺乳动物"
    ],
-   "explanation": "爬行动物是正确答案。"
+   "explanation": "蟒蛇是爬行动物。"
   },
   "qr4egdh": {
    "prompt": "魟鱼是什么类型的动物？",
@@ -4080,7 +4080,7 @@
     "两栖动物",
     "爬行动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "魟鱼属于鱼类。"
   },
   "q1dcl7g0": {
    "prompt": "hare的幼崽叫什么？",
@@ -4090,7 +4090,7 @@
     "蝌蚪",
     "Cygnet"
    ],
-   "explanation": "Leveret是正确答案。"
+   "explanation": "英语里，hare的幼崽叫leveret。"
   },
   "q168yd21": {
    "prompt": "甲虫是什么类型的动物？",
@@ -4100,7 +4100,7 @@
     "两栖动物",
     "鱼"
    ],
-   "explanation": "昆虫是正确答案。"
+   "explanation": "甲虫属于昆虫。"
   },
   "qqz92wx": {
    "prompt": "萤火虫是什么类型的动物？",
@@ -4110,27 +4110,27 @@
     "鸟",
     "鱼"
    ],
-   "explanation": "昆虫是正确答案。"
+   "explanation": "萤火虫属于昆虫。"
   },
   "q1ffzmg4": {
-   "prompt": "cassowary是什么类型的动物？",
+   "prompt": "鹤鸵是什么类型的动物？",
    "options": [
     "鸟",
     "鱼",
     "昆虫",
     "两栖动物"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "鹤鸵是鸟类。"
   },
   "q2a9hqo": {
-   "prompt": "變色龍是什么类型的动物？",
+   "prompt": "变色龍是什么类型的动物？",
    "options": [
     "爬行动物",
     "鱼",
     "昆虫",
     "鸟"
    ],
-   "explanation": "爬行动物是正确答案。"
+   "explanation": "变色龙属于爬行动物。"
   },
   "q1skqnwr": {
    "prompt": "密封件的幼崽叫什么？",
@@ -4140,17 +4140,17 @@
     "Squab",
     "Elver"
    ],
-   "explanation": "Pup是正确答案。"
+   "explanation": "英语里，seal的幼崽叫pup。"
   },
   "q1jt2e1n": {
-   "prompt": "gila monster是什么类型的动物？",
+   "prompt": "吉拉毒蜥是什么类型的动物？",
    "options": [
     "爬行动物",
     "鱼",
     "昆虫",
     "鸟"
    ],
-   "explanation": "爬行动物是正确答案。"
+   "explanation": "吉拉毒蜥是爬行动物。"
   },
   "q1ojk6lk": {
    "prompt": "植物的哪个部位从土壤中吸收水分？",
@@ -4180,7 +4180,7 @@
     "Eaglet",
     "Duckling"
    ],
-   "explanation": "Poult是正确答案。"
+   "explanation": "英语里，turkey的幼崽叫poult。"
   },
   "qzhcpw6": {
    "prompt": "蜂鸟是什么类型的动物？",
@@ -4190,7 +4190,7 @@
     "爬行动物",
     "鱼"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "蜂鸟属于鸟类。"
   },
   "q1pomhap": {
    "prompt": "章鱼有几颗心？",
@@ -4210,7 +4210,7 @@
     "murder (murder)",
     "dazzle (dazzle)"
    ],
-   "explanation": "crash (crash)是正确答案。"
+   "explanation": "英语里，一群rhinos叫crash。"
   },
   "qouzw34": {
    "prompt": "考拉主要吃什么？",
@@ -4240,7 +4240,7 @@
     "Foal",
     "Poult"
    ],
-   "explanation": "Elver是正确答案。"
+   "explanation": "英语里，eel的幼崽叫elver。"
   },
   "qd3jxzq": {
    "prompt": "英语里一群 cows 叫什么？",
@@ -4250,17 +4250,17 @@
     "parliament (parliament)",
     "crash (crash)"
    ],
-   "explanation": "herd (herd)是正确答案。"
+   "explanation": "英语里，一群cows叫herd。"
   },
   "q17eoqg5": {
-   "prompt": "albatross是什么类型的动物？",
+   "prompt": "信天翁是什么类型的动物？",
    "options": [
     "鸟",
     "鱼",
     "爬行动物",
     "昆虫"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "信天翁是鸟类。"
   },
   "q1xrjav7": {
    "prompt": "英语里一群 zebras 叫什么？",
@@ -4270,7 +4270,7 @@
     "murder (murder)",
     "cackle (cackle)"
    ],
-   "explanation": "dazzle (dazzle)是正确答案。"
+   "explanation": "英语里，一群zebras叫dazzle。"
   },
   "qzyb0ni": {
    "prompt": "蜜蜂是什么类型的动物？",
@@ -4280,17 +4280,17 @@
     "两栖动物",
     "鱼"
    ],
-   "explanation": "昆虫是正确答案。"
+   "explanation": "蜜蜂属于昆虫。"
   },
   "qjrsfxr": {
-   "prompt": "kookaburra是什么类型的动物？",
+   "prompt": "笑翠鸟是什么类型的动物？",
    "options": [
     "鸟",
     "哺乳动物",
     "两栖动物",
     "鱼"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "笑翠鸟是鸟类。"
   },
   "qx72t6m": {
    "prompt": "英语里一群 hyenas 叫什么？",
@@ -4300,17 +4300,17 @@
     "bask (bask)",
     "flamboyance (flamboyance)"
    ],
-   "explanation": "cackle (cackle)是正确答案。"
+   "explanation": "英语里，一群hyenas叫cackle。"
   },
   "q18zgvou": {
-   "prompt": "tuna是什么类型的动物？",
+   "prompt": "金枪鱼是什么类型的动物？",
    "options": [
     "鱼",
     "两栖动物",
     "哺乳动物",
     "爬行动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "金枪鱼是鱼类。"
   },
   "qrxow98": {
    "prompt": "鳗鱼是什么类型的动物？",
@@ -4320,7 +4320,7 @@
     "鸟",
     "爬行动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "鳗鱼属于鱼类。"
   },
   "qbakvys": {
    "prompt": "鸽子的幼崽叫什么？",
@@ -4330,7 +4330,7 @@
     "Piglet",
     "Leveret"
    ],
-   "explanation": "Squab是正确答案。"
+   "explanation": "英语里，pigeon的幼崽叫squab。"
   },
   "qpqoqqw": {
    "prompt": "英语里一群 鱼 叫什么？",
@@ -4340,7 +4340,7 @@
     "gaggle (gaggle)",
     "smack (smack)"
    ],
-   "explanation": "school (school)是正确答案。"
+   "explanation": "英语里，一群fish叫school。"
   },
   "q1j17ujf": {
    "prompt": "唯一没有本土蛇类的大洲是哪一个？",
@@ -4360,27 +4360,27 @@
     "gaggle (gaggle)",
     "crash (crash)"
    ],
-   "explanation": "bask (bask)是正确答案。"
+   "explanation": "英语里，一群crocodiles叫bask。"
   },
   "q1wtkulp": {
-   "prompt": "乌龟。是什么类型的动物？",
+   "prompt": "乌龟是什么类型的动物？",
    "options": [
     "爬行动物",
     "鱼",
     "昆虫",
     "鸟"
    ],
-   "explanation": "爬行动物是正确答案。"
+   "explanation": "乌龟属于爬行动物。"
   },
   "q1z3thl": {
-   "prompt": "cicada是什么类型的动物？",
+   "prompt": "蝉是什么类型的动物？",
    "options": [
     "昆虫",
     "爬行动物",
     "鸟",
     "两栖动物"
    ],
-   "explanation": "昆虫是正确答案。"
+   "explanation": "蝉是昆虫。"
   },
   "qk9b2a8": {
    "prompt": "英语里一群 水母 叫什么？",
@@ -4390,27 +4390,27 @@
     "gaggle (gaggle)",
     "bask (bask)"
    ],
-   "explanation": "smack (smack)是正确答案。"
+   "explanation": "英语里，一群jellyfish叫smack。"
   },
   "qilpeku": {
-   "prompt": "蠑螈是什么类型的动物？",
+   "prompt": "蝾螈是什么类型的动物？",
    "options": [
     "两栖动物",
     "鸟",
     "昆虫",
     "哺乳动物"
    ],
-   "explanation": "两栖动物是正确答案。"
+   "explanation": "蝾螈属于两栖动物。"
   },
   "q1lh70g3": {
-   "prompt": "condor是什么类型的动物？",
+   "prompt": "神鹰是什么类型的动物？",
    "options": [
     "鸟",
     "两栖动物",
     "昆虫",
     "鱼"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "神鹰是鸟类。"
   },
   "q1krwapz": {
    "prompt": "北极熊的皮肤是什么颜色？",
@@ -4423,24 +4423,24 @@
    "explanation": "半透明毛发下的皮肤是黑色。"
   },
   "q1hx2ba3": {
-   "prompt": "piranha是什么类型的动物？",
+   "prompt": "食人鱼是什么类型的动物？",
    "options": [
     "鱼",
     "两栖动物",
     "哺乳动物",
     "爬行动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "食人鱼是鱼类。"
   },
   "q6z5qq0": {
-   "prompt": "puffin是什么类型的动物？",
+   "prompt": "海鹦是什么类型的动物？",
    "options": [
     "鸟",
     "昆虫",
     "哺乳动物",
     "鱼"
    ],
-   "explanation": "鸟是正确答案。"
+   "explanation": "海鹦是鸟类。"
   },
   "q128h1cl": {
    "prompt": "英语里一群 kangaroos 叫什么？",
@@ -4450,27 +4450,27 @@
     "smack (smack)",
     "crash (crash)"
    ],
-   "explanation": "mob (mob)是正确答案。"
+   "explanation": "英语里，一群kangaroos叫mob。"
   },
   "q1rg6hio": {
-   "prompt": "catfish是什么类型的动物？",
+   "prompt": "鲶鱼是什么类型的动物？",
    "options": [
     "鱼",
     "两栖动物",
     "鸟",
     "爬行动物"
    ],
-   "explanation": "鱼是正确答案。"
+   "explanation": "鲶鱼是鱼类。"
   },
   "qror98g": {
-   "prompt": "pangolin是什么类型的动物？",
+   "prompt": "穿山甲是什么类型的动物？",
    "options": [
     "哺乳动物",
     "昆虫",
     "鸟",
     "爬行动物"
    ],
-   "explanation": "哺乳动物是正确答案。"
+   "explanation": "穿山甲是哺乳动物。"
   },
   "q1h9dv6k": {
    "prompt": "salmon的幼崽叫什么？",
@@ -4480,7 +4480,7 @@
     "Foal",
     "Elver"
    ],
-   "explanation": "Fry是正确答案。"
+   "explanation": "英语里，salmon的幼崽叫fry。"
   },
   "q98zwm2": {
    "prompt": "加拿大国旗上是哪种树的叶子？",
@@ -4500,37 +4500,37 @@
     "crash (crash)",
     "murder (murder)"
    ],
-   "explanation": "pod (pod)是正确答案。"
+   "explanation": "英语里，一群whales叫pod。"
   },
   "qa98ct0": {
    "prompt": "化学符号 Na 代表哪种元素？",
    "options": [
-    "Sodium",
-    "Neon",
-    "Phosphorus",
-    "Strontium"
+    "钠",
+    "氖",
+    "磷",
+    "锶"
    ],
-   "explanation": "Sodium是正确答案。"
+   "explanation": "Na 是钠的符号（原子序数 11）。"
   },
   "q1fro95b": {
-   "prompt": "Hippocrates最出名是因为什么？",
+   "prompt": "希波克拉底最出名是因为什么？",
    "options": [
-    "The father of Western medicine",
-    "Evidence that the universe is expanding",
-    "The theorem about right-angled triangles",
-    "The origin of quantum theory"
+    "西方医学之父",
+    "宇宙正在膨胀的证据",
+    "直角三角形定理",
+    "量子理论的起源"
    ],
-   "explanation": "The father of Western medicine是正确答案。"
+   "explanation": "希波克拉底被尊为西方医学之父。"
   },
   "q1m0tlds": {
-   "prompt": "谁因以下成就最出名：the system for naming species？",
+   "prompt": "谁因物种命名体系最出名？",
    "options": [
-    "Carl Linnaeus",
-    "Euclid",
-    "Srinivasa Ramanujan",
-    "Stephen Hawking"
+    "卡尔·林奈",
+    "欧几里得",
+    "斯里尼瓦瑟·拉马努金",
+    "斯蒂芬·霍金"
    ],
-   "explanation": "Carl Linnaeus是正确答案。"
+   "explanation": "卡尔·林奈以物种命名体系最为著名。"
   },
   "qqm4gce": {
    "prompt": "只吃植物的动物叫什么？",
@@ -4543,34 +4543,34 @@
    "explanation": "草食动物以植物为食。"
   },
   "qo9s0jj": {
-   "prompt": "Helium的原子序数是多少？",
+   "prompt": "氦的原子序数是多少？",
    "options": [
     "2",
     "4",
     "5",
     "3"
    ],
-   "explanation": "2是正确答案。"
+   "explanation": "氦有 2 个质子，因此原子序数是 2。"
   },
   "q1et7gas": {
-   "prompt": "Germanium的化学符号是什么？",
+   "prompt": "锗的化学符号是什么？",
    "options": [
     "Ge",
     "Zn",
     "H",
     "Fe"
    ],
-   "explanation": "Ge是正确答案。"
+   "explanation": "锗的化学符号是 Ge。"
   },
   "qp7xxvu": {
-   "prompt": "Potassium的化学符号是什么？",
+   "prompt": "钾的化学符号是什么？",
    "options": [
     "K",
     "Ra",
     "Ba",
     "Xe"
    ],
-   "explanation": "K是正确答案。"
+   "explanation": "钾的化学符号是 K。"
   },
   "q1bboydj": {
    "prompt": "红细胞中运送氧气的是什么？",
@@ -4585,82 +4585,82 @@
   "q843pry": {
    "prompt": "化学符号 Cd 代表哪种元素？",
    "options": [
-    "Cadmium",
-    "Iodine",
-    "Selenium",
-    "Radium"
+    "镉",
+    "碘",
+    "硒",
+    "镭"
    ],
-   "explanation": "Cadmium是正确答案。"
+   "explanation": "Cd 是镉的符号（原子序数 48）。"
   },
   "q1ttz3y3": {
-   "prompt": "Pythagoras最出名是因为什么？",
+   "prompt": "毕达哥拉斯最出名是因为什么？",
    "options": [
-    "The theorem about right-angled triangles",
-    "The foundations of geometry (Elements)",
-    "Long-term study of wild chimpanzees",
-    "The laws of genetic inheritance"
+    "直角三角形定理",
+    "几何学基础（《几何原本》）",
+    "对野生黑猩猩的长期研究",
+    "遗传定律"
    ],
-   "explanation": "The theorem about right-angled triangles是正确答案。"
+   "explanation": "毕达哥拉斯以直角三角形定理最为著名。"
   },
   "q1yrq12e": {
-   "prompt": "Aluminium的化学符号是什么？",
+   "prompt": "铝的化学符号是什么？",
    "options": [
     "Al",
     "As",
     "Sn",
     "B"
    ],
-   "explanation": "Al是正确答案。"
+   "explanation": "铝的化学符号是 Al。"
   },
   "qdke1iz": {
-   "prompt": "Zinc的原子序数是多少？",
+   "prompt": "锌的原子序数是多少？",
    "options": [
     "30",
     "34",
     "26",
     "31"
    ],
-   "explanation": "30是正确答案。"
+   "explanation": "锌有 30 个质子，因此原子序数是 30。"
   },
   "qkeyuz2": {
-   "prompt": "Sodium的化学符号是什么？",
+   "prompt": "钠的化学符号是什么？",
    "options": [
     "Na",
     "Ag",
     "Sb",
     "Au"
    ],
-   "explanation": "Na是正确答案。"
+   "explanation": "钠的化学符号是 Na。"
   },
   "q1qb1iy6": {
-   "prompt": "Argon的化学符号是什么？",
+   "prompt": "氩的化学符号是什么？",
    "options": [
     "Ar",
     "Si",
     "Ne",
     "He"
    ],
-   "explanation": "Ar是正确答案。"
+   "explanation": "氩的化学符号是 Ar。"
   },
   "q16tob2t": {
-   "prompt": "Chromium的原子序数是多少？",
+   "prompt": "铬的原子序数是多少？",
    "options": [
     "24",
     "21",
     "25",
     "20"
    ],
-   "explanation": "24是正确答案。"
+   "explanation": "铬有 24 个质子，因此原子序数是 24。"
   },
   "q1p9isyj": {
-   "prompt": "Nitrogen的化学符号是什么？",
+   "prompt": "氮的化学符号是什么？",
    "options": [
     "N",
     "Ga",
     "Ar",
     "Mn"
    ],
-   "explanation": "N是正确答案。"
+   "explanation": "氮的化学符号是 N。"
   },
   "q6e15nd": {
    "prompt": "血液中哪种成分有助于凝血？",
@@ -4675,102 +4675,102 @@
   "qauyqvk": {
    "prompt": "化学符号 Ra 代表哪种元素？",
    "options": [
-    "Radium",
-    "Aluminium",
-    "Xenon",
-    "Radon"
+    "镭",
+    "铝",
+    "氙",
+    "氡"
    ],
-   "explanation": "Radium是正确答案。"
+   "explanation": "Ra 是镭的符号（原子序数 88）。"
   },
   "qscehf7": {
-   "prompt": "谁因以下成就最出名：pioneering research on radioactivity？",
+   "prompt": "谁因放射性的开创性研究最出名？",
    "options": [
-    "Marie Curie",
-    "Alexander Fleming",
-    "Nicolaus Copernicus",
-    "Max Planck"
+    "玛丽·居里",
+    "亚历山大·弗莱明",
+    "尼古拉·哥白尼",
+    "马克斯·普朗克"
    ],
-   "explanation": "Marie Curie是正确答案。"
+   "explanation": "玛丽·居里以放射性的开创性研究最为著名。"
   },
   "qb5tik5": {
    "prompt": "化学符号 Mg 代表哪种元素？",
    "options": [
-    "Magnesium",
-    "Rubidium",
-    "Copper",
-    "Plutonium"
+    "镁",
+    "铷",
+    "铜",
+    "钚"
    ],
-   "explanation": "Magnesium是正确答案。"
+   "explanation": "Mg 是镁的符号（原子序数 12）。"
   },
   "q1nc0t7x": {
    "prompt": "化学符号 As 代表哪种元素？",
    "options": [
-    "Arsenic",
-    "Lead",
-    "Sodium",
-    "Argon"
+    "砷",
+    "铅",
+    "钠",
+    "氩"
    ],
-   "explanation": "Arsenic是正确答案。"
+   "explanation": "As 是砷的符号（原子序数 33）。"
   },
   "q1qf5uza": {
-   "prompt": "Tim Berners-Lee最出名是因为什么？",
+   "prompt": "蒂姆·伯纳斯-李最出名是因为什么？",
    "options": [
-    "Inventing the World Wide Web",
-    "The laws of genetic inheritance",
-    "Silent Spring and the environmental movement",
-    "The system for naming species"
+    "发明万维网",
+    "遗传定律",
+    "《寂静的春天》与环保运动",
+    "物种命名体系"
    ],
-   "explanation": "Inventing the World Wide Web是正确答案。"
+   "explanation": "蒂姆·伯纳斯-李以发明万维网最为著名。"
   },
   "q1roaavi": {
-   "prompt": "Michael Faraday最出名是因为什么？",
+   "prompt": "迈克尔·法拉第最出名是因为什么？",
    "options": [
-    "Electromagnetic induction",
-    "The theory of relativity",
-    "The system for naming species",
-    "The theorem about right-angled triangles"
+    "电磁感应",
+    "相对论",
+    "物种命名体系",
+    "直角三角形定理"
    ],
-   "explanation": "Electromagnetic induction是正确答案。"
+   "explanation": "迈克尔·法拉第以电磁感应最为著名。"
   },
   "q14orwoa": {
-   "prompt": "Rachel Carson最出名是因为什么？",
+   "prompt": "蕾切尔·卡森最出名是因为什么？",
    "options": [
-    "Silent Spring and the environmental movement",
-    "Long-term study of wild chimpanzees",
-    "The principle of buoyancy",
-    "The theory of relativity"
+    "《寂静的春天》与环保运动",
+    "对野生黑猩猩的长期研究",
+    "浮力原理",
+    "相对论"
    ],
-   "explanation": "Silent Spring and the environmental movement是正确答案。"
+   "explanation": "蕾切尔·卡森以《寂静的春天》与环保运动最为著名。"
   },
   "qe2qgb5": {
-   "prompt": "Hydrogen的化学符号是什么？",
+   "prompt": "氢的化学符号是什么？",
    "options": [
     "H",
     "Au",
     "Ba",
     "Cs"
    ],
-   "explanation": "H是正确答案。"
+   "explanation": "氢的化学符号是 H。"
   },
   "q11dbew8": {
-   "prompt": "谁因以下成就最出名：long-term study of wild chimpanzees？",
+   "prompt": "谁因对野生黑猩猩的长期研究最出名？",
    "options": [
-    "Jane Goodall",
-    "Srinivasa Ramanujan",
-    "Ernest Rutherford",
-    "Dmitri Mendeleev"
+    "珍·古道尔",
+    "斯里尼瓦瑟·拉马努金",
+    "欧内斯特·卢瑟福",
+    "德米特里·门捷列夫"
    ],
-   "explanation": "Jane Goodall是正确答案。"
+   "explanation": "珍·古道尔以对野生黑猩猩数十年的研究最为著名。"
   },
   "qx7df2e": {
    "prompt": "化学符号 Mn 代表哪种元素？",
    "options": [
-    "Manganese",
-    "Sodium",
-    "Lead",
-    "Chlorine"
+    "锰",
+    "钠",
+    "铅",
+    "氯"
    ],
-   "explanation": "Manganese是正确答案。"
+   "explanation": "Mn 是锰的符号（原子序数 25）。"
   },
   "q1iehkf7": {
    "prompt": "液体变成气体的过程叫什么？",
@@ -4783,24 +4783,24 @@
    "explanation": "蒸发把液体变成蒸气。"
   },
   "qd9zd5a": {
-   "prompt": "谁因以下成就最出名：the foundations of geometry (Elements)？",
+   "prompt": "谁因几何学基础（《几何原本》）最出名？",
    "options": [
-    "Euclid",
-    "Archimedes",
-    "Max Planck",
-    "Alexander Fleming"
+    "欧几里得",
+    "阿基米德",
+    "马克斯·普朗克",
+    "亚历山大·弗莱明"
    ],
-   "explanation": "Euclid是正确答案。"
+   "explanation": "欧几里得以其著作《几何原本》中的几何学基础最为著名。"
   },
   "qwontg7": {
-   "prompt": "Niels Bohr最出名是因为什么？",
+   "prompt": "尼尔斯·玻尔最出名是因为什么？",
    "options": [
-    "The model of the atom with electron shells",
-    "The laws of genetic inheritance",
-    "Evidence that the universe is expanding",
-    "The foundations of geometry (Elements)"
+    "带电子壳层的原子模型",
+    "遗传定律",
+    "宇宙正在膨胀的证据",
+    "几何学基础（《几何原本》）"
    ],
-   "explanation": "The model of the atom with electron shells是正确答案。"
+   "explanation": "尼尔斯·玻尔以带电子壳层的原子模型最为著名。"
   },
   "q1mwp3i2": {
    "prompt": "柑橘类水果中含量丰富的是哪种维生素？",
@@ -4813,54 +4813,54 @@
    "explanation": "橙子和柠檬富含维生素C。"
   },
   "qj5fv": {
-   "prompt": "谁因以下成就最出名：evidence that the universe is expanding？",
+   "prompt": "谁因宇宙正在膨胀的证据最出名？",
    "options": [
-    "Edwin Hubble",
-    "Tim Berners-Lee",
-    "Gregor Mendel",
-    "Niels Bohr"
+    "埃德温·哈勃",
+    "蒂姆·伯纳斯-李",
+    "格雷戈尔·孟德尔",
+    "尼尔斯·玻尔"
    ],
-   "explanation": "Edwin Hubble是正确答案。"
+   "explanation": "埃德温·哈勃以宇宙正在膨胀的证据最为著名。"
   },
   "q11hquy4": {
-   "prompt": "Palladium的化学符号是什么？",
+   "prompt": "钯的化学符号是什么？",
    "options": [
     "Pd",
     "H",
     "Ne",
     "K"
    ],
-   "explanation": "Pd是正确答案。"
+   "explanation": "钯的化学符号是 Pd。"
   },
   "qa1aekl": {
    "prompt": "哪位科学家提出了 E = mc²？",
    "options": [
-    "Albert Einstein",
-    "Isaac Newton",
-    "Niels Bohr",
-    "Galileo Galilei"
+    "爱因斯坦",
+    "艾萨克·牛顿",
+    "尼尔斯·玻尔",
+    "伽利略·伽利莱"
    ],
    "explanation": "这是爱因斯坦狭义相对论的一部分。"
   },
   "q1r8nud3": {
-   "prompt": "Iodine的化学符号是什么？",
+   "prompt": "碘的化学符号是什么？",
    "options": [
     "I",
     "H",
     "As",
     "Ba"
    ],
-   "explanation": "I是正确答案。"
+   "explanation": "碘的化学符号是 I。"
   },
   "q1ft0yv7": {
    "prompt": "化学符号 Co 代表哪种元素？",
    "options": [
-    "Cobalt",
-    "Tungsten",
-    "Silver",
-    "Oxygen"
+    "钴",
+    "钨",
+    "银",
+    "氧"
    ],
-   "explanation": "Cobalt是正确答案。"
+   "explanation": "Co 是钴的符号（原子序数 27）。"
   },
   "qzl4mjp": {
    "prompt": "原子的中心叫什么？",
@@ -4873,34 +4873,34 @@
    "explanation": "原子核含有质子和中子。"
   },
   "q1mjqiy5": {
-   "prompt": "谁因以下成就最出名：x-ray images revealing DNA's structure？",
+   "prompt": "谁因揭示 DNA 结构的 X 射线图像最出名？",
    "options": [
-    "Rosalind Franklin",
-    "Michael Faraday",
-    "Archimedes",
-    "Isaac Newton"
+    "罗莎琳德·富兰克林",
+    "迈克尔·法拉第",
+    "阿基米德",
+    "艾萨克·牛顿"
    ],
-   "explanation": "Rosalind Franklin是正确答案。"
+   "explanation": "罗莎琳德·富兰克林以揭示 DNA 结构的 X 射线图像最为著名。"
   },
   "q1daqmrv": {
-   "prompt": "Cadmium的化学符号是什么？",
+   "prompt": "镉的化学符号是什么？",
    "options": [
     "Cd",
     "Ca",
     "Fe",
     "Zn"
    ],
-   "explanation": "Cd是正确答案。"
+   "explanation": "镉的化学符号是 Cd。"
   },
   "qpkw4fg": {
-   "prompt": "Charles Darwin最出名是因为什么？",
+   "prompt": "查尔斯·达尔文最出名是因为什么？",
    "options": [
-    "Evolution by natural selection",
-    "The theory of relativity",
-    "The foundations of computer science",
-    "Silent Spring and the environmental movement"
+    "自然选择导致的进化",
+    "相对论",
+    "计算机科学的基础",
+    "《寂静的春天》与环保运动"
    ],
-   "explanation": "Evolution by natural selection是正确答案。"
+   "explanation": "查尔斯·达尔文以自然选择导致的进化最为著名。"
   },
   "q1xlz4lj": {
    "prompt": "太阳系中最热的行星是哪一颗？",
@@ -4913,94 +4913,94 @@
    "explanation": "金星浓密的大气层锁住热量。"
   },
   "q1x7o15y": {
-   "prompt": "Manganese的原子序数是多少？",
+   "prompt": "锰的原子序数是多少？",
    "options": [
     "25",
     "26",
     "24",
     "28"
    ],
-   "explanation": "25是正确答案。"
+   "explanation": "锰有 25 个质子，因此原子序数是 25。"
   },
   "q1bwar": {
-   "prompt": "Iron的化学符号是什么？",
+   "prompt": "铁的化学符号是什么？",
    "options": [
     "Fe",
     "Al",
     "Mn",
     "Pu"
    ],
-   "explanation": "Fe是正确答案。"
+   "explanation": "铁的化学符号是 Fe。"
   },
   "q1q57l5t": {
-   "prompt": "Calcium的化学符号是什么？",
+   "prompt": "钙的化学符号是什么？",
    "options": [
     "Ca",
     "Hg",
     "Li",
     "P"
    ],
-   "explanation": "Ca是正确答案。"
+   "explanation": "钙的化学符号是 Ca。"
   },
   "q149j7uj": {
-   "prompt": "Ernest Rutherford最出名是因为什么？",
+   "prompt": "欧内斯特·卢瑟福最出名是因为什么？",
    "options": [
-    "Discovering the atomic nucleus",
-    "The equations of electromagnetism",
-    "The system for naming species",
-    "The theory of relativity"
+    "发现原子核",
+    "电磁学方程",
+    "物种命名体系",
+    "相对论"
    ],
-   "explanation": "Discovering the atomic nucleus是正确答案。"
+   "explanation": "欧内斯特·卢瑟福以发现原子核最为著名。"
   },
   "qqpl8nr": {
-   "prompt": "Gold的化学符号是什么？",
+   "prompt": "金的化学符号是什么？",
    "options": [
     "Au",
     "Be",
     "F",
     "Ra"
    ],
-   "explanation": "Au是正确答案。"
+   "explanation": "金的化学符号是 Au。"
   },
   "q1nnq6xc": {
    "prompt": "化学符号 I 代表哪种元素？",
    "options": [
-    "Iodine",
-    "Arsenic",
-    "Beryllium",
-    "Iron"
+    "碘",
+    "砷",
+    "铍",
+    "铁"
    ],
-   "explanation": "Iodine是正确答案。"
+   "explanation": "I 是碘的符号（原子序数 53）。"
   },
   "qy28hji": {
    "prompt": "化学符号 Xe 代表哪种元素？",
    "options": [
-    "Xenon",
-    "Plutonium",
-    "Rubidium",
-    "Germanium"
+    "氙",
+    "钚",
+    "铷",
+    "锗"
    ],
-   "explanation": "Xenon是正确答案。"
+   "explanation": "Xe 是氙的符号（原子序数 54）。"
   },
   "qoghapx": {
    "prompt": "化学符号 Cu 代表哪种元素？",
    "options": [
-    "Copper",
-    "Radium",
-    "Carbon",
-    "Chromium"
+    "铜",
+    "镭",
+    "碳",
+    "铬"
    ],
-   "explanation": "Copper是正确答案。"
+   "explanation": "Cu 是铜的符号（原子序数 29）。"
   },
   "q13wxzyh": {
    "prompt": "化学符号 Si 代表哪种元素？",
    "options": [
-    "Silicon",
-    "Krypton",
-    "Cobalt",
-    "Caesium"
+    "硅",
+    "氪",
+    "钴",
+    "铯"
    ],
-   "explanation": "Silicon是正确答案。"
+   "explanation": "Si 是硅的符号（原子序数 14）。"
   },
   "q1ntco5k": {
    "prompt": "哪颗国际象棋棋子走“日”字？",
@@ -5016,61 +5016,61 @@
    "prompt": "哪座城市举办了 1988 年夏季奥运会？",
    "options": [
     "首尔",
-    "Munich",
+    "慕尼黑",
     "伦敦",
-    "Atlanta"
+    "亚特兰大"
    ],
-   "explanation": "首尔是正确答案。"
+   "explanation": "首尔主办了1988年夏季奥运会。"
   },
   "qm2joy0": {
-   "prompt": "Mark Spitz以哪项运动出名？",
+   "prompt": "马克·施皮茨以哪项运动出名？",
    "options": [
-    "Swimming",
-    "Figure skating",
-    "Snowboarding",
-    "Formula One"
+    "游泳",
+    "花样滑冰",
+    "单板滑雪",
+    "一级方程式"
    ],
-   "explanation": "Swimming是正确答案。"
+   "explanation": "马克·施皮茨是游泳名将。"
   },
   "qe5wn48": {
-   "prompt": "哪项运动使用术语“Strike (all ten pins)”？",
+   "prompt": "哪项运动使用术语“全中（十瓶全倒）”？",
    "options": [
-    "Bowling",
-    "循环",
-    "Gymnastics",
+    "保龄球",
+    "自行车",
+    "体操",
     "棒球"
    ],
-   "explanation": "Bowling是正确答案。"
+   "explanation": "“全中”是保龄球术语。"
   },
   "qxfgbt7": {
    "prompt": "哪座城市举办了 1896 年夏季奥运会？",
    "options": [
     "雅典",
     "伦敦",
-    "Rio de Janeiro",
-    "Mexico City"
+    "里约热内卢",
+    "墨西哥城"
    ],
-   "explanation": "雅典是正确答案。"
+   "explanation": "雅典主办了1896年夏季奥运会。"
   },
   "qg088qk": {
    "prompt": "哪座城市举办了 1972 年夏季奥运会？",
    "options": [
-    "Munich",
-    "Los Angeles",
+    "慕尼黑",
+    "洛杉矶",
     "首尔",
-    "Sydney"
+    "悉尼"
    ],
-   "explanation": "Munich是正确答案。"
+   "explanation": "1972 年夏季奥运会在慕尼黑举行。"
   },
   "q171xsvz": {
-   "prompt": "Simone Biles以哪项运动出名？",
+   "prompt": "西蒙·拜尔斯以哪项运动出名？",
    "options": [
-    "Gymnastics",
+    "体操",
     "网球",
     "板球",
-    "Boxing"
+    "拳击"
    ],
-   "explanation": "Gymnastics是正确答案。"
+   "explanation": "西蒙·拜尔斯是体操名将。"
   },
   "q1a4pl2v": {
    "prompt": "巴黎哪一年举办夏季奥运会？",
@@ -5080,87 +5080,87 @@
     "1968",
     "1948"
    ],
-   "explanation": "2024是正确答案。"
+   "explanation": "巴黎主办了2024年夏季奥运会。"
   },
   "qc6nucp": {
-   "prompt": "哪项运动使用术语“Chukka”？",
+   "prompt": "哪项运动使用术语“一局”？",
    "options": [
-    "Polo",
-    "Gymnastics",
-    "Golf",
-    "Football (soccer)"
+    "马球",
+    "体操",
+    "高尔夫",
+    "足球"
    ],
-   "explanation": "Polo是正确答案。"
+   "explanation": "“一局”是马球术语。"
   },
   "q1o7n0mj": {
-   "prompt": "网球比赛中零分叫什么？",
+   "prompt": "网球比赛中，零分的英文叫法是什么？",
    "options": [
     "Love",
     "Nil",
     "Duck",
     "Zero"
    ],
-   "explanation": "网球里 love 表示零分。"
+   "explanation": "网球里零分叫 Love。"
   },
   "qn5iwlv": {
    "prompt": "哪座城市举办了 1984 年夏季奥运会？",
    "options": [
-    "Los Angeles",
-    "Sydney",
+    "洛杉矶",
+    "悉尼",
     "伦敦",
-    "Mexico City"
+    "墨西哥城"
    ],
-   "explanation": "Los Angeles是正确答案。"
+   "explanation": "洛杉矶主办了1984年夏季奥运会。"
   },
   "q18shp3e": {
-   "prompt": "哪项运动使用术语“Foil (light thrusting weapon)”？",
+   "prompt": "哪项运动使用术语“花剑（轻型刺击武器）”？",
    "options": [
-    "Fencing",
-    "Ice hockey",
+    "击剑",
+    "冰球",
     "板球",
     "羽毛球"
    ],
-   "explanation": "Fencing是正确答案。"
+   "explanation": "花剑是击剑项目。"
   },
   "q15ijxq0": {
    "prompt": "哪座城市举办了 2021 年夏季奥运会？",
    "options": [
     "东京",
-    "Barcelona",
+    "巴塞罗那",
     "巴黎",
     "北京"
    ],
-   "explanation": "东京是正确答案。"
+   "explanation": "东京主办了2021年夏季奥运会（推迟一年举行）。"
   },
   "q1hnxfg8": {
-   "prompt": "哪项运动使用术语“Raid”？",
+   "prompt": "哪项运动使用术语“突袭”？",
    "options": [
-    "Kabaddi",
-    "Fencing",
-    "Gymnastics",
-    "Darts"
+    "卡巴迪",
+    "击剑",
+    "体操",
+    "飞镖"
    ],
-   "explanation": "Kabaddi是正确答案。"
+   "explanation": "“突袭”是卡巴迪术语。"
   },
   "q1jxxxht": {
    "prompt": "哪座城市举办了 1968 年夏季奥运会？",
    "options": [
-    "Mexico City",
+    "墨西哥城",
     "柏林",
-    "Montreal",
-    "Barcelona"
+    "蒙特利尔",
+    "巴塞罗那"
    ],
-   "explanation": "Mexico City是正确答案。"
+   "explanation": "墨西哥城主办了1968年夏季奥运会。"
   },
   "qwk93vm": {
-   "prompt": "Usain Bolt以哪项运动出名？",
+   "prompt": "尤塞恩·博尔特以哪项运动出名？",
    "options": [
-    "Athletics",
+    "田径",
     "篮球",
-    "Golf",
+    "高尔夫",
     "羽毛球"
    ],
-   "explanation": "Athletics是正确答案。"
+   "explanation": "尤塞恩·博尔特是田径名将。"
   },
   "qq6hvwz": {
    "prompt": "十瓶保龄球的满分是多少？",
@@ -5173,14 +5173,14 @@
    "explanation": "连续十二次全中。"
   },
   "q1ck0nq9": {
-   "prompt": "哪项运动使用术语“Dohyō (ring)”？",
+   "prompt": "哪项运动使用术语“土俵（赛场）”？",
    "options": [
-    "Sumo wrestling",
-    "Golf",
-    "滑板",
+    "相扑",
+    "高尔夫",
+    "滑雪",
     "篮球"
    ],
-   "explanation": "Sumo wrestling是正确答案。"
+   "explanation": "“土俵”是相扑术语。"
   },
   "qz65gwa": {
    "prompt": "篮球场上每队有几名球员？",
@@ -5193,34 +5193,34 @@
    "explanation": "每队场上五名球员。"
   },
   "q1d2wv8o": {
-   "prompt": "哪项运动使用术语“Leg before wicket”？",
+   "prompt": "哪项运动使用术语“腿截球”？",
    "options": [
     "板球",
-    "Football (soccer)",
-    "Curling",
+    "足球",
+    "冰壶",
     "篮球"
    ],
-   "explanation": "板球是正确答案。"
+   "explanation": "“腿截球”是板球术语。"
   },
   "qdaqbxy": {
-   "prompt": "巴西球员贝利（Pelé）的本名是什么？",
+   "prompt": "巴西球员贝利的本名是什么？",
    "options": [
-    "Edson Arantes do Nascimento",
-    "Ronaldo Nazário",
-    "Ronaldinho Gaúcho",
-    "Neymar Jr."
+    "埃德森·阿兰蒂斯·多·纳西门托",
+    "罗纳尔多·纳扎里奥",
+    "罗纳尔迪尼奥·高乔",
+    "内马尔（小）"
    ],
    "explanation": "贝利三次夺得世界杯。"
   },
   "q1bto8o4": {
-   "prompt": "Tiger Woods以哪项运动出名？",
+   "prompt": "老虎伍兹以哪项运动出名？",
    "options": [
-    "Golf",
-    "Table tennis",
-    "Gymnastics",
-    "Ice hockey"
+    "高尔夫",
+    "乒乓球",
+    "体操",
+    "冰球"
    ],
-   "explanation": "Golf是正确答案。"
+   "explanation": "老虎伍兹是高尔夫名将。"
   },
   "q8rrf37": {
    "prompt": "哪项运动以韦伯·埃利斯杯为冠军奖杯？",
@@ -5233,34 +5233,34 @@
    "explanation": "橄榄球世界杯奖杯。"
   },
   "qvvyh3u": {
-   "prompt": "Yuzuru Hanyu以哪项运动出名？",
+   "prompt": "羽生结弦以哪项运动出名？",
    "options": [
-    "Figure skating",
+    "花样滑冰",
     "网球",
-    "Ice hockey",
-    "Golf"
+    "冰球",
+    "高尔夫"
    ],
-   "explanation": "Figure skating是正确答案。"
+   "explanation": "羽生结弦是花样滑冰名将。"
   },
   "q1dhx0mt": {
-   "prompt": "哪项运动使用术语“Pommel horse”？",
+   "prompt": "哪项运动使用术语“鞍马”？",
    "options": [
-    "Gymnastics",
-    "Polo",
+    "体操",
+    "马球",
     "棒球",
-    "Judo"
+    "柔道"
    ],
-   "explanation": "Gymnastics是正确答案。"
+   "explanation": "鞍马是体操项目。"
   },
   "qqwvkr7": {
-   "prompt": "rugby union场上每队有多少名球员？",
+   "prompt": "联合式橄榄球场上每队有多少名球员？",
    "options": [
     "15",
     "14",
     "17",
     "20"
    ],
-   "explanation": "15是正确答案。"
+   "explanation": "联合式橄榄球每队 15 人上场。"
   },
   "q16nsi4a": {
    "prompt": "柏林哪一年举办夏季奥运会？",
@@ -5270,10 +5270,10 @@
     "2016",
     "2008"
    ],
-   "explanation": "1936是正确答案。"
+   "explanation": "柏林主办了1936年夏季奥运会。"
   },
   "q1rl9nr0": {
-   "prompt": "哪国赢得的 FIFA 世界杯冠军最多？",
+   "prompt": "哪国赢得的国际足联世界杯冠军最多？",
    "options": [
     "巴西",
     "德国",
@@ -5283,124 +5283,124 @@
    "explanation": "巴西五次夺冠。"
   },
   "q129mrts": {
-   "prompt": "Martina Navratilova以哪项运动出名？",
+   "prompt": "玛蒂娜·纳芙拉蒂洛娃以哪项运动出名？",
    "options": [
     "网球",
-    "Ice hockey",
-    "Figure skating",
-    "Gymnastics"
+    "冰球",
+    "花样滑冰",
+    "体操"
    ],
-   "explanation": "网球是正确答案。"
+   "explanation": "玛蒂娜·纳芙拉蒂洛娃是网球名将。"
   },
   "q1ggoefz": {
-   "prompt": "Los Angeles哪一年举办夏季奥运会？",
+   "prompt": "洛杉矶哪一年举办夏季奥运会？",
    "options": [
     "1984",
     "1896",
     "1976",
     "1988"
    ],
-   "explanation": "1984是正确答案。"
+   "explanation": "洛杉矶于 1984 年举办夏季奥运会。"
   },
   "q1czrd5v": {
-   "prompt": "哪项运动使用术语“Quarterback”？",
+   "prompt": "哪项运动使用术语“四分卫”？",
    "options": [
-    "American football",
-    "Fencing",
+    "美式橄榄球",
+    "击剑",
     "板球",
     "国际象棋"
    ],
-   "explanation": "American football是正确答案。"
+   "explanation": "“四分卫”是美式橄榄球术语。"
   },
   "q1ij0ll3": {
-   "prompt": "Ayrton Senna以哪项运动出名？",
+   "prompt": "艾尔顿·塞纳以哪项运动出名？",
    "options": [
-    "Formula One",
-    "Athletics",
-    "Ice hockey",
+    "一级方程式",
+    "田径",
+    "冰球",
     "羽毛球"
    ],
-   "explanation": "Formula One是正确答案。"
+   "explanation": "艾尔顿·塞纳是一级方程式名将。"
   },
   "q1s2r07b": {
-   "prompt": "哪项运动使用术语“Libero”？",
+   "prompt": "哪项运动使用术语“自由人”？",
    "options": [
-    "Volleyball",
-    "Kabaddi",
-    "Sumo wrestling",
-    "Snooker"
+    "排球",
+    "卡巴迪",
+    "相扑",
+    "斯诺克"
    ],
-   "explanation": "Volleyball是正确答案。"
+   "explanation": "“自由人”是排球术语。"
   },
   "qjhxysm": {
    "prompt": "哪座城市举办了 2012 年夏季奥运会？",
    "options": [
     "伦敦",
-    "Munich",
+    "慕尼黑",
     "首尔",
     "柏林"
    ],
-   "explanation": "伦敦是正确答案。"
+   "explanation": "伦敦主办了2012年夏季奥运会。"
   },
   "qp2fsyp": {
-   "prompt": "哪项运动使用术语“Castling”？",
+   "prompt": "哪项运动使用术语“王车易位”？",
    "options": [
     "国际象棋",
     "棒球",
     "羽毛球",
-    "循环"
+    "自行车"
    ],
-   "explanation": "国际象棋是正确答案。"
+   "explanation": "“王车易位”是国际象棋术语。"
   },
   "qz8qp0w": {
-   "prompt": "water polo场上每队有多少名球员？",
+   "prompt": "水球场上每队有多少名球员？",
    "options": [
     "7",
     "3",
     "5",
     "12"
    ],
-   "explanation": "7是正确答案。"
+   "explanation": "水球每队 7 人上场。"
   },
   "q1xzu33u": {
    "prompt": "哪座城市举办了 2016 年夏季奥运会？",
    "options": [
-    "Rio de Janeiro",
-    "Los Angeles",
+    "里约热内卢",
+    "洛杉矶",
     "雅典",
     "伦敦"
    ],
-   "explanation": "Rio de Janeiro是正确答案。"
+   "explanation": "里约热内卢举办了2016年夏季奥运会。"
   },
   "q1od5upq": {
-   "prompt": "Björn Borg以哪项运动出名？",
+   "prompt": "比约恩·博里以哪项运动出名？",
    "options": [
     "网球",
-    "Football (soccer)",
-    "Athletics",
+    "足球",
+    "田径",
     "国际象棋"
    ],
-   "explanation": "网球是正确答案。"
+   "explanation": "比约恩·博里是网球名将。"
   },
   "qjay824": {
-   "prompt": "Jonah Lomu以哪项运动出名？",
+   "prompt": "乔纳·洛穆以哪项运动出名？",
    "options": [
-    "Rugby union",
+    "联合式橄榄球",
     "棒球",
-    "Snowboarding",
-    "Gymnastics"
+    "单板滑雪",
+    "体操"
    ],
-   "explanation": "Rugby union是正确答案。"
+   "explanation": "乔纳·洛穆是联合式橄榄球名将。"
   },
   "qqo5nb1": {
-   "prompt": "哪项运动使用术语“Bullseye”？",
+   "prompt": "哪项运动使用术语“靶心”？",
    "options": [
-    "Darts",
-    "Field hockey",
+    "飞镖",
+    "曲棍球",
     "板球",
-    "Swimming"
+    "游泳"
    ],
-   "explanation": "Darts是正确答案。"
+   "explanation": "“靶心”是飞镖术语。"
   },
   "q1wzm0qh": {
    "prompt": "哪项武术起源于韩国？",
@@ -5413,24 +5413,24 @@
    "explanation": "跆拳道是韩国国技。"
   },
   "q1jscaqj": {
-   "prompt": "handball场上每队有多少名球员？",
+   "prompt": "手球场上每队有多少名球员？",
    "options": [
     "7",
     "9",
     "6",
     "8"
    ],
-   "explanation": "7是正确答案。"
+   "explanation": "手球每队 7 人上场。"
   },
   "q7bd2ox": {
    "prompt": "哪座城市举办了 2024 年夏季奥运会？",
    "options": [
     "巴黎",
     "莫斯科",
-    "Munich",
-    "Barcelona"
+    "慕尼黑",
+    "巴塞罗那"
    ],
-   "explanation": "巴黎是正确答案。"
+   "explanation": "巴黎主办了2024年夏季奥运会。"
   },
   "q1qorgzd": {
    "prompt": "标准斯诺克的单杆最高分是多少？",
@@ -5443,34 +5443,34 @@
    "explanation": "15颗红球都打黑球，再清彩球。"
   },
   "q1tus4x3": {
-   "prompt": "kabaddi场上每队有多少名球员？",
+   "prompt": "卡巴迪场上每队有多少名球员？",
    "options": [
     "7",
     "5",
     "9",
     "6"
    ],
-   "explanation": "7是正确答案。"
+   "explanation": "卡巴迪每队 7 人上场。"
   },
   "q199mrtj": {
    "prompt": "哪座城市举办了 2008 年夏季奥运会？",
    "options": [
     "北京",
-    "Los Angeles",
-    "Mexico City",
+    "洛杉矶",
+    "墨西哥城",
     "伦敦"
    ],
-   "explanation": "北京是正确答案。"
+   "explanation": "北京主办了2008年夏季奥运会。"
   },
   "qexnm1f": {
-   "prompt": "板球比赛中零分叫什么？",
+   "prompt": "板球比赛中，一分未得就出局的英文叫法是什么？",
    "options": [
     "Duck",
     "Love",
     "Blank",
     "Nil"
    ],
-   "explanation": "击球手一分未得出局称为 duck。"
+   "explanation": "板球里一分未得出局叫 duck。"
   },
   "q1muuzyf": {
    "prompt": "哪项武术的名字意为“柔之道”？",
@@ -5483,44 +5483,44 @@
    "explanation": "柔（温和）+ 道（道路）。"
   },
   "q1jgp462": {
-   "prompt": "Rafael Nadal以哪项运动出名？",
+   "prompt": "拉斐尔·纳达尔以哪项运动出名？",
    "options": [
     "网球",
-    "Football (soccer)",
-    "Ice hockey",
-    "Figure skating"
+    "足球",
+    "冰球",
+    "花样滑冰"
    ],
-   "explanation": "网球是正确答案。"
+   "explanation": "拉斐尔·纳达尔是网球名将。"
   },
   "q152g1ib": {
-   "prompt": "Manny Pacquiao以哪项运动出名？",
+   "prompt": "曼尼·帕奎奥以哪项运动出名？",
    "options": [
-    "Boxing",
-    "Gymnastics",
+    "拳击",
+    "体操",
     "羽毛球",
-    "循环"
+    "自行车"
    ],
-   "explanation": "Boxing是正确答案。"
+   "explanation": "曼尼·帕奎奥是拳击名将。"
   },
   "q5xv6z5": {
-   "prompt": "The Wright brothers最出名是因为什么？",
+   "prompt": "莱特兄弟最出名是因为什么？",
    "options": [
-    "the first successful powered aeroplane",
-    "the heliocentric model (Renaissance)",
-    "the theory of relativity",
-    "penicillin (discovery)"
+    "第一架成功的动力飞机",
+    "日心说（文艺复兴）",
+    "相对论",
+    "青霉素（发现）"
    ],
-   "explanation": "the first successful powered aeroplane是正确答案。"
+   "explanation": "第一架成功的动力飞机归功于莱特兄弟。"
   },
   "q1vyjf9q": {
-   "prompt": "Guglielmo Marconi最出名是因为什么？",
+   "prompt": "古列尔莫·马可尼最出名是因为什么？",
    "options": [
-    "the radio (long-distance wireless telegraphy)",
-    "the Turing machine concept",
-    "the World Wide Web",
-    "the alternating current induction motor"
+    "无线电（远距离无线电报）",
+    "图灵机概念",
+    "万维网",
+    "交流感应电动机"
    ],
-   "explanation": "the radio (long-distance wireless telegraphy)是正确答案。"
+   "explanation": "无线电（远距离无线电报）归功于古列尔莫·马可尼。"
   },
   "qbipwuy": {
    "prompt": "缩写 AM (radio) 代表什么？",
@@ -5530,97 +5530,97 @@
     "Artificial Intelligence",
     "As Soon As Possible"
    ],
-   "explanation": "Amplitude Modulation是正确答案。"
+   "explanation": "AM (radio)代表Amplitude Modulation。"
   },
   "qyx14dq": {
-   "prompt": "pasteurisation归功于谁？",
+   "prompt": "巴氏杀菌归功于谁？",
    "options": [
-    "Louis Pasteur",
-    "Jonas Salk",
-    "James Watson and Francis Crick",
-    "Christiaan Barnard"
+    "路易·巴斯德",
+    "乔纳斯·索尔克",
+    "詹姆斯·沃森和弗朗西斯·克里克",
+    "克里斯蒂安·巴纳德"
    ],
-   "explanation": "Louis Pasteur是正确答案。"
+   "explanation": "巴氏杀菌归功于路易·巴斯德。"
   },
   "q2i7a2k": {
-   "prompt": "the alternating current induction motor归功于谁？",
+   "prompt": "交流感应电动机归功于谁？",
    "options": [
-    "Nikola Tesla",
-    "Anders Celsius",
-    "Elisha Otis",
-    "Isaac Newton"
+    "尼古拉·特斯拉",
+    "安德斯·摄尔修斯",
+    "伊莱沙·奥的斯",
+    "艾萨克·牛顿"
    ],
-   "explanation": "Nikola Tesla是正确答案。"
+   "explanation": "交流感应电动机归功于尼古拉·特斯拉。"
   },
   "q1vkdevj": {
-   "prompt": "Frank Whittle最出名是因为什么？",
+   "prompt": "弗兰克·惠特尔最出名是因为什么？",
    "options": [
-    "the jet engine (British turbojet)",
-    "the laws of inheritance (pea plant experiments)",
-    "penicillin (discovery)",
-    "the Morse code"
+    "喷气发动机（英国涡轮喷气）",
+    "遗传定律（豌豆实验）",
+    "青霉素（发现）",
+    "摩尔斯电码"
    ],
-   "explanation": "the jet engine (British turbojet)是正确答案。"
+   "explanation": "喷气发动机（英国涡轮喷气）归功于弗兰克·惠特尔。"
   },
   "qhai04m": {
-   "prompt": "谁创立了 Amazon？",
+   "prompt": "谁创立了亚马逊？",
    "options": [
-    "Jeff Bezos",
-    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
-    "Soichiro Honda",
-    "Lee Byung-chul"
+    "杰夫·贝索斯",
+    "布莱恩·切斯基、乔·杰比亚和内森·布莱查奇克",
+    "本田宗一郎",
+    "李秉喆"
    ],
-   "explanation": "Jeff Bezos是正确答案。"
+   "explanation": "亚马逊由杰夫·贝索斯创立。"
   },
   "qkgywjv": {
-   "prompt": "the lightning rod归功于谁？",
+   "prompt": "避雷针归功于谁？",
    "options": [
-    "Benjamin Franklin",
-    "Elisha Otis",
-    "Ada Lovelace",
-    "Nikola Tesla"
+    "本杰明·富兰克林",
+    "伊莱沙·奥的斯",
+    "阿达·洛芙莱斯",
+    "尼古拉·特斯拉"
    ],
-   "explanation": "Benjamin Franklin是正确答案。"
+   "explanation": "避雷针归功于本杰明·富兰克林。"
   },
   "qv25n5b": {
-   "prompt": "the jet engine (British turbojet)归功于谁？",
+   "prompt": "喷气发动机（英国涡轮喷气）归功于谁？",
    "options": [
-    "Frank Whittle",
-    "Charles Richter",
-    "The Montgolfier brothers",
-    "Gregor Mendel"
+    "弗兰克·惠特尔",
+    "查尔斯·里克特",
+    "蒙戈尔菲耶兄弟",
+    "格雷戈尔·孟德尔"
    ],
-   "explanation": "Frank Whittle是正确答案。"
+   "explanation": "喷气发动机（英国涡轮喷气）归功于弗兰克·惠特尔。"
   },
   "qwmlt6": {
-   "prompt": "谁创立了 Facebook？",
+   "prompt": "谁创立了脸书？",
    "options": [
-    "Mark Zuckerberg and co-founders",
-    "Larry Ellison and co-founders",
-    "Soichiro Honda",
-    "Reed Hastings and Marc Randolph"
+    "马克·扎克伯格及联合创始人",
+    "拉里·埃里森及联合创始人",
+    "本田宗一郎",
+    "里德·哈斯廷斯和马克·伦道夫"
    ],
-   "explanation": "Mark Zuckerberg and co-founders是正确答案。"
+   "explanation": "脸书由马克·扎克伯格及其联合创始人创立。"
   },
   "q1m51uev": {
-   "prompt": "Gregor Mendel最出名是因为什么？",
+   "prompt": "格雷戈尔·孟德尔最出名是因为什么？",
    "options": [
-    "the laws of inheritance (pea plant experiments)",
-    "the heliocentric model (Renaissance)",
-    "the smallpox vaccine",
-    "the Turing machine concept"
+    "遗传定律（豌豆实验）",
+    "日心说（文艺复兴）",
+    "天花疫苗",
+    "图灵机概念"
    ],
-   "explanation": "the laws of inheritance (pea plant experiments)是正确答案。"
+   "explanation": "遗传定律（豌豆实验）归功于格雷戈尔·孟德尔。"
   },
   "q140vrrx": {
-   "prompt": "谁创立了 Nintendo？",
+   "prompt": "谁创立了任天堂？",
    "options": [
-    "Fusajiro Yamauchi",
-    "Jeff Bezos",
-    "Daniel Ek and Martin Lorentzon",
-    "Michael Dell"
+    "山内房治郎",
+    "杰夫·贝索斯",
+    "丹尼尔·埃克和马丁·洛伦松",
+    "迈克尔·戴尔"
    ],
-   "explanation": "Fusajiro Yamauchi是正确答案。"
+   "explanation": "任天堂由山内房治郎创立。"
   },
   "q1kpzxt8": {
    "prompt": "缩写 AR 代表什么？",
@@ -5630,87 +5630,87 @@
     "As Soon As Possible",
     "Radio Detection and Ranging"
    ],
-   "explanation": "Augmented Reality是正确答案。"
+   "explanation": "AR代表Augmented Reality。"
   },
   "q102nvu4": {
-   "prompt": "谁创立了 Honda？",
+   "prompt": "谁创立了本田？",
    "options": [
-    "Soichiro Honda",
-    "Mark Zuckerberg and co-founders",
-    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
-    "Ole Kirk Christiansen"
+    "本田宗一郎",
+    "马克·扎克伯格及联合创始人",
+    "布莱恩·切斯基、乔·杰比亚和内森·布莱查奇克",
+    "奥勒·基尔克·克里斯蒂安森"
    ],
-   "explanation": "Soichiro Honda是正确答案。"
+   "explanation": "本田由本田宗一郎创立。"
   },
   "qz6ayy8": {
-   "prompt": "Masaru Ibuka and Akio Morita创立了哪家公司？",
+   "prompt": "井深大和盛田昭夫创立了哪家公司？",
    "options": [
-    "Sony",
-    "Facebook",
-    "Honda",
-    "Samsung"
+    "索尼",
+    "脸书",
+    "本田",
+    "三星"
    ],
-   "explanation": "Sony是正确答案。"
+   "explanation": "索尼由井深大和盛田昭夫创立。"
   },
   "q1mqmo1y": {
-   "prompt": "the telephone归功于谁？",
+   "prompt": "电话归功于谁？",
    "options": [
-    "Alexander Graham Bell",
-    "Charles Richter",
-    "Jonas Salk",
-    "Rudolf Diesel"
+    "亚历山大·格拉汉姆·贝尔",
+    "查尔斯·里克特",
+    "乔纳斯·索尔克",
+    "鲁道夫·狄塞尔"
    ],
-   "explanation": "Alexander Graham Bell是正确答案。"
+   "explanation": "电话归功于亚历山大·格拉汉姆·贝尔。"
   },
   "q1ci7mhm": {
-   "prompt": "Tata Group在哪个国家成立？",
+   "prompt": "塔塔集团在哪个国家成立？",
    "options": [
     "印度",
     "英国",
     "中国",
     "美国"
    ],
-   "explanation": "印度是正确答案。"
+   "explanation": "塔塔集团是印度公司。"
   },
   "qdkp3h": {
-   "prompt": "谁创立了 Puma？",
+   "prompt": "谁创立了彪马？",
    "options": [
-    "Rudolf Dassler",
-    "Chad Hurley, Steve Chen and Jawed Karim",
-    "Mark Zuckerberg and co-founders",
-    "Ingvar Kamprad"
+    "鲁道夫·达斯勒",
+    "查德·赫利、陈士骏和贾维德·卡里姆",
+    "马克·扎克伯格及联合创始人",
+    "英格瓦·坎普拉德"
    ],
-   "explanation": "Rudolf Dassler是正确答案。"
+   "explanation": "彪马由鲁道夫·达斯勒创立。"
   },
   "q1uc6jcl": {
-   "prompt": "the World Wide Web归功于谁？",
+   "prompt": "万维网归功于谁？",
    "options": [
-    "Tim Berners-Lee",
-    "Charles Richter",
-    "Alfred Nobel",
-    "John Logie Baird"
+    "蒂姆·伯纳斯-李",
+    "查尔斯·里克特",
+    "阿尔弗雷德·诺贝尔",
+    "约翰·洛吉·贝尔德"
    ],
-   "explanation": "Tim Berners-Lee是正确答案。"
+   "explanation": "万维网归功于蒂姆·伯纳斯-李。"
   },
   "q45nz2z": {
-   "prompt": "以下哪家公司来自 印度？",
+   "prompt": "以下哪家公司来自印度？",
    "options": [
-    "Tata Group",
-    "Siemens",
-    "Microsoft",
-    "Nintendo"
+    "塔塔集团",
+    "西门子",
+    "微软",
+    "任天堂"
    ],
-   "explanation": "Tata Group是正确答案。"
+   "explanation": "塔塔集团是印度公司。"
   },
   "q1r7odcv": {
-   "prompt": "Daniel Gabriel Fahrenheit最出名是因为什么？",
+   "prompt": "丹尼尔·加布里埃尔·华伦海特最出名是因为什么？",
    "options": [
-    "the mercury thermometer",
-    "the rabies vaccine",
-    "the dynamite",
-    "penicillin (discovery)"
+    "水银温度计",
+    "狂犬病疫苗",
+    "炸药",
+    "青霉素（发现）"
    ],
-   "explanation": "the mercury thermometer是正确答案。"
+   "explanation": "水银温度计归功于丹尼尔·加布里埃尔·华伦海特。"
   },
   "qfs0og5": {
    "prompt": "缩写 ATM 代表什么？",
@@ -5720,27 +5720,27 @@
     "Uniform Resource Locator",
     "Near-Field Communication"
    ],
-   "explanation": "Automated Teller Machine是正确答案。"
+   "explanation": "ATM代表Automated Teller Machine。"
   },
   "q4lzqmq": {
-   "prompt": "Heineken在哪个国家成立？",
+   "prompt": "喜力在哪个国家成立？",
    "options": [
     "荷兰",
     "韩国",
     "中国",
     "巴西"
    ],
-   "explanation": "荷兰是正确答案。"
+   "explanation": "喜力是荷兰公司。"
   },
   "q1kelua1": {
-   "prompt": "John Logie Baird最出名是因为什么？",
+   "prompt": "约翰·洛吉·贝尔德最出名是因为什么？",
    "options": [
-    "the television (first working mechanical system)",
-    "the World Wide Web",
-    "the structure of DNA (1953 model)",
-    "the electric battery (voltaic pile)"
+    "电视（第一套可用的机械系统）",
+    "万维网",
+    "DNA 结构（1953 年模型）",
+    "电池（伏打电堆）"
    ],
-   "explanation": "the television (first working mechanical system)是正确答案。"
+   "explanation": "电视（第一套可用的机械系统）归功于约翰·洛吉·贝尔德。"
   },
   "q48r92v": {
    "prompt": "网址中的 www 代表什么？",
@@ -5760,27 +5760,27 @@
     "Internet Service Provider",
     "Digital Versatile Disc"
    ],
-   "explanation": "Virtual Private Network是正确答案。"
+   "explanation": "VPN代表Virtual Private Network。"
   },
   "q1hm3wis": {
-   "prompt": "Rudolf Dassler创立了哪家公司？",
+   "prompt": "鲁道夫·达斯勒创立了哪家公司？",
    "options": [
-    "Puma",
-    "Ford Motor Company",
-    "Netflix",
-    "Alibaba"
+    "彪马",
+    "福特汽车",
+    "奈飞",
+    "阿里巴巴"
    ],
-   "explanation": "Puma是正确答案。"
+   "explanation": "彪马由鲁道夫·达斯勒创立。"
   },
   "qwz20ng": {
-   "prompt": "Walt Disney and Roy O. Disney创立了哪家公司？",
+   "prompt": "华特·迪士尼和洛伊·迪士尼创立了哪家公司？",
    "options": [
-    "Disney",
-    "Twitter",
-    "Wikipedia",
-    "Alibaba"
+    "迪士尼",
+    "推特",
+    "维基百科",
+    "阿里巴巴"
    ],
-   "explanation": "Disney是正确答案。"
+   "explanation": "迪士尼由华特·迪士尼和洛伊·迪士尼创立。"
   },
   "qj0qxpj": {
    "prompt": "缩写 SSD 代表什么？",
@@ -5790,17 +5790,17 @@
     "Ultraviolet",
     "Internet Protocol"
    ],
-   "explanation": "Solid-State Drive是正确答案。"
+   "explanation": "SSD代表Solid-State Drive。"
   },
   "qfv1b63": {
-   "prompt": "Larry Ellison and co-founders创立了哪家公司？",
+   "prompt": "拉里·埃里森及联合创始人创立了哪家公司？",
    "options": [
-    "Oracle",
-    "Disney",
-    "Nike",
-    "Facebook"
+    "甲骨文",
+    "迪士尼",
+    "耐克",
+    "脸书"
    ],
-   "explanation": "Oracle是正确答案。"
+   "explanation": "甲骨文由拉里·埃里森及其联合创始人创立。"
   },
   "qy5iyjv": {
    "prompt": "缩写 OS 代表什么？",
@@ -5810,57 +5810,57 @@
     "Liquid Crystal Display",
     "Random Access Memory"
    ],
-   "explanation": "Operating System是正确答案。"
+   "explanation": "OS代表Operating System。"
   },
   "q1dqruqr": {
-   "prompt": "the first computer program (for the analytical engine)归功于谁？",
+   "prompt": "第一份计算机程序（为分析机编写）归功于谁？",
    "options": [
-    "Ada Lovelace",
-    "Tim Berners-Lee",
-    "Louis Braille",
-    "Edward Jenner"
+    "阿达·洛芙莱斯",
+    "蒂姆·伯纳斯-李",
+    "路易·布莱叶",
+    "爱德华·詹纳"
    ],
-   "explanation": "Ada Lovelace是正确答案。"
+   "explanation": "第一份计算机程序（为分析机编写）归功于阿达·洛芙莱斯。"
   },
   "q1kif681": {
-   "prompt": "Havaianas在哪个国家成立？",
+   "prompt": "哈瓦那人字拖在哪个国家成立？",
    "options": [
     "巴西",
     "英国",
     "德国",
     "意大利"
    ],
-   "explanation": "巴西是正确答案。"
+   "explanation": "哈瓦那人字拖是巴西品牌。"
   },
   "qkp1a9e": {
-   "prompt": "Coca-Cola在哪个国家成立？",
+   "prompt": "可口可乐在哪个国家成立？",
    "options": [
     "美国",
     "韩国",
     "奥地利",
     "印度"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "可口可乐是美国公司。"
   },
   "qwvw1n8": {
-   "prompt": "Tencent在哪个国家成立？",
+   "prompt": "腾讯在哪个国家成立？",
    "options": [
     "中国",
     "芬兰",
     "美国",
     "日本"
    ],
-   "explanation": "中国是正确答案。"
+   "explanation": "腾讯是中国公司。"
   },
   "qrybpa5": {
-   "prompt": "the mercury thermometer归功于谁？",
+   "prompt": "水银温度计归功于谁？",
    "options": [
-    "Daniel Gabriel Fahrenheit",
-    "Rudolf Diesel",
-    "Alessandro Volta",
-    "Albert Einstein"
+    "丹尼尔·加布里埃尔·华伦海特",
+    "鲁道夫·狄塞尔",
+    "亚历山德罗·伏特",
+    "爱因斯坦"
    ],
-   "explanation": "Daniel Gabriel Fahrenheit是正确答案。"
+   "explanation": "水银温度计归功于丹尼尔·加布里埃尔·华伦海特。"
   },
   "q1ky0otz": {
    "prompt": "社交媒体上符号 # 通常叫什么？",
@@ -5873,54 +5873,54 @@
    "explanation": "用来标记话题。"
   },
   "q10mj44n": {
-   "prompt": "Louis Braille最出名是因为什么？",
+   "prompt": "路易·布莱叶最出名是因为什么？",
    "options": [
-    "the Braille reading system",
-    "the alternating current induction motor",
-    "the analytical engine design",
-    "the television (first working mechanical system)"
+    "盲文阅读系统",
+    "交流感应电动机",
+    "分析机设计",
+    "电视（第一套可用的机械系统）"
    ],
-   "explanation": "the Braille reading system是正确答案。"
+   "explanation": "盲文阅读系统归功于路易·布莱叶。"
   },
   "qjoadr7": {
-   "prompt": "the Richter scale归功于谁？",
+   "prompt": "里氏震级归功于谁？",
    "options": [
-    "Charles Richter",
-    "Isaac Newton",
-    "Rudolf Diesel",
-    "Alfred Nobel"
+    "查尔斯·里克特",
+    "艾萨克·牛顿",
+    "鲁道夫·狄塞尔",
+    "阿尔弗雷德·诺贝尔"
    ],
-   "explanation": "Charles Richter是正确答案。"
+   "explanation": "里氏震级归功于查尔斯·里克特。"
   },
   "qqzpdcp": {
-   "prompt": "Boeing在哪个国家成立？",
+   "prompt": "波音在哪个国家成立？",
    "options": [
     "美国",
     "德国",
     "奥地利",
     "意大利"
    ],
-   "explanation": "美国是正确答案。"
+   "explanation": "波音是美国公司。"
   },
   "qjpdchq": {
-   "prompt": "Michael Dell创立了哪家公司？",
+   "prompt": "迈克尔·戴尔创立了哪家公司？",
    "options": [
-    "Dell",
-    "Sony",
-    "Twitter",
-    "Nintendo"
+    "戴尔",
+    "索尼",
+    "推特",
+    "任天堂"
    ],
-   "explanation": "Dell是正确答案。"
+   "explanation": "戴尔由迈克尔·戴尔创立。"
   },
   "q1k4cyc9": {
-   "prompt": "Lee Byung-chul创立了哪家公司？",
+   "prompt": "李秉喆创立了哪家公司？",
    "options": [
-    "Samsung",
-    "Twitter",
-    "Puma",
-    "Disney"
+    "三星",
+    "推特",
+    "彪马",
+    "迪士尼"
    ],
-   "explanation": "Samsung是正确答案。"
+   "explanation": "三星由李秉喆创立。"
   },
   "q18olk5n": {
    "prompt": "什么是云存储？",
@@ -5933,24 +5933,24 @@
    "explanation": "文件保存在互联网服务器上。"
   },
   "q1ai2rnl": {
-   "prompt": "Anders Celsius最出名是因为什么？",
+   "prompt": "安德斯·摄尔修斯最出名是因为什么？",
    "options": [
-    "the Celsius temperature scale",
-    "the diesel engine",
-    "the steam engine improvements (separate condenser)",
-    "radioactivity research and polonium"
+    "摄氏温标",
+    "柴油机",
+    "蒸汽机改进（分离式冷凝器）",
+    "放射性研究与钋"
    ],
-   "explanation": "the Celsius temperature scale是正确答案。"
+   "explanation": "摄氏温标归功于安德斯·摄尔修斯。"
   },
   "q68yhu2": {
-   "prompt": "the discovery of X-rays归功于谁？",
+   "prompt": "发现 X 射线归功于谁？",
    "options": [
-    "Wilhelm Röntgen",
-    "Benjamin Franklin",
-    "Nikola Tesla",
-    "Louis Braille"
+    "威廉·伦琴",
+    "本杰明·富兰克林",
+    "尼古拉·特斯拉",
+    "路易·布莱叶"
    ],
-   "explanation": "Wilhelm Röntgen是正确答案。"
+   "explanation": "发现 X 射线归功于威廉·伦琴。"
   },
   "q1xp845v": {
    "prompt": "缩写 USB 代表什么？",
@@ -5960,37 +5960,37 @@
     "MPEG Audio Layer III",
     "Portable Document Format"
    ],
-   "explanation": "Universal Serial Bus是正确答案。"
+   "explanation": "USB代表Universal Serial Bus。"
   },
   "qdsu1kr": {
-   "prompt": "the steam engine improvements (separate condenser)归功于谁？",
+   "prompt": "蒸汽机改进（分离式冷凝器）归功于谁？",
    "options": [
-    "James Watt",
-    "The Montgolfier brothers",
-    "Charles Richter",
-    "Charles Babbage"
+    "詹姆斯·瓦特",
+    "蒙戈尔菲耶兄弟",
+    "查尔斯·里克特",
+    "查尔斯·巴贝奇"
    ],
-   "explanation": "James Watt是正确答案。"
+   "explanation": "蒸汽机改进（分离式冷凝器）归功于詹姆斯·瓦特。"
   },
   "qd2ugob": {
-   "prompt": "谁创立了 Sony？",
+   "prompt": "谁创立了索尼？",
    "options": [
-    "Masaru Ibuka and Akio Morita",
-    "Mark Zuckerberg and co-founders",
-    "Kevin Systrom and Mike Krieger",
-    "Elon Musk"
+    "井深大和盛田昭夫",
+    "马克·扎克伯格及联合创始人",
+    "凯文·斯特罗姆和迈克·克里格",
+    "埃隆·马斯克"
    ],
-   "explanation": "Masaru Ibuka and Akio Morita是正确答案。"
+   "explanation": "索尼由井深大和盛田昭夫创立。"
   },
   "q1i4x4n0": {
-   "prompt": "Marie Curie最出名是因为什么？",
+   "prompt": "玛丽·居里最出名是因为什么？",
    "options": [
-    "radioactivity research and polonium",
-    "the jet engine (British turbojet)",
-    "the telescope improvements to study Jupiter's moons",
-    "the three laws of planetary motion"
+    "放射性研究与钋",
+    "喷气发动机（英国涡轮喷气）",
+    "用于观测木星卫星的望远镜改进",
+    "行星运动三定律"
    ],
-   "explanation": "radioactivity research and polonium是正确答案。"
+   "explanation": "放射性研究与钋的发现归功于玛丽·居里。"
   },
   "qvelimf": {
    "prompt": "缩写 DVD 代表什么？",
@@ -6000,7 +6000,7 @@
     "Internet Service Provider",
     "Body Mass Index"
    ],
-   "explanation": "Digital Versatile Disc是正确答案。"
+   "explanation": "DVD代表Digital Versatile Disc。"
   }
  }
 }

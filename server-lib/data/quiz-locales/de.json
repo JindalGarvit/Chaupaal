@@ -6,8 +6,8 @@
    "prompt": "Wer hat Honda gegründet?",
    "options": [
     "Soichiro Honda",
-    "Mark Zuckerberg and co-founders",
-    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
+    "Mark Zuckerberg und Mitgründer",
+    "Brian Chesky, Joe Gebbia und Nathan Blecharczyk",
     "Ole Kirk Christiansen"
    ],
    "explanation": "Honda wurde von Soichiro Honda gegründet."
@@ -35,12 +35,12 @@
   "q10mj44n": {
    "prompt": "Wofür ist Louis Braille am bekanntesten?",
    "options": [
-    "the Braille reading system",
-    "the alternating current induction motor",
-    "the analytical engine design",
-    "the television (first working mechanical system)"
+    "die Brailleschrift",
+    "den Wechselstrom-Induktionsmotor",
+    "den Entwurf der Analytical Engine",
+    "das Fernsehen (erstes funktionierendes mechanisches System)"
    ],
-   "explanation": "Louis Braille ist bekannt für the Braille reading system."
+   "explanation": "Louis Braille ist bekannt für die Brailleschrift."
   },
   "q10yd6sb": {
    "prompt": "Welche Sprache gab dem Englischen das Wort „pyjamas“?",
@@ -67,7 +67,7 @@
    "options": [
     "Harare",
     "Kinshasa",
-    "Tripoli",
+    "Tripolis",
     "Abuja"
    ],
    "explanation": "Harare ist die Hauptstadt von Zimbabwe."
@@ -115,18 +115,18 @@
   "q11qlaln": {
    "prompt": "Welche Währung wird in Albania verwendet?",
    "options": [
-    "Albanian lek",
-    "Czech koruna",
-    "Danish krone",
-    "Convertible mark"
+    "Albanischer Lek",
+    "Tschechische Krone",
+    "Dänische Krone",
+    "Konvertible Mark"
    ],
-   "explanation": "Albanian lek ist die Währung von Albania."
+   "explanation": "Albanischer Lek ist die Währung von Albania."
   },
   "q127b5hd": {
    "prompt": "Aus welchem Land kommt Enchiladas?",
    "options": [
     "Mexiko",
-    "Hungary",
+    "Ungarn",
     "Nigeria",
     "Venezuela"
    ],
@@ -217,7 +217,7 @@
    "options": [
     "Fusajiro Yamauchi",
     "Jeff Bezos",
-    "Daniel Ek and Martin Lorentzon",
+    "Daniel Ek und Martin Lorentzon",
     "Michael Dell"
    ],
    "explanation": "Nintendo wurde von Fusajiro Yamauchi gegründet."
@@ -225,12 +225,12 @@
   "q142hkag": {
    "prompt": "Welches dieser Werke wurde von Jane Austen geschrieben?",
    "options": [
-    "Pride and Prejudice",
-    "The Kite Runner",
-    "The Little Prince",
-    "Twenty Thousand Leagues Under the Seas"
+    "Stolz und Vorurteil",
+    "Drachenläufer",
+    "Der kleine Prinz",
+    "20.000 Meilen unter dem Meer"
    ],
-   "explanation": "„Pride and Prejudice“ wurde von Jane Austen geschrieben."
+   "explanation": "„Stolz und Vorurteil“ wurde von Jane Austen geschrieben."
   },
   "q1449iul": {
    "prompt": "Welche Sprache ist Amtssprache in Brasilien?",
@@ -256,7 +256,7 @@
    "prompt": "Der/Die/Das Iraqi dinar ist die Währung welches Landes?",
    "options": [
     "Irak",
-    "Lebanon",
+    "Libanon",
     "Indien",
     "Vietnam"
    ],
@@ -265,12 +265,12 @@
   "q149j7uj": {
    "prompt": "Wofür ist Ernest Rutherford am bekanntesten?",
    "options": [
-    "Discovering the atomic nucleus",
-    "The equations of electromagnetism",
-    "The system for naming species",
-    "The theory of relativity"
+    "Die Entdeckung des Atomkerns",
+    "Die Gleichungen des Elektromagnetismus",
+    "Das System zur Benennung von Arten",
+    "Die Relativitätstheorie"
    ],
-   "explanation": "Ernest Rutherford ist bekannt für Discovering the atomic nucleus."
+   "explanation": "Ernest Rutherford ist bekannt für Die Entdeckung des Atomkerns."
   },
   "q14lcerf": {
    "prompt": "Mit welchem heutigen Land wird Queen Victoria am ehesten verbunden?",
@@ -285,7 +285,7 @@
   "q14o3kzz": {
    "prompt": "Was ist die Hauptstadt von Iran?",
    "options": [
-    "Tehran",
+    "Teheran",
     "Beirut",
     "Phnom Penh",
     "Dhaka"
@@ -295,32 +295,32 @@
   "q14orwoa": {
    "prompt": "Wofür ist Rachel Carson am bekanntesten?",
    "options": [
-    "Silent Spring and the environmental movement",
-    "Long-term study of wild chimpanzees",
-    "The principle of buoyancy",
-    "The theory of relativity"
+    "Silent Spring und die Umweltbewegung",
+    "Langzeitstudie an wilden Schimpansen",
+    "Das Prinzip des Auftriebs",
+    "Die Relativitätstheorie"
    ],
-   "explanation": "Rachel Carson ist bekannt für Silent Spring and the environmental movement."
+   "explanation": "Rachel Carson ist bekannt für Silent Spring und die Umweltbewegung."
   },
   "q14u97i6": {
-   "prompt": "In welchem Jahr: The Human Genome Project was declared complete?",
+   "prompt": "In welchem Jahr wurde das Humangenomprojekt für abgeschlossen erklärt?",
    "options": [
     "2003",
     "1983",
     "2000",
     "2023"
    ],
-   "explanation": "Das war im Jahr 2003."
+   "explanation": "Das Humangenomprojekt wurde 2003 für abgeschlossen erklärt."
   },
   "q14yghkj": {
    "prompt": "Welche Währung wird in Uzbekistan verwendet?",
    "options": [
-    "Uzbekistani som",
-    "Burmese kyat",
-    "South Korean won",
-    "Renminbi (yuan)"
+    "Usbekischer Soʻm",
+    "Myanmarischer Kyat",
+    "Südkoreanischer Won",
+    "Renminbi (Yuan)"
    ],
-   "explanation": "Uzbekistani som ist die Währung von Uzbekistan."
+   "explanation": "In Usbekistan gilt der usbekische Soʻm als Währung."
   },
   "q152g1ib": {
    "prompt": "Für welchen Sport ist Manny Pacquiao bekannt?",
@@ -366,7 +366,7 @@
    "prompt": "Zu welcher Instrumentenfamilie gehört french horn?",
    "options": [
     "Blechbläser",
-    "String",
+    "Streichinstrument",
     "Holzbläser",
     "Schlagzeug"
    ],
@@ -380,7 +380,7 @@
     "Akira Kurosawa",
     "Charlie Chaplin"
    ],
-   "explanation": "Die Regie von „Titanic“ führte James Cameron."
+   "explanation": "„Titanic“ wurde von James Cameron inszeniert."
   },
   "q15ijxq0": {
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2021 ausgerichtet?",
@@ -406,7 +406,7 @@
    "prompt": "In welchem Film oder welcher Serie kommt Forrest Gump vor?",
    "options": [
     "Forrest Gump",
-    "The Simpsons",
+    "Die Simpsons",
     "Ratatouille",
     "Kung Fu Panda"
    ],
@@ -455,12 +455,12 @@
   "q16c4pp8": {
    "prompt": "In welchem Film oder welcher Serie kommt Homer Simpson vor?",
    "options": [
-    "The Simpsons",
-    "The Godfather",
+    "Die Simpsons",
+    "Der Pate",
     "Toy Story",
     "Harry Potter"
    ],
-   "explanation": "Homer Simpson kommt in The Simpsons vor."
+   "explanation": "Homer Simpson kommt in Die Simpsons vor."
   },
   "q16dd0pf": {
    "prompt": "„Dzień dobry“ heißt Hallo in welcher Sprache?",
@@ -476,7 +476,7 @@
    "prompt": "Welches dieser Gerichte kommt aus Dänemark?",
    "options": [
     "Smørrebrød",
-    "Swedish meatballs",
+    "Schwedische Fleischbällchen",
     "Ramen",
     "Tzatziki"
    ],
@@ -495,12 +495,12 @@
   "q16j183n": {
    "prompt": "Welche historische Figur wird am ehesten mit dem heutigen Russland verbunden?",
    "options": [
-    "Catherine the Great",
+    "Katharina die Große",
     "Simón Bolívar",
     "Frida Kahlo",
     "Shaka Zulu"
    ],
-   "explanation": "Catherine the Great wird mit Russland verbunden."
+   "explanation": "Katharina die Große ist eine bekannte Persönlichkeit der Geschichte Russlands."
   },
   "q16nsi4a": {
    "prompt": "In welchem Jahr hat Berlin die Olympischen Sommerspiele ausgerichtet?",
@@ -558,7 +558,7 @@
     "Lost in Translation",
     "Oppenheimer",
     "Blade Runner",
-    "Spirited Away"
+    "Chihiros Reise ins Zauberland"
    ],
    "explanation": "„Lost in Translation“ wurde von Sofia Coppola inszeniert."
   },
@@ -575,7 +575,7 @@
   "q172lfhd": {
    "prompt": "Was ist die Hauptstadt von Serbia?",
    "options": [
-    "Belgrade",
+    "Belgrad",
     "Dublin",
     "Berlin",
     "Tallinn"
@@ -595,12 +595,12 @@
   "q179uqdm": {
    "prompt": "Welche Währung wird in Nicaragua verwendet?",
    "options": [
-    "Nicaraguan córdoba",
-    "Trinidad and Tobago dollar",
-    "Cuban peso",
-    "Bahamian dollar"
+    "Nicaraguanischer Córdoba",
+    "Trinidad-und-Tobago-Dollar",
+    "Kubanischer Peso",
+    "Bahama-Dollar"
    ],
-   "explanation": "Nicaraguan córdoba ist die Währung von Nicaragua."
+   "explanation": "In Nicaragua gilt der nicaraguanische Córdoba als Währung."
   },
   "q17a3ubh": {
    "prompt": "Zu welcher Instrumentenfamilie gehört celesta?",
@@ -608,7 +608,7 @@
     "Tastatur",
     "Holzbläser",
     "Blechbläser",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "celesta gehört zu Tastatur."
   },
@@ -640,7 +640,7 @@
     "Guillermo del Toro",
     "Michael Curtiz"
    ],
-   "explanation": "Die Regie von „Soziales Netzwerk“ führte David Fincher."
+   "explanation": "„The Social Network“ wurde von David Fincher inszeniert."
   },
   "q185366f": {
    "prompt": "Welches Wort bedeutet dasselbe wie „hate“?",
@@ -665,12 +665,12 @@
   "q189mmdd": {
    "prompt": "In welchem Land findest du Sheikh Zayed Grand Mosque?",
    "options": [
-    "United Arab Emirates",
+    "Vereinigte Arabische Emirate",
     "Indien",
     "Ecuador",
     "Ägypten"
    ],
-   "explanation": "Sheikh Zayed Grand Mosque liegt in United Arab Emirates."
+   "explanation": "Sheikh Zayed Grand Mosque liegt in Vereinigte Arabische Emirate."
   },
   "q18olk5n": {
    "prompt": "Was ist Cloud-Speicher?",
@@ -707,7 +707,7 @@
    "options": [
     "Peking",
     "Los Angeles",
-    "Mexico City",
+    "Mexiko-Stadt",
     "London"
    ],
    "explanation": "Die Spiele 2008 fanden in Peking statt."
@@ -725,12 +725,12 @@
   "q19i33k5": {
    "prompt": "In welchem Film oder welcher Serie kommt Captain Jack Aubrey vor?",
    "options": [
-    "Master and Commander",
+    "Master & Commander",
     "Harry Potter",
     "Mary Poppins",
-    "How to Train Your Dragon"
+    "Drachenzähmen leicht gemacht"
    ],
-   "explanation": "Captain Jack Aubrey kommt in Master and Commander vor."
+   "explanation": "Captain Jack Aubrey kommt in Master & Commander vor."
   },
   "q19iehag": {
    "prompt": "Welches Wort bedeutet dasselbe wie „hungry“?",
@@ -748,27 +748,27 @@
     "Italien",
     "Südafrika",
     "Schweden",
-    "Jamaica"
+    "Jamaika"
    ],
    "explanation": "Tiramisu kommt aus Italien."
   },
   "q19ui0h9": {
    "prompt": "Welches berühmte Werk stammt von Frida Kahlo?",
    "options": [
-    "The Two Fridas",
+    "Die zwei Fridas",
     "Mona Lisa",
-    "The Persistence of Memory",
-    "The Hay Wain"
+    "Die Beständigkeit der Erinnerung",
+    "Der Heuwagen"
    ],
-   "explanation": "The Two Fridas stammt von Frida Kahlo."
+   "explanation": "Die zwei Fridas stammt von Frida Kahlo."
   },
   "q19wbemz": {
    "prompt": "Welches berühmte Werk stammt von Édouard Manet?",
    "options": [
     "Olympia",
-    "Wanderer above the Sea of Fog",
-    "The Night Watch",
-    "The Last Supper"
+    "Der Wanderer über dem Nebelmeer",
+    "Die Nachtwache",
+    "Das letzte Abendmahl"
    ],
    "explanation": "Olympia stammt von Édouard Manet."
   },
@@ -776,9 +776,9 @@
    "prompt": "Kyiv ist die Hauptstadt welches Landes?",
    "options": [
     "Ukraine",
-    "Serbia",
-    "Albania",
-    "Bosnia and Herzegovina"
+    "Serbien",
+    "Albanien",
+    "Bosnien und Herzegowina"
    ],
    "explanation": "Kyiv ist die Hauptstadt von Ukraine."
   },
@@ -786,8 +786,8 @@
    "prompt": "In welchem Film oder welcher Serie kommt Mary Poppins vor?",
    "options": [
     "Mary Poppins",
-    "My Neighbor Totoro",
-    "The Office (US)",
+    "Mein Nachbar Totoro",
+    "The Office (USA)",
     "Up"
    ],
    "explanation": "Mary Poppins kommt in Mary Poppins vor."
@@ -845,12 +845,12 @@
   "q1ai2rnl": {
    "prompt": "Wofür ist Anders Celsius am bekanntesten?",
    "options": [
-    "the Celsius temperature scale",
-    "the diesel engine",
-    "the steam engine improvements (separate condenser)",
-    "radioactivity research and polonium"
+    "die Celsius-Temperaturskala",
+    "den Dieselmotor",
+    "die Verbesserungen der Dampfmaschine (getrennter Kondensator)",
+    "Radioaktivitätsforschung und Polonium"
    ],
-   "explanation": "Anders Celsius ist bekannt für the Celsius temperature scale."
+   "explanation": "Anders Celsius ist bekannt für die Celsius-Temperaturskala."
   },
   "q1ao1s5k": {
    "prompt": "Welches dieser Wahrzeichen steht in Indien?",
@@ -858,7 +858,7 @@
     "Taj Mahal",
     "Borobudur",
     "Stonehenge",
-    "Sydney Opera House"
+    "Opernhaus Sydney"
    ],
    "explanation": "Taj Mahal steht in Indien."
   },
@@ -867,7 +867,7 @@
    "options": [
     "Russland",
     "Österreich",
-    "Czech Republic",
+    "Tschechien",
     "Frankreich"
    ],
    "explanation": "Sergei Rachmaninoff stammte aus Russland."
@@ -886,7 +886,7 @@
    "prompt": "Kathmandu ist die Hauptstadt welches Landes?",
    "options": [
     "Nepal",
-    "Lebanon",
+    "Libanon",
     "Kambodscha",
     "Pakistan"
    ],
@@ -900,7 +900,7 @@
     "Amelia Earhart",
     "Mahatma Gandhi"
    ],
-   "explanation": "Simón Bolívar wird mit Venezuela verbunden."
+   "explanation": "Simón Bolívar ist eine bekannte Persönlichkeit der Geschichte Venezuelas."
   },
   "q1bt5oss": {
    "prompt": "Welches Instrument hat Pedale und Pfeifen und steht oft in Kirchen?",
@@ -928,7 +928,7 @@
     "Schlagzeug",
     "Holzbläser",
     "Tastatur",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "djembe gehört zu Schlagzeug."
   },
@@ -986,9 +986,9 @@
    "prompt": "Was ist die Hauptstadt von Belarus?",
    "options": [
     "Minsk",
-    "Prague",
+    "Prag",
     "Stockholm",
-    "Bucharest"
+    "Bukarest"
    ],
    "explanation": "Minsk ist die Hauptstadt von Belarus."
   },
@@ -1015,12 +1015,12 @@
   "q1ck0nq9": {
    "prompt": "In welcher Sportart gibt es den Begriff „Dohyō (ring)“?",
    "options": [
-    "Sumo wrestling",
+    "Sumo-Ringen",
     "Golf",
     "Ski fahren",
     "Basketball"
    ],
-   "explanation": "„Dohyō (ring)“ gehört zu Sumo wrestling."
+   "explanation": "„Dohyō“ ist ein Begriff aus Sumo-Ringen."
   },
   "q1ckyv81": {
    "prompt": "Wer war die erste Frau mit einem Nobelpreis?",
@@ -1045,12 +1045,12 @@
   "q1czrd5v": {
    "prompt": "In welcher Sportart gibt es den Begriff „Quarterback“?",
    "options": [
-    "American football",
+    "American Football",
     "Fechten",
     "Cricket",
     "Schach"
    ],
-   "explanation": "„Quarterback“ gehört zu American football."
+   "explanation": "„Quarterback“ ist ein Begriff aus American Football."
   },
   "q1d1ma3b": {
    "prompt": "Was ist das Gegenteil von „mandatory“?",
@@ -1076,7 +1076,7 @@
    "prompt": "In welcher Sportart gibt es den Begriff „Leg before wicket“?",
    "options": [
     "Cricket",
-    "Football (soccer)",
+    "Fußball",
     "Curling",
     "Basketball"
    ],
@@ -1088,7 +1088,7 @@
     "Außerirdischer",
     "Casablanca",
     "Oppenheimer",
-    "Seven Samurai"
+    "Die sieben Samurai"
    ],
    "explanation": "„Außerirdischer“ wurde von Ridley Scott inszeniert."
   },
@@ -1106,7 +1106,7 @@
    "prompt": "Aus welchem Land kommt Pierogi?",
    "options": [
     "Polen",
-    "Uzbekistan",
+    "Usbekistan",
     "Neuseeland",
     "Peru"
    ],
@@ -1147,7 +1147,7 @@
    "options": [
     "Pekingente",
     "Hummus",
-    "Waffles (Brussels)",
+    "Waffeln (Brüssel)",
     "Crème brûlée"
    ],
    "explanation": "Pekingente kommt aus China."
@@ -1170,14 +1170,14 @@
     "James McNeill Whistler",
     "Hieronymus Bosch"
    ],
-   "explanation": "\"Mona Lisa\" wurde von Leonardo da Vinci geschaffen."
+   "explanation": "Mona Lisa stammt von Leonardo da Vinci."
   },
   "q1e7wqda": {
    "prompt": "Aus welchem Land kommt Sauerkraut?",
    "options": [
     "Deutschland",
     "Argentinien",
-    "Uzbekistan",
+    "Usbekistan",
     "Thailand"
    ],
    "explanation": "Sauerkraut kommt aus Deutschland."
@@ -1200,7 +1200,7 @@
     "Marco Polo",
     "Montezuma II"
    ],
-   "explanation": "Jomo Kenyatta wird mit Kenia verbunden."
+   "explanation": "Jomo Kenyatta ist eine bekannte Persönlichkeit der Geschichte Kenias."
   },
   "q1em4wud": {
    "prompt": "Welcher Planet ist der größte in unserem Sonnensystem?",
@@ -1223,14 +1223,14 @@
    "explanation": "Das Symbol für Germanium ist Ge."
   },
   "q1ev41dy": {
-   "prompt": "In welchem Jahr: The Boston Tea Party took place?",
+   "prompt": "In welchem Jahr fand die Boston Tea Party statt?",
    "options": [
     "1773",
     "1776",
     "1753",
     "1778"
    ],
-   "explanation": "Das war im Jahr 1773."
+   "explanation": "Die Boston Tea Party fand 1773 statt."
   },
   "q1ew0ffo": {
    "prompt": "Welcher Komponist stammte aus Vereinigtes Königreich?",
@@ -1255,22 +1255,22 @@
   "q1f593pp": {
    "prompt": "Was ist die Hauptstadt von Uzbekistan?",
    "options": [
-    "Tashkent",
+    "Taschkent",
     "Doha",
     "Hanoi",
     "Phnom Penh"
    ],
-   "explanation": "Tashkent ist die Hauptstadt von Uzbekistan."
+   "explanation": "Tashkent ist die Hauptstadt von Usbekistan."
   },
   "q1fd2bxx": {
-   "prompt": "In welchem Jahr: The Soviet Union dissolved?",
+   "prompt": "In welchem Jahr löste sich die Sowjetunion auf?",
    "options": [
     "1991",
     "1994",
     "1992",
     "1988"
    ],
-   "explanation": "Das war im Jahr 1991."
+   "explanation": "Die Sowjetunion löste sich 1991 auf."
   },
   "q1ffpjbt": {
    "prompt": "Auf welchem Kontinent liegt Vereinigtes Königreich?",
@@ -1305,12 +1305,12 @@
   "q1fro95b": {
    "prompt": "Wofür ist Hippocrates am bekanntesten?",
    "options": [
-    "The father of Western medicine",
-    "Evidence that the universe is expanding",
-    "The theorem about right-angled triangles",
-    "The origin of quantum theory"
+    "Der Vater der westlichen Medizin",
+    "Der Nachweis, dass sich das Universum ausdehnt",
+    "Der Satz über rechtwinklige Dreiecke",
+    "Der Ursprung der Quantentheorie"
    ],
-   "explanation": "Hippocrates ist bekannt für The father of Western medicine."
+   "explanation": "Hippocrates ist bekannt für Der Vater der westlichen Medizin."
   },
   "q1ft0yv7": {
    "prompt": "Welches Element hat das chemische Symbol Co?",
@@ -1335,10 +1335,10 @@
   "q1gn0ixn": {
    "prompt": "Der/Die/Das Libyan dinar ist die Währung welches Landes?",
    "options": [
-    "Libya",
-    "Tanzania",
+    "Libyen",
+    "Tansania",
     "Ägypten",
-    "Madagascar"
+    "Madagaskar"
    ],
    "explanation": "Libyan dinar ist die Währung von Libya."
   },
@@ -1346,21 +1346,21 @@
    "prompt": "Welches berühmte Werk stammt von Edward Hopper?",
    "options": [
     "Nighthawks",
-    "The Dance (1910)",
+    "Der Tanz (1910)",
     "Mona Lisa",
-    "Water Lilies"
+    "Seerosen"
    ],
    "explanation": "Nighthawks stammt von Edward Hopper."
   },
   "q1h0sm2b": {
-   "prompt": "Wer hat „The Lord of the Rings: The Fellowship of the Ring“ inszeniert?",
+   "prompt": "Wer hat „Der Herr der Ringe: Die Gefährten“ inszeniert?",
    "options": [
     "Peter Jackson",
     "Orson Welles",
     "Alfred Hitchcock",
     "David Fincher"
    ],
-   "explanation": "Die Regie von „The Lord of the Rings: The Fellowship of the Ring“ führte Peter Jackson."
+   "explanation": "„Der Herr der Ringe: Die Gefährten“ wurde von Peter Jackson inszeniert."
   },
   "q1h50bme": {
    "prompt": "Mit welchem heutigen Land wird Shaka Zulu am ehesten verbunden?",
@@ -1413,14 +1413,14 @@
    "explanation": "Das Junge von salmon heißt Fry."
   },
   "q1ha4181": {
-   "prompt": "In welchem Jahr: The World Wide Web was proposed by Tim Berners-Lee?",
+   "prompt": "In welchem Jahr schlug Tim Berners-Lee das World Wide Web vor?",
    "options": [
     "1989",
     "2009",
     "1986",
     "1979"
    ],
-   "explanation": "Das war im Jahr 1989."
+   "explanation": "Tim Berners-Lee schlug das World Wide Web 1989 vor."
   },
   "q1hb2jvs": {
    "prompt": "Welches dieser Gerichte kommt aus Neuseeland?",
@@ -1485,12 +1485,12 @@
   "q1i4x4n0": {
    "prompt": "Wofür ist Marie Curie am bekanntesten?",
    "options": [
-    "radioactivity research and polonium",
-    "the jet engine (British turbojet)",
-    "the telescope improvements to study Jupiter's moons",
-    "the three laws of planetary motion"
+    "Radioaktivitätsforschung und Polonium",
+    "das Strahltriebwerk (britisches Turbojet)",
+    "die Teleskopverbesserungen zur Beobachtung der Jupitermonde",
+    "die drei Gesetze der Planetenbewegung"
    ],
-   "explanation": "Marie Curie ist bekannt für radioactivity research and polonium."
+   "explanation": "Marie Curie ist bekannt für Radioaktivitätsforschung und Polonium."
   },
   "q1i5d6ja": {
    "prompt": "Welches berühmte Musikfestival fand 1969 auf einer Farm im US-Bundesstaat New York statt?",
@@ -1525,12 +1525,12 @@
   "q1ihfnga": {
    "prompt": "Welches dieser Werke wurde von Geoffrey Chaucer geschrieben?",
    "options": [
-    "The Canterbury Tales",
-    "Winnie-the-Pooh",
+    "Die Canterbury-Erzählungen",
+    "Pu der Bär",
     "Emma",
-    "Harry Potter and the Philosopher's Stone"
+    "Harry Potter und der Stein der Weisen"
    ],
-   "explanation": "„The Canterbury Tales“ wurde von Geoffrey Chaucer geschrieben."
+   "explanation": "„Die Canterbury-Erzählungen“ wurde von Geoffrey Chaucer geschrieben."
   },
   "q1iigwqa": {
    "prompt": "Wie nennt man eine Gruppe von five musicians?",
@@ -1560,15 +1560,15 @@
     "Wes Anderson",
     "Guillermo del Toro"
    ],
-   "explanation": "Die Regie von „Lost in Translation“ führte Sofia Coppola."
+   "explanation": "„Lost in Translation“ wurde von Sofia Coppola inszeniert."
   },
   "q1imeaj1": {
    "prompt": "Welche Währung wird in Slovakia verwendet?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Ukrainian hryvnia",
-    "Swedish krona"
+    "Mazedonischer Denar",
+    "Ukrainische Hrywnja",
+    "Schwedische Krone"
    ],
    "explanation": "Euro ist die Währung von Slovakia."
   },
@@ -1613,19 +1613,19 @@
    "explanation": "Gesungen von Elsa, 2013."
   },
   "q1j9nayf": {
-   "prompt": "Wer hat „The Count of Monte Cristo“ geschrieben?",
+   "prompt": "Wer hat „Der Graf von Monte Christo“ geschrieben?",
    "options": [
     "Alexandre Dumas",
     "Dante Alighieri",
     "Jules Verne",
     "Gustave Flaubert"
    ],
-   "explanation": "„The Count of Monte Cristo“ wurde von Alexandre Dumas geschrieben."
+   "explanation": "„Der Graf von Monte Christo“ wurde von Alexandre Dumas geschrieben."
   },
   "q1jdx1bg": {
    "prompt": "Zu welcher Instrumentenfamilie gehört banjo?",
    "options": [
-    "String",
+    "Streichinstrument",
     "Schlagzeug",
     "Tastatur",
     "Blechbläser"
@@ -1636,7 +1636,7 @@
    "prompt": "Für welchen Sport ist Rafael Nadal bekannt?",
    "options": [
     "Tennis",
-    "Football (soccer)",
+    "Fußball",
     "Eishockey",
     "Eiskunstlauf"
    ],
@@ -1665,12 +1665,12 @@
   "q1jpa1fd": {
    "prompt": "Der/Die/Das Zambian kwacha ist die Währung welches Landes?",
    "options": [
-    "Zambia",
-    "Libya",
-    "Rwanda",
+    "Sambia",
+    "Libyen",
+    "Ruanda",
     "Südafrika"
    ],
-   "explanation": "Zambian kwacha ist die Währung von Zambia."
+   "explanation": "Sambischer Kwacha ist die Währung von Zambia."
   },
   "q1jscaqj": {
    "prompt": "Wie viele Spieler hat jede Mannschaft beim handball auf dem Feld?",
@@ -1710,17 +1710,17 @@
     "Ludwig van Beethoven",
     "Franz Schubert"
    ],
-   "explanation": "Antonín Dvořák stammte aus Czech Republic."
+   "explanation": "Antonín Dvořák stammte aus Tschechien."
   },
   "q1jxxxht": {
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1968 ausgerichtet?",
    "options": [
-    "Mexico City",
+    "Mexiko-Stadt",
     "Berlin",
     "Montreal",
     "Barcelona"
    ],
-   "explanation": "Die Spiele 1968 fanden in Mexico City statt."
+   "explanation": "Die Spiele 1968 fanden in Mexiko-Stadt statt."
   },
   "q1jz67iu": {
    "prompt": "Mit welchem heutigen Land wird Amelia Earhart am ehesten verbunden?",
@@ -1765,12 +1765,12 @@
   "q1kelua1": {
    "prompt": "Wofür ist John Logie Baird am bekanntesten?",
    "options": [
-    "the television (first working mechanical system)",
-    "the World Wide Web",
-    "the structure of DNA (1953 model)",
-    "the electric battery (voltaic pile)"
+    "das Fernsehen (erstes funktionierendes mechanisches System)",
+    "das World Wide Web",
+    "die Struktur der DNA (Modell von 1953)",
+    "die elektrische Batterie (Voltasche Säule)"
    ],
-   "explanation": "John Logie Baird ist bekannt für the television (first working mechanical system)."
+   "explanation": "John Logie Baird ist bekannt für das Fernsehen (erstes funktionierendes mechanisches System)."
   },
   "q1kif681": {
    "prompt": "In welchem Land wurde Havaianas gegründet?",
@@ -1803,14 +1803,14 @@
    "explanation": "Schwarze Haut unter durchsichtigem Fell."
   },
   "q1kszvwv": {
-   "prompt": "In welchem Jahr: Christopher Columbus first reached the Americas?",
+   "prompt": "In welchem Jahr erreichte Christoph Kolumbus erstmals Amerika?",
    "options": [
     "1492",
     "1491",
     "1512",
     "1495"
    ],
-   "explanation": "Das war im Jahr 1492."
+   "explanation": "Christoph Kolumbus erreichte Amerika 1492."
   },
   "q1ky0otz": {
    "prompt": "Wie nennt man das Symbol # in sozialen Medien häufig?",
@@ -1880,27 +1880,27 @@
     "Virginia Woolf",
     "C. S. Lewis"
    ],
-   "explanation": "„A Farewell to Arms“ wurde von Ernest Hemingway geschrieben."
+   "explanation": "„In einem andern Land“ wurde von Ernest Hemingway geschrieben."
   },
   "q1ls36ye": {
-   "prompt": "In welchem Jahr: Martin Luther King Jr. gave his \"I Have a Dream\" speech?",
+   "prompt": "In welchem Jahr hielt Martin Luther King Jr. seine Rede „I Have a Dream“?",
    "options": [
     "1963",
     "1962",
     "1953",
     "1943"
    ],
-   "explanation": "Das war im Jahr 1963."
+   "explanation": "Martin Luther King Jr. hielt die Rede 1963."
   },
   "q1lu42a2": {
-   "prompt": "Welche Währung wird in Bosnia and Herzegovina verwendet?",
+   "prompt": "Welche Währung wird in Bosnien und Herzegowina verwendet?",
    "options": [
-    "Convertible mark",
-    "Hungarian forint",
-    "Icelandic króna",
-    "Moldovan leu"
+    "Konvertible Mark",
+    "Ungarischer Forint",
+    "Isländische Krone",
+    "Moldauischer Leu"
    ],
-   "explanation": "Convertible mark ist die Währung von Bosnia and Herzegovina."
+   "explanation": "In Bosnien und Herzegowina gilt die konvertible Mark als Währung."
   },
   "q1m0tlds": {
    "prompt": "Wer ist am bekanntesten für: the system for naming species?",
@@ -1910,7 +1910,7 @@
     "Srinivasa Ramanujan",
     "Stephen Hawking"
    ],
-   "explanation": "Carl Linnaeus ist bekannt für the system for naming species."
+   "explanation": "Carl Linnaeus ist vor allem bekannt für das System zur Benennung von Arten."
   },
   "q1m21mrt": {
    "prompt": "Wer hat „Interstellar“ inszeniert?",
@@ -1920,17 +1920,17 @@
     "Sofia Coppola",
     "Guillermo del Toro"
    ],
-   "explanation": "Die Regie von „Interstellar“ führte Christopher Nolan."
+   "explanation": "„Interstellar“ wurde von Christopher Nolan inszeniert."
   },
   "q1m51uev": {
    "prompt": "Wofür ist Gregor Mendel am bekanntesten?",
    "options": [
-    "the laws of inheritance (pea plant experiments)",
-    "the heliocentric model (Renaissance)",
-    "the smallpox vaccine",
-    "the Turing machine concept"
+    "die Vererbungsgesetze (Erbsenversuche)",
+    "das heliozentrische Modell (Renaissance)",
+    "den Pockenimpfstoff",
+    "das Konzept der Turingmaschine"
    ],
-   "explanation": "Gregor Mendel ist bekannt für the laws of inheritance (pea plant experiments)."
+   "explanation": "Gregor Mendel ist bekannt für die Vererbungsgesetze (Erbsenversuche)."
   },
   "q1m69oqx": {
    "prompt": "Welches beliebte italienische Dessert bedeutet „reiß mich hoch“?",
@@ -1960,7 +1960,7 @@
     "Andy Warhol",
     "Raphael"
    ],
-   "explanation": "\"Water Lilies\" wurde von Claude Monet geschaffen."
+   "explanation": "\"Seerosen\" wurde von Claude Monet geschaffen."
   },
   "q1m8utwa": {
    "prompt": "Aus welchem Land kommt Feijoada?",
@@ -1977,7 +1977,7 @@
    "options": [
     "Pather Panchali",
     "Inception",
-    "The Great Dictator",
+    "Der große Diktator",
     "Psycho"
    ],
    "explanation": "„Pather Panchali“ wurde von Satyajit Ray inszeniert."
@@ -1995,12 +1995,12 @@
   "q1mjgey7": {
    "prompt": "Welche Währung wird in Uruguay verwendet?",
    "options": [
-    "Uruguayan peso",
-    "Paraguayan guaraní",
-    "Surinamese dollar",
-    "Argentine peso"
+    "Uruguayischer Peso",
+    "Paraguayischer Guaraní",
+    "Suriname-Dollar",
+    "Argentinischer Peso"
    ],
-   "explanation": "Uruguayan peso ist die Währung von Uruguay."
+   "explanation": "In Uruguay gilt der uruguayische Peso als Währung."
   },
   "q1mjqiy5": {
    "prompt": "Wer ist am bekanntesten für: x-ray images revealing DNA's structure?",
@@ -2010,7 +2010,7 @@
     "Archimedes",
     "Isaac Newton"
    ],
-   "explanation": "Rosalind Franklin ist bekannt für x-ray images revealing DNA's structure."
+   "explanation": "Rosalind Franklin ist vor allem bekannt für Röntgenbilder, die die Struktur der DNA zeigten."
   },
   "q1mnxkqh": {
    "prompt": "Aus welchem Land kommt Couscous?",
@@ -2030,7 +2030,7 @@
     "Jonas Salk",
     "Rudolf Diesel"
    ],
-   "explanation": "Alexander Graham Bell ist bekannt für the telephone."
+   "explanation": "Alexander Graham Bell wird das Telefon zugeschrieben."
   },
   "q1muuzyf": {
    "prompt": "Welche Kampfkunst hat einen Namen, der „der sanfte Weg“ bedeutet?",
@@ -2060,7 +2060,7 @@
     "Albanian",
     "Norwegisch"
    ],
-   "explanation": "Portugiesisch ist die wichtigste Amtssprache von Mozambique."
+   "explanation": "Portugiesisch ist die wichtigste Amtssprache von Mosambik."
   },
   "q1na3thk": {
    "prompt": "Was für ein Tier ist Eule?",
@@ -2098,7 +2098,7 @@
     "Up",
     "Breaking Bad",
     "Cars",
-    "The Matrix"
+    "Matrix"
    ],
    "explanation": "Carl Fredricksen kommt in Up vor."
   },
@@ -2133,14 +2133,14 @@
    "explanation": "Zwei Felder in eine Richtung, dann eines im rechten Winkel."
   },
   "q1nw4l57": {
-   "prompt": "In welchem Jahr: Napoleon was defeated at the Battle of Waterloo?",
+   "prompt": "In welchem Jahr wurde Napoleon in der Schlacht bei Waterloo besiegt?",
    "options": [
     "1815",
     "1810",
     "1818",
     "1812"
    ],
-   "explanation": "Das war im Jahr 1815."
+   "explanation": "Napoleon wurde 1815 bei Waterloo besiegt."
   },
   "q1o2g4by": {
    "prompt": "Welcher dieser Acts kommt aus Puerto Rico?",
@@ -2175,12 +2175,12 @@
   "q1o7ir4u": {
    "prompt": "Welche Währung wird in Algeria verwendet?",
    "options": [
-    "Algerian dinar",
-    "Ethiopian birr",
-    "Botswana pula",
-    "Namibian dollar"
+    "Algerischer Dinar",
+    "Äthiopischer Birr",
+    "Botswanischer Pula",
+    "Namibia-Dollar"
    ],
-   "explanation": "Algerian dinar ist die Währung von Algeria."
+   "explanation": "In Algerien gilt der algerische Dinar als Währung."
   },
   "q1o7n0mj": {
    "prompt": "Wie heißt im Tennis ein Stand von null?",
@@ -2196,7 +2196,7 @@
    "prompt": "Für welchen Sport ist Björn Borg bekannt?",
    "options": [
     "Tennis",
-    "Football (soccer)",
+    "Fußball",
     "Leichtathletik",
     "Schach"
    ],
@@ -2305,12 +2305,12 @@
   "q1qf5uza": {
    "prompt": "Wofür ist Tim Berners-Lee am bekanntesten?",
    "options": [
-    "Inventing the World Wide Web",
-    "The laws of genetic inheritance",
-    "Silent Spring and the environmental movement",
-    "The system for naming species"
+    "Die Erfindung des World Wide Web",
+    "Die Gesetze der genetischen Vererbung",
+    "Silent Spring und die Umweltbewegung",
+    "Das System zur Benennung von Arten"
    ],
-   "explanation": "Tim Berners-Lee ist bekannt für Inventing the World Wide Web."
+   "explanation": "Tim Berners-Lee ist bekannt für Die Erfindung des World Wide Web."
   },
   "q1qhpn1n": {
    "prompt": "Was bedeutet das englische Idiom „piece of cake“?",
@@ -2340,12 +2340,12 @@
     "Irland",
     "Malta"
    ],
-   "explanation": "Danish krone ist die Währung von Dänemark."
+   "explanation": "Dänische Krone ist die Währung von Dänemark."
   },
   "q1qzckf0": {
    "prompt": "Welches Wort bedeutet dasselbe wie „ephemeral“?",
    "options": [
-    "Fleeting",
+    "flüchtig",
     "Candid",
     "Praise",
     "Majority"
@@ -2385,12 +2385,12 @@
   "q1r7odcv": {
    "prompt": "Wofür ist Daniel Gabriel Fahrenheit am bekanntesten?",
    "options": [
-    "the mercury thermometer",
-    "the rabies vaccine",
-    "the dynamite",
-    "penicillin (discovery)"
+    "das Quecksilberthermometer",
+    "den Tollwutimpfstoff",
+    "das Dynamit",
+    "Penicillin (Entdeckung)"
    ],
-   "explanation": "Daniel Gabriel Fahrenheit ist bekannt für the mercury thermometer."
+   "explanation": "Daniel Gabriel Fahrenheit ist bekannt für das Quecksilberthermometer."
   },
   "q1r8nud3": {
    "prompt": "Was ist das chemische Symbol für Iodine?",
@@ -2445,29 +2445,29 @@
   "q1roaavi": {
    "prompt": "Wofür ist Michael Faraday am bekanntesten?",
    "options": [
-    "Electromagnetic induction",
-    "The theory of relativity",
-    "The system for naming species",
-    "The theorem about right-angled triangles"
+    "Elektromagnetische Induktion",
+    "Die Relativitätstheorie",
+    "Das System zur Benennung von Arten",
+    "Der Satz über rechtwinklige Dreiecke"
    ],
-   "explanation": "Michael Faraday ist bekannt für Electromagnetic induction."
+   "explanation": "Michael Faraday ist vor allem bekannt für Elektromagnetische Induktion."
   },
   "q1rrjnxk": {
    "prompt": "Der/Die/Das Nigerian naira ist die Währung welches Landes?",
    "options": [
     "Nigeria",
-    "Mozambique",
-    "Libya",
-    "Tunisia"
+    "Mosambik",
+    "Libyen",
+    "Tunesien"
    ],
    "explanation": "Nigerian naira ist die Währung von Nigeria."
   },
   "q1rv74h5": {
    "prompt": "Malé ist die Hauptstadt welches Landes?",
    "options": [
-    "Maldives",
+    "Malediven",
     "Japan",
-    "Lebanon",
+    "Libanon",
     "Afghanistan"
    ],
    "explanation": "Malé ist die Hauptstadt von Maldives."
@@ -2477,7 +2477,7 @@
    "options": [
     "Volleyball",
     "Kabaddi",
-    "Sumo wrestling",
+    "Sumo-Ringen",
     "Snooker"
    ],
    "explanation": "„Libero“ gehört zu Volleyball."
@@ -2497,20 +2497,20 @@
    "options": [
     "Deutschland",
     "Vereinigtes Königreich",
-    "Czech Republic",
+    "Tschechien",
     "Frankreich"
    ],
    "explanation": "George Frideric Handel stammte aus Deutschland."
   },
   "q1sawtzw": {
-   "prompt": "In welchem Jahr: Gutenberg's printing press began printing the Bible (c.)?",
+   "prompt": "In welchem Jahr begann Gutenbergs Druckerpresse etwa mit dem Druck der Bibel?",
    "options": [
     "1455",
     "1454",
     "1458",
     "1475"
    ],
-   "explanation": "Das war im Jahr 1455."
+   "explanation": "Der Bibeldruck begann um 1455."
   },
   "q1sczdwc": {
    "prompt": "Wie heißt das chinesische Neujahrsfest mit Drachen- und Löwentänzen?",
@@ -2543,14 +2543,14 @@
    "explanation": "Das Junge von Robbe heißt Pup."
   },
   "q1sl72wj": {
-   "prompt": "In welchem Jahr: Pompeii was buried by the eruption of Mount Vesuvius?",
+   "prompt": "In welchem Jahr wurde Pompeji durch den Ausbruch des Vesuvs verschüttet?",
    "options": [
     "79",
     "100",
     "34",
     "89"
    ],
-   "explanation": "Das war im Jahr 79."
+   "explanation": "Pompeji wurde im Jahr 79 verschüttet."
   },
   "q1sle0b5": {
    "prompt": "Welche Figur kommt in Forrest Gump vor?",
@@ -2577,7 +2577,7 @@
    "options": [
     "Rabat",
     "Maputo",
-    "Algiers",
+    "Algier",
     "Nairobi"
    ],
    "explanation": "Rabat ist die Hauptstadt von Marokko."
@@ -2596,7 +2596,7 @@
    "prompt": "Aus welchem Land kommt AC/DC?",
    "options": [
     "Australien",
-    "Jamaica",
+    "Jamaika",
     "Irland",
     "Kanada"
    ],
@@ -2626,7 +2626,7 @@
    "prompt": "Aus welchem Land kommt Jollof rice?",
    "options": [
     "Nigeria",
-    "Lebanon",
+    "Libanon",
     "Kanada",
     "Vereinigtes Königreich"
    ],
@@ -2645,22 +2645,22 @@
   "q1tpd7jv": {
    "prompt": "In welchem Film oder welcher Serie kommt Gandalf vor?",
    "options": [
-    "The Lord of the Rings",
+    "Der Herr der Ringe",
     "Shrek",
-    "Spirited Away",
-    "Pirates of the Caribbean"
+    "Chihiros Reise ins Zauberland",
+    "Fluch der Karibik"
    ],
-   "explanation": "Gandalf kommt in The Lord of the Rings vor."
+   "explanation": "Gandalf kommt in Der Herr der Ringe vor."
   },
   "q1ttz3y3": {
    "prompt": "Wofür ist Pythagoras am bekanntesten?",
    "options": [
-    "The theorem about right-angled triangles",
-    "The foundations of geometry (Elements)",
-    "Long-term study of wild chimpanzees",
-    "The laws of genetic inheritance"
+    "Der Satz über rechtwinklige Dreiecke",
+    "Die Grundlagen der Geometrie (Elemente)",
+    "Langzeitstudie an wilden Schimpansen",
+    "Die Gesetze der genetischen Vererbung"
    ],
-   "explanation": "Pythagoras ist bekannt für The theorem about right-angled triangles."
+   "explanation": "Pythagoras ist bekannt für Der Satz über rechtwinklige Dreiecke."
   },
   "q1tus4x3": {
    "prompt": "Wie viele Spieler hat jede Mannschaft beim kabaddi auf dem Feld?",
@@ -2690,7 +2690,7 @@
     "Alfred Nobel",
     "John Logie Baird"
    ],
-   "explanation": "Tim Berners-Lee ist bekannt für the World Wide Web."
+   "explanation": "Tim Berners-Lee wird das World Wide Web zugeschrieben."
   },
   "q1va5o69": {
    "prompt": "Welches Wort bedeutet dasselbe wie „generous“?",
@@ -2705,12 +2705,12 @@
   "q1vkdevj": {
    "prompt": "Wofür ist Frank Whittle am bekanntesten?",
    "options": [
-    "the jet engine (British turbojet)",
-    "the laws of inheritance (pea plant experiments)",
-    "penicillin (discovery)",
-    "the Morse code"
+    "das Strahltriebwerk (britisches Turbojet)",
+    "die Vererbungsgesetze (Erbsenversuche)",
+    "Penicillin (Entdeckung)",
+    "das Morsealphabet"
    ],
-   "explanation": "Frank Whittle ist bekannt für the jet engine (British turbojet)."
+   "explanation": "Frank Whittle ist bekannt für das Strahltriebwerk (britisches Turbojet)."
   },
   "q1vllur6": {
    "prompt": "Wer hat „Norwegian Wood“ geschrieben?",
@@ -2735,20 +2735,20 @@
   "q1vyjf9q": {
    "prompt": "Wofür ist Guglielmo Marconi am bekanntesten?",
    "options": [
-    "the radio (long-distance wireless telegraphy)",
-    "the Turing machine concept",
-    "the World Wide Web",
-    "the alternating current induction motor"
+    "das Radio (drahtlose Ferntelegrafie)",
+    "das Konzept der Turingmaschine",
+    "das World Wide Web",
+    "den Wechselstrom-Induktionsmotor"
    ],
-   "explanation": "Guglielmo Marconi ist bekannt für the radio (long-distance wireless telegraphy)."
+   "explanation": "Guglielmo Marconi ist bekannt für das Radio (drahtlose Ferntelegrafie)."
   },
   "q1w0gcv7": {
    "prompt": "Welche Währung wird in Niederlande verwendet?",
    "options": [
     "Euro",
-    "Macedonian denar",
-    "Czech koruna",
-    "Moldovan leu"
+    "Mazedonischer Denar",
+    "Tschechische Krone",
+    "Moldauischer Leu"
    ],
    "explanation": "Euro ist die Währung von Niederlande."
   },
@@ -2758,7 +2758,7 @@
     "Valletta",
     "Bratislava",
     "Bern",
-    "Bucharest"
+    "Bukarest"
    ],
    "explanation": "Valletta ist die Hauptstadt von Malta."
   },
@@ -2775,8 +2775,8 @@
   "q1w2efto": {
    "prompt": "Welcher dieser Filme wurde von Jean-Pierre Jeunet inszeniert?",
    "options": [
-    "Amélie",
-    "Crouching Tiger, Hidden Dragon",
+    "Die fabelhafte Welt der Amélie",
+    "Tiger and Dragon",
     "Titanic",
     "Avatar"
    ],
@@ -2790,7 +2790,7 @@
     "Honduras",
     "Nicaragua"
    ],
-   "explanation": "Mexican peso ist die Währung von Mexiko."
+   "explanation": "Mexikanischer Peso ist die Währung von Mexiko."
   },
   "q1wqbhzf": {
    "prompt": "Der/Die/Das Afghan afghani ist die Währung welches Landes?",
@@ -2806,8 +2806,8 @@
    "prompt": "Welches dieser Wahrzeichen steht in Truthahn?",
    "options": [
     "Hagia Sophia",
-    "Plitvice Lakes",
-    "Great Sphinx",
+    "Plitvicer Seen",
+    "Große Sphinx",
     "Manneken Pis"
    ],
    "explanation": "Hagia Sophia steht in Truthahn."
@@ -2818,7 +2818,7 @@
     "Casablanca",
     "Little Women (2019)",
     "Vertigo",
-    "Crouching Tiger, Hidden Dragon"
+    "Tiger and Dragon"
    ],
    "explanation": "„Casablanca“ wurde von Michael Curtiz inszeniert."
   },
@@ -2870,7 +2870,7 @@
     "Stanley Kubrick",
     "The Wachowskis"
    ],
-   "explanation": "Die Regie von „Taxifahrer“ führte Martin Scorsese."
+   "explanation": "„Taxi Driver“ wurde von Martin Scorsese inszeniert."
   },
   "q1x7o15y": {
    "prompt": "Was ist die Ordnungszahl von Manganese?",
@@ -2905,22 +2905,22 @@
   "q1xbw02y": {
    "prompt": "Welche Währung wird in Costa Rica verwendet?",
    "options": [
-    "Costa Rican colón",
-    "Canadian dollar",
-    "Cuban peso",
-    "Mexican peso"
+    "Costa-Rica-Colón",
+    "Kanadischer Dollar",
+    "Kubanischer Peso",
+    "Mexikanischer Peso"
    ],
-   "explanation": "Costa Rican colón ist die Währung von Costa Rica."
+   "explanation": "In Costa Rica gilt der Costa-Rica-Colón als Währung."
   },
   "q1xfbvq3": {
-   "prompt": "In welchem Jahr: The Black Death reached Europe (c.)?",
+   "prompt": "In welchem Jahr erreichte der Schwarze Tod etwa Europa?",
    "options": [
     "1347",
     "1367",
     "1337",
     "1357"
    ],
-   "explanation": "Das war im Jahr 1347."
+   "explanation": "Der Schwarze Tod erreichte Europa um 1347."
   },
   "q1xkd3js": {
    "prompt": "„Sawasdee“ heißt Hallo in welcher Sprache?",
@@ -2965,7 +2965,7 @@
   "q1xs0zyj": {
    "prompt": "Aus welchem Land kommt Khachapuri?",
    "options": [
-    "Georgia",
+    "Georgien",
     "Frankreich",
     "Griechenland",
     "Truthahn"
@@ -2976,7 +2976,7 @@
    "prompt": "Zu welcher Instrumentenfamilie gehört triangle?",
    "options": [
     "Schlagzeug",
-    "String",
+    "Streichinstrument",
     "Holzbläser",
     "Tastatur"
    ],
@@ -2985,12 +2985,12 @@
   "q1xyee61": {
    "prompt": "Welches dieser Werke wurde von Umberto Eco geschrieben?",
    "options": [
-    "The Name of the Rose",
-    "Life of Pi",
-    "The Hobbit",
-    "Adventures of Huckleberry Finn"
+    "Der Name der Rose",
+    "Schiffbruch mit Tiger",
+    "Der Hobbit",
+    "Die Abenteuer des Huckleberry Finn"
    ],
-   "explanation": "„The Name of the Rose“ wurde von Umberto Eco geschrieben."
+   "explanation": "„Der Name der Rose“ wurde von Umberto Eco geschrieben."
   },
   "q1xzkje8": {
    "prompt": "Wer hat „Little Women (2019)“ inszeniert?",
@@ -3010,34 +3010,34 @@
     "Athen",
     "London"
    ],
-   "explanation": "Die Spiele 2016 fanden in Rio de Janeiro statt."
+   "explanation": "Rio de Janeiro war Austragungsort der Olympischen Sommerspiele 2016."
   },
   "q1y2wxu": {
-   "prompt": "In welchem Jahr: The French Revolution began (storming of the Bastille)?",
+   "prompt": "In welchem Jahr begann die Französische Revolution mit dem Sturm auf die Bastille?",
    "options": [
     "1789",
     "1794",
     "1769",
     "1792"
    ],
-   "explanation": "Das war im Jahr 1789."
+   "explanation": "Die Französische Revolution begann 1789."
   },
   "q1yhb81y": {
    "prompt": "Aus welchem Land kommt Plov?",
    "options": [
-    "Uzbekistan",
+    "Usbekistan",
     "Belgien",
     "Schweden",
     "Deutschland"
    ],
-   "explanation": "Plov kommt aus Uzbekistan."
+   "explanation": "Plov kommt aus Usbekistan."
   },
   "q1yhcov1": {
    "prompt": "Was ist die Hauptstadt von Syria?",
    "options": [
-    "Damascus",
+    "Damaskus",
     "Islamabad",
-    "New Delhi",
+    "Neu-Delhi",
     "Seoul"
    ],
    "explanation": "Damascus ist die Hauptstadt von Syria."
@@ -3048,7 +3048,7 @@
     "Spanien",
     "Griechenland",
     "Österreich",
-    "Jamaica"
+    "Jamaika"
    ],
    "explanation": "Paella kommt aus Spanien."
   },
@@ -3066,7 +3066,7 @@
    "prompt": "Was ist die Hauptstadt von Myanmar?",
    "options": [
     "Naypyidaw",
-    "Riyadh",
+    "Riad",
     "Hanoi",
     "Seoul"
    ],
@@ -3078,7 +3078,7 @@
     "Russland",
     "Italien",
     "Frankreich",
-    "Czech Republic"
+    "Tschechien"
    ],
    "explanation": "Pyotr Ilyich Tchaikovsky stammte aus Russland."
   },
@@ -3130,7 +3130,7 @@
     "Elisha Otis",
     "Isaac Newton"
    ],
-   "explanation": "Nikola Tesla ist bekannt für the alternating current induction motor."
+   "explanation": "Nikola Tesla ist bekannt für den Wechselstrom-Induktionsmotor."
   },
   "q2kp5sq": {
    "prompt": "Was ist der Plural von „Ochse“?",
@@ -3160,7 +3160,7 @@
     "Island",
     "Australien"
    ],
-   "explanation": "Abu Simbel temples liegt in Ägypten."
+   "explanation": "Tempel von Abu Simbel liegt in Ägypten."
   },
   "q3bly0n": {
    "prompt": "Wer hat „Außerirdischer“ inszeniert?",
@@ -3197,8 +3197,8 @@
    "options": [
     "Moskau",
     "Baku",
-    "Yerevan",
-    "Tbilisi"
+    "Jerewan",
+    "Tiflis"
    ],
    "explanation": "Moskau ist die Hauptstadt von Russland."
   },
@@ -3250,7 +3250,7 @@
     "Groot",
     "Woody"
    ],
-   "explanation": "Chihiro kommt in Spirited Away vor."
+   "explanation": "Chihiro kommt in Chihiros Reise ins Zauberland vor."
   },
   "q4lzqmq": {
    "prompt": "In welchem Land wurde Heineken gegründet?",
@@ -3285,12 +3285,12 @@
   "q4zdspa": {
    "prompt": "In welchem Land findest du Plitvice Lakes?",
    "options": [
-    "Croatia",
+    "Kroatien",
     "Belgien",
     "Spanien",
-    "Bolivia"
+    "Bolivien"
    ],
-   "explanation": "Plitvice Lakes liegt in Croatia."
+   "explanation": "Plitvicer Seen liegt in Croatia."
   },
   "q53aq6y": {
    "prompt": "Was ist die Hauptzutat von traditionellem Pesto?",
@@ -3323,24 +3323,24 @@
    "explanation": "Italienisch ist die wichtigste Amtssprache von Italien."
   },
   "q551z6q": {
-   "prompt": "Wer hat „The Great Dictator“ inszeniert?",
+   "prompt": "Wer hat „Der große Diktator“ inszeniert?",
    "options": [
     "Charlie Chaplin",
     "Danny Boyle",
     "Alfonso Cuarón",
     "Guillermo del Toro"
    ],
-   "explanation": "Die Regie von „The Great Dictator“ führte Charlie Chaplin."
+   "explanation": "„Der große Diktator“ wurde von Charlie Chaplin inszeniert."
   },
   "q58ji40": {
    "prompt": "Welche Währung wird in Malaysia verwendet?",
    "options": [
-    "Malaysian ringgit",
-    "Cambodian riel",
-    "Sri Lankan rupee",
-    "Burmese kyat"
+    "Malaysischer Ringgit",
+    "Kambodschanischer Riel",
+    "Sri-Lanka-Rupie",
+    "Myanmarischer Kyat"
    ],
-   "explanation": "Malaysian ringgit ist die Währung von Malaysia."
+   "explanation": "In Malaysia gilt der malaysische Ringgit als Währung."
   },
   "q5cwxqz": {
    "prompt": "Wer erfand die erste praktische Druckerpresse in Europa?",
@@ -3355,32 +3355,32 @@
   "q5d6qt9": {
    "prompt": "Aus welchem Land stammte der Komponist Antonín Dvořák?",
    "options": [
-    "Czech Republic",
+    "Tschechien",
     "Vereinigtes Königreich",
     "Frankreich",
     "Russland"
    ],
-   "explanation": "Antonín Dvořák stammte aus Czech Republic."
+   "explanation": "Antonín Dvořák stammte aus Tschechien."
   },
   "q5tmxq6": {
    "prompt": "Aus welchem Land kommt Bánh mì?",
    "options": [
     "Vietnam",
     "Truthahn",
-    "Ethiopia",
+    "Äthiopien",
     "Vereinigte Staaten"
    ],
    "explanation": "Bánh mì kommt aus Vietnam."
   },
   "q5xv6z5": {
-   "prompt": "Wofür ist The Wright brothers am bekanntesten?",
+   "prompt": "Wofür sind die Brüder Wright am bekanntesten?",
    "options": [
-    "the first successful powered aeroplane",
-    "the heliocentric model (Renaissance)",
-    "the theory of relativity",
-    "penicillin (discovery)"
+    "das erste erfolgreiche Motorflugzeug",
+    "das heliozentrische Modell (Renaissance)",
+    "die Relativitätstheorie",
+    "Penicillin (Entdeckung)"
    ],
-   "explanation": "The Wright brothers ist bekannt für the first successful powered aeroplane."
+   "explanation": "Die Brüder Wright sind für das erste erfolgreiche Motorflugzeug bekannt."
   },
   "q64brxl": {
    "prompt": "Mit welchem heutigen Land wird Abraham Lincoln am ehesten verbunden?",
@@ -3420,7 +3420,7 @@
     "Nikola Tesla",
     "Louis Braille"
    ],
-   "explanation": "Wilhelm Röntgen ist bekannt für the discovery of X-rays."
+   "explanation": "Wilhelm Röntgen wird die Entdeckung der Röntgenstrahlen zugeschrieben."
   },
   "q6e15nd": {
    "prompt": "Welche Blutkomponente hilft bei der Gerinnung?",
@@ -3437,7 +3437,7 @@
    "options": [
     "Norwegen",
     "Vereinigtes Königreich",
-    "Czech Republic",
+    "Tschechien",
     "Österreich"
    ],
    "explanation": "Edvard Grieg stammte aus Norwegen."
@@ -3448,26 +3448,26 @@
     "Griechenland",
     "Indien",
     "Polen",
-    "Tanzania"
+    "Tansania"
    ],
    "explanation": "Meteora monasteries liegt in Griechenland."
   },
   "q6hvg63": {
-   "prompt": "Wer hat „The Shining“ inszeniert?",
+   "prompt": "Wer hat „Shining“ inszeniert?",
    "options": [
     "Stanley Kubrick",
     "James Cameron",
     "Steven Spielberg",
     "Peter Jackson"
    ],
-   "explanation": "Die Regie von „The Shining“ führte Stanley Kubrick."
+   "explanation": "„Shining“ wurde von Stanley Kubrick inszeniert."
   },
   "q6kg2a4": {
    "prompt": "Zu welcher Instrumentenfamilie gehört castanets?",
    "options": [
     "Schlagzeug",
     "Holzbläser",
-    "String",
+    "Streichinstrument",
     "Blechbläser"
    ],
    "explanation": "castanets gehört zu Schlagzeug."
@@ -3486,7 +3486,7 @@
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1988 ausgerichtet?",
    "options": [
     "Seoul",
-    "Munich",
+    "München",
     "London",
     "Atlanta"
    ],
@@ -3523,14 +3523,14 @@
    "explanation": "puffin ist Vogel."
   },
   "q769pyy": {
-   "prompt": "In welchem Jahr: The United Nations was founded?",
+   "prompt": "In welchem Jahr wurden die Vereinten Nationen gegründet?",
    "options": [
     "1945",
     "1944",
     "1948",
     "1950"
    ],
-   "explanation": "Das war im Jahr 1945."
+   "explanation": "Die Vereinten Nationen wurden 1945 gegründet."
   },
   "q7adp7x": {
    "prompt": "Mit welchem heutigen Land wird Vasco da Gama am ehesten verbunden?",
@@ -3547,7 +3547,7 @@
    "options": [
     "Paris",
     "Moskau",
-    "Munich",
+    "München",
     "Barcelona"
    ],
    "explanation": "Die Spiele 2024 fanden in Paris statt."
@@ -3556,7 +3556,7 @@
    "prompt": "Welcher dieser Filme wurde von Steven Spielberg inszeniert?",
    "options": [
     "Jaws",
-    "2001: A Space Odyssey",
+    "2001: Odyssee im Weltraum",
     "Inception",
     "The Wolf of Wall Street"
    ],
@@ -3570,15 +3570,15 @@
     "Satyajit Ray",
     "Francis Ford Coppola"
    ],
-   "explanation": "Die Regie von „Amélie“ führte Jean-Pierre Jeunet."
+   "explanation": "„Die fabelhafte Welt der Amélie“ wurde von Jean-Pierre Jeunet inszeniert."
   },
   "q7gq9mg": {
    "prompt": "Welche Währung wird in Griechenland verwendet?",
    "options": [
     "Euro",
-    "Ukrainian hryvnia",
-    "Belarusian ruble",
-    "Danish krone"
+    "Ukrainische Hrywnja",
+    "Belarussischer Rubel",
+    "Dänische Krone"
    ],
    "explanation": "Euro ist die Währung von Griechenland."
   },
@@ -3617,7 +3617,7 @@
    "options": [
     "Irland",
     "Schweden",
-    "Jamaica",
+    "Jamaika",
     "Vereinigte Staaten"
    ],
    "explanation": "U2 kommt aus Irland."
@@ -3660,7 +3660,7 @@
     "Genghis Khan",
     "Nelson Mandela"
    ],
-   "explanation": "Kwame Nkrumah wird mit Ghana verbunden."
+   "explanation": "Kwame Nkrumah ist eine bekannte Persönlichkeit der Geschichte Ghanas."
   },
   "q97jmbu": {
    "prompt": "Was ist die wichtigste Amtssprache von Bulgaria?",
@@ -3683,14 +3683,14 @@
    "explanation": "Das rote Ahornblatt."
   },
   "q99cmgk": {
-   "prompt": "Wer hat \"The Garden of Earthly Delights\" geschaffen?",
+   "prompt": "Wer hat „Der Garten der Lüste“ geschaffen?",
    "options": [
     "Hieronymus Bosch",
     "Gustav Klimt",
     "Jeff Koons",
     "Jan van Eyck"
    ],
-   "explanation": "\"The Garden of Earthly Delights\" wurde von Hieronymus Bosch geschaffen."
+   "explanation": "„Der Garten der Lüste“ stammt von Hieronymus Bosch."
   },
   "q9b7ckf": {
    "prompt": "Wie schreibt man 29 in römischen Zahlen?",
@@ -3726,9 +3726,9 @@
    "prompt": "In welchem Land findest du Easter Island moai?",
    "options": [
     "Chile",
-    "Bolivia",
+    "Bolivien",
     "Ecuador",
-    "United Arab Emirates"
+    "Vereinigte Arabische Emirate"
    ],
    "explanation": "Easter Island moai liegt in Chile."
   },
@@ -3790,7 +3790,7 @@
     "The Wachowskis",
     "Ang Lee"
    ],
-   "explanation": "Die Regie von „A Clockwork Orange“ führte Stanley Kubrick."
+   "explanation": "„Uhrwerk Orange“ wurde von Stanley Kubrick inszeniert."
   },
   "qaqim2l": {
    "prompt": "Zu welcher Instrumentenfamilie gehört piccolo?",
@@ -3798,7 +3798,7 @@
     "Holzbläser",
     "Schlagzeug",
     "Blechbläser",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "piccolo gehört zu Holzbläser."
   },
@@ -3808,7 +3808,7 @@
     "Ellen Ripley",
     "Jack Sparrow",
     "Jon Snow",
-    "Moana"
+    "Vaiana"
    ],
    "explanation": "Ellen Ripley kommt in Außerirdischer vor."
   },
@@ -3817,8 +3817,8 @@
    "options": [
     "Italien",
     "Frankreich",
-    "Ethiopia",
-    "Hungary"
+    "Äthiopien",
+    "Ungarn"
    ],
    "explanation": "Lasagne kommt aus Italien."
   },
@@ -3845,12 +3845,12 @@
   "qb2l59u": {
    "prompt": "Welches dieser Werke wurde von C. S. Lewis geschrieben?",
    "options": [
-    "The Chronicles of Narnia",
-    "The Kite Runner",
+    "Die Chroniken von Narnia",
+    "Drachenläufer",
     "Düne",
-    "The Old Man and the Sea"
+    "Der alte Mann und das Meer"
    ],
-   "explanation": "„The Chronicles of Narnia“ wurde von C. S. Lewis geschrieben."
+   "explanation": "„Die Chroniken von Narnia“ wurde von C. S. Lewis geschrieben."
   },
   "qb3pl7v": {
    "prompt": "Welches Getränk wird aus fermentiertem Tee hergestellt und schmeckt säuerlich?",
@@ -3863,14 +3863,14 @@
    "explanation": "Kombucha ist fermentierter süßer Tee."
   },
   "qb5mekh": {
-   "prompt": "Wer hat „The Great Gatsby“ geschrieben?",
+   "prompt": "Wer hat „Der große Gatsby“ geschrieben?",
    "options": [
     "F. Scott Fitzgerald",
     "Douglas Adams",
     "Gustave Flaubert",
     "William Shakespeare"
    ],
-   "explanation": "„The Great Gatsby“ wurde von F. Scott Fitzgerald geschrieben."
+   "explanation": "„Der große Gatsby“ wurde von F. Scott Fitzgerald geschrieben."
   },
   "qb5tik5": {
    "prompt": "Welches Element hat das chemische Symbol Mg?",
@@ -3935,10 +3935,10 @@
   "qbrr6v7": {
    "prompt": "Harare ist die Hauptstadt welches Landes?",
    "options": [
-    "Zimbabwe",
-    "Cameroon",
-    "Algeria",
-    "Tanzania"
+    "Simbabwe",
+    "Kamerun",
+    "Algerien",
+    "Tansania"
    ],
    "explanation": "Harare ist die Hauptstadt von Zimbabwe."
   },
@@ -3957,7 +3957,7 @@
    "options": [
     "Finnland",
     "Norwegen",
-    "Czech Republic",
+    "Tschechien",
     "Polen"
    ],
    "explanation": "Jean Sibelius stammte aus Finnland."
@@ -3967,10 +3967,10 @@
    "options": [
     "Washington, D.C.",
     "Kingston",
-    "Havana",
-    "Mexico City"
+    "Havanna",
+    "Mexiko-Stadt"
    ],
-   "explanation": "Washington, D.C. ist die Hauptstadt von Vereinigte Staaten."
+   "explanation": "Washington, D.C. ist die Hauptstadt der Vereinigten Staaten."
   },
   "qc6nucp": {
    "prompt": "In welcher Sportart gibt es den Begriff „Chukka“?",
@@ -3978,7 +3978,7 @@
     "Polo",
     "Turnen",
     "Golf",
-    "Football (soccer)"
+    "Fußball"
    ],
    "explanation": "„Chukka“ gehört zu Polo."
   },
@@ -3996,21 +3996,21 @@
    "prompt": "In welchem Film oder welcher Serie kommt Po the panda vor?",
    "options": [
     "Kung Fu Panda",
-    "The Godfather",
-    "Frozen",
+    "Der Pate",
+    "Die Eiskönigin",
     "Ratatouille"
    ],
-   "explanation": "Po the panda kommt in Kung Fu Panda vor."
+   "explanation": "Po der Panda kommt in Kung Fu Panda vor."
   },
   "qd2ugob": {
    "prompt": "Wer hat Sony gegründet?",
    "options": [
-    "Masaru Ibuka and Akio Morita",
-    "Mark Zuckerberg and co-founders",
-    "Kevin Systrom and Mike Krieger",
+    "Masaru Ibuka und Akio Morita",
+    "Mark Zuckerberg und Mitgründer",
+    "Kevin Systrom und Mike Krieger",
     "Elon Musk"
    ],
-   "explanation": "Sony wurde von Masaru Ibuka and Akio Morita gegründet."
+   "explanation": "Sony wurde von Masaru Ibuka und Akio Morita gegründet."
   },
   "qd3jxzq": {
    "prompt": "Wie nennt man eine Gruppe von cows?",
@@ -4060,12 +4060,12 @@
     "Francis Ford Coppola",
     "Peter Jackson"
    ],
-   "explanation": "Die Regie von „Rashomon“ führte Akira Kurosawa."
+   "explanation": "„Rashomon“ wurde von Akira Kurosawa inszeniert."
   },
   "qdhd688": {
    "prompt": "Der/Die/Das Maldivian rufiyaa ist die Währung welches Landes?",
    "options": [
-    "Maldives",
+    "Malediven",
     "Thailand",
     "Laos",
     "Malaysia"
@@ -4086,8 +4086,8 @@
    "prompt": "Wer hat Puma gegründet?",
    "options": [
     "Rudolf Dassler",
-    "Chad Hurley, Steve Chen and Jawed Karim",
-    "Mark Zuckerberg and co-founders",
+    "Chad Hurley, Steve Chen und Jawed Karim",
+    "Mark Zuckerberg und Mitgründer",
     "Ingvar Kamprad"
    ],
    "explanation": "Puma wurde von Rudolf Dassler gegründet."
@@ -4096,21 +4096,21 @@
    "prompt": "Wem wird the steam engine improvements (separate condenser) zugeschrieben?",
    "options": [
     "James Watt",
-    "The Montgolfier brothers",
+    "Die Brüder Montgolfier",
     "Charles Richter",
     "Charles Babbage"
    ],
-   "explanation": "James Watt ist bekannt für the steam engine improvements (separate condenser)."
+   "explanation": "James Watt ist bekannt für die Verbesserungen der Dampfmaschine (getrennter Kondensator)."
   },
   "qdzjws1": {
    "prompt": "Welche Währung wird in Madagascar verwendet?",
    "options": [
-    "Malagasy ariary",
-    "Mozambican metical",
-    "Ugandan shilling",
-    "Zambian kwacha"
+    "Madagassischer Ariary",
+    "Mosambikanischer Metical",
+    "Uganda-Schilling",
+    "Sambischer Kwacha"
    ],
-   "explanation": "Malagasy ariary ist die Währung von Madagascar."
+   "explanation": "In Madagaskar gilt der madagassische Ariary als Währung."
   },
   "qe0imsi": {
    "prompt": "In welchem Land findest du Petronas Towers?",
@@ -4170,7 +4170,7 @@
     "George Lucas",
     "Francis Ford Coppola"
    ],
-   "explanation": "Die Regie von „Roma“ führte Alfonso Cuarón."
+   "explanation": "„Roma“ wurde von Alfonso Cuarón inszeniert."
   },
   "qes5s1b": {
    "prompt": "Welcher See ist in Afrika flächenmäßig der größte?",
@@ -4210,7 +4210,7 @@
     "China",
     "Spanien"
    ],
-   "explanation": "Wieliczka Salt Mine liegt in Polen."
+   "explanation": "Salzbergwerk Wieliczka liegt in Polen."
   },
   "qfaqrs7": {
    "prompt": "Welches dieser Gerichte kommt aus Australien?",
@@ -4233,19 +4233,19 @@
    "explanation": "ATM steht für Automated Teller Machine."
   },
   "qfv1b63": {
-   "prompt": "Welches Unternehmen wurde von Larry Ellison and co-founders gegründet?",
+   "prompt": "Welches Unternehmen wurde von Larry Ellison und Mitgründer gegründet?",
    "options": [
     "Oracle",
     "Disney",
     "Nike",
     "Facebook"
    ],
-   "explanation": "Oracle wurde von Larry Ellison and co-founders gegründet."
+   "explanation": "Oracle wurde von Larry Ellison und Mitgründer gegründet."
   },
   "qg088qk": {
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 1972 ausgerichtet?",
    "options": [
-    "Munich",
+    "München",
     "Los Angeles",
     "Seoul",
     "Sydney"
@@ -4253,21 +4253,21 @@
    "explanation": "Die Spiele 1972 fanden in Munich statt."
   },
   "qg2285z": {
-   "prompt": "In welchem Jahr: The Panama Canal opened?",
+   "prompt": "In welchem Jahr wurde der Panamakanal eröffnet?",
    "options": [
     "1914",
     "1917",
     "1904",
     "1919"
    ],
-   "explanation": "Das war im Jahr 1914."
+   "explanation": "Der Panamakanal wurde 1914 eröffnet."
   },
   "qg7v83h": {
    "prompt": "Welcher Fluss fließt durch Bagdad?",
    "options": [
     "Tigris",
     "Euphrat",
-    "Jordan",
+    "Jordanien",
     "Nil"
    ],
    "explanation": "Bagdad liegt am Tigris."
@@ -4285,12 +4285,12 @@
   "qgft4xx": {
    "prompt": "Welches dieser Werke wurde von Roald Dahl geschrieben?",
    "options": [
-    "Charlie and the Chocolate Factory",
-    "The Tale of Genji",
-    "The Hunchback of Notre-Dame",
-    "A Tale of Two Cities"
+    "Charlie und die Schokoladenfabrik",
+    "Die Geschichte vom Prinzen Genji",
+    "Der Glöckner von Notre-Dame",
+    "Eine Geschichte aus zwei Städten"
    ],
-   "explanation": "„Charlie and the Chocolate Factory“ wurde von Roald Dahl geschrieben."
+   "explanation": "„Charlie und die Schokoladenfabrik“ wurde von Roald Dahl geschrieben."
   },
   "qgtkth0": {
    "prompt": "Welches dieser Gerichte kommt aus Venezuela?",
@@ -4305,12 +4305,12 @@
   "qgu92fy": {
    "prompt": "Welcher dieser Filme wurde von Ang Lee inszeniert?",
    "options": [
-    "Life of Pi",
+    "Schiffbruch mit Tiger",
     "Jaws",
-    "Modern Times",
+    "Moderne Zeiten",
     "Little Women (2019)"
    ],
-   "explanation": "„Life of Pi“ wurde von Ang Lee inszeniert."
+   "explanation": "„Schiffbruch mit Tiger“ wurde von Ang Lee inszeniert."
   },
   "qgxbods": {
    "prompt": "Aus welchem Land stammte der Komponist Johannes Brahms?",
@@ -4360,13 +4360,13 @@
     "David Lean",
     "Quentin Tarantino"
    ],
-   "explanation": "Die Regie von „Life of Pi“ führte Ang Lee."
+   "explanation": "Die Regie von „Schiffbruch mit Tiger“ führte Ang Lee."
   },
   "qhai04m": {
    "prompt": "Wer hat Amazon gegründet?",
    "options": [
     "Jeff Bezos",
-    "Brian Chesky, Joe Gebbia and Nathan Blecharczyk",
+    "Brian Chesky, Joe Gebbia und Nathan Blecharczyk",
     "Soichiro Honda",
     "Lee Byung-chul"
    ],
@@ -4398,25 +4398,25 @@
     "Ägypten",
     "Uganda",
     "Kenia",
-    "Zambia"
+    "Sambia"
    ],
    "explanation": "Egyptian pound ist die Währung von Ägypten."
   },
   "qhther6": {
    "prompt": "Welches dieser Werke wurde von Chinua Achebe geschrieben?",
    "options": [
-    "Things Fall Apart",
-    "Life of Pi",
-    "The Hitchhiker's Guide to the Galaxy",
+    "Alles zerfällt",
+    "Schiffbruch mit Tiger",
+    "Per Anhalter durch die Galaxis",
     "Hamlet"
    ],
-   "explanation": "„Things Fall Apart“ wurde von Chinua Achebe geschrieben."
+   "explanation": "„Alles zerfällt“ wurde von Chinua Achebe geschrieben."
   },
   "qhyzj9g": {
    "prompt": "Aus welchem Land kommt Adobo?",
    "options": [
     "Philippinen",
-    "Georgia",
+    "Georgien",
     "Peru",
     "Österreich"
    ],
@@ -4445,22 +4445,22 @@
   "qi9dpa1": {
    "prompt": "Welche Währung wird in Uganda verwendet?",
    "options": [
-    "Ugandan shilling",
-    "Moroccan dirham",
-    "Botswana pula",
-    "Tunisian dinar"
+    "Uganda-Schilling",
+    "Marokkanischer Dirham",
+    "Botswanischer Pula",
+    "Tunesischer Dinar"
    ],
-   "explanation": "Ugandan shilling ist die Währung von Uganda."
+   "explanation": "Uganda-Schilling ist die Währung von Uganda."
   },
   "qia72ne": {
-   "prompt": "In welchem Jahr: The Wall Street Crash began?",
+   "prompt": "In welchem Jahr begann der Wall-Street-Crash?",
    "options": [
     "1929",
     "1939",
     "1928",
     "1934"
    ],
-   "explanation": "Das war im Jahr 1929."
+   "explanation": "Der Wall-Street-Crash begann 1929."
   },
   "qicyhai": {
    "prompt": "Welche Stadt wurde 79 n. Chr. vom Vesuv zerstört?",
@@ -4517,7 +4517,7 @@
    "options": [
     "Gitanjali",
     "Hamlet",
-    "A Tale of Two Cities",
+    "Eine Geschichte aus zwei Städten",
     "Dracula"
    ],
    "explanation": "„Gitanjali“ wurde von Rabindranath Tagore geschrieben."
@@ -4553,29 +4553,29 @@
    "explanation": "Nur Stimmen, keine Instrumente."
   },
   "qj9httu": {
-   "prompt": "Welche Figur kommt in The Office (US) vor?",
+   "prompt": "Welche Figur kommt in „The Office“ (USA) vor?",
    "options": [
     "Michael Scott",
     "Lightning McQueen",
     "Eleven",
     "Mary Poppins"
    ],
-   "explanation": "Michael Scott kommt in The Office (US) vor."
+   "explanation": "Michael Scott kommt in „The Office“ (USA) vor."
   },
   "qjay824": {
    "prompt": "Für welchen Sport ist Jonah Lomu bekannt?",
    "options": [
-    "Rugby union",
+    "Rugby Union",
     "Baseball",
     "Snowboarden",
     "Turnen"
    ],
-   "explanation": "Jonah Lomu ist bekannt für Rugby union."
+   "explanation": "Jonah Lomu ist bekannt für Rugby Union."
   },
   "qjbmhnv": {
    "prompt": "In welchem Film treiben ein Junge und ein Tiger auf einem Rettungsboot?",
    "options": [
-    "Life of Pi",
+    "Schiffbruch mit Tiger",
     "Cast Away – Verschollen",
     "Das Dschungelbuch",
     "Castaway on the Moon"
@@ -4586,7 +4586,7 @@
    "prompt": "Welche Stadt hat die Olympischen Sommerspiele 2012 ausgerichtet?",
    "options": [
     "London",
-    "Munich",
+    "München",
     "Seoul",
     "Berlin"
    ],
@@ -4610,7 +4610,7 @@
     "Rudolf Diesel",
     "Alfred Nobel"
    ],
-   "explanation": "Charles Richter ist bekannt für the Richter scale."
+   "explanation": "Charles Richter wird die Richterskala zugeschrieben."
   },
   "qjpdchq": {
    "prompt": "Welches Unternehmen wurde von Michael Dell gegründet?",
@@ -4650,17 +4650,17 @@
     "Kingston",
     "Nassau"
    ],
-   "explanation": "Santo Domingo ist die Hauptstadt von Dominican Republic."
+   "explanation": "Santo Domingo ist die Hauptstadt der Dominikanischen Republik."
   },
   "qjxdp94": {
-   "prompt": "Wer hat \"The Hay Wain\" geschaffen?",
+   "prompt": "Wer hat „Der Heuwagen“ geschaffen?",
    "options": [
     "John Constable",
     "Claude Monet",
     "Jan van Eyck",
     "Edvard Munch"
    ],
-   "explanation": "\"The Hay Wain\" wurde von John Constable geschaffen."
+   "explanation": "„Der Heuwagen“ stammt von John Constable."
   },
   "qk01ljj": {
    "prompt": "Wer hat „Casablanca“ inszeniert?",
@@ -4670,7 +4670,7 @@
     "Martin Scorsese",
     "Danny Boyle"
    ],
-   "explanation": "Die Regie von „Casablanca“ führte Michael Curtiz."
+   "explanation": "„Casablanca“ wurde von Michael Curtiz inszeniert."
   },
   "qk06mgk": {
    "prompt": "Aus welchem Land kommt Fela Kuti?",
@@ -4683,14 +4683,14 @@
    "explanation": "Fela Kuti kommt aus Nigeria."
   },
   "qk5tqnz": {
-   "prompt": "In welchem Jahr: The telephone was patented by Bell?",
+   "prompt": "In welchem Jahr ließ Bell das Telefon patentieren?",
    "options": [
     "1876",
     "1896",
     "1873",
     "1866"
    ],
-   "explanation": "Das war im Jahr 1876."
+   "explanation": "Bell ließ das Telefon 1876 patentieren."
   },
   "qk9b2a8": {
    "prompt": "Wie nennt man eine Gruppe von Qualle?",
@@ -4708,7 +4708,7 @@
     "Schlagzeug",
     "Holzbläser",
     "Tastatur",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "tabla gehört zu Schlagzeug."
   },
@@ -4720,17 +4720,17 @@
     "Totoro",
     "Marty McFly"
    ],
-   "explanation": "Hiccup kommt in How to Train Your Dragon vor."
+   "explanation": "Hiccup kommt in Drachenzähmen leicht gemacht vor."
   },
   "qke83o3": {
    "prompt": "Welche Währung wird in Japan verwendet?",
    "options": [
-    "Japanese yen",
-    "Burmese kyat",
-    "Lebanese pound",
-    "South Korean won"
+    "Japanischer Yen",
+    "Myanmarischer Kyat",
+    "Libanesisches Pfund",
+    "Südkoreanischer Won"
    ],
-   "explanation": "Japanese yen ist die Währung von Japan."
+   "explanation": "Japanischer Yen ist die Währung von Japan."
   },
   "qkeyuz2": {
    "prompt": "Was ist das chemische Symbol für Sodium?",
@@ -4750,7 +4750,7 @@
     "Spanien",
     "Italien"
    ],
-   "explanation": "Copenhagen ist die Hauptstadt von Dänemark."
+   "explanation": "Kopenhagen ist die Hauptstadt von Dänemark."
   },
   "qkgywjv": {
    "prompt": "Wem wird the lightning rod zugeschrieben?",
@@ -4760,7 +4760,7 @@
     "Ada Lovelace",
     "Nikola Tesla"
    ],
-   "explanation": "Benjamin Franklin ist bekannt für the lightning rod."
+   "explanation": "Benjamin Franklin wird den Blitzableiter zugeschrieben."
   },
   "qkp1a9e": {
    "prompt": "In welchem Land wurde Coca-Cola gegründet?",
@@ -4778,19 +4778,19 @@
     "Tastatur",
     "Schlagzeug",
     "Blechbläser",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "harpsichord gehört zu Tastatur."
   },
   "qkujod2": {
-   "prompt": "Wer hat \"The Two Fridas\" geschaffen?",
+   "prompt": "Wer hat „Die zwei Fridas“ geschaffen?",
    "options": [
     "Frida Kahlo",
     "Hokusai",
     "J. M. W. Turner",
     "James McNeill Whistler"
    ],
-   "explanation": "\"The Two Fridas\" wurde von Frida Kahlo geschaffen."
+   "explanation": "„Die zwei Fridas“ wurde von Frida Kahlo geschaffen."
   },
   "qkxpbb6": {
    "prompt": "In welchem Land findest du Forbidden City?",
@@ -4806,7 +4806,7 @@
    "prompt": "In welchem Film oder welcher Serie kommt Walter White vor?",
    "options": [
     "Breaking Bad",
-    "Moana",
+    "Vaiana",
     "WALL-E",
     "Guardians of the Galaxy"
    ],
@@ -4858,29 +4858,29 @@
     "Blechbläser",
     "Tastatur",
     "Holzbläser",
-    "String"
+    "Streichinstrument"
    ],
    "explanation": "euphonium gehört zu Blechbläser."
   },
   "qmm01jv": {
    "prompt": "Kigali ist die Hauptstadt welches Landes?",
    "options": [
-    "Rwanda",
-    "Ethiopia",
-    "Zambia",
-    "Cameroon"
+    "Ruanda",
+    "Äthiopien",
+    "Sambia",
+    "Kamerun"
    ],
    "explanation": "Kigali ist die Hauptstadt von Rwanda."
   },
   "qmrafnm": {
    "prompt": "Welches dieser Werke wurde von Leo Tolstoy geschrieben?",
    "options": [
-    "War and Peace",
+    "Krieg und Frieden",
     "Peter Pan",
-    "The Lord of the Rings",
-    "Adventures of Huckleberry Finn"
+    "Der Herr der Ringe",
+    "Die Abenteuer des Huckleberry Finn"
    ],
-   "explanation": "„War and Peace“ wurde von Leo Tolstoy geschrieben."
+   "explanation": "„Krieg und Frieden“ wurde von Leo Tolstoy geschrieben."
   },
   "qmzehzf": {
    "prompt": "Welcher Komponist stammte aus Russland?",
@@ -4897,7 +4897,7 @@
    "options": [
     "Japan",
     "Saudi-Arabien",
-    "Mongolia",
+    "Mongolei",
     "Afghanistan"
    ],
    "explanation": "Tokio ist die Hauptstadt von Japan."
@@ -4908,14 +4908,14 @@
     "Los Angeles",
     "Sydney",
     "London",
-    "Mexico City"
+    "Mexiko-Stadt"
    ],
    "explanation": "Die Spiele 1984 fanden in Los Angeles statt."
   },
   "qnbizbe": {
    "prompt": "Zu welcher Instrumentenfamilie gehört guitar?",
    "options": [
-    "String",
+    "Streichinstrument",
     "Schlagzeug",
     "Holzbläser",
     "Blechbläser"
@@ -4933,14 +4933,14 @@
    "explanation": "Hangul wurde im 15. Jahrhundert geschaffen."
   },
   "qnrqc7l": {
-   "prompt": "Wer hat \"The Fighting Temeraire\" geschaffen?",
+   "prompt": "Wer hat „Die letzte Fahrt der Temeraire“ geschaffen?",
    "options": [
     "J. M. W. Turner",
     "Henri Matisse",
     "Paul Cézanne",
     "Grant Wood"
    ],
-   "explanation": "\"The Fighting Temeraire\" wurde von J. M. W. Turner geschaffen."
+   "explanation": "„Die letzte Fahrt der Temeraire“ stammt von J. M. W. Turner."
   },
   "qntsieq": {
    "prompt": "Was für ein Tier ist echidna?",
@@ -4953,19 +4953,19 @@
    "explanation": "echidna ist Säugetier."
   },
   "qntzumi": {
-   "prompt": "In welchem Jahr: The Great Fire of London broke out?",
+   "prompt": "In welchem Jahr brach der Große Brand von London aus?",
    "options": [
     "1666",
     "1669",
     "1676",
     "1646"
    ],
-   "explanation": "Das war im Jahr 1666."
+   "explanation": "Der Große Brand von London brach 1666 aus."
   },
   "qnyd9wp": {
    "prompt": "Zu welcher Instrumentenfamilie gehört harp?",
    "options": [
-    "String",
+    "Streichinstrument",
     "Tastatur",
     "Schlagzeug",
     "Blechbläser"
@@ -5037,7 +5037,7 @@
    "options": [
     "Malaysia",
     "Truthahn",
-    "Hungary",
+    "Ungarn",
     "Niederlande"
    ],
    "explanation": "Laksa kommt aus Malaysia."
@@ -5063,24 +5063,24 @@
    "explanation": "Vom italienischen „lingua“."
   },
   "qpa8rl6": {
-   "prompt": "Welche Figur kommt in The Silence of the Lambs vor?",
+   "prompt": "Welche Figur kommt in „Das Schweigen der Lämmer“ vor?",
    "options": [
     "Hannibal Lecter",
     "Darth Vader",
     "Wednesday Addams",
     "Groot"
    ],
-   "explanation": "Hannibal Lecter kommt in The Silence of the Lambs vor."
+   "explanation": "Hannibal Lecter kommt in „Das Schweigen der Lämmer“ vor."
   },
   "qpcb98g": {
    "prompt": "Welches dieser Werke wurde von Kenneth Grahame geschrieben?",
    "options": [
-    "The Wind in the Willows",
-    "Les Misérables",
-    "The Hound of the Baskervilles",
-    "The Name of the Rose"
+    "Der Wind in den Weiden",
+    "Die Elenden",
+    "Der Hund von Baskerville",
+    "Der Name der Rose"
    ],
-   "explanation": "„The Wind in the Willows“ wurde von Kenneth Grahame geschrieben."
+   "explanation": "„Der Wind in den Weiden“ wurde von Kenneth Grahame geschrieben."
   },
   "qpkfuny": {
    "prompt": "Welches Wort bedeutet dasselbe wie „honest“?",
@@ -5095,18 +5095,18 @@
   "qpkw4fg": {
    "prompt": "Wofür ist Charles Darwin am bekanntesten?",
    "options": [
-    "Evolution by natural selection",
-    "The theory of relativity",
-    "The foundations of computer science",
-    "Silent Spring and the environmental movement"
+    "Evolution durch natürliche Selektion",
+    "Die Relativitätstheorie",
+    "Die Grundlagen der Informatik",
+    "Silent Spring und die Umweltbewegung"
    ],
-   "explanation": "Charles Darwin ist bekannt für Evolution by natural selection."
+   "explanation": "Charles Darwin ist bekannt für Evolution durch natürliche Selektion."
   },
   "qpky4u1": {
    "prompt": "Baghdad ist die Hauptstadt welches Landes?",
    "options": [
     "Irak",
-    "United Arab Emirates",
+    "Vereinigte Arabische Emirate",
     "Saudi-Arabien",
     "Laos"
    ],
@@ -5135,12 +5135,12 @@
   "qpo5w9z": {
    "prompt": "Welches dieser Wahrzeichen steht in Vietnam?",
    "options": [
-    "Ha Long Bay",
-    "Brandenburg Gate",
-    "Little Mermaid statue",
-    "Wieliczka Salt Mine"
+    "Halong-Bucht",
+    "Brandenburger Tor",
+    "Statue der Kleinen Meerjungfrau",
+    "Salzbergwerk Wieliczka"
    ],
-   "explanation": "Ha Long Bay steht in Vietnam."
+   "explanation": "Halong-Bucht steht in Vietnam."
   },
   "qpqoqqw": {
    "prompt": "Wie nennt man eine Gruppe von Fisch?",
@@ -5158,7 +5158,7 @@
     "Vereinigtes Königreich",
     "Portugal",
     "Spanien",
-    "Ethiopia"
+    "Äthiopien"
    ],
    "explanation": "Robert the Bruce wird mit Vereinigtes Königreich verbunden."
   },
@@ -5185,12 +5185,12 @@
   "qqajkxl": {
    "prompt": "Welcher dieser Filme wurde von Danny Boyle inszeniert?",
    "options": [
-    "Slumdog Millionaire",
-    "Rear Window",
+    "Slumdog Millionär",
+    "Das Fenster zum Hof",
     "Parasite",
     "Casablanca"
    ],
-   "explanation": "„Slumdog Millionaire“ wurde von Danny Boyle inszeniert."
+   "explanation": "„Slumdog Millionär“ wurde von Danny Boyle inszeniert."
   },
   "qqjnnwu": {
    "prompt": "In welchem Land findest du Moraine Lake?",
@@ -5207,7 +5207,7 @@
    "options": [
     "Dakar",
     "Kigali",
-    "Algiers",
+    "Algier",
     "Abuja"
    ],
    "explanation": "Dakar ist die Hauptstadt von Senegal."
@@ -5226,7 +5226,7 @@
    "prompt": "In welcher Sportart gibt es den Begriff „Bullseye“?",
    "options": [
     "Darts",
-    "Field hockey",
+    "Feldhockey",
     "Cricket",
     "Schwimmen"
    ],
@@ -5237,7 +5237,7 @@
    "options": [
     "China",
     "Venezuela",
-    "Ethiopia",
+    "Äthiopien",
     "Argentinien"
    ],
    "explanation": "Confucius wird mit China verbunden."
@@ -5337,8 +5337,8 @@
    "options": [
     "Vereinigte Staaten",
     "Brasilien",
-    "Ethiopia",
-    "Uzbekistan"
+    "Äthiopien",
+    "Usbekistan"
    ],
    "explanation": "Clam chowder kommt aus Vereinigte Staaten."
   },
@@ -5370,17 +5370,17 @@
     "Alessandro Volta",
     "Albert Einstein"
    ],
-   "explanation": "Daniel Gabriel Fahrenheit ist bekannt für the mercury thermometer."
+   "explanation": "Daniel Gabriel Fahrenheit wird das Quecksilberthermometer zugeschrieben."
   },
   "qsahw8g": {
    "prompt": "Welches dieser Werke wurde von Suzanne Collins geschrieben?",
    "options": [
-    "The Hunger Games",
-    "The Catcher in the Rye",
-    "The Hobbit",
-    "Love in the Time of Cholera"
+    "Die Tribute von Panem",
+    "Der Fänger im Roggen",
+    "Der Hobbit",
+    "Die Liebe in den Zeiten der Cholera"
    ],
-   "explanation": "„The Hunger Games“ wurde von Suzanne Collins geschrieben."
+   "explanation": "„Die Tribute von Panem“ wurde von Suzanne Collins geschrieben."
   },
   "qsay9h9": {
    "prompt": "Welches Wort bedeutet dasselbe wie „strange“?",
@@ -5405,12 +5405,12 @@
   "qsra3nc": {
    "prompt": "Welche Währung wird in Schweiz verwendet?",
    "options": [
-    "Swiss franc",
-    "Convertible mark",
-    "Belarusian ruble",
-    "Pound sterling"
+    "Schweizer Franken",
+    "Konvertible Mark",
+    "Belarussischer Rubel",
+    "Pfund Sterling"
    ],
-   "explanation": "Swiss franc ist die Währung von Schweiz."
+   "explanation": "Schweizer Franken ist die Währung von Schweiz."
   },
   "qsrqygv": {
    "prompt": "Welches Wort bedeutet dasselbe wie „happy“?",
@@ -5427,7 +5427,7 @@
    "options": [
     "Australien",
     "Puerto Rico",
-    "Jamaica",
+    "Jamaika",
     "Nigeria"
    ],
    "explanation": "INXS kommt aus Australien."
@@ -5470,7 +5470,7 @@
     "Alfonso Cuarón",
     "Hayao Miyazaki"
    ],
-   "explanation": "Die Regie von „Lawrence of Arabia“ führte David Lean."
+   "explanation": "Die Regie von „Lawrence von Arabien“ führte David Lean."
   },
   "qt6it79": {
    "prompt": "Welche Farbe entsteht aus Rot und Gelb?",
@@ -5503,20 +5503,20 @@
    "explanation": "Blau und Gelb sind Primärfarben und ergeben Grün."
   },
   "qtkz7h9": {
-   "prompt": "Wer hat The Thinker (sculpture) geschaffen?",
+   "prompt": "Wer hat die Skulptur „Der Denker“ geschaffen?",
    "options": [
     "Auguste Rodin",
     "Sandro Botticelli",
     "Pierre-Auguste Renoir",
     "Jeff Koons"
    ],
-   "explanation": "The Thinker (sculpture) wurde von Auguste Rodin geschaffen."
+   "explanation": "„Der Denker“ stammt von Auguste Rodin."
   },
   "qtl3qde": {
    "prompt": "Aus welchem Land kommt Crème brûlée?",
    "options": [
     "Frankreich",
-    "Hungary",
+    "Ungarn",
     "Venezuela",
     "Belgien"
    ],
@@ -5527,10 +5527,10 @@
    "options": [
     "Barbie (2023)",
     "Goodfellas",
-    "Back to the Future",
+    "Zurück in die Zukunft",
     "Gladiator"
    ],
-   "explanation": "„Barbie (2023)“ wurde von Greta Gerwig inszeniert."
+   "explanation": "„Barbie“ wurde von Greta Gerwig inszeniert."
   },
   "qttt2kc": {
    "prompt": "Welche ägyptische Königin verbündete sich mit Julius Caesar und Marcus Antonius?",
@@ -5545,12 +5545,12 @@
   "qtutf9c": {
    "prompt": "Welcher dieser Filme wurde von David Lean inszeniert?",
    "options": [
-    "Lawrence of Arabia",
+    "Lawrence von Arabien",
     "Whiplash",
-    "The Terminator",
-    "Rear Window"
+    "Terminator",
+    "Das Fenster zum Hof"
    ],
-   "explanation": "„Lawrence of Arabia“ wurde von David Lean inszeniert."
+   "explanation": "„Lawrence von Arabien“ wurde von David Lean inszeniert."
   },
   "qu4dftg": {
    "prompt": "Welche Zahl ist XXIV in römischen Zahlen?",
@@ -5577,10 +5577,10 @@
    "options": [
     "Frank Whittle",
     "Charles Richter",
-    "The Montgolfier brothers",
+    "Die Brüder Montgolfier",
     "Gregor Mendel"
    ],
-   "explanation": "Frank Whittle ist bekannt für the jet engine (British turbojet)."
+   "explanation": "Frank Whittle wird das Strahltriebwerk (britisches Turbojet) zugeschrieben."
   },
   "qv4jwud": {
    "prompt": "Was ist die Hauptstadt von Peru?",
@@ -5675,12 +5675,12 @@
   "qweutef": {
    "prompt": "Was ist die Hauptstadt von Dänemark?",
    "options": [
-    "Copenhagen",
+    "Kopenhagen",
     "Riga",
     "Stockholm",
     "Sarajevo"
    ],
-   "explanation": "Copenhagen ist die Hauptstadt von Dänemark."
+   "explanation": "Kopenhagen ist die Hauptstadt von Dänemark."
   },
   "qwk93vm": {
    "prompt": "Für welchen Sport ist Usain Bolt bekannt?",
@@ -5695,22 +5695,22 @@
   "qwmlt6": {
    "prompt": "Wer hat Facebook gegründet?",
    "options": [
-    "Mark Zuckerberg and co-founders",
-    "Larry Ellison and co-founders",
+    "Mark Zuckerberg und Mitgründer",
+    "Larry Ellison und Mitgründer",
     "Soichiro Honda",
-    "Reed Hastings and Marc Randolph"
+    "Reed Hastings und Marc Randolph"
    ],
-   "explanation": "Facebook wurde von Mark Zuckerberg and co-founders gegründet."
+   "explanation": "Facebook wurde von Mark Zuckerberg und co-founders gegründet."
   },
   "qwontg7": {
    "prompt": "Wofür ist Niels Bohr am bekanntesten?",
    "options": [
-    "The model of the atom with electron shells",
-    "The laws of genetic inheritance",
-    "Evidence that the universe is expanding",
-    "The foundations of geometry (Elements)"
+    "Das Atommodell mit Elektronenschalen",
+    "Die Gesetze der genetischen Vererbung",
+    "Der Nachweis, dass sich das Universum ausdehnt",
+    "Die Grundlagen der Geometrie (Elemente)"
    ],
-   "explanation": "Niels Bohr ist bekannt für The model of the atom with electron shells."
+   "explanation": "Niels Bohr ist bekannt für Das Atommodell mit Elektronenschalen."
   },
   "qwuf0dz": {
    "prompt": "Aus welchem Land stammte der Komponist Maurice Ravel?",
@@ -5735,22 +5735,22 @@
   "qwyzk1p": {
    "prompt": "Welches dieser Wahrzeichen steht in Tanzania?",
    "options": [
-    "Kilimanjaro",
-    "Fushimi Inari Shrine",
+    "Kilimandscharo",
+    "Fushimi-Inari-Schrein",
     "Golden Gate Bridge",
-    "Abu Simbel temples"
+    "Tempel von Abu Simbel"
    ],
-   "explanation": "Kilimanjaro steht in Tanzania."
+   "explanation": "Kilimandscharo steht in Tanzania."
   },
   "qwz20ng": {
-   "prompt": "Welches Unternehmen wurde von Walt Disney and Roy O. Disney gegründet?",
+   "prompt": "Welches Unternehmen wurde von Walt Disney und Roy O. Disney gegründet?",
    "options": [
     "Disney",
     "Twitter",
     "Wikipedia",
     "Alibaba"
    ],
-   "explanation": "Disney wurde von Walt Disney and Roy O. Disney gegründet."
+   "explanation": "Disney wurde von Walt Disney und Roy O. Disney gegründet."
   },
   "qx72t6m": {
    "prompt": "Wie nennt man eine Gruppe von hyenas?",
@@ -5818,7 +5818,7 @@
     "Athen",
     "London",
     "Rio de Janeiro",
-    "Mexico City"
+    "Mexiko-Stadt"
    ],
    "explanation": "Die Spiele 1896 fanden in Athen statt."
   },
@@ -5863,34 +5863,34 @@
    "explanation": "Deutschland liegt in Europa."
   },
   "qys2la1": {
-   "prompt": "In welchem Jahr: The first successful Mount Everest summit (Hillary and Norgay)?",
+   "prompt": "In welchem Jahr gelang die erste erfolgreiche Besteigung des Mount Everest (Hillary und Norgay)?",
    "options": [
     "1953",
     "1943",
     "1952",
     "1948"
    ],
-   "explanation": "Das war im Jahr 1953."
+   "explanation": "Die erste erfolgreiche Besteigung des Mount Everest gelang 1953."
   },
   "qyx14dq": {
-   "prompt": "Wem wird pasteurisation zugeschrieben?",
+   "prompt": "Wem wird die Pasteurisierung zugeschrieben?",
    "options": [
     "Louis Pasteur",
     "Jonas Salk",
-    "James Watson and Francis Crick",
+    "James Watson und Francis Crick",
     "Christiaan Barnard"
    ],
-   "explanation": "Louis Pasteur ist bekannt für pasteurisation."
+   "explanation": "Louis Pasteur wird Pasteurisierung zugeschrieben."
   },
   "qz01mwa": {
-   "prompt": "In welchem Jahr: The Suez Canal opened?",
+   "prompt": "In welchem Jahr wurde der Suezkanal eröffnet?",
    "options": [
     "1869",
     "1889",
     "1866",
     "1864"
    ],
-   "explanation": "Das war im Jahr 1869."
+   "explanation": "Der Suezkanal wurde 1869 eröffnet."
   },
   "qz4iimi": {
    "prompt": "Wer hat „Paradise Lost“ geschrieben?",
@@ -5913,14 +5913,14 @@
    "explanation": "Jedes Team hat fünf Spieler auf dem Parkett."
   },
   "qz6ayy8": {
-   "prompt": "Welches Unternehmen wurde von Masaru Ibuka and Akio Morita gegründet?",
+   "prompt": "Welches Unternehmen wurde von Masaru Ibuka und Akio Morita gegründet?",
    "options": [
     "Sony",
     "Facebook",
     "Honda",
     "Samsung"
    ],
-   "explanation": "Sony wurde von Masaru Ibuka and Akio Morita gegründet."
+   "explanation": "Sony wurde von Masaru Ibuka und Akio Morita gegründet."
   },
   "qz8qp0w": {
    "prompt": "Wie viele Spieler hat jede Mannschaft beim Wasserball auf dem Feld?",
@@ -5960,7 +5960,7 @@
     "Luke Skywalker",
     "Jack Sparrow"
    ],
-   "explanation": "Captain Jack Aubrey kommt in Master and Commander vor."
+   "explanation": "Captain Jack Aubrey kommt in Master & Commander vor."
   },
   "qzl4mjp": {
    "prompt": "Wie heißt das Zentrum eines Atoms?",
@@ -5973,14 +5973,14 @@
    "explanation": "Der Kern enthält Protonen und Neutronen."
   },
   "qzu5j18": {
-   "prompt": "Welche Figur kommt in The Simpsons vor?",
+   "prompt": "Welche Figur kommt in „Die Simpsons“ vor?",
    "options": [
     "Homer Simpson",
     "Chihiro",
     "Hannibal Lecter",
     "Woody"
    ],
-   "explanation": "Homer Simpson kommt in The Simpsons vor."
+   "explanation": "Homer Simpson kommt in „Die Simpsons“ vor."
   },
   "qzyb0ni": {
    "prompt": "Was für ein Tier ist Biene?",

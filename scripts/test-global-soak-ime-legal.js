@@ -26,7 +26,7 @@ function assert(cond, msg) {
 }
 
 /** Finished UI packs (100% keys). Extend as language passes ship. */
-const FINISHED = ['hi', 'ur', 'bn', 'ta', 'te', 'mr', 'pa', 'es', 'zh', 'fr', 'ja'];
+const FINISHED = ['hi', 'ur', 'bn', 'ta', 'te', 'mr', 'pa', 'es', 'zh', 'fr', 'ja', 'ml', 'kn', 'ko', 'de', 'id', 'pt', 'ar'];
 
 function loadEn() {
   const ctx = { window: {} };

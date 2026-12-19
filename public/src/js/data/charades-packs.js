@@ -385,6 +385,11 @@
       ['zh', () => require('./locales/zh/charades-packs.zh.js')],
       ['fr', () => require('./locales/fr/charades-packs.fr.js')],
       ['ko', () => require('./locales/ko/charades-packs.ko.js')],
+      ['kn', () => require('./locales/kn/charades-packs.kn.js')],
+      ['ar', () => require('./locales/ar/charades-packs.ar.js')],
+      ['pt', () => require('./locales/pt/charades-packs.pt.js')],
+      ['de', () => require('./locales/de/charades-packs.de.js')],
+      ['id', () => require('./locales/id/charades-packs.id.js')],
     ].forEach(([l, load]) => {
       try {
         applyLocale(l, load());

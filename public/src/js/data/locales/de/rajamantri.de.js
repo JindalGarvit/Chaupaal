@@ -7,4 +7,4 @@
   if (typeof module === 'object' && module.exports) module.exports = data;
   else if (root.RajaMantriCore && typeof root.RajaMantriCore.applyLocale === 'function') root.RajaMantriCore.applyLocale('de', data);
   else (root.__dangalPendingLocales = root.__dangalPendingLocales || []).push({ target: 'RajaMantriCore', lang: 'de', data });
-})(typeof self !== 'undefined' ? self : this, {"v":1,"lang":"de","roles":{"raja":"Raja","rani":"Rani","mantri":"Mantri","senapati":"Senapati","daroga":"Daroga","sipahi":"Sipahi","chor":"Chor","daku":"Daku"},"calls":{"mantri":"Mantri, finde den Chor!","sipahi":"Sipahi, schnapp den Chor!"},"quote":"Ich bin der Raja!"});
+})(typeof self !== 'undefined' ? self : this, {"v":1,"lang":"de","roles":{"raja":"König","rani":"Königin","mantri":"Minister","senapati":"General","daroga":"Inspektor","sipahi":"Soldat","chor":"Dieb","daku":"Bandit"},"calls":{"mantri":"Minister, finde den Dieb!","sipahi":"Soldat, schnapp den Dieb!"},"quote":"Ich bin der König!"});
